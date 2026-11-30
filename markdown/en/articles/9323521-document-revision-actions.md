@@ -19,13 +19,13 @@ If you want to download previous revisions of a document you can do so in the [r
 Actions that have the same behavior as in the documents list include:
 
 - [New revision](https://support.catenda.com/en/articles/4670293-uploading-new-document-revision)
-- [Link and unlink](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_d9a539f267)
-- [New draft](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fb8963d8e5)
-- [Move](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_f80b6a94f2)
-- [Create model](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_33d57b9d3d)
-- [Remove model](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_33d57b9d3d)
-- [Preview](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_02cfc15b02)
-- [Delete](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fbf2be74c3)
+- [Link and unlink](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b)
+- [New draft](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e)
+- [Move](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_683a62ce15)
+- [Create model](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_71ef193b36)
+- [Remove model](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_71ef193b36)
+- [Preview](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_5975cf1bba)
+- [Delete](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_b4e91f2bbe)
 
 ## 2. **Document revision actions**
 

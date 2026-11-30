@@ -70,7 +70,7 @@ The selected item action menu can include different actions depending on the con
 
 - [Topic board selected item actions](https://support.catenda.com/en/articles/4670284-topics-table-actions#h_b5c00c149b)
 - [Models page selected item actions](https://support.catenda.com/en/articles/9431936-models-page-actions#h_9c268c45ed)
-- [Documents page selected item actions](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fb4e9ef375)
+- [Documents page selected item actions](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b)
 
 ### 2.4 Deselecting all
 

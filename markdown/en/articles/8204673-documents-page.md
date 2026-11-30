@@ -6,9 +6,19 @@ The documents page can be found as the fourth item in the left navigation menu i
 
 ## 1. **New item actions**
 
-The new item actions can be found on the top right of the page. See [here](https://support.catenda.com/en/articles/4670288-documents-table-actions) for what the different actions do.
+The new item actions can be found on the top right of the page. This is what the new item actions menu can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![The new item actions menu with Upload, Create empty document, New folder, Upload zip and My zip uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| Action | What it does |
+|---|---|
+| [Upload](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) | Uploads new documents, or new revisions of existing documents, to the folder that is open. |
+| [Create empty document](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec) | Creates a document with a name and file type but no revisions, so a revision can be uploaded into it later. |
+| [New folder](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_59ac33b1a8) | Creates a new folder in the folder that is open. |
+| [Upload zip](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_023d05d4ce) | Uploads a zip file and unpacks its folders and documents into the folder that is open. |
+| [My zip uploads](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_3f925efa22) | Shows an overview of previous zip uploads. |
+
+The menu only shows the actions that the access to the open folder allows. Read more about [what each action does](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
 
 ## 2. **Search or filter options**
 
@@ -22,19 +32,21 @@ If any document rows are selected in the documents table, an info button will ap
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-In the right menu you will be able to see information about:
+The right menu has the following sections:
 
-- Document information
-- Revision information
-- Access control
-- Open approvals
-- Revisions
-- History
-- Collections
-- Linked objects
-- Topics
+| Section | What it shows |
+|---|---|
+| [Document information](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_9785682557) | The document name, labels and custom field values of the document. |
+| [Revision information](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_d63b860f40) | The revision number, name, publisher and size of the latest revision. |
+| [Access control](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_c393a69167) | Who has which access to the document. |
+| [Open approvals](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_4481c86ded) | The approval requests the document is part of, on projects with the status workflow enabled. |
+| [Revisions](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_437f95fdee) | All revisions in the document, each of which can be downloaded. |
+| [History](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_259aa8ef98) | The history of the document. |
+| [Collections](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_00699f600c) | The collections the document is part of. |
+| [Linked objects](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_32ad448036) | The objects that are linked to the document. |
+| [Topics](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_f013aa4b8d) | A topic card for each topic the document is related to. |
 
-Click [here](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page) to read more about the right menu.
+The sections depend on what is selected. Read more about [the right menu for folders and multiple selections](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page).
 
 ## 4. **Documents table**
 
@@ -46,13 +58,25 @@ Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda)
 
 ### 4.1 **Selected item actions**
 
-After selecting an element row selected item actions appear towards the top of the documetns table. This is what the selected item actions menu can look like:
+After selecting one or more rows, the selected item actions appear towards the top of the documents table. This is what the selected item actions menu can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![The selected item actions menu with Download, Move, Create report, Link, Unlink, Copy link, Publish, Preview, New revision, Create drawing and Delete](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-Click [here](https://support.catenda.com/en/articles/4670288-documents-table-actions) to read more about the selected item actions on the documents page.
+| Action | What it does |
+|---|---|
+| [Download](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_68ff63fb82) | Downloads the selected document, or a zip file when a folder or several rows are selected. |
+| [Move](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_683a62ce15) | Moves the selected documents and folders to another folder. |
+| [Create report](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_845e918313) | Creates a report of the selected documents on projects with the reports page enabled. |
+| [Link](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b) | Links the selected documents to the objects selected in the 3D viewer. |
+| [Unlink](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b) | Removes the link between the selected documents and the objects selected in the 3D viewer. |
+| [Copy link](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_894ecbd672) | Copies a link that shows only the selected rows. |
+| [Publish](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_a5d47a4311) | Publishes the latest shared revision on projects with shared statuses enabled. |
+| [Preview](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_5975cf1bba) | Opens the selected documents in a preview dialogue. |
+| [New revision](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e) | Uploads a new revision to the selected document. |
+| [Create drawing](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_a942c53791) | Turns a selected PDF document into a drawing in the 3D viewer. |
+| [Delete](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_b4e91f2bbe) | Deletes the selected documents and folders after a confirmation. |
 
-On projects with the reports page enabled, the selected item actions menu has one more option when only documents are selected: **Create report**. Read more about it in [Create report action](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_.
+The menu only shows the actions that apply to what is selected and to the access to it. Read more about [what each action does](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b).
 
 ### 4.2 **Row content**
 
@@ -96,9 +120,23 @@ Without access to viewing shared revisions, the latest published revision is dis
 
 Some columns in the documents table are enabled by default while others can be hidden and have to be enabled. Based on the configured column order the first columns are displayed while the table might have to be scrolled sideways to show other enabled columns. The default order and visibility setting of the columns on the documents page is as follows:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>Documents table columns</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Checkbox - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Click on the checkbox in this column to add a document to your selection.</p><p>See <a class="intercom-content-link" href="https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board#h_e2ba9177de">selection options</a>.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>Name </i>- <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The name of the document or folder.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revision - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The revision number of the latest revision that is displayed in the table.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revision name</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The file name of the latest revision that was uploaded to the document.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Short name</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The name of the linked model on the models page and in the revision selector of the 3D viewer. Can only be configured on documents.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Status - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The status of the document. Empty by default. Can only be configured on documents.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Size - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The filesize of the document. Empty for folders.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Labels - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The labels applied to the element</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Created</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The member that created the document and when they created it. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Published - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The member that published document and when they published it. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Links - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>If objects are linked to a document or folder a button is displaye with the number of linked objects. Click the button to select the objects in 3D.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Viewer - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D, 3D and zoom to extents buttons are available for 3D documents in this column.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Custom field columns</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>One column per custom field that is configured for the current folder.</p></td></tr></tbody></table></div>
+| Column | Shown by default | Description |
+|---|---|---|
+| Checkbox | Yes | Adds the document to the selection. See [selection options](https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board#h_e2ba9177de). |
+| Name | Yes | The name of the document or folder. |
+| Revision | Yes | The revision number of the latest revision that is displayed in the table. |
+| Revision name | No | The file name of the latest revision that was uploaded to the document. |
+| Short name | No | The name of the linked model on the models page and in the revision selector of the 3D viewer. Can only be configured on documents. |
+| Status | Yes | The status of the document. Empty by default. Can only be configured on documents. |
+| Size | Yes | The file size of the document. Empty for folders. |
+| Labels | Yes | The labels applied to the element. |
+| Created | No | The member that created the document and when they created it. |
+| Published | Yes | The member that published the document and when they published it. |
+| Links | Yes | The number of objects linked to a document or folder. Click the button to select the objects in 3D. |
+| Viewer | Yes | 2D, 3D and zoom to extents buttons for 3D documents. |
+| Custom field columns | No | One column per custom field that is configured for the current folder. |
 
-Click [here](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page) to read more about the different columns in the documents table.
+Read more about [the columns in the documents table](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page).
 
 ## 5. **Sub pages**
 

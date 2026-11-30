@@ -68,7 +68,7 @@ Some items become required when another item is checked, as the note above the l
 
 ### 5.1 **Models (no revisions)**
 
-The models of the template project are copied without their revisions, so they are empty and ready to receive new revisions. _Selection:_ Optional
+The models of the template project are copied without their revisions, so they are empty and ready to receive new revisions. The documents with no revisions that are linked to these models are copied with them. _Selection:_ Optional
 
 ### 5.2 **Labels**
 
@@ -88,7 +88,7 @@ The topic boards of the template project are copied with their statuses and type
 
 ### 5.6 **Folder structure**
 
-The names and structure of the template project folders are copied without their documents. _Access required:_ Full access to the template project _Selection:_ Optional
+The names and structure of the template project folders are copied without their documents. [Empty documents](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_9315fd3ce5) that are not linked to a model are not copied either. Empty documents that are linked to a model are only copied when **Models (no revisions)** is selected. _Access required:_ Full access to the template project _Selection:_ Optional
 
 ### 5.7 **Document status configuration**
 

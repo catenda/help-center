@@ -101,7 +101,7 @@ As new features roll out and bugs are fixed articles are updated with the change
     - [Columns on the documents page](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page)
     - [Filtering on the documents page](https://support.catenda.com/en/articles/4670283-filtering-on-the-documents-page)
     - [Document preview tools](https://support.catenda.com/en/articles/11384618-document-preview-tools)
-    - [Documents table actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+    - [Documents table actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
     - [Uploading a new document revision](https://support.catenda.com/en/articles/4670293-uploading-new-document-revision)
     - [Collections page](https://support.catenda.com/en/articles/8999764-collection-content-page)
     - [Right menu of a revision - Revision info](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info)

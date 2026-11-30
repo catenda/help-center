@@ -80,7 +80,7 @@ Use the markup tools to identify areas you would like to communicate with other 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/mdxrvj2r/06-markups.png)
 
-_Further reading:_ [Uploading](https://support.catenda.com/en/articles/4670278-uploading-a-document), [Filtering documents](https://support.catenda.com/en/articles/4670283-filtering-on-the-documents-page), [Document actions](https://support.catenda.com/en/articles/4670288-documents-table-actions), [Viewing](https://support.catenda.com/en/articles/4670320-previewing-file-types-on-catenda-hub), [Markups](https://support.catenda.com/en/articles/10210710-keep-track-of-annotations-with-markups)
+_Further reading:_ [Uploading](https://support.catenda.com/en/articles/4670278-uploading-a-document), [Filtering documents](https://support.catenda.com/en/articles/4670283-filtering-on-the-documents-page), [Document actions](https://support.catenda.com/en/articles/4670288-selected-item-actions), [Viewing](https://support.catenda.com/en/articles/4670320-previewing-file-types-on-catenda-hub), [Markups](https://support.catenda.com/en/articles/10210710-keep-track-of-annotations-with-markups)
 
 > **Note:** Find [step 4](https://support.catenda.com/en/articles/10576177-step-4-models) in [getting started](https://support.catenda.com/en/collections/2657208-getting-started) on the help center or in the help menu.
 
@@ -540,7 +540,7 @@ Some items become required when another item is checked, as the note above the l
 
 ### 5.1 **Models (no revisions)**
 
-The models of the template project are copied without their revisions, so they are empty and ready to receive new revisions. _Selection:_ Optional
+The models of the template project are copied without their revisions, so they are empty and ready to receive new revisions. The documents with no revisions that are linked to these models are copied with them. _Selection:_ Optional
 
 ### 5.2 **Labels**
 
@@ -560,7 +560,7 @@ The topic boards of the template project are copied with their statuses and type
 
 ### 5.6 **Folder structure**
 
-The names and structure of the template project folders are copied without their documents. _Access required:_ Full access to the template project _Selection:_ Optional
+The names and structure of the template project folders are copied without their documents. [Empty documents](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_9315fd3ce5) that are not linked to a model are not copied either. Empty documents that are linked to a model are only copied when **Models (no revisions)** is selected. _Access required:_ Full access to the template project _Selection:_ Optional
 
 ### 5.7 **Document status configuration**
 
@@ -2644,7 +2644,7 @@ PDF drawings that have not been aligned yet must be aligned first, as described 
 ### 2.1 **2.1 Creating a drawing**
 
 1. Select the PDF drawing to align by ticking its checkbox (for example, the third floor of the structural drawings).
-2. Open the [action menu](https://support.catenda.com/en/articles/4670288-documents-table-actions) (**…**).
+2. Open the [action menu](https://support.catenda.com/en/articles/4670288-selected-item-actions) (**…**).
 3. Select **Create drawing**.
 
 ![Create drawing in the context menu](https://raw.githubusercontent.com/catenda/help-center/main/images/8qn3dfyk/02-create-drawing.png)
@@ -2704,7 +2704,7 @@ Combining 2D drawings with BIM models gives a coherent, contextual view of the p
 
 ## 4. **Further reading**
 
-[3D viewer](https://support.catenda.com/en/articles/8227211-3d-viewer) - [2D viewer appearance](https://support.catenda.com/en/articles/13615984-2d-viewer-appearance) - [Storey configurator](https://support.catenda.com/en/articles/6921756-storey-configurator-page) - [Documents table actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+[3D viewer](https://support.catenda.com/en/articles/8227211-3d-viewer) - [2D viewer appearance](https://support.catenda.com/en/articles/13615984-2d-viewer-appearance) - [Storey configurator](https://support.catenda.com/en/articles/6921756-storey-configurator-page) - [Documents table actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
 
 # 2D Viewer
 
@@ -9534,7 +9534,7 @@ Document actions can be found towards the top right of the document and can look
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Read more about what the different document actions do [here](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_16671d6fc5).
+Read more about what the different document actions do [here](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b).
 
 ## 4. **Right information menu**
 
@@ -10029,13 +10029,13 @@ If you want to download previous revisions of a document you can do so in the [r
 Actions that have the same behavior as in the documents list include:
 
 - [New revision](https://support.catenda.com/en/articles/4670293-uploading-new-document-revision)
-- [Link and unlink](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_d9a539f267)
-- [New draft](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fb8963d8e5)
-- [Move](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_f80b6a94f2)
-- [Create model](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_33d57b9d3d)
-- [Remove model](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_33d57b9d3d)
-- [Preview](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_02cfc15b02)
-- [Delete](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fbf2be74c3)
+- [Link and unlink](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b)
+- [New draft](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e)
+- [Move](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_683a62ce15)
+- [Create model](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_71ef193b36)
+- [Remove model](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_71ef193b36)
+- [Preview](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_5975cf1bba)
+- [Delete](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_b4e91f2bbe)
 
 ## 2. **Document revision actions**
 
@@ -10172,9 +10172,19 @@ The documents page can be found as the fourth item in the left navigation menu i
 
 ## 1. **New item actions**
 
-The new item actions can be found on the top right of the page. See [here](https://support.catenda.com/en/articles/4670288-documents-table-actions) for what the different actions do.
+The new item actions can be found on the top right of the page. This is what the new item actions menu can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![The new item actions menu with Upload, Create empty document, New folder, Upload zip and My zip uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| Action | What it does |
+|---|---|
+| [Upload](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) | Uploads new documents, or new revisions of existing documents, to the folder that is open. |
+| [Create empty document](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec) | Creates a document with a name and file type but no revisions, so a revision can be uploaded into it later. |
+| [New folder](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_59ac33b1a8) | Creates a new folder in the folder that is open. |
+| [Upload zip](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_023d05d4ce) | Uploads a zip file and unpacks its folders and documents into the folder that is open. |
+| [My zip uploads](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_3f925efa22) | Shows an overview of previous zip uploads. |
+
+The menu only shows the actions that the access to the open folder allows. Read more about [what each action does](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
 
 ## 2. **Search or filter options**
 
@@ -10188,19 +10198,21 @@ If any document rows are selected in the documents table, an info button will ap
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-In the right menu you will be able to see information about:
+The right menu has the following sections:
 
-- Document information
-- Revision information
-- Access control
-- Open approvals
-- Revisions
-- History
-- Collections
-- Linked objects
-- Topics
+| Section | What it shows |
+|---|---|
+| [Document information](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_9785682557) | The document name, labels and custom field values of the document. |
+| [Revision information](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_d63b860f40) | The revision number, name, publisher and size of the latest revision. |
+| [Access control](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_c393a69167) | Who has which access to the document. |
+| [Open approvals](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_4481c86ded) | The approval requests the document is part of, on projects with the status workflow enabled. |
+| [Revisions](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_437f95fdee) | All revisions in the document, each of which can be downloaded. |
+| [History](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_259aa8ef98) | The history of the document. |
+| [Collections](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_00699f600c) | The collections the document is part of. |
+| [Linked objects](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_32ad448036) | The objects that are linked to the document. |
+| [Topics](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_f013aa4b8d) | A topic card for each topic the document is related to. |
 
-Click [here](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page) to read more about the right menu.
+The sections depend on what is selected. Read more about [the right menu for folders and multiple selections](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page).
 
 ## 4. **Documents table**
 
@@ -10212,13 +10224,25 @@ Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda)
 
 ### 4.1 **Selected item actions**
 
-After selecting an element row selected item actions appear towards the top of the documetns table. This is what the selected item actions menu can look like:
+After selecting one or more rows, the selected item actions appear towards the top of the documents table. This is what the selected item actions menu can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![The selected item actions menu with Download, Move, Create report, Link, Unlink, Copy link, Publish, Preview, New revision, Create drawing and Delete](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-Click [here](https://support.catenda.com/en/articles/4670288-documents-table-actions) to read more about the selected item actions on the documents page.
+| Action | What it does |
+|---|---|
+| [Download](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_68ff63fb82) | Downloads the selected document, or a zip file when a folder or several rows are selected. |
+| [Move](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_683a62ce15) | Moves the selected documents and folders to another folder. |
+| [Create report](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_845e918313) | Creates a report of the selected documents on projects with the reports page enabled. |
+| [Link](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b) | Links the selected documents to the objects selected in the 3D viewer. |
+| [Unlink](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b) | Removes the link between the selected documents and the objects selected in the 3D viewer. |
+| [Copy link](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_894ecbd672) | Copies a link that shows only the selected rows. |
+| [Publish](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_a5d47a4311) | Publishes the latest shared revision on projects with shared statuses enabled. |
+| [Preview](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_5975cf1bba) | Opens the selected documents in a preview dialogue. |
+| [New revision](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e) | Uploads a new revision to the selected document. |
+| [Create drawing](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_a942c53791) | Turns a selected PDF document into a drawing in the 3D viewer. |
+| [Delete](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_b4e91f2bbe) | Deletes the selected documents and folders after a confirmation. |
 
-On projects with the reports page enabled, the selected item actions menu has one more option when only documents are selected: **Create report**. Read more about it in [Create report action](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_.
+The menu only shows the actions that apply to what is selected and to the access to it. Read more about [what each action does](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b).
 
 ### 4.2 **Row content**
 
@@ -10262,9 +10286,23 @@ Without access to viewing shared revisions, the latest published revision is dis
 
 Some columns in the documents table are enabled by default while others can be hidden and have to be enabled. Based on the configured column order the first columns are displayed while the table might have to be scrolled sideways to show other enabled columns. The default order and visibility setting of the columns on the documents page is as follows:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>Documents table columns</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Checkbox - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Click on the checkbox in this column to add a document to your selection.</p><p>See <a class="intercom-content-link" href="https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board#h_e2ba9177de">selection options</a>.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>Name </i>- <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The name of the document or folder.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revision - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The revision number of the latest revision that is displayed in the table.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revision name</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The file name of the latest revision that was uploaded to the document.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Short name</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The name of the linked model on the models page and in the revision selector of the 3D viewer. Can only be configured on documents.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Status - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The status of the document. Empty by default. Can only be configured on documents.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Size - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The filesize of the document. Empty for folders.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Labels - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The labels applied to the element</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Created</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The member that created the document and when they created it. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Published - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>The member that published document and when they published it. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Links - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>If objects are linked to a document or folder a button is displaye with the number of linked objects. Click the button to select the objects in 3D.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Viewer - <i>Default</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D, 3D and zoom to extents buttons are available for 3D documents in this column.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Custom field columns</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>One column per custom field that is configured for the current folder.</p></td></tr></tbody></table></div>
+| Column | Shown by default | Description |
+|---|---|---|
+| Checkbox | Yes | Adds the document to the selection. See [selection options](https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board#h_e2ba9177de). |
+| Name | Yes | The name of the document or folder. |
+| Revision | Yes | The revision number of the latest revision that is displayed in the table. |
+| Revision name | No | The file name of the latest revision that was uploaded to the document. |
+| Short name | No | The name of the linked model on the models page and in the revision selector of the 3D viewer. Can only be configured on documents. |
+| Status | Yes | The status of the document. Empty by default. Can only be configured on documents. |
+| Size | Yes | The file size of the document. Empty for folders. |
+| Labels | Yes | The labels applied to the element. |
+| Created | No | The member that created the document and when they created it. |
+| Published | Yes | The member that published the document and when they published it. |
+| Links | Yes | The number of objects linked to a document or folder. Click the button to select the objects in 3D. |
+| Viewer | Yes | 2D, 3D and zoom to extents buttons for 3D documents. |
+| Custom field columns | No | One column per custom field that is configured for the current folder. |
 
-Click [here](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page) to read more about the different columns in the documents table.
+Read more about [the columns in the documents table](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page).
 
 ## 5. **Sub pages**
 
@@ -10369,160 +10407,6 @@ Click [here](https://support.catenda.com/en/articles/12495638-approval-request-d
 When the final approval has not been given yet this column will say 'upcoming' After a member of the final approval team has submitted the approval indication for a document the final outcome of the document will be displayed here as either approved or rejected.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/svn39yd6/05-final-approval.png)
-
-# Documents table actions
-
-Depending on your access and your selection different actions for your documents and folders can be seen on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page).
-
-## 1. **New item actions**
-
-The plus button and hamburger menu items can be found towards the top right of the page and can look something like this:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-new-item-actions.png)
-
-The actions you are able to find here all have to do with creating new information. [Selected item actions](#h_fb4e9ef375) that have to do with existing items on the page can also be found towards the top of the list after making a selection.
-
-### 1.1 **Upload**
-
-Both the plus button and the upload action will open up the upload 'upload a document menu'. Click [here](https://support.catenda.com/en/articles/4670278-uploading-a-document#h_00fa77db3e) to see how the upload dialogue works. _Access required:_ Write access to the folder you are in or to the document(s) or folder(s) in the folder you are in. Access to [uploading draft revisions with read only access](https://support.catenda.com/en/articles/4670273-project-settings-page#h_f82a1850f3) can also be given in project settings.
-
-### 1.2 **New folder**
-
-To make a new folder in the document location you are currently in you can use the new folder action button. The new folder dialogue that opens up can look something like this:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-new-folder.png)
-
-When you are creating a document structure or have to make many folders at a time it can be tedious to have to click on the new folder button many times. To make many folder at once it can help to prepare the folders externally and upload them all at once with the upload zip action. _Access required:_ Write access to the folder you are currently in
-
-> **Note:** Folder names cannot contain any of the following characters: `< > : " / \ | ? *` If the new name includes one of these characters, it cannot be saved.
-
-### 1.3 **Upload zip**
-
-The upload zip action will let you extract the contents of a zip file in the document structure. It is also possible to upload a zip document with the upload action button but then you just get it as a zipped file and you do not see the contents of the zip file. Click [here](https://support.catenda.com/en/articles/7945410-upload-a-zip-file-structure#h_54ace27f24) to read more about how to upload a zip to Catenda.
-
-**Access required:** Write access to the folder you are currently in. If you use the create new draft option: Write access to the folders with the same name and structure location as folders in the zip relative to where you upload the zip Write access to the documents you might be adding revisions to.
-
-### 1.4 **My zip uploads**
-
-The my zip uploads action will let you see an overview of your previous zip uploads
-
-## 2. **Selected item actions**
-
-After selecting one or more document(s) you will be able to see the following action menu appear towards the top of the documents table. The existing item actions menu can look something like this:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-selected-item-actions.png)
-
-### 2.1 **Download**
-
-With the download action selected items and their contents can be downloaded by clicking on the download icon on top or by opening the action menu and clicking on the download action in the dropdown menu.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
-
-Receive a single document with one document row selected. Receive a zip file that contains the content of the selection when a folder row or multiple rows are selected. The names of the downloaded files can be affected by the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#h_5564d6602f). The project owner configures this option for their whole organization, so project members cannot request or change it themselves. _Access required:_ full access to your selected document(s) and/or folder(s)
-
-**Discovering documents** Once the download button is pressed a dialogue opens up towards the bottom left of the page. First the system will start discovering the different files in the download. This is what the preparing download dialogue can look like:
-
-![Preparing download zipping files](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
-
-At this point it is safe to move to a different page on Catenda. The files will start downloading to the local system as soon as the download is prepared. When multiple downloads are started at the same time they will be added to the same dialogue. It is even safe to completely power off your system and come back later when the download is prepared. It is always possible to download the prepared documents from the notification that is created when the download is prepared.
-
-_Zipping files_ As soon as the total amount of files has been discovered the amount of files listed in the dialogue. Draft or withdrawn revisions are not included in this number. Catenda will then start putting the files together in a zipped file that can be downloaded once it is prepared:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
-
-_Ready for download_ Once the zip file has finished preparing the file navigator of the system will open up. The navigator asks to save the zipped file somewhere on the local machine.
-
-![Preparing download files zipped](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
-
-When the zip has finished preparing a notification is sent that the zip download is ready. Click on the text in the notification that says "Click to download (...MB)" In order to download the document.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-download.png)
-
-### 2.2 **Move**
-
-With the move action you will be able to move your documents to another location either by pressing the move icon on top or by clicking on the move action in the hamburger menu.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/09-move.png)
-
-After pressing the move button you will get a window that asks you where you want to move the document(s) and/or folder(s) to. _Access required:_ full access to your selected document(s) and/or folder(s) and write access to the location you are moving to.
-
-### 2.3 **Link and unlink**
-
-When you select a document you will see the link and unlink icons next to the download icon or in the hamburger menu. These options might be grayed out if you do not have object of a model in the 3D panel selected.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-link-and-unlink.png)
-
-After both selecting document(s) in the documents section of the content panel and an object(s) of model(s) in the 3D viewer you will be able to link and unlink your object(s) to the document(s). _Access required:_ read or write access to your selected document(s) and read access to at least one document-model
-
-### 2.4 **Report**
-
-With the report action you will be able to create a report of your selected documents. This action is only available on projects where the reports page has been enabled. The reports page can be requested to be enabled on a per project basis.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-report.png)
-
-Click [here](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_ to read more about the report action. _Access required:_ Read access to the document
-
-### 2.5 **Publish**
-
-With [revision publishing](https://support.catenda.com/en/articles/9874698-new-status-workflow-iso-19650) enabled the workspace and published tabs can be seen towards the top of the models page.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-publish.png)
-
-In the workspace tab shared revisions can be seen. You will be able to tell shared revisions apart from published revisions by the icon in the revision column and the fact that they have a minor revision number (0.1, 0.2, 1.1, etc...) _Access required:_ View shared revisions in document-model access settings After enabling the status workflow every new revision in a document will start out as a shared revision which can be published. Select one ore more documents where the latest revision is a shared revision to see the publish action in the action menu. _Access required:_ Can publish in document access settings With the publish action you will be able to publish the latest shared revision. If you wish to publish a previous shared revision, you can publish it from the [revision preview](https://support.catenda.com/en/articles/9323521-document-revision-actions).
-
-### 2.6 **Preview**
-
-To preview your selected document(s) you can can either click on the preview action button in the hamburger menu or click on the icon of the document in the documents list. You will then get a preview dialogue which you can use to easily preview the different documents without having to open the page of each document. This is especially nice if you are trying to preview many images but can also be useful if you need to see two documents next to each other as you can pin the preview so it stays open. _Access required:_ Read access
-
-> **Note:** Folders and draft documents cannot be previewed in the preview dialogue. Draft documents can still be previewed on their [document page](https://support.catenda.com/en/articles/8461918-document-banner-navigation).
-
-### 2.7 **3D Models**
-
-If your document can be loaded in the 3D viewer you will be able to click on the 3D action button to load the selected document-models and/or point clouds in the 3D viewer. This action is only available if you have selected IFC(s) (IFC and IFCZip) that are linked to models in the models section, point cloud(s) (Las and e57) and/or Gml documents It is also possible to load the preview of ifc documents that are not linked to models in the 3D viewer but those will have to be loaded from the revision dropdown inside the document. _Access required:_ Read access to the ifc, ifczip, las, e57 or gml document
-
-### 2.8 **New revision**
-
-If you have selected one document you will be able to upload a new revision by clicking on the new revision action in the hamburger menu. This will open the file explorer and there you can choose the file you want to upload. Uploading a file like this will create a new revision and not a new document. It is one possible to upload new revisions to one document at a time with the action button. If you wish to upload multiple revisions to multiple documents in the folder you can do so with the upload action button. _Access required:_ Write access to the selected document
-
-### 2.9 **Create and remove model**
-
-**Create model** A selected document with the `.ifc` or `.ifczip` extention can be linked a model in the models section with the create model action. The first time a model-link is created for a document, the model that appears on the models page will have the same name as the document it was created from. Both the name of the model on the models page and the name of the document can later be changed. A document that has previously had a model-link will remember what name that model had and apply the previous name that the removed model had when a new model-link is created, even if the current document name is different. _Access required:_ Write access to [create and remove models](https://support.catenda.com/en/articles/4670273-project-settings-page#h_f82a1850f3) in project settings
-
-**Remove model** The link of a document that is linked to a model can be removed with the remove model action.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-create-and-remove-model.png)
-
-When the model-link is removed, the model will disappear from the models section while the document remains in the document section. A model-link can later be created from the same document again. _Access required:_ Write access to [create and remove models](https://support.catenda.com/en/articles/4670273-project-settings-page#h_f82a1850f3) in project settings
-
-### 2.10 **Create drawing**
-
-A selected PDF document can be turned into a drawing that is shown in the 3D viewer together with the models. The create drawing action first asks for the elevation of the drawing. The drawing is then aligned with the **A** and **B** markers, against the storey configurator, the models, known coordinates or an existing drawing of the same floor. Once the drawing is created, the PDF shows a **3D** button that opens it in the 3D viewer. The steps are described in [2D drawings in the 3D viewer](https://support.catenda.com/en/articles/18552923-2d-drawings-in-the-3d-viewer). _Access required:_ Write access to the selected document
-
-### 2.11 **Copy link**
-
-With the copy link action a link that displayes only the selected table rows can be copied. Click [here](https://support.catenda.com/en/articles/14323982-copy-link-action) to learn more about copying links.
-
-### 2.12 **Deleting and restoring**
-
-Use the delete action on a selected element to delete it. A window will appear asking for confirmation to delete the element(s). _Access required:_ Full access to the selected document(s) Full access to the selected folder(s) and their contents Deleted elements can be recovered. Filter on deleted, select the element and use the restore action. _Access required:_ Administrator
-
-**Topic relation** A deleted document that was linked to a topic is seen as a question mark in the related documents area of a topic. A restored document will once again be revealed in the topic.
-
-_Model link_ A deleted document that was linked to a model is unlinked upon deletion. A restored document will therfore no longer be linked to a model. Use the create models action once more to connect it to a model again. The previous model settings like the model name and processing is stored so they do not have to be re-configured.
-
-**Storey configurator** A deleted document that is configured as an underlay for a storey in the storey configurator will disappear from the 2D view for project members. A restored document that was configured as an underlay for a storey in the storey configurator will once again be revealed in the 2D view for that storey.
-
-_Object relations_ A deleted document that was linked to an object is unlinked upon deletion. A restored document will therefore not be linked to any objects.
-
-## 3. **Current folder actions**
-
-If you have opened a folder, but not selected anything the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) will show actions for the folder you are in. The right information menu might be closed and you may have to click on the arrow on the right side to open it. These actions can look something like this:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/14-current-folder-actions.png)
-
-Because you have not selected anything the selected item actions will not show towards the top of the documents table. Instead you will be able to perform actions on the folder you are in with the icons and hamburger menu in the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info).
-
-**Access required:** Download: Read access to the current folder Move: Full access to the current folder and write access to the location you are moving the folder to. Delete: Full access to the current folder and its contents.
 
 # Download a folder structure
 
@@ -15230,7 +15114,7 @@ In order for the image to properly show up, Catenda has to have access the link 
 
 > **Note:** \+ The image can be added to a description \+ The image can be mixed with text so you can have text both before, and after the image in the same comments or description. \+ Images like these can be combined with tables and lists. For example you could add a checkmark image in the middle of a sentence/table instead of the formatting checkbox which only works at the beginning of a sentence \- You cannot guarantee that the link to the image stays available in the future.
 
-_Getting a Catenda image document link_ If you right click the [download action button after selecting a document](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_133e2bcc57) or right click the [download latest revision action button after having opened a document](https://support.catenda.com/en/articles/9323521-document-revision-actions) you can copy the download link of the document. If you use this link in your topic like above, you will be able to use Catenda documents in topics.
+_Getting a Catenda image document link_ If you right click the [download action button after selecting a document](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_68ff63fb82) or right click the [download latest revision action button after having opened a document](https://support.catenda.com/en/articles/9323521-document-revision-actions) you can copy the download link of the document. If you use this link in your topic like above, you will be able to use Catenda documents in topics.
 
 > **Note:** \+ If you add a link to a Catenda image document you can add images that only show on Catenda and are not available in other platforms that the topic may be exchanged with. \+ By adding links to a Catenda image document only people with access to the document will see the image. \- If you add a link to a Catenda image document it will not be visible in other platforms that the topic may have been synchronized with and to people that do not have access to the document.
 
@@ -16107,7 +15991,7 @@ After selecting an element row selected item actions appear towards the top of t
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Click [here](https://support.catenda.com/en/articles/4670288-documents-table-actions) to read more about the selected item actions on the reports page.
+Click [here](https://support.catenda.com/en/articles/4670288-selected-item-actions) to read more about the selected item actions on the reports page.
 
 ### 3.2 **Row content**
 
@@ -17316,7 +17200,7 @@ If the new status workflow with shared revisions instead of draft revisions has 
 
 ### 6.1 **Download**
 
-Use the download action to download the current revision. The name of the downloaded file can be affected by the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#h_5564d6602f). The project owner configures this option for their whole organization, so project members cannot request or change it themselves. Regardless of revision type, revisions can also be downloaded via the revisions menu below. In the [workspace tab](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_cfc9a53600) of the [documents table](https://support.catenda.com/en/articles/4670288-documents-table-actions) the last shared revision in the document is downloaded via the existing element action. In the [published tab](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_cfc9a53600) of the [documents table](https://support.catenda.com/en/articles/4670288-documents-table-actions) the last published revision in the document is downloaded via the existing element action. _Access required:_ Read access to the document and view shared revisions checkbox checked.
+Use the download action to download the current revision. The name of the downloaded file can be affected by the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#h_5564d6602f). The project owner configures this option for their whole organization, so project members cannot request or change it themselves. Regardless of revision type, revisions can also be downloaded via the revisions menu below. In the [workspace tab](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_a5d47a4311) of the [documents table](https://support.catenda.com/en/articles/4670288-selected-item-actions) the last shared revision in the document is downloaded via the existing element action. In the [published tab](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_a5d47a4311) of the [documents table](https://support.catenda.com/en/articles/4670288-selected-item-actions) the last published revision in the document is downloaded via the existing element action. _Access required:_ Read access to the document and view shared revisions checkbox checked.
 
 ### 6.2 **Publish**
 
@@ -17956,6 +17840,132 @@ Click on discard to discard al the annotations created on this page.
 ### 6.4 **Snapshot**
 
 For each set of annotations an image of the area on the page of the revision where the annotations are made is created. The image is refreshed each time there is a change in annotations on the page. When new annotations are created a larger image is made to include all annotations while the image might be adjusted smaller if an annotation is removed. To highlight a part of a page it is recommended to use a rectangle annotation with 0 opacity to ensure that the image captures the entire area within the rectangle.
+
+# Selected item actions
+
+The selected item actions on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) work on the documents and folders you select. Read more about [creating new documents and folders](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
+
+![The documents page with one document selected and the selected item actions menu open](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-intro.png)
+
+## 1. **Selected item actions**
+
+After selecting one or more document(s) you will be able to see the following action menu appear towards the top of the documents table. The selected item actions menu can look something like this:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-selected-item-actions.png)
+
+Which actions the menu shows depends on what is selected, your access to the selected items and the settings of the project. The menu in the screenshot at the top of this article is from a project without [shared statuses](https://support.catenda.com/en/articles/12495583-status-workflow-document-settings#h_f7c66485a0). The menu above is from a project with shared statuses enabled, so it also shows **Publish**.
+
+### 1.1 **Download**
+
+With the download action selected items and their contents can be downloaded by clicking on the download icon on top or by opening the action menu and clicking on the download action in the dropdown menu.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
+
+Receive a single document with one document row selected. Receive a zip file that contains the content of the selection when a folder row or multiple rows are selected. The names of the downloaded files can be affected by the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#h_5564d6602f). The project owner configures this option for their whole organization, so project members cannot request or change it themselves. _Access required:_ full access to your selected document(s) and/or folder(s)
+
+**Discovering documents** Once the download button is pressed a dialogue opens up towards the bottom left of the page. First the system will start discovering the different files in the download. This is what the preparing download dialogue can look like:
+
+![Preparing download zipping files](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
+
+At this point it is safe to move to a different page on Catenda. The files will start downloading to the local system as soon as the download is prepared. When multiple downloads are started at the same time they will be added to the same dialogue. It is even safe to completely power off your system and come back later when the download is prepared. It is always possible to download the prepared documents from the notification that is created when the download is prepared.
+
+_Zipping files_ As soon as the total amount of files has been discovered the amount of files listed in the dialogue. Draft or withdrawn revisions are not included in this number. Catenda will then start putting the files together in a zipped file that can be downloaded once it is prepared:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
+
+_Ready for download_ Once the zip file has finished preparing the file navigator of the system will open up. The navigator asks to save the zipped file somewhere on the local machine.
+
+![Preparing download files zipped](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
+
+When the zip has finished preparing a notification is sent that the zip download is ready. Click on the text in the notification that says "Click to download (...MB)" In order to download the document.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
+
+### 1.2 **Move**
+
+With the move action you will be able to move your documents to another location either by pressing the move icon on top or by clicking on the move action in the hamburger menu.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
+
+After pressing the move button you will get a window that asks you where you want to move the document(s) and/or folder(s) to. _Access required:_ full access to your selected document(s) and/or folder(s) and write access to the location you are moving to.
+
+### 1.3 **Link and unlink**
+
+When you select a document you will see the link and unlink icons next to the download icon or in the hamburger menu. These options might be grayed out if you do not have object of a model in the 3D panel selected.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/09-link-and-unlink.png)
+
+After both selecting document(s) in the documents section of the content panel and an object(s) of model(s) in the 3D viewer you will be able to link and unlink your object(s) to the document(s). _Access required:_ read or write access to your selected document(s) and read access to at least one document-model
+
+### 1.4 **Report**
+
+With the report action you will be able to create a report of your selected documents. This action is only available on projects where the reports page has been enabled. The reports page can be requested to be enabled on a per project basis.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-report.png)
+
+Click [here](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_ to read more about the report action. _Access required:_ Read access to the document
+
+### 1.5 **Publish**
+
+With [revision publishing](https://support.catenda.com/en/articles/9874698-new-status-workflow-iso-19650) enabled the workspace and published tabs can be seen towards the top of the models page.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-publish.png)
+
+In the workspace tab shared revisions can be seen. You will be able to tell shared revisions apart from published revisions by the icon in the revision column and the fact that they have a minor revision number (0.1, 0.2, 1.1, etc...) _Access required:_ View shared revisions in document-model access settings After enabling the status workflow every new revision in a document will start out as a shared revision which can be published. Select one ore more documents where the latest revision is a shared revision to see the publish action in the action menu. _Access required:_ Can publish in document access settings With the publish action you will be able to publish the latest shared revision. If you wish to publish a previous shared revision, you can publish it from the [revision preview](https://support.catenda.com/en/articles/9323521-document-revision-actions).
+
+### 1.6 **Preview**
+
+To preview your selected document(s) you can can either click on the preview action button in the hamburger menu or click on the icon of the document in the documents list. You will then get a preview dialogue which you can use to easily preview the different documents without having to open the page of each document. This is especially nice if you are trying to preview many images but can also be useful if you need to see two documents next to each other as you can pin the preview so it stays open. _Access required:_ Read access
+
+> **Note:** Folders and draft documents cannot be previewed in the preview dialogue. Draft documents can still be previewed on their [document page](https://support.catenda.com/en/articles/8461918-document-banner-navigation).
+
+### 1.7 **3D Models**
+
+If your document can be loaded in the 3D viewer you will be able to click on the 3D action button to load the selected document-models and/or point clouds in the 3D viewer. This action is only available if you have selected IFC(s) (IFC and IFCZip) that are linked to models in the models section, point cloud(s) (Las and e57) and/or Gml documents It is also possible to load the preview of ifc documents that are not linked to models in the 3D viewer but those will have to be loaded from the revision dropdown inside the document. _Access required:_ Read access to the ifc, ifczip, las, e57 or gml document
+
+### 1.8 **New revision**
+
+If you have selected one document you will be able to upload a new revision by clicking on the new revision action in the hamburger menu. This will open the file explorer and there you can choose the file you want to upload. Uploading a file like this will create a new revision and not a new document. It is one possible to upload new revisions to one document at a time with the action button. If you wish to upload multiple revisions to multiple documents in the folder you can do so with the upload action button. _Access required:_ Write access to the selected document
+
+### 1.9 **Create and remove model**
+
+**Create model** A selected document with the `.ifc` or `.ifczip` extention can be linked a model in the models section with the create model action. The first time a model-link is created for a document, the model that appears on the models page will have the same name as the document it was created from. Both the name of the model on the models page and the name of the document can later be changed. A document that has previously had a model-link will remember what name that model had and apply the previous name that the removed model had when a new model-link is created, even if the current document name is different. _Access required:_ Write access to [create and remove models](https://support.catenda.com/en/articles/4670273-project-settings-page#h_f82a1850f3) in project settings
+
+**Remove model** The link of a document that is linked to a model can be removed with the remove model action.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-create-and-remove-model.png)
+
+When the model-link is removed, the model will disappear from the models section while the document remains in the document section. A model-link can later be created from the same document again. _Access required:_ Write access to [create and remove models](https://support.catenda.com/en/articles/4670273-project-settings-page#h_f82a1850f3) in project settings
+
+### 1.10 **Create drawing**
+
+A selected PDF document can be turned into a drawing that is shown in the 3D viewer together with the models. The create drawing action first asks for the elevation of the drawing. The drawing is then aligned with the **A** and **B** markers, against the storey configurator, the models, known coordinates or an existing drawing of the same floor. Once the drawing is created, the PDF shows a **3D** button that opens it in the 3D viewer. The steps are described in [2D drawings in the 3D viewer](https://support.catenda.com/en/articles/18552923-2d-drawings-in-the-3d-viewer). _Access required:_ Write access to the selected document
+
+### 1.11 **Copy link**
+
+With the copy link action a link that displayes only the selected table rows can be copied. Click [here](https://support.catenda.com/en/articles/14323982-copy-link-action) to learn more about copying links.
+
+### 1.12 **Deleting and restoring**
+
+Use the delete action on a selected element to delete it. A window will appear asking for confirmation to delete the element(s). _Access required:_ Full access to the selected document(s) Full access to the selected folder(s) and their contents Deleted elements can be recovered. Filter on deleted, select the element and use the restore action. _Access required:_ Administrator
+
+**Topic relation** A deleted document that was linked to a topic is seen as a question mark in the related documents area of a topic. A restored document will once again be revealed in the topic.
+
+_Model link_ A deleted document that was linked to a model is unlinked upon deletion. A restored document will therfore no longer be linked to a model. Use the create models action once more to connect it to a model again. The previous model settings like the model name and processing is stored so they do not have to be re-configured.
+
+**Storey configurator** A deleted document that is configured as an underlay for a storey in the storey configurator will disappear from the 2D view for project members. A restored document that was configured as an underlay for a storey in the storey configurator will once again be revealed in the 2D view for that storey.
+
+_Object relations_ A deleted document that was linked to an object is unlinked upon deletion. A restored document will therefore not be linked to any objects.
+
+## 2. **Current folder actions**
+
+If you have opened a folder, but not selected anything the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) will show actions for the folder you are in. The right information menu might be closed and you may have to click on the arrow on the right side to open it. These actions can look something like this:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-current-folder-actions.png)
+
+Because you have not selected anything the selected item actions will not show towards the top of the documents table. Instead you will be able to perform actions on the folder you are in with the icons and hamburger menu in the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info).
+
+**Access required:** Download: Read access to the current folder Move: Full access to the current folder and write access to the location you are moving the folder to. Delete: Full access to the current folder and its contents.
 
 # Selecting and Clipping from 2D
 
@@ -20840,7 +20850,7 @@ Files can be uploaded in four different ways. The file will end up in the folder
 
 ### 1.1 **1. Upload button**
 
-To upload a new document or revision press the [+ button](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_7c8e07223e) on the top right. This will open the [upload document menu](#h_00fa77db3e).
+To upload a new document or revision press the [+ button](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) on the top right. This will open the [upload document menu](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -20848,7 +20858,7 @@ Uploading a file like this will let you choose if you want a new revision or a n
 
 ### 1.2 **2. New revision button**
 
-With a document selected in the document structure the [new revision action](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_5785139ce3) can be found in the [selected item hamburger menu](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fb4e9ef375) towards the top of the documents table. In a document preview the [new revision action](https://support.catenda.com/en/articles/9323521-document-revision-actions#h_c18a9b8abf) in the [existing item hamburger menu](https://support.catenda.com/en/articles/9323521-document-revision-actions) towards the top right of the page can be used. Uploading a file like this will create a new revision and not a new document.
+With a document selected in the document structure the [new revision action](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e) can be found in the [selected item hamburger menu](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b) towards the top of the documents table. In a document preview the [new revision action](https://support.catenda.com/en/articles/9323521-document-revision-actions#h_c18a9b8abf) in the [existing item hamburger menu](https://support.catenda.com/en/articles/9323521-document-revision-actions) towards the top right of the page can be used. Uploading a file like this will create a new revision and not a new document.
 
 ### 1.3 **3. Drag and drop**
 
@@ -20916,7 +20926,7 @@ If documents with the same name of the files in a zip file that is imported with
 
 ## 4. **Action in document structure**
 
-With a single document selected the new revision action can also be found in the [existing element action menu](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_5785139ce3) that appears when an element is selected towards the top of the documents table. A benefit of this action is that there is no confusion of what the document name is. The document is selected and the file you chose gets uploaded to the document that has been selected without having to worry about what name it has. _Access required:_ Write access to the document
+With a single document selected the new revision action can also be found in the [existing element action menu](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e) that appears when an element is selected towards the top of the documents table. A benefit of this action is that there is no confusion of what the document name is. The document is selected and the file you chose gets uploaded to the document that has been selected without having to worry about what name it has. _Access required:_ Write access to the document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -24623,7 +24633,7 @@ The selected item action menu can include different actions depending on the con
 
 - [Topic board selected item actions](https://support.catenda.com/en/articles/4670284-topics-table-actions#h_b5c00c149b)
 - [Models page selected item actions](https://support.catenda.com/en/articles/9431936-models-page-actions#h_9c268c45ed)
-- [Documents page selected item actions](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fb4e9ef375)
+- [Documents page selected item actions](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b)
 
 ### 2.4 Deselecting all
 
@@ -25389,7 +25399,7 @@ As new features roll out and bugs are fixed articles are updated with the change
     - [Columns on the documents page](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page)
     - [Filtering on the documents page](https://support.catenda.com/en/articles/4670283-filtering-on-the-documents-page)
     - [Document preview tools](https://support.catenda.com/en/articles/11384618-document-preview-tools)
-    - [Documents table actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+    - [Documents table actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
     - [Uploading a new document revision](https://support.catenda.com/en/articles/4670293-uploading-new-document-revision)
     - [Collections page](https://support.catenda.com/en/articles/8999764-collection-content-page)
     - [Right menu of a revision - Revision info](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info)
@@ -25725,7 +25735,7 @@ Recent updates
     - [Model contents page actions](https://support.catenda.com/en/articles/9674157-model-contents-page-actions)
     - [Right menu on the models page](https://support.catenda.com/en/articles/9673735-right-menu-on-the-models-page)
 - Documents
-    - [Documents table actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+    - [Documents table actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
     - [Documents tab in an approval request](https://support.catenda.com/en/articles/12495130-documents-tab-in-an-approval-request)
     - [Documents page](https://support.catenda.com/en/articles/8204673-documents-page)
     - [Filtering on the Collections page](https://support.catenda.com/en/articles/8999945-filtering-on-the-collections-page)
@@ -26425,7 +26435,7 @@ As new features roll out and bugs are fixed articles are updated with the change
 
 **Topics** [Right menu in a topic](https://support.catenda.com/en/articles/8053299-right-menu-in-a-topic) [Table view in a topic board](https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board) [List view in a topic board](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) [Topics page](https://support.catenda.com/en/articles/4670271-topics-page)
 
-**Documents** [Upload a zip / file structure](https://support.catenda.com/en/articles/7945410-upload-a-zip-file-structure) [Actions in the document structure](https://support.catenda.com/en/articles/4670288-documents-table-actions) [Documents page](https://support.catenda.com/en/articles/8204673-documents-page) [Documents banner - Navigation](https://support.catenda.com/en/articles/8461918-document-banner-navigation) [Right menu in a document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) [QR-Codes on PDFs in Catenda](https://support.catenda.com/en/articles/9360508-qr-code-on-pdfs-in-catenda) [Document settings](https://support.catenda.com/en/articles/7831371-document-settings-page) [Right menu on the documents page](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page)
+**Documents** [Upload a zip / file structure](https://support.catenda.com/en/articles/7945410-upload-a-zip-file-structure) [Actions in the document structure](https://support.catenda.com/en/articles/4670288-selected-item-actions) [Documents page](https://support.catenda.com/en/articles/8204673-documents-page) [Documents banner - Navigation](https://support.catenda.com/en/articles/8461918-document-banner-navigation) [Right menu in a document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) [QR-Codes on PDFs in Catenda](https://support.catenda.com/en/articles/9360508-qr-code-on-pdfs-in-catenda) [Document settings](https://support.catenda.com/en/articles/7831371-document-settings-page) [Right menu on the documents page](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page)
 
 **Settings** [Custom field page](https://support.catenda.com/en/articles/8445588-custom-field-contents-page) [Custom fields page](https://support.catenda.com/en/articles/6550459-custom-fields-page)
 
@@ -26704,7 +26714,7 @@ As new features roll out and bugs are fixed articles are updated with the change
     - [Milestones page](https://support.catenda.com/en/articles/4670266-milestones-page)
 - Documents
     - [Right menu of a revision - Revision info](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info)
-    - [Document structure actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+    - [Document structure actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
     - [Document revision actions](https://support.catenda.com/en/articles/9323521-document-revision-actions)
     - [Document preview and annotations](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Columns on the documents page](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page)
@@ -27137,7 +27147,7 @@ PDF drawings can now be shown in the [3D viewer](https://support.catenda.com/en/
 
 **Aligning a drawing** Select a single PDF in the documents table on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) and choose Create drawing in the action menu at the top of the table. Give the drawing an elevation, then place the markers A and B to set its position and rotation. This works the same way as in the [storey configurator](https://support.catenda.com/en/articles/6921756-storey-configurator-page). It lines the drawing up with a storey from the storey configurator or from an IFC model.
 
-**Opening drawings in 3D** Select one or more aligned drawings and choose 3D in the action menu at the top of the documents table. The 3D view of a single aligned drawing can also be turned on and off with the 3D button in the [viewer column](https://support.catenda.com/en/articles/8204673-documents-page#h_face62c318). If the viewer column is not visible, show it first, as described in [Columns on the documents page](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page). The drawings loaded in the 3D viewer are listed in the model dropdown at the top, in the same way as point clouds and GML files. Drawings in 3D works with PDF files. 📽️ **[Tutorial video](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
+**Opening drawings in 3D** Select one or more aligned drawings and choose 3D in the action menu at the top of the documents table. The 3D view of a single aligned drawing can also be turned on and off with the 3D button in the [viewer column](https://support.catenda.com/en/articles/8204673-documents-page#h_0e624a1a13). If the viewer column is not visible, show it first, as described in [Columns on the documents page](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page). The drawings loaded in the 3D viewer are listed in the model dropdown at the top, in the same way as point clouds and GML files. Drawings in 3D works with PDF files. 📽️ **[Tutorial video](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
 
 ### 1.2 **Accessibility**
 

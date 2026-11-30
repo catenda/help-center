@@ -16,7 +16,7 @@ If documents with the same name of the files in a zip file that is imported with
 
 ## 4. **Action in document structure**
 
-With a single document selected the new revision action can also be found in the [existing element action menu](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_5785139ce3) that appears when an element is selected towards the top of the documents table. A benefit of this action is that there is no confusion of what the document name is. The document is selected and the file you chose gets uploaded to the document that has been selected without having to worry about what name it has. _Access required:_ Write access to the document
+With a single document selected the new revision action can also be found in the [existing element action menu](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e) that appears when an element is selected towards the top of the documents table. A benefit of this action is that there is no confusion of what the document name is. The document is selected and the file you chose gets uploaded to the document that has been selected without having to worry about what name it has. _Access required:_ Write access to the document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 

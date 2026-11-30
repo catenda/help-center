@@ -78,7 +78,7 @@ Recent updates
     - [Model contents page actions](https://support.catenda.com/en/articles/9674157-model-contents-page-actions)
     - [Right menu on the models page](https://support.catenda.com/en/articles/9673735-right-menu-on-the-models-page)
 - Documents
-    - [Documents table actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+    - [Documents table actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
     - [Documents tab in an approval request](https://support.catenda.com/en/articles/12495130-documents-tab-in-an-approval-request)
     - [Documents page](https://support.catenda.com/en/articles/8204673-documents-page)
     - [Filtering on the Collections page](https://support.catenda.com/en/articles/8999945-filtering-on-the-collections-page)

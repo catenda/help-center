@@ -36,7 +36,7 @@ As new features roll out and bugs are fixed articles are updated with the change
     - [Milestones page](https://support.catenda.com/en/articles/4670266-milestones-page)
 - Documents
     - [Right menu of a revision - Revision info](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info)
-    - [Document structure actions](https://support.catenda.com/en/articles/4670288-documents-table-actions)
+    - [Document structure actions](https://support.catenda.com/en/articles/4670288-selected-item-actions)
     - [Document revision actions](https://support.catenda.com/en/articles/9323521-document-revision-actions)
     - [Document preview and annotations](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Columns on the documents page](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page)

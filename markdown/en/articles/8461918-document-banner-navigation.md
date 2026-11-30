@@ -38,7 +38,7 @@ Document actions can be found towards the top right of the document and can look
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Read more about what the different document actions do [here](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_16671d6fc5).
+Read more about what the different document actions do [here](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b).
 
 ## 4. **Right information menu**
 

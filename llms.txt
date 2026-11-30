@@ -154,7 +154,6 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Documents page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8204673-documents-page.md)
 - [Documents page - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17601649-documents-page-catenda-mobile.md): Browse and open the documents of your project in Catenda Mobile.
 - [Documents tab in an approval request](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495130-documents-tab-in-an-approval-request.md)
-- [Documents table actions](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670288-documents-table-actions.md)
 - [Download a folder structure](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670258-download-a-folder-structure.md)
 - [Download your mobile app Catenda Site 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6530821-download-your-mobile-app-catenda-site.md)
 - [Download your mobile app Catenda 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17601630-download-your-mobile-app-catenda.md): Download the Catenda mobile app, available in early access, and sign in with your Catenda account.
@@ -243,6 +242,7 @@ See how files stack as sequential revisions, where to view results, and how to u
 - [Right menu on the models page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9673735-right-menu-on-the-models-page.md)
 - [Root folder ACL](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670292-root-folder-acl.md)
 - [Saving a markup](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/10209740-saving-a-markup.md)
+- [Selected item actions](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670288-documents-table-actions.md)
 - [Selecting and Clipping from 2D](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8035360-selecting-and-clipping-from-2d.md)
 - [Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/5744548-sharepoint-library.md): This article describes how to set up a connection to Sharepoint
 - [Sign in to Catenda from Power BI](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17778878-8jvrzkes.md): How the Catenda connector for Power BI signs in to Catenda, and what to do when the sign-in fails or expires.

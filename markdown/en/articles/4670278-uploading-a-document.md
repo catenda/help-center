@@ -8,7 +8,7 @@ Files can be uploaded in four different ways. The file will end up in the folder
 
 ### 1.1 **1. Upload button**
 
-To upload a new document or revision press the [+ button](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_7c8e07223e) on the top right. This will open the [upload document menu](#h_00fa77db3e).
+To upload a new document or revision press the [+ button](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) on the top right. This will open the [upload document menu](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -16,7 +16,7 @@ Uploading a file like this will let you choose if you want a new revision or a n
 
 ### 1.2 **2. New revision button**
 
-With a document selected in the document structure the [new revision action](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_5785139ce3) can be found in the [selected item hamburger menu](https://support.catenda.com/en/articles/4670288-documents-table-actions#h_fb4e9ef375) towards the top of the documents table. In a document preview the [new revision action](https://support.catenda.com/en/articles/9323521-document-revision-actions#h_c18a9b8abf) in the [existing item hamburger menu](https://support.catenda.com/en/articles/9323521-document-revision-actions) towards the top right of the page can be used. Uploading a file like this will create a new revision and not a new document.
+With a document selected in the document structure the [new revision action](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_6f2e84666e) can be found in the [selected item hamburger menu](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b) towards the top of the documents table. In a document preview the [new revision action](https://support.catenda.com/en/articles/9323521-document-revision-actions#h_c18a9b8abf) in the [existing item hamburger menu](https://support.catenda.com/en/articles/9323521-document-revision-actions) towards the top right of the page can be used. Uploading a file like this will create a new revision and not a new document.
 
 ### 1.3 **3. Drag and drop**
 

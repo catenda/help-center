@@ -47,7 +47,7 @@ After selecting an element row selected item actions appear towards the top of t
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Click [here](https://support.catenda.com/en/articles/4670288-documents-table-actions) to read more about the selected item actions on the reports page.
+Click [here](https://support.catenda.com/en/articles/4670288-selected-item-actions) to read more about the selected item actions on the reports page.
 
 ### 3.2 **Row content**
 
