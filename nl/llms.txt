@@ -39,7 +39,6 @@ Configureer de instellingen van uw project of account
 - [Navigatiemenu - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7338516-navigatiemenu-catenda-site.md)
 - [Nieuwe leden uitnodigen voor het project](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670247-nieuwe-leden-uitnodigen-voor-het-project.md)
 - [Organisatie- en projectinstellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13653804-organisatie-en-projectinstellingen.md)
-- [Organisatieconfiguratie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13653794-organisatieconfiguratie.md)
 - [Organisatieopties](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8224886-organisatieopties.md)
 - [Organisatiepagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8281910-organisatiepagina.md)
 - [Organisatieprofiel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8497478-organisatieprofiel.md)

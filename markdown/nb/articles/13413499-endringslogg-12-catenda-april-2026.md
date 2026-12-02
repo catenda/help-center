@@ -13,7 +13,7 @@ Når nye funksjoner lanseres og feil utbedres, oppdateres artikler med endringen
 **Kontoadministrasjon**
 
 - Organisasjoner
-  - [Organisasjonskonfigurasjon](https://support.catenda.com/nb/articles/13653794-organisasjonskonfigurasjon)
+  - [Organisasjonskonfigurasjon](https://support.catenda.com/en/articles/13653794-organization-configuration)
   - [Organisasjonstyper](https://support.catenda.com/nb/articles/13653807-organisasjonstyper)
   - [Organisasjon og prosjektkonfigurasjon](https://support.catenda.com/nb/articles/13653804-organisering-og-prosjektoppsett)
 

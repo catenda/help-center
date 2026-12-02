@@ -38,7 +38,6 @@ Get an overview of your projects or configure your account or organization
 - [Multi Factor Authentication](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4969891-multi-factor-authentication.md): Describes how to set up MFA on your account
 - [Navigation menu - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7338516-navigation-menu-catenda-site.md)
 - [Organization and Project Setup](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13653804-organization-and-project-setup.md)
-- [Organization configuration](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13653794-organization-configuration.md)
 - [Organization options](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8224886-organization-options.md)
 - [Organization profile page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8497478-organization-profile-page.md)
 - [Organization Types](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13653807-organization-types.md)

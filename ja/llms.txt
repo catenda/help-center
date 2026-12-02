@@ -52,7 +52,6 @@ Catendaに招待された場合、または初めて登録する場合は、こ�
 - [組織タイプ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13653807-組織タイプ.md)
 - [組織プロフィールページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8497478-組織プロフィールページ.md)
 - [組織ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8281910-組織ページ.md)
-- [組織設定](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13653794-組織設定.md)
 - [設定 - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7733833-設定-catenda-site.md)
 - [通知ページでのフィルタリング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8304417-通知ページでのフィルタリング.md)
 

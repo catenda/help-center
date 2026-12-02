@@ -13,7 +13,7 @@ Da neue Funktionen eingeführt und Fehler behoben werden, werden Artikel mit den
 **Kontoverwaltung**
 
 - Organisationen
-  - [Organisationskonfiguration](https://support.catenda.com/de/articles/13653794-organisationskonfiguration)
+  - [Organisationskonfiguration](https://support.catenda.com/en/articles/13653794-organization-configuration)
   - [Organisationstypen](https://support.catenda.com/de/articles/13653807-organisationstypen)
   - [Organisations- und Projekteinrichtung](https://support.catenda.com/de/articles/13653804-organisation-und-projekteinrichtung)
 

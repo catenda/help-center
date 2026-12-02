@@ -38,7 +38,6 @@ Konfigurieren Sie die Einstellungen Ihres Projekts oder Kontos
 - [Navigationsmenü - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7338516-navigationsmenü-catenda-site.md)
 - [Neue Mitglieder zum Projekt einladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670247-neue-mitglieder-zum-projekt-einladen.md)
 - [Organisation und Projekteinrichtung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13653804-organisation-und-projekteinrichtung.md)
-- [Organisationskonfiguration](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13653794-organisationskonfiguration.md)
 - [Organisationsoptionen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8224886-organisationsoptionen.md)
 - [Organisationsprofilseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8497478-organisationsprofilseite.md)
 - [Organisationsseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8281910-organisationsseite.md)

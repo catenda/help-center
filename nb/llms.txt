@@ -41,7 +41,6 @@ Konfigurer innstillinger for ditt prosjekt eller din konto
 - [Opprette et nytt prosjekt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670245-opprette-et-nytt-prosjekt.md)
 - [Opprette et team](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670264-opprette-et-team.md)
 - [Organisasjonsalternativer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8224886-organisasjonsalternativer.md)
-- [Organisasjonskonfigurasjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13653794-organisasjonskonfigurasjon.md)
 - [Organisasjonsprofil](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8497478-organisasjonsprofil.md)
 - [Organisasjonssiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8281910-organisasjonssiden.md)
 - [Organisasjonstyper](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13653807-organisasjonstyper.md)

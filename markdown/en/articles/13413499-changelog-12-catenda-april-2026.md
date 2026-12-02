@@ -13,7 +13,7 @@ As new features roll out and bugs are fixed articles are updated with the change
 **Account management**
 
 - Organizations
-    - [Organization configuration](https://support.catenda.com/en/articles/13653794-organization-configuration)
+    - [Organization configuration](https://support.catenda.com/en/articles/8224886-organization-options)
     - [Organization types](https://support.catenda.com/en/articles/13653807-organization-types)
     - [Organization and Project Setup](https://support.catenda.com/en/articles/13653804-organization-and-project-setup)
 

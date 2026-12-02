@@ -22,7 +22,6 @@ Configurez les paramètres de votre projet ou de votre compte
 - [Ajout d'utilisateurs sans invitation par e-mail](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8434846-ajout-d-utilisateurs-sans-invitation-par-e-mail.md)
 - [Authentification Multi-Facteurs](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4969891-authentification-multi-facteur.md): Décrit comment configurer le MFA sur votre compte
 - [Boutons de compte](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670260-boutons-de-compte.md)
-- [Configuration de l'organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13653794-configuration-de-l-organisation.md)
 - [Créer un compte](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8412895-créer-un-compte.md)
 - [Créer un nouveau projet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670245-créer-un-nouveau-projet.md)
 - [Créer une équipe](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670264-creer-une-equipe.md)
