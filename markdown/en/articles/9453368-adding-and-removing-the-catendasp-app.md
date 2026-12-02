@@ -16,13 +16,9 @@ This will take you to the my apps area of your SharePoint app store where you ca
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 You can also click on the app name to get more information about the app and add the app from its store entry page:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Classic experience**
 
@@ -30,19 +26,13 @@ For those more familiar with the classic SharePoint experience you will be able 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 This will take you to the Your apps area of your Site contents which can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 If you click on the app on this page, it will be added to your site. If you click on App Details you will be taken to the classic SharePoint store entry which can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Clicking on Request it on this page will add the app to your site.
 
@@ -52,17 +42,17 @@ Right after adding the Catenda Sharepoint app it will appear as a grayed out ele
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **What to ask the IT team**
 
-## 3. **Removing the app**
+Adding the app to a site makes the **Publish to Catenda** button show. For the button to work, the organization's IT team has also approved the app's API access, and allowed the site's users to use the app in Microsoft Entra ID. The quickest way is a security group for the site's users, as described in [groups for the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#catenda-sharepoint). A text to send to them is in [Text to send to the IT team](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md#text-to-send-to-the-it-team).
 
-### 3.1 **New experience**
+## 4. **Removing the app**
+
+### 4.1 **New experience**
 
 In the future it will be possible to remove the app from a site from its hamburger menu on the site contents section of your page.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 Currently, it is only possible to remove the app in the old experience.
 
@@ -72,13 +62,11 @@ Click on 'Return to classic SharePoint' or find the older experience towards the
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Old experience**
+### 4.2 **Old experience**
 
 To remove the Catenda app, hover over the app item on the Site contents page. Click on the three dots that appear towards the top right of the app.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 In the menu that pops up, click remove and the app will be removed from the site.
 

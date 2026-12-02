@@ -16,13 +16,9 @@ In the SharePoint store you will also be able to search the Catenda SharePoint a
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 The SharePoint Store entry can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Regular SharePoint users**
 
@@ -30,11 +26,9 @@ Regular SharePoint users will be able to request the Catenda SharePoint app to b
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint administrators**
 
-As an administrator in a SharePoint environment you will be able to enable the app by clicking Add to Apps site. Here you will be asked to confirm data access.
+As an administrator in a SharePoint environment you will be able to enable the app by clicking Add to Apps site. Here you will be asked to confirm data access. _Access required:_ [SharePoint Administrator](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#sharepoint-administrator) or Global Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
@@ -48,7 +42,7 @@ If API access had not previously been enabled it has to be enabled for the appli
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-To approve API access, go to the API access page in your admin center https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+To approve API access, go to the **API access** page in the SharePoint admin center. The admin center's address is the organization's own SharePoint address with `-admin` added after the tenant name.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -72,6 +66,8 @@ In the next menu, click on Remove
 
 While the Catenda application might be enabled, users will not be able to connect to Catenda after this access has been removed.
 
+Who in the organization can use the app is set in Microsoft Entra ID, as described in [Limit who can use the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md). A security group assigned to the app gives a whole team access at once, as described in [groups for the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#catenda-sharepoint).
+
 ## 3. **App availability**
 
 ### 3.1 **Only enable this app**
@@ -88,7 +84,7 @@ With this option the app will also be added to Teams. This will allow users to s
 
 ## 4. **Manage apps**
 
-After enabling the app SharePoint administrators will be able to see your app in the Manage apps area. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+After enabling the app SharePoint administrators will be able to see your app in the Manage apps area.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -114,4 +110,4 @@ For the app to be added to teams it has to be added to all sites first.
 
 ## 5. **Further reading**
 
-See [here](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application) for information about how this application works after it is installed See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful.
+See [here](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application) for information about how this application works after it is installed See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful. See [Catenda and Microsoft Entra ID](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md) for every Catenda setting in Microsoft Entra ID. See [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md) when **Publish to Catenda** does not work.

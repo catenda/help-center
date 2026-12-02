@@ -1,6 +1,6 @@
 # Organization options
 
-It is possible to request the following options to be set for your organization. These options will apply to all projects owned by the organization.
+Organizations are set up by Catenda, and their options are changed by Catenda support. It is possible to request the following options to be set for your organization. These options will apply to all projects owned by the organization.
 
 ## 1. **Profile**
 
@@ -56,19 +56,7 @@ With the **Revision file name** option, a file that was uploaded with an unclear
 
 Quarantine handling for infected files in owned projects. If a document is found to be infected, by default, it can be downloaded. The user will get a warning that this document includes a virus. An option can be set per organization that makes it so no-one, not even administrators will be able to download infected documents.
 
-**Options:** _Warn on download_ - default
-
-**Block download**
-
-### 3.6 **Models as documents**
-
-If this feature is turned on all new projects that are made in the organization will have the [Models as documents](https://support.catenda.com/en/articles/8064548-models-as-documents) feature turned enabled.
-
-> **Note:** 24 November: This feature will be enabled for all new organizations. We will support the old view for about a year before all projects are migrated.
-
-### 3.7 **Document upload draft option**
-
-If approval flow has been enabled and there are draft statuses in document settings the upload as draft checkbox is checked by default upon document upload. Per request this can this checkbox can be set to unchecked by default for all projects in an organization.
+**Options:** Warn on download - default Block download
 
 ## 4. **Members**
 
@@ -86,29 +74,19 @@ Members of organizations can easily be added to the organizations projects by or
 
 ### 5.1 **Enforce that all users require MFA**
 
-Enterprise customers can request the enforcement of MFA for users participating in their projects. With this option all users are required to have MFA set up to join projects that are owned by your organization.
+Enterprise customers can request the enforcement of MFA for users participating in their projects. With this option all users are required to have MFA set up to join projects that are owned by your organization. A company with several organizations is best served by enforcing MFA on all of them, because a set of projects is only as secure as its weakest link.
 
 ### 5.2 **Internal SSO users do not require MFA**
 
-Enterprise customers can request to set up [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on). There is a fee involved as it takes our developers some time to set up the configuration.
+This option is set together with **Enforce that all users require MFA**. People who sign in through [single sign-on (SSO)](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md) on the organization's own domains then skip Catenda MFA and sign in with the organization's own sign-in procedure. Whether that sign-in requires MFA is set in the organization's own identity provider. Everyone else still uses Catenda MFA in the organization's projects.
 
-_What does this rule do?_ By default users who log in with SSO and users who log in normally are treated the same. If MFA is enforced for an organization both regular users and SSO users therefore have to insert the MFA code to log in and access the project. If this option is checked for an organization SSO users do not have to use MFA to access the project. Regular users would still have to input the MFA code while SSO users could log in without having to use the code.
+### 5.3 **Require non SSO users to have MFA**
 
-_What is SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) allows the user to log in once and access services without re-entering authentication factors. With this option you can make it so users for your organization do not have to set up MFA. Users from different organizations that are part of your organizations projects will still have to have MFA on if the option above is enabled.
+Everyone who signs in with a Catenda password uses Catenda MFA in the organization's projects. Everyone who signs in through SSO skips Catenda MFA and signs in with their own company's sign-in procedure, whether they are from the organization's own domains or from another company. This option fits an organization whose projects include people from other companies who sign in through their own company's SSO, such as consultants or resellers. By choosing it, the organization trusts every company whose people it invites to its projects to have MFA set up correctly in their own identity provider. Whether those companies require MFA, and how, is their own decision.
 
-_Setting up SSO:_ It is possible to set up SSO with any SSO provider as it is a standardized process please find some of the most common SSO providers below:
+Read more about [which MFA option fits which situation](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md#sso-and-mfa).
 
-_Microsoft Active Directory:_ To configure SSO with Microsoft Active Directory a new Azure Enterprise Application has to be configured an the Azure AD environtment. Typically it is the system administrator of the entity that is does this configuration. In the Azure AD environment the following fields have to be filled out with SAML authentication by the system administrator: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) This XML file is available for download but typically only the URL should be pasted in the field. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) This link is also to be posted into the field and is not accessible by opening it in a browser. Once configured the Identity provieder will issue a POST request to this endpoint. If this endpoint is called from a normal browser (GET request) or via a POST request without the correct data the page will not load. Sign-on URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) This is the signin page that will redirect to the configured Identity provider before granting access to Catenda.
-
-When that is done your system administrator will have to get back to us with the App Federation Metadata URL and Federation Metadata XML for the new application.
-
-**GSuite:** Set up SSO as in [this article](https://support.google.com/a/answer/12032922?hl=en)
-
-**Test users:** Once the SSO setup is configured, please supply a list of test users for which the SSO can be enabled first so you can see how the SSO will work for them. Once the test users have been tested the rest of the users can be enabled.
-
-**Black and Whitelist:** It is also possible to configure a black/whitelist: For example: All users except: X, Y and etc. should be allowed to log in with SSO or, Only X, Y and etc. should be allowed to log in with SSO This information will have to be supplied in addition to the XML file as specified above.
-
-### 5.3 **Disable public sharing feature**
+### 5.4 **Disable public sharing feature**
 
 This option lets you disable the public sharing feature for all projects in your organization. If this option is enabled it will no longer be possible to:
 
@@ -116,6 +94,22 @@ This option lets you disable the public sharing feature for all projects in your
 - [Enable public URLs for document collections](https://support.catenda.com/en/articles/6344318-collections-page#h_c1e1a2a402).
 - [Share document collections via email](https://support.catenda.com/en/articles/6344318-collections-page#h_c1e1a2a402).
 
-## 6. **Domains**
+### 5.5 **Restricted SharePoint access**
+
+This option lets the [SharePoint libraries](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md#restricted-sharepoint-access) in the organization's projects connect with restricted access. It is available for enterprise customers. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it, instead of every site the library creator can read. The library creator pastes the URL of the SharePoint site instead of choosing it from a list. SharePoint libraries that were connected before the option was set are connected again by their library creator.
+
+## 6. **Per-project features**
+
+Some features are turned on for a single project instead of for the whole organization. Catenda support turns them on.
+
+### 6.1 **Reports page**
+
+The [reports page](https://support.catenda.com/en/articles/12303098-reports-page) is an On Demand feature. It is turned on at the request of the organization that owns the project, for any project, construction projects included.
+
+### 6.2 **Site management**
+
+Site management adds the pages for location structures and forms to a project. It is for co-creation partners, who help develop it, and for people who have been given access to try it in a demo project.
+
+## 7. **Domains**
 
 You can request that a domain is added to your organization. If a domain has been registered with your organization the option "add from domain" will appear on the users page of your organization in the [organization tool](http://hub.catenda.com/orgs). This will let you add users from your organization to your projects without having to invite them through [email invitations](https://support.catenda.com/en/articles/4670319-how-can-i-invite-a-member). If you do not find a user from your organization this will most likely be because they have not made a Catenda account yet and we do not have them in our system. Users from your domain that do not have accounts yet will have to be [invited](https://support.catenda.com/en/articles/4670319-how-can-i-invite-a-member) the regular way so they can join the project and make an account. Users from domains that have not been added will still have to be invited with the regular [email invitation](https://support.catenda.com/en/articles/4670319-how-can-i-invite-a-member).

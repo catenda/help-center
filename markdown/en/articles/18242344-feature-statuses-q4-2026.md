@@ -28,6 +28,10 @@ PDF drawings can now be shown in the [3D viewer](https://support.catenda.com/en/
 
 The new item menu on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) has a new action: **Create empty document**. It creates a document with a name and file type but no revisions. The name can be decided up front, and someone else can then be asked to upload the first revision into it. Empty documents linked to a model are copied to new projects when **Models (no revisions)** is selected in a template project. Read more about [creating empty documents](https://github.com/catenda/help-center-ops/blob/content/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec).
 
+### 1.4 **Office 365 editing**
+
+Word, Excel and PowerPoint files in Catenda Hub can now be edited in the browser, with the Office apps on the web. The file stays in Catenda Hub, so it no longer has to be downloaded, edited and uploaded again. Each user signs in with their own Microsoft 365 work account the first time they edit. Editing needs a Microsoft 365 license that includes the Office apps on the web. Some organizations approve the app in Microsoft Entra ID first, as described in [Allow Office 365 editing in Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md).
+
 ## 2. **Updated features**
 
 ### 2.1 **Approval improvements**
@@ -59,6 +63,18 @@ The [document viewer](https://support.catenda.com/en/articles/5001165-document-p
 ### 2.6 **Notifications**
 
 The [account notifications page](https://support.catenda.com/en/articles/7439223-account-notifications-page), the [project notifications page](https://support.catenda.com/en/articles/4670295-project-notifications-page) and the pop-up that opens from the bell in the top right corner have been rebuilt.
+
+### 2.7 **IFC import errors**
+
+When an IFC file cannot be imported, Catenda Hub now shows what is wrong with it, not only that it is invalid. On the [models page](https://support.catenda.com/en/articles/4670286-models-page), hovering over the revision with the error shows the error message. The message says which rule of the IFC format is broken. Below it is the line in the IFC file where the problem is, and the part of that line the import does not accept is underlined.
+
+![The error message of an invalid IFC revision on the models page, with the line from the IFC file](https://catenda.github.io/help-center-ops/images/0j3jpvac/03-ifc-error-message.png)
+
+The message shows the first problem the import finds. An IFC file can hold more than one, so a corrected file may show the next problem on its next upload. The import process already corrects many invalid parts of IFC files on its own. Reporting a file that still fails to support remains worthwhile, because it helps the import learn to correct that problem too.
+
+While a revision is being processed, the same hover shows its status and how far the processing has come. How soon processing starts depends on the load on the system. Once it has started, how long it takes depends on how complex the IFC file is.
+
+![The status and progress of a revision that is being processed](https://catenda.github.io/help-center-ops/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **Enabling on-demand features**
 

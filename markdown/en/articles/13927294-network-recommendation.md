@@ -41,6 +41,13 @@ We encourage you to use this new domain name. You should not run into problems w
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365 editing** Editing Word, Excel and PowerPoint files in Catenda Hub also needs the following Microsoft domains.
+
+- `login.microsoftonline.com`<br>Signing in with the Microsoft 365 work account.
+- `*.officeapps.live.com`<br>The Word, Excel and PowerPoint editors.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** If you only intend to use Catenda Hub through one of our plugins you these are the only domains you need to allow through your firewall.
 
 - For authentication of plugins and integrations
@@ -61,9 +68,11 @@ We encourage you to use this new domain name. You should not run into problems w
     - Tekla plugin
         - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
         - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- For use of plugins and integrations that use topics listed [here](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations)
-    - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-    - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- For Solibri, which synchronizes topics and documents<br>Other [plugins and integrations that synchronize topics or documents](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations) can need these as well.
+    - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Topics through BCF, and documents through OpenCDE.
+    - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Choosing documents, which opens Catenda Hub in the browser.
+    - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Topics, for connections set up with the older address.
+    - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documents, for connections set up with the older address.
 
 ## 3. **Port configuration**
 

@@ -38,6 +38,8 @@ Open this menu and click on edit to choose a shared folder from one of your Shar
 
 > **Note:** For a folder to show up in this list it has to be set to public in SharePoint
 
+With [restricted SharePoint access](#restricted-sharepoint-access), the library creator pastes the URL of the SharePoint site instead of choosing it from a list.
+
 ### 2.4 **Access control**
 
 Here you can determine who is allowed to access this library in your project.
@@ -114,4 +116,22 @@ After opening up a document you will be able to see the topics menu. Here you wi
 
 ## 7. **Permissions**
 
-When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project.
+When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project. With [restricted SharePoint access](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ is used instead of _Sites.Read.All_.
+
+## 8. **Restricted SharePoint access**
+
+Restricted SharePoint access is available for enterprise customers. A Catenda organization can ask for the SharePoint libraries in its projects to use restricted access. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it. Without it, Catenda can read every site the signed-in library creator can read. Restricted access fits an IT department that gives apps only the access they need.
+
+The option is set per Catenda organization, for every project that organization owns, as [an organization option](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/106-organization-options/EN_DRAFT_organization-options-06br97jm.md#restricted-sharepoint-access). A company with several Catenda organizations sets it on each organization that owns projects with SharePoint libraries.
+
+### 8.1 **Granting a site**
+
+Before a site can be shared, the Microsoft 365 administrator grants the restricted app, **Bimsync Sharepoint Library (Restricted access)**, access to that site, with the _Sites.Selected_ permission. When the library creator grants access, Microsoft shows this restricted app, with a shorter list of permissions.
+
+### 8.2 **Choosing the site**
+
+Under **Shared folder** in the library settings, the library creator pastes the address of the SharePoint site, copied from the browser with the site open. The settings page reminds them that the administrator grants that site first. Once the site is found, the document library and the folder are chosen as usual.
+
+### 8.3 **Existing libraries**
+
+A SharePoint library that was connected before restricted access was set is connected again. The library creator grants access once more in the library settings and pastes the site URL. The same applies when restricted access is turned off again.

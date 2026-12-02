@@ -2,7 +2,7 @@
 
 > **Note:** The install file for the plugin can be found in [this article](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations).
 
-If the Catenda SharePoint Application is added to a SharePoint site, files can be published from SharePoint to Catenda and the Catenda document structure can be viewed in SharePoint. When configured, the application can look as follows: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>
+If the Catenda SharePoint Application is added to a SharePoint site, files can be published from SharePoint to Catenda and the Catenda document structure can be viewed in SharePoint. When configured, the application can look as follows: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>
 This article contains information about how this application works
 See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful.
 See [here](https://support.catenda.com/en/articles/9453368-adding-and-removing-the-catendasp-app) for how to add the SharePoint application to a site.
@@ -78,3 +78,5 @@ By allowing the app access to your account you will be able to publish documents
 > **Note:** Catenda will not have access to your SharePoint documents. If you publish a document to Catenda, Catenda receives it in a one way transaction.
 
 If you no longer wish to give the app access to your Catenda account, you can always revoke the access on the [applications page](https://support.catenda.com/en/articles/6880968-account-page#h_fd54e5a82e) of your Catenda account.
+
+If **Publish to Catenda** ends in an error before the Catenda sign-in, such as `AADSTS50105`, a setting in the organization's Microsoft 365 needs to change. What to check, and what to ask the IT team, is in [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md).

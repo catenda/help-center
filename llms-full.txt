@@ -1541,7 +1541,7 @@ Within authorized volume-based setups, projects may be transitioned to an organi
 
 # Organization options
 
-It is possible to request the following options to be set for your organization. These options will apply to all projects owned by the organization.
+Organizations are set up by Catenda, and their options are changed by Catenda support. It is possible to request the following options to be set for your organization. These options will apply to all projects owned by the organization.
 
 ## 1. **Profile**
 
@@ -1597,19 +1597,7 @@ With the **Revision file name** option, a file that was uploaded with an unclear
 
 Quarantine handling for infected files in owned projects. If a document is found to be infected, by default, it can be downloaded. The user will get a warning that this document includes a virus. An option can be set per organization that makes it so no-one, not even administrators will be able to download infected documents.
 
-**Options:** _Warn on download_ - default
-
-**Block download**
-
-### 3.6 **Models as documents**
-
-If this feature is turned on all new projects that are made in the organization will have the [Models as documents](https://support.catenda.com/en/articles/8064548-models-as-documents) feature turned enabled.
-
-> **Note:** 24 November: This feature will be enabled for all new organizations. We will support the old view for about a year before all projects are migrated.
-
-### 3.7 **Document upload draft option**
-
-If approval flow has been enabled and there are draft statuses in document settings the upload as draft checkbox is checked by default upon document upload. Per request this can this checkbox can be set to unchecked by default for all projects in an organization.
+**Options:** Warn on download - default Block download
 
 ## 4. **Members**
 
@@ -1627,29 +1615,19 @@ Members of organizations can easily be added to the organizations projects by or
 
 ### 5.1 **Enforce that all users require MFA**
 
-Enterprise customers can request the enforcement of MFA for users participating in their projects. With this option all users are required to have MFA set up to join projects that are owned by your organization.
+Enterprise customers can request the enforcement of MFA for users participating in their projects. With this option all users are required to have MFA set up to join projects that are owned by your organization. A company with several organizations is best served by enforcing MFA on all of them, because a set of projects is only as secure as its weakest link.
 
 ### 5.2 **Internal SSO users do not require MFA**
 
-Enterprise customers can request to set up [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on). There is a fee involved as it takes our developers some time to set up the configuration.
+This option is set together with **Enforce that all users require MFA**. People who sign in through [single sign-on (SSO)](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md) on the organization's own domains then skip Catenda MFA and sign in with the organization's own sign-in procedure. Whether that sign-in requires MFA is set in the organization's own identity provider. Everyone else still uses Catenda MFA in the organization's projects.
 
-_What does this rule do?_ By default users who log in with SSO and users who log in normally are treated the same. If MFA is enforced for an organization both regular users and SSO users therefore have to insert the MFA code to log in and access the project. If this option is checked for an organization SSO users do not have to use MFA to access the project. Regular users would still have to input the MFA code while SSO users could log in without having to use the code.
+### 5.3 **Require non SSO users to have MFA**
 
-_What is SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) allows the user to log in once and access services without re-entering authentication factors. With this option you can make it so users for your organization do not have to set up MFA. Users from different organizations that are part of your organizations projects will still have to have MFA on if the option above is enabled.
+Everyone who signs in with a Catenda password uses Catenda MFA in the organization's projects. Everyone who signs in through SSO skips Catenda MFA and signs in with their own company's sign-in procedure, whether they are from the organization's own domains or from another company. This option fits an organization whose projects include people from other companies who sign in through their own company's SSO, such as consultants or resellers. By choosing it, the organization trusts every company whose people it invites to its projects to have MFA set up correctly in their own identity provider. Whether those companies require MFA, and how, is their own decision.
 
-_Setting up SSO:_ It is possible to set up SSO with any SSO provider as it is a standardized process please find some of the most common SSO providers below:
+Read more about [which MFA option fits which situation](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md#sso-and-mfa).
 
-_Microsoft Active Directory:_ To configure SSO with Microsoft Active Directory a new Azure Enterprise Application has to be configured an the Azure AD environtment. Typically it is the system administrator of the entity that is does this configuration. In the Azure AD environment the following fields have to be filled out with SAML authentication by the system administrator: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) This XML file is available for download but typically only the URL should be pasted in the field. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) This link is also to be posted into the field and is not accessible by opening it in a browser. Once configured the Identity provieder will issue a POST request to this endpoint. If this endpoint is called from a normal browser (GET request) or via a POST request without the correct data the page will not load. Sign-on URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) This is the signin page that will redirect to the configured Identity provider before granting access to Catenda.
-
-When that is done your system administrator will have to get back to us with the App Federation Metadata URL and Federation Metadata XML for the new application.
-
-**GSuite:** Set up SSO as in [this article](https://support.google.com/a/answer/12032922?hl=en)
-
-**Test users:** Once the SSO setup is configured, please supply a list of test users for which the SSO can be enabled first so you can see how the SSO will work for them. Once the test users have been tested the rest of the users can be enabled.
-
-**Black and Whitelist:** It is also possible to configure a black/whitelist: For example: All users except: X, Y and etc. should be allowed to log in with SSO or, Only X, Y and etc. should be allowed to log in with SSO This information will have to be supplied in addition to the XML file as specified above.
-
-### 5.3 **Disable public sharing feature**
+### 5.4 **Disable public sharing feature**
 
 This option lets you disable the public sharing feature for all projects in your organization. If this option is enabled it will no longer be possible to:
 
@@ -1657,7 +1635,23 @@ This option lets you disable the public sharing feature for all projects in your
 - [Enable public URLs for document collections](https://support.catenda.com/en/articles/6344318-collections-page#h_c1e1a2a402).
 - [Share document collections via email](https://support.catenda.com/en/articles/6344318-collections-page#h_c1e1a2a402).
 
-## 6. **Domains**
+### 5.5 **Restricted SharePoint access**
+
+This option lets the [SharePoint libraries](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md#restricted-sharepoint-access) in the organization's projects connect with restricted access. It is available for enterprise customers. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it, instead of every site the library creator can read. The library creator pastes the URL of the SharePoint site instead of choosing it from a list. SharePoint libraries that were connected before the option was set are connected again by their library creator.
+
+## 6. **Per-project features**
+
+Some features are turned on for a single project instead of for the whole organization. Catenda support turns them on.
+
+### 6.1 **Reports page**
+
+The [reports page](https://support.catenda.com/en/articles/12303098-reports-page) is an On Demand feature. It is turned on at the request of the organization that owns the project, for any project, construction projects included.
+
+### 6.2 **Site management**
+
+Site management adds the pages for location structures and forms to a project. It is for co-creation partners, who help develop it, and for people who have been given access to try it in a demo project.
+
+## 7. **Domains**
 
 You can request that a domain is added to your organization. If a domain has been registered with your organization the option "add from domain" will appear on the users page of your organization in the [organization tool](http://hub.catenda.com/orgs). This will let you add users from your organization to your projects without having to invite them through [email invitations](https://support.catenda.com/en/articles/4670319-how-can-i-invite-a-member). If you do not find a user from your organization this will most likely be because they have not made a Catenda account yet and we do not have them in our system. Users from your domain that do not have accounts yet will have to be [invited](https://support.catenda.com/en/articles/4670319-how-can-i-invite-a-member) the regular way so they can join the project and make an account. Users from domains that have not been added will still have to be invited with the regular [email invitation](https://support.catenda.com/en/articles/4670319-how-can-i-invite-a-member).
 
@@ -2241,6 +2235,87 @@ By clicking on [sign up](https://hub.catenda.com/signup) towards the top of the 
 If the account was created before the invitation was sent users can additionally sign in with their registered credentials and click on the project invitation notification to accept the invitation and become part of a project.
 
 **Adding new users to project without invitation** Users belonging to an organization that owns Catenda projects may find that their account has been added to one of the organizations projects by an organization owner.
+
+# Single sign-on (SSO)
+
+> How people sign in to Catenda Hub through their company's identity provider, how SSO is set up, and how SSO and MFA work together in a Catenda organization's projects.
+
+With single sign-on (SSO), people sign in to Catenda Hub with their company account instead of a Catenda password. Their company's identity provider, such as Microsoft Entra ID or Google Workspace, checks who they are. SSO is available for enterprise customers.
+
+Two things are easily mixed up in this article. The **company** is the email domain a person signs in with, and its identity provider. The **Catenda organization** is what owns projects in Catenda Hub, and its rules apply to everyone in those projects. SSO belongs to the company, while the MFA rules belong to the Catenda organization.
+
+## 1. **Signing in with SSO**
+
+SSO is set up per email domain, for everyone on it or for [some of the people on it](#test-users-and-who-uses-sso). When such a person enters their email address on the [sign-in page](https://support.catenda.com/en/articles/7891486-sign-in-page), the password field disappears. Catenda Hub shows **This account uses SSO. Click on continue to sign in.** **Continue** opens the company's own sign-in page, and after signing in there the person is back in Catenda Hub.
+
+A person signs in once per browser session. Once they have signed in with their company account, even in another application, Catenda Hub opens right away without asking for their password again. After the browser has been closed and opened again, they sign in once more.
+
+The identity provider sends Catenda Hub the person's email address. That address has to be exactly the email address of their Catenda account. When the company changes a person's email address or domain, their Catenda account has to change with it.
+
+### 1.1 **People from other companies**
+
+Catenda projects often include people from other companies. Each person signs in the way their own company is set up: through their own company's SSO when it has one, and with their Catenda password otherwise. An invitation to a project does not change how a person signs in.
+
+## 2. **User accounts**
+
+Catenda Hub keeps its own list of user accounts, and SSO uses the account that has the same email address.
+
+### 2.1 **Without SCIM**
+
+A person who has no Catenda account yet creates one the usual way, with a username and password, the first time. From the next sign-in on, they sign in through SSO. Organization owners can add the company's users to the organization's projects from the [users page](https://support.catenda.com/en/articles/8508311-users-page-organization-tool).
+
+### 2.2 **With SCIM**
+
+SCIM lets the company's identity provider create, update and remove the Catenda accounts itself, through Catenda's SCIM API. The account then already exists the first time a person signs in, so they go through SSO straight away. When someone leaves the company, removing them in the identity provider also removes their access to Catenda. SCIM is tied to a Catenda organization, and the domains it manages belong to that organization. The SCIM API is described for developers at [developers.catenda.com](https://developers.catenda.com/).
+
+Read more about [signing in and SCIM with Microsoft Entra ID](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md#users-in-catenda).
+
+## 3. **SSO and MFA**
+
+A Catenda organization can require multi-factor authentication (MFA) in the projects it owns. The rule applies to everyone who opens those projects, including people from other companies. People who sign in through SSO use their company's own sign-in procedure. Whether that sign-in requires MFA is decided by their company, in its identity provider.
+
+The three MFA options are [organization options](https://support.catenda.com/en/articles/8224886-organization-options#project-owner-rules) that Catenda support sets on the organization's request.
+
+### 3.1 **Enforce that all users require MFA**
+
+Everyone who opens the organization's projects uses Catenda MFA. This option fits an organization where everyone in its projects signs in with a Catenda password.
+
+### 3.2 **Internal SSO users do not require MFA**
+
+This option is set together with **Enforce that all users require MFA**. People who sign in through SSO on the organization's own domains then skip Catenda MFA and sign in with the organization's own sign-in procedure. Whether that sign-in requires MFA is set in the organization's own identity provider. Everyone else uses Catenda MFA. This option fits an organization with its own SSO, where nobody from another company signs in through SSO in its projects.
+
+### 3.3 **Require non SSO users to have MFA**
+
+Everyone who signs in with a Catenda password uses Catenda MFA. Everyone who signs in through SSO skips Catenda MFA and signs in with their own company's sign-in procedure, whether they are from the organization's own domains or from another company. This option fits an organization whose projects include people from other companies, such as consultants or resellers, who sign in through their own company's SSO. By choosing it, the organization trusts every company whose people it invites to its projects to have MFA set up correctly in their own identity provider. Whether those companies require MFA, and how, is their own decision.
+
+> **Important:** Before MFA is required, check whether the organization's projects include people who sign in through another company's SSO. Those people keep their access to the projects with **Require non SSO users to have MFA**.
+
+## 4. **Setting up SSO**
+
+SSO is set up for enterprise customers on request, by contacting Catenda support. It works with any identity provider that supports SAML, the standard for SSO.
+
+### 4.1 **Microsoft Entra ID**
+
+Microsoft Entra ID is the new name of Azure Active Directory (Azure AD). The company's administrator creates an enterprise application for Catenda in Microsoft Entra ID, with SAML sign-in and these values:
+
+- **Entity ID:** `https://hub.catenda.com/metadata.xml`
+- **Assertion Consumer Service (ACS) URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
+- **Sign-on URL:** `https://hub.catenda.com/signin`
+
+The ACS URL only accepts the identity provider's sign-in data, so it shows an error when opened in a browser. The administrator then sends Catenda support the **App Federation Metadata URL** and the **Federation Metadata XML** of the new application.
+
+### 4.2 **Google Workspace**
+
+SSO with Google Workspace is set up as described by Google in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+
+### 4.3 **Test users and who uses SSO**
+
+SSO is turned on for a list of test users first. Once they have signed in successfully, it is turned on for the rest of the company.
+
+SSO can also be limited, with either of these lists sent along with the metadata:
+
+- **Allow list:** only the people on the list sign in with SSO.
+- **Block list:** everyone on the domain signs in with SSO, except the people on the list.
 
 # Taking over for another member
 
@@ -5030,13 +5105,9 @@ This will take you to the my apps area of your SharePoint app store where you ca
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 You can also click on the app name to get more information about the app and add the app from its store entry page:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Classic experience**
 
@@ -5044,19 +5115,13 @@ For those more familiar with the classic SharePoint experience you will be able 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 This will take you to the Your apps area of your Site contents which can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 If you click on the app on this page, it will be added to your site. If you click on App Details you will be taken to the classic SharePoint store entry which can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Clicking on Request it on this page will add the app to your site.
 
@@ -5066,17 +5131,17 @@ Right after adding the Catenda Sharepoint app it will appear as a grayed out ele
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **What to ask the IT team**
 
-## 3. **Removing the app**
+Adding the app to a site makes the **Publish to Catenda** button show. For the button to work, the organization's IT team has also approved the app's API access, and allowed the site's users to use the app in Microsoft Entra ID. The quickest way is a security group for the site's users, as described in [groups for the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#catenda-sharepoint). A text to send to them is in [Text to send to the IT team](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md#text-to-send-to-the-it-team).
 
-### 3.1 **New experience**
+## 4. **Removing the app**
+
+### 4.1 **New experience**
 
 In the future it will be possible to remove the app from a site from its hamburger menu on the site contents section of your page.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 Currently, it is only possible to remove the app in the old experience.
 
@@ -5086,13 +5151,11 @@ Click on 'Return to classic SharePoint' or find the older experience towards the
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Old experience**
+### 4.2 **Old experience**
 
 To remove the Catenda app, hover over the app item on the Site contents page. Click on the three dots that appear towards the top right of the app.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 In the menu that pops up, click remove and the app will be removed from the site.
 
@@ -5161,6 +5224,101 @@ For these two blocks you will not notice a difference in the upload process. You
 Finally, this is what your [naming convention](https://support.catenda.com/en/articles/7832559-naming-conventions-page) with [custom fields](https://support.catenda.com/en/articles/6550459-custom-fields-page) and [document identifiers](https://support.catenda.com/en/articles/7832559-naming-conventions-page#:~:text=block%20to%20do-,Document%20identifier,-%3A) should look like:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/b16sm7xd/03-document-identifier.png)
+
+# Allow Office 365 editing in Catenda
+
+> How an IT team approves the Catenda Hub Office Integration in Microsoft Entra ID, so its users can edit Word, Excel and PowerPoint files in Catenda, and how to limit it to some users.
+
+Catenda Hub opens Word, Excel and PowerPoint files for editing in the browser. Each user signs in with their own Microsoft 365 work account the first time they edit. Each organization decides how far it allows this, at one of three levels:
+
+- An administrator approves the app for everyone in the organization.
+- Each user approves the app themselves the first time they edit.
+- An administrator allows the app for specific users or security groups only.
+
+People from other companies who were invited to a Catenda project are no exception. Their own organization approves the app for them, as described in [People from other organizations](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md#people-from-other-organizations). This article is for that organization's IT team. Error messages, and a text a user can send to the IT team, are in [Troubleshoot Office 365 editing in Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/110-troubleshoot-office-365-editing-in/EN_DRAFT_troubleshoot-office-365-editing-in-g8sdsdjb.md).
+
+## 1. **Requirements**
+
+Each user who edits needs a Microsoft 365 business license that includes editing in the Office apps on the web, such as Microsoft 365 Business Standard, Business Premium, or Office 365 E1, E3 or E5. A free, personal or email-only license opens files read-only.
+
+The user also needs permission to edit the file in Catenda Hub.
+
+Where a firewall or proxy filters the organization's traffic, it lets through the Microsoft domains listed with the [other domains Catenda Hub needs](https://support.catenda.com/en/articles/13927294-network-recommendation#domains).
+
+## 2. **When approval is needed**
+
+The first time a user edits a file, Microsoft asks them to accept the permissions the app requests. The publisher is shown as **Catenda AS**, with Microsoft's blue verified publisher check mark.
+
+![](https://catenda.github.io/help-center-ops/images/ph4b6g8g/01-when-approval-is-needed.png)
+
+Whether the user can accept depends on the organization's user consent settings in Entra ID. Where users may not approve apps themselves, they see **Need admin approval** instead, and an administrator approves the app for the whole organization.
+
+## 3. **Approve for the whole organization**
+
+Approving the app once for the organization means no user sees the permissions prompt or the **Need admin approval** message. _Access required:_ Global Administrator or Cloud Application Administrator
+
+The Cloud Application Administrator role can be given to a security group, so that a team can approve the app and choose who uses it, as described in [Cloud Application Administrator](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#cloud-application-administrator).
+
+### 3.1 **From the permissions prompt**
+
+The administrator approves the app the same way a user does, by opening a file for editing. Signed in with an administrator account, Microsoft asks for approval on behalf of the whole organization.
+
+1. Sign in to Catenda Hub with the administrator account and open a Word, Excel or PowerPoint file for editing.
+2. In the **Permissions requested** dialog, check that the publisher is **Catenda AS** and that the permission is **Sign in and read user profile**.
+3. If the dialog shows **Consent on behalf of your organization**, select it.
+4. Click **Accept**.
+
+![The Permissions requested dialog for Catenda Hub Office Integration, Review for your organization](https://catenda.github.io/help-center-ops/images/ph4b6g8g/02-permissions-requested.png)
+
+### 3.2 **In the Entra admin center**
+
+The app is listed under **Enterprise applications** only once one user or administrator has approved it. Until then, it is approved [from the permissions prompt](#from-the-permissions-prompt).
+
+Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com). Go to **Enterprise applications** > **All applications**. Search for **Catenda Hub Office Integration** and open it.
+
+![Catenda Hub Office Integration in Enterprise applications](https://catenda.github.io/help-center-ops/images/ph4b6g8g/03-find-the-app.png)
+
+Under **Security**, click **Permissions**. Click **Grant admin consent for** followed by the organization's name, and click **Accept**.
+
+![Grant admin consent on the Permissions page of Catenda Hub Office Integration](https://catenda.github.io/help-center-ops/images/ph4b6g8g/04-grant-admin-consent.png)
+
+## 4. **Let users approve it themselves**
+
+Where the organization allows users to approve apps from verified publishers, no administrator step is needed. Each user clicks **Accept** the first time they edit a file.
+
+The setting is in the Entra admin center under **Enterprise applications** > **Security** > **Consent and permissions** > **User consent settings**. _Access required:_ Global Administrator or Privileged Role Administrator
+
+![Consent and permissions under Security in Enterprise applications](https://catenda.github.io/help-center-ops/images/ph4b6g8g/05-consent-and-permissions.png)
+
+## 5. **Limit to specific users or groups**
+
+By default, every licensed user can edit once the app is approved. The app can be limited to specific users or security groups instead. _Access required:_ Global Administrator or Cloud Application Administrator
+
+Open **Catenda Hub Office Integration** in **Enterprise applications**. Go to **Manage** > **Properties**, set **Assignment required?** to **Yes** and click **Save**.
+
+![Assignment required set to Yes on the Properties page of Catenda Hub Office Integration](https://catenda.github.io/help-center-ops/images/ph4b6g8g/06-assignment-required.png)
+
+Go to **Manage** > **Users and groups** and click **Add user/group**.
+
+![Add user/group on the Users and groups page of Catenda Hub Office Integration](https://catenda.github.io/help-center-ops/images/ph4b6g8g/07-add-user-or-group.png)
+
+Under **Users and groups**, click **None Selected**. Select the users or security groups that may edit, and click **Select**. Click **Assign**.
+
+![Selecting users and groups on the Add Assignment page](https://catenda.github.io/help-center-ops/images/ph4b6g8g/08-add-assignment.png)
+
+A user who is not assigned sees the error `AADSTS50105` when they try to edit.
+
+A security group keeps this list short: people are added to the group, and the group is assigned once. Creating one is described in [Use Entra ID security groups with Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#create-a-security-group).
+
+## 6. **What the app can access**
+
+The app uses Microsoft sign-in only to confirm who the user is and that they hold a license that can edit. It does not read the organization's email, calendars, SharePoint sites, OneDrive files or user directory.
+
+It requests two delegated permissions:
+
+**User.Read** Sign in and read the user's profile, to confirm the user and their license.
+
+**offline_access** Keep the editing session going, so the user is not asked to sign in again every hour.
 
 # Approval Operations and Actions Matrix
 
@@ -7308,7 +7466,7 @@ If the IFCGUID parameter is present, selected elements in Revit will be added to
 
 > **Note:** The install file for the plugin can be found in [this article](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations).
 
-If the Catenda SharePoint Application is added to a SharePoint site, files can be published from SharePoint to Catenda and the Catenda document structure can be viewed in SharePoint. When configured, the application can look as follows: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>
+If the Catenda SharePoint Application is added to a SharePoint site, files can be published from SharePoint to Catenda and the Catenda document structure can be viewed in SharePoint. When configured, the application can look as follows: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>
 This article contains information about how this application works
 See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful.
 See [here](https://support.catenda.com/en/articles/9453368-adding-and-removing-the-catendasp-app) for how to add the SharePoint application to a site.
@@ -7384,6 +7542,8 @@ By allowing the app access to your account you will be able to publish documents
 > **Note:** Catenda will not have access to your SharePoint documents. If you publish a document to Catenda, Catenda receives it in a one way transaction.
 
 If you no longer wish to give the app access to your Catenda account, you can always revoke the access on the [applications page](https://support.catenda.com/en/articles/6880968-account-page#h_fd54e5a82e) of your Catenda account.
+
+If **Publish to Catenda** ends in an error before the Catenda sign-in, such as `AADSTS50105`, a setting in the organization's Microsoft 365 needs to change. What to check, and what to ask the IT team, is in [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md).
 
 # Catenda SharePoint Application - Webpart
 
@@ -10573,13 +10733,9 @@ In the SharePoint store you will also be able to search the Catenda SharePoint a
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 The SharePoint Store entry can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Regular SharePoint users**
 
@@ -10587,11 +10743,9 @@ Regular SharePoint users will be able to request the Catenda SharePoint app to b
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint administrators**
 
-As an administrator in a SharePoint environment you will be able to enable the app by clicking Add to Apps site. Here you will be asked to confirm data access.
+As an administrator in a SharePoint environment you will be able to enable the app by clicking Add to Apps site. Here you will be asked to confirm data access. _Access required:_ [SharePoint Administrator](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#sharepoint-administrator) or Global Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
@@ -10605,7 +10759,7 @@ If API access had not previously been enabled it has to be enabled for the appli
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-To approve API access, go to the API access page in your admin center https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+To approve API access, go to the **API access** page in the SharePoint admin center. The admin center's address is the organization's own SharePoint address with `-admin` added after the tenant name.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -10629,6 +10783,8 @@ In the next menu, click on Remove
 
 While the Catenda application might be enabled, users will not be able to connect to Catenda after this access has been removed.
 
+Who in the organization can use the app is set in Microsoft Entra ID, as described in [Limit who can use the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md). A security group assigned to the app gives a whole team access at once, as described in [groups for the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#catenda-sharepoint).
+
 ## 3. **App availability**
 
 ### 3.1 **Only enable this app**
@@ -10645,7 +10801,7 @@ With this option the app will also be added to Teams. This will allow users to s
 
 ## 4. **Manage apps**
 
-After enabling the app SharePoint administrators will be able to see your app in the Manage apps area. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+After enabling the app SharePoint administrators will be able to see your app in the Manage apps area.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -10671,7 +10827,7 @@ For the app to be added to teams it has to be added to all sites first.
 
 ## 5. **Further reading**
 
-See [here](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application) for information about how this application works after it is installed See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful.
+See [here](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application) for information about how this application works after it is installed See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful. See [Catenda and Microsoft Entra ID](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md) for every Catenda setting in Microsoft Entra ID. See [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md) when **Publish to Catenda** does not work.
 
 # Exchange topics
 
@@ -12690,6 +12846,57 @@ Here you will always see the documents and links library towards the top. The do
 ### 2.3 **Generic libraries**
 
 Here the buildingSMART Data Dictionary library can be seen towards the top. Below that you will see any classification, embedded classification, coBuilder Pro, lookup and property value libraries in the order they have been added.
+
+# Limit who can use the Catenda SharePoint app
+
+> How a Microsoft Entra ID administrator limits the Catenda SharePoint app to specific users and groups, and what the error AADSTS50105 on Publish to Catenda means.
+
+The Catenda SharePoint app adds the **Publish to Catenda** button to SharePoint document libraries, and Catenda web parts to SharePoint pages. Turning it on is done in the SharePoint admin center, as described in [Enabling the Catenda SharePoint app](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app). This article covers the Microsoft Entra ID side: who can use the app once it is on.
+
+## 1. **Showing and using the app**
+
+SharePoint decides where the app is shown. Once the app is turned on, any site owner can add it to their site, and the **Publish to Catenda** button then shows in that site's document libraries. SharePoint has no setting that limits which site owners can add an app that is turned on.
+
+Entra ID decides who can use it. When **Assignment required** is on, only the users and groups assigned to the app can sign in through it. Everyone else is stopped at sign-in with the error `AADSTS50105`, even where the button shows. What to do about that error is described in [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md).
+
+## 2. **Which accounts reach Catenda**
+
+To publish, the app needs the person's Catenda account. It signs the person in with their Microsoft work account and looks up the Catenda account with the same email address. The person then grants the app access to that Catenda account once, and can publish from then on.
+
+The work account only reaches Catenda through that sign-in, and Entra ID decides who may sign in. With **Assignment required** on, Entra ID only signs in the users and groups assigned to the app. For everyone else, no account details are shared with Catenda, and nothing is connected to a Catenda account. This keeps the app to the people who publish, while site owners stay free to add it to their sites.
+
+## 3. **Require assignment**
+
+_Access required:_ Global Administrator or Cloud Application Administrator
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+2. Go to **Enterprise applications** > **All applications** and open **Catenda SharePoint**.
+3. Go to **Manage** > **Properties**.
+4. Set **Assignment required?** to **Yes** and click **Save**.
+
+![Assignment required set to Yes on the Properties page of an enterprise application](https://catenda.github.io/help-center-ops/images/mvypnmta/01-assignment-required.png)
+
+The screenshot shows the **Catenda Hub Office Integration** app. The **Properties** page of **Catenda SharePoint** has the same setting in the same place.
+
+## 4. **Add users and groups**
+
+_Access required:_ Global Administrator or Cloud Application Administrator
+
+In **Catenda SharePoint**, go to **Manage** > **Users and groups** and click **Add user/group**.
+
+![Add user/group on the Users and groups page of an enterprise application](https://catenda.github.io/help-center-ops/images/mvypnmta/02-add-user-or-group.png)
+
+The screenshot shows the **Catenda Hub Office Integration** app, and the page is the same for **Catenda SharePoint**.
+
+Under **Users and groups**, click **None Selected**. Select the users or security groups that may use the app, and click **Select**. Click **Assign**.
+
+![Selecting users and groups on the Add Assignment page](https://catenda.github.io/help-center-ops/images/mvypnmta/03-add-assignment.png)
+
+A security group keeps this list short: people are added to the group, and the group is assigned once. Creating a security group, and the other places a group can be used with Catenda, is described in [Use Entra ID security groups with Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md).
+
+## 5. **Add the app to a site**
+
+Adding the app to a SharePoint site is done by a site owner, as described in [Adding and removing the CatendaSP app](https://support.catenda.com/en/articles/9453368-adding-and-removing-the-catendasp-app). _Access required:_ Site owner or site collection administrator on the SharePoint site
 
 # Linking a document to a topic
 
@@ -17987,6 +18194,8 @@ Open this menu and click on edit to choose a shared folder from one of your Shar
 
 > **Note:** For a folder to show up in this list it has to be set to public in SharePoint
 
+With [restricted SharePoint access](#restricted-sharepoint-access), the library creator pastes the URL of the SharePoint site instead of choosing it from a list.
+
 ### 2.4 **Access control**
 
 Here you can determine who is allowed to access this library in your project.
@@ -18063,7 +18272,25 @@ After opening up a document you will be able to see the topics menu. Here you wi
 
 ## 7. **Permissions**
 
-When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project.
+When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project. With [restricted SharePoint access](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ is used instead of _Sites.Read.All_.
+
+## 8. **Restricted SharePoint access**
+
+Restricted SharePoint access is available for enterprise customers. A Catenda organization can ask for the SharePoint libraries in its projects to use restricted access. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it. Without it, Catenda can read every site the signed-in library creator can read. Restricted access fits an IT department that gives apps only the access they need.
+
+The option is set per Catenda organization, for every project that organization owns, as [an organization option](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/106-organization-options/EN_DRAFT_organization-options-06br97jm.md#restricted-sharepoint-access). A company with several Catenda organizations sets it on each organization that owns projects with SharePoint libraries.
+
+### 8.1 **Granting a site**
+
+Before a site can be shared, the Microsoft 365 administrator grants the restricted app, **Bimsync Sharepoint Library (Restricted access)**, access to that site, with the _Sites.Selected_ permission. When the library creator grants access, Microsoft shows this restricted app, with a shorter list of permissions.
+
+### 8.2 **Choosing the site**
+
+Under **Shared folder** in the library settings, the library creator pastes the address of the SharePoint site, copied from the browser with the site open. The settings page reminds them that the administrator grants that site first. Once the site is found, the document library and the folder are chosen as usual.
+
+### 8.3 **Existing libraries**
+
+A SharePoint library that was connected before restricted access was set is connected again. The library creator grants access once more in the library settings and pastes the site URL. The same applies when restricted access is turned off again.
 
 # Sign in to Catenda from Power BI
 
@@ -23179,6 +23406,121 @@ on the sidebar and select the "Invite new members" item under the "Access contro
 
 Open the panel and click "Edit access". Next select the member(s) or team(s) that shall be given the right to invite others and click "Save.
 
+# Catenda and Microsoft Entra ID
+
+> The Catenda apps, roles and security groups an administrator finds in Microsoft Entra ID, and how single sign-on and SCIM work for enterprise customers that set them up.
+
+Microsoft Entra ID is the new name of Azure Active Directory (Azure AD), and many IT departments still call it that. Microsoft Entra ID holds the settings that decide who can use Catenda's Microsoft integrations. The integrations are editing Office files in Catenda Hub, the Catenda SharePoint app and a Catenda agent in Copilot. These settings matter to every organization whose people use Microsoft 365 work accounts. For enterprise customers that have set up single sign-on with Entra ID as their identity provider, it is also where their people sign in to Catenda. This article describes both, for the organization's Microsoft 365 administrator.
+
+## 1. **Users in Catenda**
+
+Catenda keeps its own list of the users in an organization, and people sign in with their own Catenda account. For enterprise customers that have set up single sign-on with Entra ID as their identity provider, Entra ID decides who can sign in. Where the IT department has also set up SCIM, Entra ID creates and removes the accounts in Catenda as well.
+
+### 1.1 **Single sign-on**
+
+Single sign-on (SSO) is available for enterprise customers, and only applies to the people it has been [set up for](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md#setting-up-sso). SSO works with different identity providers, and Entra ID is one of them. With Entra ID as the provider, the company's people sign in to Catenda with their Microsoft work account, on their company's Microsoft sign-in page. Only people in the security group the IT department has given access to Catenda can sign in. Without SCIM, a person creates their Catenda account the usual way the first time, and signs in through SSO from then on. Entra ID handles their password and multi-factor authentication.
+
+A person signs in once per browser session. Once they have signed in with their Microsoft work account, even in another application, Catenda opens right away without asking for their password again. After the browser has been closed and opened again, they sign in once more.
+
+SSO is set up per email domain, so people from other companies in the same projects sign in through their own company's SSO, or with their Catenda password. Read more about [how SSO and MFA work together](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md#sso-and-mfa).
+
+### 1.2 **Organization users with SCIM**
+
+SCIM is set up separately from SSO, and an organization with SSO does not have to use it. Without SCIM, a person creates their Catenda account the first time, as described under [Single sign-on](#single-sign-on).
+
+SCIM is the standard that identity systems such as Entra ID use to add, update and remove users in other services. With Catenda's SCIM API, an IT department can set up an automation that adds people to the Catenda organization when they join, and removes them when they leave. Combined with SSO, the organization's users are then managed from one place.
+
+The SCIM API is described for developers at [developers.catenda.com](https://developers.catenda.com/).
+
+### 1.3 **Users added in Catenda**
+
+Organization owners add users in Catenda itself, one at a time or everyone from the organization's email domain. Organizations without SSO or SCIM manage their users this way. The steps are in [Users page - Organization tool](https://support.catenda.com/en/articles/8508311-users-page-organization-tool).
+
+## 2. **Catenda apps in Entra ID**
+
+Catenda apps are listed in the Microsoft Entra admin center under **Enterprise applications**. An app appears there once someone in the organization has approved it, or once an administrator has added it.
+
+![](https://catenda.github.io/help-center-ops/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
+
+### 2.1 **Catenda Hub Office Integration**
+
+Lets users edit Word, Excel and PowerPoint files in the browser, inside Catenda Hub. The files stay in Catenda Hub and are not stored in SharePoint or OneDrive.
+
+The setup is described in [Allow Office 365 editing in Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md).
+
+### 2.2 **Catenda SharePoint**
+
+Adds the **Publish to Catenda** button to SharePoint document libraries, and Catenda web parts to SharePoint pages. The app is turned on in the SharePoint admin center, and Entra ID decides who can use it.
+
+Choosing who can use it is described in [Limit who can use the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md).
+
+### 2.3 **Bimsync Sharepoint Library**
+
+Connects a [SharePoint library](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md) in a Catenda Hub project to a folder in SharePoint. With [restricted SharePoint access](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md#restricted-sharepoint-access), the library connects through **Bimsync Sharepoint Library (Restricted access)** instead. Restricted SharePoint access is available for enterprise customers. The app appears once someone has granted access while adding a library.
+
+### 2.4 **Catenda agent in Copilot**
+
+An agent built in Copilot Studio connects Microsoft 365 Copilot and Teams to Catenda Hub. Entra ID holds the administrator role that publishes the agent, and the security groups that decide who gets it.
+
+The roles and groups are described in [Roles and groups for a Catenda agent in Copilot](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/210-microsoft-copilot/107-roles-and-groups-for-a-catenda/EN_DRAFT_roles-and-groups-for-a-catenda-vcn0z0va.md).
+
+## 3. **People from other organizations**
+
+Catenda projects often include people from other companies. Each person signs in to Microsoft with the work account of their own organization. So the approval and the assignment for that person happen in their own organization's Entra ID, not in the Entra ID of the company that invited them to the project.
+
+An organization that invites people from another company can send that company's IT team a link to this article.
+
+## 4. **Administrator roles**
+
+These are the Microsoft roles that manage the Catenda apps:
+
+**Global Administrator** Every step in this article.
+
+**Cloud Application Administrator** Approves the Catenda Hub Office Integration and Catenda SharePoint apps, and chooses who can use them.
+
+**SharePoint Administrator** Turns on the Catenda SharePoint app in the SharePoint admin center.
+
+**AI Administrator** Publishes a Catenda agent to the company store.
+
+**Power Platform Administrator** Gives agent builders a role in a Power Platform environment.
+
+## 5. **Security groups**
+
+A security group gives a whole team access to a Catenda app, or an administrator role, in one step. Every place a group can be used with Catenda is described in [Use Entra ID security groups with Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md).
+
+## 6. **Check who has access**
+
+Open the Microsoft Entra admin center and go to **Enterprise applications** > **All applications**, then open the Catenda app. _Access required:_ Global Administrator, Cloud Application Administrator or Global Reader
+
+![](https://catenda.github.io/help-center-ops/images/1r28rgm2/02-check-who-has-access.png)
+
+**Permissions** Under **Security** > **Permissions**, the **Admin consent** tab shows an approval for the whole organization, and the **User consent** tab the users who approved the app themselves.
+
+![](https://catenda.github.io/help-center-ops/images/1r28rgm2/03-check-who-has-access.png)
+
+**Users and groups** Under **Manage** > **Users and groups**, the users and groups assigned to the app are listed.
+
+## 7. **Turn sign-in back on**
+
+When sign-in is turned off for a Catenda app, nobody in the organization can sign in to it. Users then see the error `AADSTS7000112`. _Access required:_ Global Administrator or Cloud Application Administrator
+
+1. Open the Catenda app in **Enterprise applications**.
+2. Go to **Manage** > **Properties**.
+3. Set **Enabled for users to sign-in?** to **Yes**.
+4. Click **Save**.
+
+![](https://catenda.github.io/help-center-ops/images/1r28rgm2/04-turn-sign-in-back-on.png)
+
+## 8. **Approve the permissions again**
+
+When the approvals for a Catenda app have been removed, users see the permissions prompt again. Where users may not approve apps themselves, they see **Need admin approval** instead. _Access required:_ Global Administrator or Cloud Application Administrator
+
+**Catenda Hub Office Integration** Approved again as described in [Approve for the whole organization](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md#approve-for-the-whole-organization).
+
+**Catenda SharePoint** The SharePoint administrator approves its API access again, as described in [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access).
+
+**Users and groups** Where an app requires assignment and users were removed from it, they are added again as described in [Add users and groups](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md#add-users-and-groups).
+
 # Catenda Desktop Connector FAQ
 
 ## 1. Online-only files
@@ -23863,6 +24205,13 @@ We encourage you to use this new domain name. You should not run into problems w
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365 editing** Editing Word, Excel and PowerPoint files in Catenda Hub also needs the following Microsoft domains.
+
+- `login.microsoftonline.com`<br>Signing in with the Microsoft 365 work account.
+- `*.officeapps.live.com`<br>The Word, Excel and PowerPoint editors.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** If you only intend to use Catenda Hub through one of our plugins you these are the only domains you need to allow through your firewall.
 
 - For authentication of plugins and integrations
@@ -23883,9 +24232,11 @@ We encourage you to use this new domain name. You should not run into problems w
     - Tekla plugin
         - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
         - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- For use of plugins and integrations that use topics listed [here](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations)
-    - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-    - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- For Solibri, which synchronizes topics and documents<br>Other [plugins and integrations that synchronize topics or documents](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations) can need these as well.
+    - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Topics through BCF, and documents through OpenCDE.
+    - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Choosing documents, which opens Catenda Hub in the browser.
+    - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Topics, for connections set up with the older address.
+    - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documents, for connections set up with the older address.
 
 ## 3. **Port configuration**
 
@@ -24944,6 +25295,82 @@ As with documents you can use [bookmarks](https://support.catenda.com/en/article
 ## 4. **Disable public sharing**
 
 Tendering projects are often private and it is important that no information gets shared with other parties. One way you can ensure there is no other way to export than downloading is by asking us to disable the public sharing feature of the project. With this option disabled it will no longer be possible to create sharable links with document collections or bookmarks so that no sensitive information can get leaked from the project by other means than downloading. You can find this option described more detail [here](https://support.catenda.com/en/articles/8224886-organization-options#h_1027778040).
+
+# Use Entra ID security groups with Catenda
+
+> How Microsoft Entra ID security groups decide, in one place, who can use Catenda's Microsoft integrations and who holds the administrator roles that manage them.
+
+A security group in Microsoft Entra ID gathers people under one name. A group is used in two ways with Catenda. It can be assigned to a Catenda app, so its members can use that app. It can also hold an administrator role, so its members can manage the apps. From then on, giving a person access means adding them to the group. This article is written for the organization's Microsoft 365 administrator.
+
+## 1. **Create a security group**
+
+_Access required:_ Groups Administrator, User Administrator or Global Administrator
+
+Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com). Go to **Groups** > **All groups** and click **New group**.
+
+![](https://catenda.github.io/help-center-ops/images/wrfd8vp6/01-a-group-for-an-app.png)
+
+Set **Group type** to **Security**. Enter a **Group name** and a **Group description**, such as `Catenda SharePoint users`. Under **Members**, add the users.
+
+![](https://catenda.github.io/help-center-ops/images/wrfd8vp6/02-a-group-for-an-app.png)
+
+Click **Create**.
+
+A group can hold its members by hand, or update them automatically from a rule with **Membership type** set to **Dynamic User**. Dynamic groups need a Microsoft Entra ID P1 license.
+
+## 2. **Groups for Catenda apps**
+
+A group assigned to a Catenda app decides who can use that app. It is a regular security group, created as described in [Create a security group](#create-a-security-group).
+
+### 2.1 **Catenda SharePoint**
+
+The **Catenda SharePoint** app adds the **Publish to Catenda** button and the Catenda web parts to SharePoint. A site owner adds it to their site, and the button then shows for everyone on that site. To publish, a person signs in with their work account, and the app finds their Catenda account through the same email address.
+
+With **Assignment required** on, only people assigned to the app can sign in, directly or through a group they are in. Everyone else sees the error `AADSTS50105` when they click **Publish to Catenda**, and their work account is not shared with Catenda. A security group assigned to the app keeps this to one step: people who need to publish are added to the group. The steps are in [Limit who can use the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md#require-assignment).
+
+### 2.2 **SharePoint library**
+
+A [SharePoint library](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md) shows a SharePoint folder in a Catenda Hub project. It connects through the **Bimsync Sharepoint Library** app, or **Bimsync Sharepoint Library (Restricted access)** with [restricted SharePoint access](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md#restricted-sharepoint-access), which is available for enterprise customers. A group assigned to that app decides who can grant Catenda access when they add a SharePoint library. The steps are the same as for [Catenda SharePoint](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md#require-assignment), in the library app instead.
+
+### 2.3 **Office 365 editing**
+
+A group assigned to the **Catenda Hub Office Integration** app decides who can edit Word, Excel and PowerPoint files in Catenda Hub. The steps are in [Limit to specific users or groups](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md#limit-to-specific-users-or-groups).
+
+### 2.4 **Catenda agent in Copilot**
+
+Groups decide who can build agents in Copilot Studio, who can try the agent before it is in the company store, and who can install it once it is. Where each group is chosen is described in [Where the groups are used](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/210-microsoft-copilot/107-roles-and-groups-for-a-catenda/EN_DRAFT_roles-and-groups-for-a-catenda-vcn0z0va.md#where-the-groups-are-used).
+
+## 3. **Groups for administrator roles**
+
+An administrator role, such as SharePoint Administrator or AI Administrator, can be given to a group instead of to each person. Every member of the group then holds the role. _Access required:_ Privileged Role Administrator or Global Administrator
+
+### 3.1 **Assign a role to a group**
+
+A group that holds a role is made role-assignable when it is created:
+
+1. Create the group as described in [Create a security group](#create-a-security-group).
+2. Before clicking **Create**, set **Microsoft Entra roles can be assigned to the group** to **Yes**.
+
+Then the role is assigned to the group:
+
+1. Go to **Roles & admins** > **Microsoft Entra ID roles**, search for the role and open it.
+2. Click **Add assignments**, select the group and click **Add**.
+
+![](https://catenda.github.io/help-center-ops/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
+
+The setting is chosen when the group is created and stays with the group. Members of a role-assignable group are added by hand. Role-assignable groups need a Microsoft Entra ID P1 license.
+
+### 3.2 **SharePoint Administrator**
+
+Members of a group that holds the **SharePoint Administrator** role can turn on the Catenda SharePoint app and approve its API access. Turning on the app is described in [Enabling the Catenda SharePoint app](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app).
+
+### 3.3 **Cloud Application Administrator**
+
+Members of a group that holds the **Cloud Application Administrator** role can approve apps from verified publishers, such as Catenda, and choose who can use them. This covers both the Catenda Hub Office Integration and the Catenda SharePoint app in Entra ID. Approving the Office Integration is described in [Approve for the whole organization](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md#approve-for-the-whole-organization).
+
+### 3.4 **AI Administrator**
+
+Members of a group that holds the **AI Administrator** role can publish a Catenda agent to the company store and approve its updates. The role is described in [Publish to the company store](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/210-microsoft-copilot/107-roles-and-groups-for-a-catenda/EN_DRAFT_roles-and-groups-for-a-catenda-vcn0z0va.md#publish-to-the-company-store).
 
 # User Voice @ Catenda
 
@@ -27127,6 +27554,10 @@ PDF drawings can now be shown in the [3D viewer](https://support.catenda.com/en/
 
 The new item menu on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) has a new action: **Create empty document**. It creates a document with a name and file type but no revisions. The name can be decided up front, and someone else can then be asked to upload the first revision into it. Empty documents linked to a model are copied to new projects when **Models (no revisions)** is selected in a template project. Read more about [creating empty documents](https://github.com/catenda/help-center-ops/blob/content/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec).
 
+### 1.4 **Office 365 editing**
+
+Word, Excel and PowerPoint files in Catenda Hub can now be edited in the browser, with the Office apps on the web. The file stays in Catenda Hub, so it no longer has to be downloaded, edited and uploaded again. Each user signs in with their own Microsoft 365 work account the first time they edit. Editing needs a Microsoft 365 license that includes the Office apps on the web. Some organizations approve the app in Microsoft Entra ID first, as described in [Allow Office 365 editing in Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md).
+
 ## 2. **Updated features**
 
 ### 2.1 **Approval improvements**
@@ -27158,6 +27589,18 @@ The [document viewer](https://support.catenda.com/en/articles/5001165-document-p
 ### 2.6 **Notifications**
 
 The [account notifications page](https://support.catenda.com/en/articles/7439223-account-notifications-page), the [project notifications page](https://support.catenda.com/en/articles/4670295-project-notifications-page) and the pop-up that opens from the bell in the top right corner have been rebuilt.
+
+### 2.7 **IFC import errors**
+
+When an IFC file cannot be imported, Catenda Hub now shows what is wrong with it, not only that it is invalid. On the [models page](https://support.catenda.com/en/articles/4670286-models-page), hovering over the revision with the error shows the error message. The message says which rule of the IFC format is broken. Below it is the line in the IFC file where the problem is, and the part of that line the import does not accept is underlined.
+
+![The error message of an invalid IFC revision on the models page, with the line from the IFC file](https://catenda.github.io/help-center-ops/images/0j3jpvac/03-ifc-error-message.png)
+
+The message shows the first problem the import finds. An IFC file can hold more than one, so a corrected file may show the next problem on its next upload. The import process already corrects many invalid parts of IFC files on its own. Reporting a file that still fails to support remains worthwhile, because it helps the import learn to correct that problem too.
+
+While a revision is being processed, the same hover shows its status and how far the processing has come. How soon processing starts depends on the load on the system. Once it has started, how long it takes depends on how complex the IFC file is.
+
+![The status and progress of a revision that is being processed](https://catenda.github.io/help-center-ops/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **Enabling on-demand features**
 
@@ -29118,6 +29561,113 @@ Attempting to download a document with a different extension will not have an ef
 The account you are logged in with is different thant the acocunt you have granted access for.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/ah50b5kr/11-nothing-happens.png)
+
+# Troubleshoot Office 365 editing in Catenda
+
+> What the error messages mean when a Word, Excel or PowerPoint file in Catenda Hub cannot be edited, and a text to send to the organization's IT team.
+
+Editing a Word, Excel or PowerPoint file in Catenda Hub needs the user's Microsoft 365 account. When editing does not work, the message the user sees says why. Most of these are settled by the organization's IT team, as described in [Allow Office 365 editing in Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md).
+
+## 1. **Error messages**
+
+### 1.1 **Need admin approval**
+
+Users in the organization may not approve apps themselves. An administrator approves the app as described in [Approve for the whole organization](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md#approve-for-the-whole-organization).
+
+### 1.2 **AADSTS50105**
+
+The app is limited to specific users, and this user is not one of them. An administrator adds the user, or a group they are in, as described in [Limit to specific users or groups](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md#limit-to-specific-users-or-groups).
+
+### 1.3 **The file opens read-only**
+
+The user's Microsoft 365 license does not include editing in the Office apps on the web, or the user can only view the file in Catenda Hub. The licenses that can edit are listed under [Requirements](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md#requirements).
+
+### 1.4 **Blank screen or sign-in loop**
+
+The browser blocks what the editor needs. Allow third-party cookies for `*.office.com`, `*.catenda.com` and `login.microsoftonline.com`, and turn off pop-up and ad blockers for Catenda. A firewall or proxy can also block the editor. The Microsoft domains the editor needs are listed with the [other domains Catenda Hub needs](https://support.catenda.com/en/articles/13927294-network-recommendation#domains).
+
+### 1.5 **AADSTS7000112**
+
+Sign-in is turned off for the app in the organization's Microsoft Entra ID. An administrator turns it back on as described in [Turn sign-in back on](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md#turn-sign-in-back-on).
+
+## 2. **Text to send to the IT team**
+
+A user who cannot edit can copy this text, fill it in and send it to their organization's IT team.
+
+```
+Subject: Approval request: Catenda Hub Office Integration
+
+Hi,
+
+I am trying to edit Word, Excel and PowerPoint files inside Catenda Hub, but our Microsoft 365 settings block it. The message I see is:
+
+[ ] "Need admin approval": the app needs to be approved for our organization
+[ ] "AADSTS50105": my account needs to be assigned to the app
+[ ] "AADSTS7000112": sign-in to the app is turned off for our organization
+[ ] The file opens read-only: my license may not include editing in the Office apps on the web
+
+About the app:
+- Name: Catenda Hub Office Integration
+- Publisher: Catenda AS (Microsoft verified publisher)
+- Permissions: User.Read (sign you in and read your profile) and offline_access (maintain access to data you have given it access to), both delegated
+- Files stay in Catenda. The app does not access our email, OneDrive or SharePoint.
+
+A Global Administrator or Cloud Application Administrator can approve it for our organization: open a Word, Excel or PowerPoint file for editing in Catenda Hub, check that the publisher is Catenda AS, select "Consent on behalf of your organization" if it is shown, and click Accept.
+
+Or in the Entra admin center: Enterprise applications > Catenda Hub Office Integration > Permissions > Grant admin consent.
+
+Thank you,
+[Your name]
+```
+
+# Troubleshoot the Catenda SharePoint app
+
+> What to check when Publish to Catenda in SharePoint is missing, does nothing or ends in AADSTS50105, and a text to send to the organization's IT team.
+
+**Publish to Catenda** works once four things are in place. The SharePoint administrator has turned on the app and approved its API access. A site owner has added the app to the site. In Microsoft Entra ID, the user is allowed to use the app. The first time, each user also connects their own Catenda account.
+
+## 1. **Problems**
+
+### 1.1 **Publish to Catenda is missing**
+
+The app is not added to the site yet, or it is still installing. A site owner adds it as described in [Adding and removing the CatendaSP app](https://support.catenda.com/en/articles/9453368-adding-and-removing-the-catendasp-app). Right after it is added, the app can take some time to install.
+
+### 1.2 **Publish to Catenda shows but does not connect**
+
+API access for the app has not been approved. The button and the webpart then show, but no data can be exchanged with Catenda. A SharePoint administrator approves it as described in [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access).
+
+### 1.3 **AADSTS50105**
+
+The user sees the **Publish to Catenda** button, but clicking it ends in the error `AADSTS50105`. The app is on for the site, but the user is not assigned to **Catenda SharePoint** in Entra ID. An administrator adds the user, or a group they are in, as described in [Add users and groups](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md#add-users-and-groups).
+
+### 1.4 **AADSTS7000112**
+
+Sign-in is turned off for the app in the organization's Microsoft Entra ID. An administrator turns it back on as described in [Turn sign-in back on](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md#turn-sign-in-back-on).
+
+## 2. **Text to send to the IT team**
+
+A site owner or user can copy this text, fill it in and send it to their organization's IT team.
+
+```
+Subject: Request: Catenda SharePoint app
+
+Hi,
+
+I want to publish files from our SharePoint site to Catenda with the Catenda SharePoint app. For it to work, the following has to be set up in our Microsoft 365:
+
+[ ] The Catenda SharePoint app is turned on in the SharePoint admin center
+[ ] API access for Catenda is approved in the SharePoint admin center, under Advanced > API access
+[ ] If the Catenda SharePoint enterprise application in Microsoft Entra ID has "Assignment required" turned on: my account, or a group I am in, is assigned to it
+
+The site: [site URL]
+The message I see, if any: [message]
+
+Instructions for the SharePoint admin center:
+https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app
+
+Thank you,
+[Your name]
+```
 
 # Upload document dialogue troubleshooting
 
