@@ -8,7 +8,7 @@ Files can be uploaded in four different ways. The file will end up in the folder
 
 ### 1.1 **1. Upload button**
 
-To upload a new document or revision press the [+ button](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) on the top right. This will open the [upload document menu](#h_00fa77db3e).
+To upload a new document or revision press the [+ button](https://support.catenda.com/en/articles/18666755-new-item-actions#h_ff4085ad15) on the top right. This will open the [upload document menu](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 

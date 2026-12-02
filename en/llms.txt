@@ -209,6 +209,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Models page actions](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9431936-models-page-actions.md)
 - [Moving a document](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670251-moving-a-document.md)
 - [Naming conventions page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7832559-naming-conventions-page.md)
+- [New item actions](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18666755-ves4pqz8.md): The actions in the new item menu on the documents page that create new documents, folders and zip uploads
 - [New status workflow - ISO 19650](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9874698-new-status-workflow-iso-19650.md)
 - [Objects page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12352750-objects-page.md)
 - [Offline mode in Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7325268-offline-mode-in-catenda-site.md)

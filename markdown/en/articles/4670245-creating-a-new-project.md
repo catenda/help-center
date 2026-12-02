@@ -88,7 +88,7 @@ The topic boards of the template project are copied with their statuses and type
 
 ### 5.6 **Folder structure**
 
-The names and structure of the template project folders are copied without their documents. [Empty documents](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_9315fd3ce5) that are not linked to a model are not copied either. Empty documents that are linked to a model are only copied when **Models (no revisions)** is selected. _Access required:_ Full access to the template project _Selection:_ Optional
+The names and structure of the template project folders are copied without their documents. [Empty documents](https://support.catenda.com/en/articles/18666755-new-item-actions#h_9315fd3ce5) that are not linked to a model are not copied either. Empty documents that are linked to a model are only copied when **Models (no revisions)** is selected. _Access required:_ Full access to the template project _Selection:_ Optional
 
 ### 5.7 **Document status configuration**
 

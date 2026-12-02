@@ -26,7 +26,7 @@ PDF drawings can now be shown in the [3D viewer](https://support.catenda.com/en/
 
 ### 1.3 **Create empty document**
 
-The new item menu on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) has a new action: **Create empty document**. It creates a document with a name and file type but no revisions. The name can be decided up front, and someone else can then be asked to upload the first revision into it. Empty documents linked to a model are copied to new projects when **Models (no revisions)** is selected in a template project. Read more about [creating empty documents](https://github.com/catenda/help-center-ops/blob/content/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec).
+The new item menu on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) has a new action: **Create empty document**. It creates a document with a name and file type but no revisions. The name can be decided up front, and someone else can then be asked to upload the first revision into it. Empty documents linked to a model are copied to new projects when **Models (no revisions)** is selected in a template project. Read more about [creating empty documents](https://support.catenda.com/en/articles/18666755-new-item-actions#h_708d59beec).
 
 ### 1.4 **Office 365 editing**
 

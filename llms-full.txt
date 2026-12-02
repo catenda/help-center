@@ -560,7 +560,7 @@ The topic boards of the template project are copied with their statuses and type
 
 ### 5.6 **Folder structure**
 
-The names and structure of the template project folders are copied without their documents. [Empty documents](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_9315fd3ce5) that are not linked to a model are not copied either. Empty documents that are linked to a model are only copied when **Models (no revisions)** is selected. _Access required:_ Full access to the template project _Selection:_ Optional
+The names and structure of the template project folders are copied without their documents. [Empty documents](https://support.catenda.com/en/articles/18666755-new-item-actions#h_9315fd3ce5) that are not linked to a model are not copied either. Empty documents that are linked to a model are only copied when **Models (no revisions)** is selected. _Access required:_ Full access to the template project _Selection:_ Optional
 
 ### 5.7 **Document status configuration**
 
@@ -10304,13 +10304,13 @@ The new item actions can be found on the top right of the page. This is what the
 
 | Action | What it does |
 |---|---|
-| [Upload](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) | Uploads new documents, or new revisions of existing documents, to the folder that is open. |
-| [Create empty document](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec) | Creates a document with a name and file type but no revisions, so a revision can be uploaded into it later. |
-| [New folder](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_59ac33b1a8) | Creates a new folder in the folder that is open. |
-| [Upload zip](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_023d05d4ce) | Uploads a zip file and unpacks its folders and documents into the folder that is open. |
-| [My zip uploads](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_3f925efa22) | Shows an overview of previous zip uploads. |
+| [Upload](https://support.catenda.com/en/articles/18666755-new-item-actions#h_ff4085ad15) | Uploads new documents, or new revisions of existing documents, to the folder that is open. |
+| [Create empty document](https://support.catenda.com/en/articles/18666755-new-item-actions#h_708d59beec) | Creates a document with a name and file type but no revisions, so a revision can be uploaded into it later. |
+| [New folder](https://support.catenda.com/en/articles/18666755-new-item-actions#h_59ac33b1a8) | Creates a new folder in the folder that is open. |
+| [Upload zip](https://support.catenda.com/en/articles/18666755-new-item-actions#h_023d05d4ce) | Uploads a zip file and unpacks its folders and documents into the folder that is open. |
+| [My zip uploads](https://support.catenda.com/en/articles/18666755-new-item-actions#h_3f925efa22) | Shows an overview of previous zip uploads. |
 
-The menu only shows the actions that the access to the open folder allows. Read more about [what each action does](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
+The menu only shows the actions that the access to the open folder allows. Read more about [what each action does](https://support.catenda.com/en/articles/18666755-new-item-actions).
 
 ## 2. **Search or filter options**
 
@@ -14109,6 +14109,109 @@ A convention always has at least two blocks: 1\. The name of the file/document. 
 ![Cancel Submit naming convention](https://raw.githubusercontent.com/catenda/help-center/main/images/kj97gd0a/11-br-submitting-a-convention.png)
 
 After submitting a naming convention it can be [enabled per folder](https://support.catenda.com/en/articles/7831371-document-settings-page#h_6672c14d90) in [document settings](https://support.catenda.com/en/articles/7831371-document-settings-page).
+
+# New item actions
+
+> The actions in the new item menu on the documents page that create new documents, folders and zip uploads
+
+The new item actions on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) create new documents and folders in the folder that is open.
+
+![The documents page with the new item actions menu open next to the plus button](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/01-intro.png)
+
+The plus button and hamburger menu items can be found towards the top right of the page and can look something like this:
+
+![The new item actions menu with Upload, Create empty document, New folder, Upload zip and My zip uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
+
+The actions you are able to find here all have to do with creating new information. Which of these actions are shown depends on your access to the folder that is open and on the settings of the project. [Selected item actions](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_8472c3104b) that have to do with existing items on the page can also be found towards the top of the list after making a selection.
+
+## 1. **Upload**
+
+Both the plus button and the upload action will open up the upload 'upload a document menu'. Click [here](https://support.catenda.com/en/articles/4670278-uploading-a-document#h_00fa77db3e) to see how the upload dialogue works. The upload dialogue looks different when [shared statuses](https://support.catenda.com/en/articles/12495583-status-workflow-document-settings#h_dd4ba77a98) are enabled in the project. _Access required:_ Write access to the folder you are in or to the document(s) or folder(s) in the folder you are in. Access to [uploading draft revisions with read only access](https://support.catenda.com/en/articles/4670273-project-settings-page#h_f82a1850f3) can also be given in project settings.
+
+## 2. **Create empty document**
+
+The create empty document action adds a document with no revisions to the folder that is open. The document gets its name and file type now, and the first revision can be uploaded into it later.
+
+This is useful when the creator wants to decide what a document is called before anyone uploads it. Someone else can then be pointed at the empty document and asked to upload a revision to it. The document keeps the name the creator gave it.
+
+Documents with no revisions are not new in Catenda Hub. When a model is created on the [models page](https://support.catenda.com/en/articles/9431936-models-page-actions), a document with no revisions is created on the documents page and linked to that model. The create empty document action makes a document like that without a model.
+
+The create empty document dialogue can look something like this:
+
+![The Create empty document dialogue with the location, a Document name field and a File type list](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/03-create-empty-document.png)
+
+The dialogue shows the location of the folder the document is created in. Enter a **Document name** and choose a **File type**. The **Create** button becomes available once both are filled in.
+
+The file type is added to the name. As the dialogue says, uploads match a document by its full name, file type included. _Access required:_ Write access to the folder the document is created in, or to the documents root when it is created at the top level
+
+### 2.1 **Choosing a file type**
+
+Click **Select file type** to open the list of file types. Type in the search field to find a file type quickly.
+
+![The opened File type list with a search field and the Documents and Drawings groups](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/04-choosing-a-file-type.png)
+
+The file types are grouped as follows. A tick marks the file types that Catenda Hub can preview once a revision is uploaded to the empty document.
+
+| Group | File type | Catenda preview |
+|---|---|:---:|
+| Documents | PDF (.pdf) | ✓ |
+|  | Word (.docx) | ✓ |
+|  | Excel (.xlsx) | ✓ |
+|  | PowerPoint (.pptx) | ✓ |
+| Drawings | DWG (.dwg) | ✓ |
+|  | DXF (.dxf) | ✓ |
+|  | DGN (.dgn) | ✓ |
+| Models | IFC (.ifc) | ✓ |
+|  | IFC zip (.ifczip) | ✓ |
+|  | Revit (.rvt) |  |
+|  | Navisworks (.nwd) |  |
+|  | Navisworks (.nwc) |  |
+|  | ArchiCAD (.pln) |  |
+|  | Solibri (.smc) |  |
+| Point clouds | E57 (.e57) | ✓ |
+|  | LAS (.las) | ✓ |
+| City models | GML (.gml) | ✓ |
+|  | GML zip (.gmlzip) | ✓ |
+| Images | JPG (.jpg) | ✓ |
+|  | JPEG (.jpeg) | ✓ |
+|  | PNG (.png) | ✓ |
+|  | TIF (.tif) | ✓ |
+|  | TIFF (.tiff) | ✓ |
+| Other | ZIP (.zip) |  |
+
+Read more about [which file types Catenda Hub can preview](https://support.catenda.com/en/articles/4670320-previewing-file-types-on-catenda-hub).
+
+The file type decides what can be done with the empty document afterwards. An empty document with the `.ifc` or `.ifczip` file type can be linked to a new model with the [create model](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_71ef193b36) action, just like an uploaded IFC document.
+
+### 2.2 **Empty documents and templates**
+
+A document with no revisions that is linked to a model and one that is not linked to a model look almost the same on the documents page. They behave differently when a [new project is created from a template project](https://support.catenda.com/en/articles/4670245-creating-a-new-project#select-a-project-to-use-as-template).
+
+**Linked to a model** With the **Models (no revisions)** option, the models of the template project are copied, and so are the documents with no revisions that are linked to them.
+
+**Not linked to a model** The **Folder structure** option copies the folders of the template project and none of the documents in them. An empty document that is not linked to a model therefore stays behind in the template project.
+
+To have an empty document copied into new projects, give it the `.ifc` or `.ifczip` file type and link it to a model with the [create model](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_71ef193b36) action. Then select **Models (no revisions)** when the new project is created.
+
+## 3. **New folder**
+
+To make a new folder in the document location you are currently in you can use the new folder action button. The new folder dialogue that opens up can look something like this:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/05-new-folder.png)
+
+When you are creating a document structure or have to make many folders at a time it can be tedious to have to click on the new folder button many times. To make many folder at once it can help to prepare the folders externally and upload them all at once with the upload zip action. _Access required:_ Write access to the folder the new folder is created in, or to the documents root when it is created at the top level
+
+> **Note:** Folder names cannot contain any of the following characters: `< > : " / \ | ? *` If the new name includes one of these characters, it cannot be saved.
+
+## 4. **Upload zip**
+
+The upload zip action will let you extract the contents of a zip file in the document structure. It is also possible to upload a zip document with the upload action button but then you just get it as a zipped file and you do not see the contents of the zip file. Click [here](https://support.catenda.com/en/articles/7945410-upload-a-zip-file-structure#h_54ace27f24) to read more about how to upload a zip to Catenda.
+
+**Access required:** Write access to the folder you are currently in. If you use the create new draft option: Write access to the folders with the same name and structure location as folders in the zip relative to where you upload the zip Write access to the documents you might be adding revisions to.
+
+## 5. **My zip uploads**
+
+The my zip uploads action will let you see an overview of your previous zip uploads
 
 # New status workflow - ISO 19650
 
@@ -18016,7 +18119,7 @@ For each set of annotations an image of the area on the page of the revision whe
 
 # Selected item actions
 
-The selected item actions on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) work on the documents and folders you select. Read more about [creating new documents and folders](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
+The selected item actions on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) work on the documents and folders you select. Read more about [creating new documents and folders](https://support.catenda.com/en/articles/18666755-new-item-actions).
 
 ![The documents page with one document selected and the selected item actions menu open](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-intro.png)
 
@@ -21043,7 +21146,7 @@ Files can be uploaded in four different ways. The file will end up in the folder
 
 ### 1.1 **1. Upload button**
 
-To upload a new document or revision press the [+ button](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) on the top right. This will open the [upload document menu](#h_00fa77db3e).
+To upload a new document or revision press the [+ button](https://support.catenda.com/en/articles/18666755-new-item-actions#h_ff4085ad15) on the top right. This will open the [upload document menu](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -27552,7 +27655,7 @@ PDF drawings can now be shown in the [3D viewer](https://support.catenda.com/en/
 
 ### 1.3 **Create empty document**
 
-The new item menu on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) has a new action: **Create empty document**. It creates a document with a name and file type but no revisions. The name can be decided up front, and someone else can then be asked to upload the first revision into it. Empty documents linked to a model are copied to new projects when **Models (no revisions)** is selected in a template project. Read more about [creating empty documents](https://github.com/catenda/help-center-ops/blob/content/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec).
+The new item menu on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) has a new action: **Create empty document**. It creates a document with a name and file type but no revisions. The name can be decided up front, and someone else can then be asked to upload the first revision into it. Empty documents linked to a model are copied to new projects when **Models (no revisions)** is selected in a template project. Read more about [creating empty documents](https://support.catenda.com/en/articles/18666755-new-item-actions#h_708d59beec).
 
 ### 1.4 **Office 365 editing**
 

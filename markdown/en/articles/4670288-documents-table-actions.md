@@ -1,6 +1,6 @@
 # Selected item actions
 
-The selected item actions on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) work on the documents and folders you select. Read more about [creating new documents and folders](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
+The selected item actions on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page) work on the documents and folders you select. Read more about [creating new documents and folders](https://support.catenda.com/en/articles/18666755-new-item-actions).
 
 ![The documents page with one document selected and the selected item actions menu open](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-intro.png)
 

@@ -12,13 +12,13 @@ The new item actions can be found on the top right of the page. This is what the
 
 | Action | What it does |
 |---|---|
-| [Upload](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_ff4085ad15) | Uploads new documents, or new revisions of existing documents, to the folder that is open. |
-| [Create empty document](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_708d59beec) | Creates a document with a name and file type but no revisions, so a revision can be uploaded into it later. |
-| [New folder](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_59ac33b1a8) | Creates a new folder in the folder that is open. |
-| [Upload zip](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_023d05d4ce) | Uploads a zip file and unpacks its folders and documents into the folder that is open. |
-| [My zip uploads](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md#h_3f925efa22) | Shows an overview of previous zip uploads. |
+| [Upload](https://support.catenda.com/en/articles/18666755-new-item-actions#h_ff4085ad15) | Uploads new documents, or new revisions of existing documents, to the folder that is open. |
+| [Create empty document](https://support.catenda.com/en/articles/18666755-new-item-actions#h_708d59beec) | Creates a document with a name and file type but no revisions, so a revision can be uploaded into it later. |
+| [New folder](https://support.catenda.com/en/articles/18666755-new-item-actions#h_59ac33b1a8) | Creates a new folder in the folder that is open. |
+| [Upload zip](https://support.catenda.com/en/articles/18666755-new-item-actions#h_023d05d4ce) | Uploads a zip file and unpacks its folders and documents into the folder that is open. |
+| [My zip uploads](https://support.catenda.com/en/articles/18666755-new-item-actions#h_3f925efa22) | Shows an overview of previous zip uploads. |
 
-The menu only shows the actions that the access to the open folder allows. Read more about [what each action does](https://github.com/catenda/help-center-ops/blob/article/create-empty-document/content/203-product-features/205-documents/202-documents-table-documents/101-new-item-actions/EN_new-item-actions-ves4pqz8.md).
+The menu only shows the actions that the access to the open folder allows. Read more about [what each action does](https://support.catenda.com/en/articles/18666755-new-item-actions).
 
 ## 2. **Search or filter options**
 
