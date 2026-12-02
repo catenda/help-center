@@ -68,13 +68,13 @@ The [account notifications page](https://support.catenda.com/en/articles/7439223
 
 When an IFC file cannot be imported, Catenda Hub now shows what is wrong with it, not only that it is invalid. On the [models page](https://support.catenda.com/en/articles/4670286-models-page), hovering over the revision with the error shows the error message. The message says which rule of the IFC format is broken. Below it is the line in the IFC file where the problem is, and the part of that line the import does not accept is underlined.
 
-![The error message of an invalid IFC revision on the models page, with the line from the IFC file](https://catenda.github.io/help-center-ops/images/0j3jpvac/03-ifc-error-message.png)
+![The error message of an invalid IFC revision on the models page, with the line from the IFC file](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/03-ifc-error-message.png)
 
 The message shows the first problem the import finds. An IFC file can hold more than one, so a corrected file may show the next problem on its next upload. The import process already corrects many invalid parts of IFC files on its own. Reporting a file that still fails to support remains worthwhile, because it helps the import learn to correct that problem too.
 
 While a revision is being processed, the same hover shows its status and how far the processing has come. How soon processing starts depends on the load on the system. Once it has started, how long it takes depends on how complex the IFC file is.
 
-![The status and progress of a revision that is being processed](https://catenda.github.io/help-center-ops/images/0j3jpvac/04-revision-processing.png)
+![The status and progress of a revision that is being processed](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **Enabling on-demand features**
 

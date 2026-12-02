@@ -10,11 +10,11 @@ _Access required:_ Groups Administrator, User Administrator or Global Administra
 
 Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com). Go to **Groups** > **All groups** and click **New group**.
 
-![](https://catenda.github.io/help-center-ops/images/wrfd8vp6/01-a-group-for-an-app.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/01-a-group-for-an-app.png)
 
 Set **Group type** to **Security**. Enter a **Group name** and a **Group description**, such as `Catenda SharePoint users`. Under **Members**, add the users.
 
-![](https://catenda.github.io/help-center-ops/images/wrfd8vp6/02-a-group-for-an-app.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/02-a-group-for-an-app.png)
 
 Click **Create**.
 
@@ -58,7 +58,7 @@ Then the role is assigned to the group:
 1. Go to **Roles & admins** > **Microsoft Entra ID roles**, search for the role and open it.
 2. Click **Add assignments**, select the group and click **Add**.
 
-![](https://catenda.github.io/help-center-ops/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
 
 The setting is chosen when the group is created and stays with the group. Members of a role-assignable group are added by hand. Role-assignable groups need a Microsoft Entra ID P1 license.
 

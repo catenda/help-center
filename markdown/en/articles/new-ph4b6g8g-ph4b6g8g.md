@@ -22,7 +22,7 @@ Where a firewall or proxy filters the organization's traffic, it lets through th
 
 The first time a user edits a file, Microsoft asks them to accept the permissions the app requests. The publisher is shown as **Catenda AS**, with Microsoft's blue verified publisher check mark.
 
-![](https://catenda.github.io/help-center-ops/images/ph4b6g8g/01-when-approval-is-needed.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/01-when-approval-is-needed.png)
 
 Whether the user can accept depends on the organization's user consent settings in Entra ID. Where users may not approve apps themselves, they see **Need admin approval** instead, and an administrator approves the app for the whole organization.
 
@@ -41,7 +41,7 @@ The administrator approves the app the same way a user does, by opening a file f
 3. If the dialog shows **Consent on behalf of your organization**, select it.
 4. Click **Accept**.
 
-![The Permissions requested dialog for Catenda Hub Office Integration, Review for your organization](https://catenda.github.io/help-center-ops/images/ph4b6g8g/02-permissions-requested.png)
+![The Permissions requested dialog for Catenda Hub Office Integration, Review for your organization](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/02-permissions-requested.png)
 
 ### 3.2 **In the Entra admin center**
 
@@ -49,11 +49,11 @@ The app is listed under **Enterprise applications** only once one user or admini
 
 Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com). Go to **Enterprise applications** > **All applications**. Search for **Catenda Hub Office Integration** and open it.
 
-![Catenda Hub Office Integration in Enterprise applications](https://catenda.github.io/help-center-ops/images/ph4b6g8g/03-find-the-app.png)
+![Catenda Hub Office Integration in Enterprise applications](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/03-find-the-app.png)
 
 Under **Security**, click **Permissions**. Click **Grant admin consent for** followed by the organization's name, and click **Accept**.
 
-![Grant admin consent on the Permissions page of Catenda Hub Office Integration](https://catenda.github.io/help-center-ops/images/ph4b6g8g/04-grant-admin-consent.png)
+![Grant admin consent on the Permissions page of Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
 
 ## 4. **Let users approve it themselves**
 
@@ -61,7 +61,7 @@ Where the organization allows users to approve apps from verified publishers, no
 
 The setting is in the Entra admin center under **Enterprise applications** > **Security** > **Consent and permissions** > **User consent settings**. _Access required:_ Global Administrator or Privileged Role Administrator
 
-![Consent and permissions under Security in Enterprise applications](https://catenda.github.io/help-center-ops/images/ph4b6g8g/05-consent-and-permissions.png)
+![Consent and permissions under Security in Enterprise applications](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
 
 ## 5. **Limit to specific users or groups**
 
@@ -69,15 +69,15 @@ By default, every licensed user can edit once the app is approved. The app can b
 
 Open **Catenda Hub Office Integration** in **Enterprise applications**. Go to **Manage** > **Properties**, set **Assignment required?** to **Yes** and click **Save**.
 
-![Assignment required set to Yes on the Properties page of Catenda Hub Office Integration](https://catenda.github.io/help-center-ops/images/ph4b6g8g/06-assignment-required.png)
+![Assignment required set to Yes on the Properties page of Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/06-assignment-required.png)
 
 Go to **Manage** > **Users and groups** and click **Add user/group**.
 
-![Add user/group on the Users and groups page of Catenda Hub Office Integration](https://catenda.github.io/help-center-ops/images/ph4b6g8g/07-add-user-or-group.png)
+![Add user/group on the Users and groups page of Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/07-add-user-or-group.png)
 
 Under **Users and groups**, click **None Selected**. Select the users or security groups that may edit, and click **Select**. Click **Assign**.
 
-![Selecting users and groups on the Add Assignment page](https://catenda.github.io/help-center-ops/images/ph4b6g8g/08-add-assignment.png)
+![Selecting users and groups on the Add Assignment page](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/08-add-assignment.png)
 
 A user who is not assigned sees the error `AADSTS50105` when they try to edit.
 

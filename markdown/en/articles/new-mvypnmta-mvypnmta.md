@@ -25,7 +25,7 @@ _Access required:_ Global Administrator or Cloud Application Administrator
 3. Go to **Manage** > **Properties**.
 4. Set **Assignment required?** to **Yes** and click **Save**.
 
-![Assignment required set to Yes on the Properties page of an enterprise application](https://catenda.github.io/help-center-ops/images/mvypnmta/01-assignment-required.png)
+![Assignment required set to Yes on the Properties page of an enterprise application](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/01-assignment-required.png)
 
 The screenshot shows the **Catenda Hub Office Integration** app. The **Properties** page of **Catenda SharePoint** has the same setting in the same place.
 
@@ -35,13 +35,13 @@ _Access required:_ Global Administrator or Cloud Application Administrator
 
 In **Catenda SharePoint**, go to **Manage** > **Users and groups** and click **Add user/group**.
 
-![Add user/group on the Users and groups page of an enterprise application](https://catenda.github.io/help-center-ops/images/mvypnmta/02-add-user-or-group.png)
+![Add user/group on the Users and groups page of an enterprise application](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/02-add-user-or-group.png)
 
 The screenshot shows the **Catenda Hub Office Integration** app, and the page is the same for **Catenda SharePoint**.
 
 Under **Users and groups**, click **None Selected**. Select the users or security groups that may use the app, and click **Select**. Click **Assign**.
 
-![Selecting users and groups on the Add Assignment page](https://catenda.github.io/help-center-ops/images/mvypnmta/03-add-assignment.png)
+![Selecting users and groups on the Add Assignment page](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/03-add-assignment.png)
 
 A security group keeps this list short: people are added to the group, and the group is assigned once. Creating a security group, and the other places a group can be used with Catenda, is described in [Use Entra ID security groups with Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md).
 

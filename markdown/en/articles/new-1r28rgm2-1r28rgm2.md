@@ -32,7 +32,7 @@ Organization owners add users in Catenda itself, one at a time or everyone from 
 
 Catenda apps are listed in the Microsoft Entra admin center under **Enterprise applications**. An app appears there once someone in the organization has approved it, or once an administrator has added it.
 
-![](https://catenda.github.io/help-center-ops/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
 
 ### 2.1 **Catenda Hub Office Integration**
 
@@ -84,11 +84,11 @@ A security group gives a whole team access to a Catenda app, or an administrator
 
 Open the Microsoft Entra admin center and go to **Enterprise applications** > **All applications**, then open the Catenda app. _Access required:_ Global Administrator, Cloud Application Administrator or Global Reader
 
-![](https://catenda.github.io/help-center-ops/images/1r28rgm2/02-check-who-has-access.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/02-check-who-has-access.png)
 
 **Permissions** Under **Security** > **Permissions**, the **Admin consent** tab shows an approval for the whole organization, and the **User consent** tab the users who approved the app themselves.
 
-![](https://catenda.github.io/help-center-ops/images/1r28rgm2/03-check-who-has-access.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/03-check-who-has-access.png)
 
 **Users and groups** Under **Manage** > **Users and groups**, the users and groups assigned to the app are listed.
 
@@ -101,7 +101,7 @@ When sign-in is turned off for a Catenda app, nobody in the organization can sig
 3. Set **Enabled for users to sign-in?** to **Yes**.
 4. Click **Save**.
 
-![](https://catenda.github.io/help-center-ops/images/1r28rgm2/04-turn-sign-in-back-on.png)
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/04-turn-sign-in-back-on.png)
 
 ## 8. **Approve the permissions again**
 
