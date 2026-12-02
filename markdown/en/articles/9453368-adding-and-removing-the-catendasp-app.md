@@ -44,7 +44,7 @@ Right after adding the Catenda Sharepoint app it will appear as a grayed out ele
 
 ## 3. **What to ask the IT team**
 
-Adding the app to a site makes the **Publish to Catenda** button show. For the button to work, the organization's IT team has also approved the app's API access, and allowed the site's users to use the app in Microsoft Entra ID. The quickest way is a security group for the site's users, as described in [groups for the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#catenda-sharepoint). A text to send to them is in [Text to send to the IT team](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md#text-to-send-to-the-it-team).
+Adding the app to a site makes the **Publish to Catenda** button show. For the button to work, the organization's IT team has also approved the app's API access, and allowed the site's users to use the app in Microsoft Entra ID. The quickest way is a security group for the site's users, as described in [groups for the Catenda SharePoint app](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint). A text to send to them is in [Text to send to the IT team](https://support.catenda.com/en/articles/18706839-troubleshoot-the-catenda-sharepoint-app#text-to-send-to-the-it-team).
 
 ## 4. **Removing the app**
 

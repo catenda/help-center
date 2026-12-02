@@ -50,7 +50,7 @@ Get an overview of your projects or configure your account or organization
 - [Right menu on the members page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11768610-right-menu-on-the-members-page.md)
 - [Settings - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7733833-settings-catenda-site.md)
 - [Sign in page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7891486-sign-in-page.md)
-- [Single sign-on (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-v0v0kkw4-v0v0kkw4.md): How people sign in to Catenda Hub through their company's identity provider, how SSO is set up, and how SSO and MFA work together in a Catenda organization's projects.
+- [Single sign-on (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706830-v0v0kkw4.md): How people sign in to Catenda Hub through their company's identity provider, how SSO is set up, and how SSO and MFA work together in a Catenda organization's projects.
 - [Taking over for another member](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9520447-taking-over-for-another-member.md)
 - [Team page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7891755-team-page.md)
 - [Users page - Organization tool](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8508311-users-page-organization-tool.md)
@@ -92,7 +92,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Add to home screen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/10741601-add-to-home-screen.md)
 - [Adding and removing the CatendaSP app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9453368-adding-and-removing-the-catendasp-app.md)
 - [Advanced naming convention](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7936947-advanced-naming-convention.md)
-- [Allow Office 365 editing in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-ph4b6g8g-ph4b6g8g.md): How an IT team approves the Catenda Hub Office Integration in Microsoft Entra ID, so its users can edit Word, Excel and PowerPoint files in Catenda, and how to limit it to some users.
+- [Allow Office 365 editing in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706833-ph4b6g8g.md): How an IT team approves the Catenda Hub Office Integration in Microsoft Entra ID, so its users can edit Word, Excel and PowerPoint files in Catenda, and how to limit it to some users.
 - [Approval Operations and Actions Matrix](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/16195101-approval-operations-and-actions-matrix.md): Detailed operational guide describing permissions for viewing and executing actions across drafting, reviewing, and final approval phases, structured by pre-submission and post-submission lifecycle stages.
 - [Approval request documents right menu](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495638-approval-request-documents-right-menu.md)
 - [Approval request file review right menu](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12507519-approval-request-file-review-right-menu.md)
@@ -184,7 +184,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Label filter - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7854138-label-filter-catenda-site.md)
 - [Labels page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670265-labels-page.md)
 - [Libraries page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8065645-libraries-page.md)
-- [Limit who can use the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-mvypnmta-mvypnmta.md): How a Microsoft Entra ID administrator limits the Catenda SharePoint app to specific users and groups, and what the error AADSTS50105 on Publish to Catenda means.
+- [Limit who can use the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706832-mvypnmta.md): How a Microsoft Entra ID administrator limits the Catenda SharePoint app to specific users and groups, and what the error AADSTS50105 on Publish to Catenda means.
 - [Linking a document to a topic](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670250-linking-a-document-to-a-topic.md)
 - [Linking documents to objects](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670297-linking-documents-to-objects.md)
 - [Links library](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670254-links-library.md)
@@ -347,7 +347,7 @@ Here you find answers to questions that many users run into
 - [About Catenda Data Export](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17779020-y5mhccmn.md): Catenda Data Export copies the data of Catenda Hub projects to an organization's own cloud storage, automatically.
 - [Application software recommendation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13927149-application-software-recommendation.md)
 - [Can a standard member invite new members to a project?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670321-can-a-standard-member-invite-new-members-to-a-project.md)
-- [Catenda and Microsoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-1r28rgm2-1r28rgm2.md): The Catenda apps, roles and security groups an administrator finds in Microsoft Entra ID, and how single sign-on and SCIM work for enterprise customers that set them up.
+- [Catenda and Microsoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706834-1r28rgm2.md): The Catenda apps, roles and security groups an administrator finds in Microsoft Entra ID, and how single sign-on and SCIM work for enterprise customers that set them up.
 - [Catenda Desktop Connector FAQ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11582835-catenda-desktop-connector-faq.md)
 - [Catenda SharePoint FAQ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9419678-catenda-sharepoint-faq.md)
 - [Custom fields FAQ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11384331-custom-fields-faq.md)
@@ -381,7 +381,7 @@ Available options include Desktop Connector sync, PDF/A report creation, access 
 - [System software recommendation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13927605-system-software-recommendation.md)
 - [Tables on Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11748020-tables-on-catenda.md)
 - [Tendering in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9063936-tendering-in-catenda.md)
-- [Use Entra ID security groups with Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-wrfd8vp6-wrfd8vp6.md): How Microsoft Entra ID security groups decide, in one place, who can use Catenda's Microsoft integrations and who holds the administrator roles that manage them.
+- [Use Entra ID security groups with Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706836-wrfd8vp6.md): How Microsoft Entra ID security groups decide, in one place, who can use Catenda's Microsoft integrations and who holds the administrator roles that manage them.
 - [User Voice @ Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/5925449-user-voice-catenda.md): Catenda's commitment to deliver value to our users
 - [What are models in Catenda?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670323-what-are-models-in-catenda.md)
 - [What file size can I upload?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670324-what-file-size-can-i-upload.md)
@@ -465,8 +465,8 @@ Fix issues caused by an incorrectly enabled Document Identifier and learn to ide
 - [Sign-in and Passwords](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/10798891-sign-in-and-passwords.md)
 - [Solibri BCF Live Connector troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/14301642-solibri-bcf-live-connector-troubleshooting.md)
 - [Solibri documents integration troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11431097-solibri-documents-integration-troubleshooting.md)
-- [Troubleshoot Office 365 editing in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-g8sdsdjb-g8sdsdjb.md): What the error messages mean when a Word, Excel or PowerPoint file in Catenda Hub cannot be edited, and a text to send to the organization's IT team.
-- [Troubleshoot the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-7b086gq7-7b086gq7.md): What to check when Publish to Catenda in SharePoint is missing, does nothing or ends in AADSTS50105, and a text to send to the organization's IT team.
+- [Troubleshoot Office 365 editing in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706835-g8sdsdjb.md): What the error messages mean when a Word, Excel or PowerPoint file in Catenda Hub cannot be edited, and a text to send to the organization's IT team.
+- [Troubleshoot the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706839-7b086gq7.md): What to check when Publish to Catenda in SharePoint is missing, does nothing or ends in AADSTS50105, and a text to send to the organization's IT team.
 - [Upload document dialogue troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11070748-upload-document-dialogue-troubleshooting.md)
 - [Why am I not receiving emails?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8417802-why-am-i-not-receiving-emails.md)
 - [Zip download troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13399638-zip-download-troubleshooting.md)

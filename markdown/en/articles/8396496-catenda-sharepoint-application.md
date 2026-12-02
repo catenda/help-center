@@ -79,4 +79,4 @@ By allowing the app access to your account you will be able to publish documents
 
 If you no longer wish to give the app access to your Catenda account, you can always revoke the access on the [applications page](https://support.catenda.com/en/articles/6880968-account-page#h_fd54e5a82e) of your Catenda account.
 
-If **Publish to Catenda** ends in an error before the Catenda sign-in, such as `AADSTS50105`, a setting in the organization's Microsoft 365 needs to change. What to check, and what to ask the IT team, is in [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md).
+If **Publish to Catenda** ends in an error before the Catenda sign-in, such as `AADSTS50105`, a setting in the organization's Microsoft 365 needs to change. What to check, and what to ask the IT team, is in [Troubleshoot the Catenda SharePoint app](https://support.catenda.com/en/articles/18706839-troubleshoot-the-catenda-sharepoint-app).

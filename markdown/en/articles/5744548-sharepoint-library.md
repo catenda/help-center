@@ -122,7 +122,7 @@ When documents are uploaded from a SharePoint document-library to Catenda the sh
 
 Restricted SharePoint access is available for enterprise customers. A Catenda organization can ask for the SharePoint libraries in its projects to use restricted access. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it. Without it, Catenda can read every site the signed-in library creator can read. Restricted access fits an IT department that gives apps only the access they need.
 
-The option is set per Catenda organization, for every project that organization owns, as [an organization option](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/106-organization-options/EN_DRAFT_organization-options-06br97jm.md#restricted-sharepoint-access). A company with several Catenda organizations sets it on each organization that owns projects with SharePoint libraries.
+The option is set per Catenda organization, for every project that organization owns, as [an organization option](https://support.catenda.com/en/articles/8224886-organization-options#restricted-sharepoint-access). A company with several Catenda organizations sets it on each organization that owns projects with SharePoint libraries.
 
 ### 8.1 **Granting a site**
 

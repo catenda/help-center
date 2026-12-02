@@ -30,7 +30,7 @@ The new item menu on the [documents page](https://support.catenda.com/en/article
 
 ### 1.4 **Office 365 editing**
 
-Word, Excel and PowerPoint files in Catenda Hub can now be edited in the browser, with the Office apps on the web. The file stays in Catenda Hub, so it no longer has to be downloaded, edited and uploaded again. Each user signs in with their own Microsoft 365 work account the first time they edit. Editing needs a Microsoft 365 license that includes the Office apps on the web. Some organizations approve the app in Microsoft Entra ID first, as described in [Allow Office 365 editing in Catenda](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/219-microsoft-office-365/101-allow-office-365-editing-in/EN_DRAFT_allow-office-365-editing-in-ph4b6g8g.md).
+Word, Excel and PowerPoint files in Catenda Hub can now be edited in the browser, with the Office apps on the web. The file stays in Catenda Hub, so it no longer has to be downloaded, edited and uploaded again. Each user signs in with their own Microsoft 365 work account the first time they edit. Editing needs a Microsoft 365 license that includes the Office apps on the web. Some organizations approve the app in Microsoft Entra ID first, as described in [Allow Office 365 editing in Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
 
 ## 2. **Updated features**
 

@@ -28,7 +28,7 @@ Regular SharePoint users will be able to request the Catenda SharePoint app to b
 
 ## 2. **SharePoint administrators**
 
-As an administrator in a SharePoint environment you will be able to enable the app by clicking Add to Apps site. Here you will be asked to confirm data access. _Access required:_ [SharePoint Administrator](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#sharepoint-administrator) or Global Administrator
+As an administrator in a SharePoint environment you will be able to enable the app by clicking Add to Apps site. Here you will be asked to confirm data access. _Access required:_ [SharePoint Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#sharepoint-administrator) or Global Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
@@ -66,7 +66,7 @@ In the next menu, click on Remove
 
 While the Catenda application might be enabled, users will not be able to connect to Catenda after this access has been removed.
 
-Who in the organization can use the app is set in Microsoft Entra ID, as described in [Limit who can use the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/214-catenda-plugins-and-integrations/212-microsoft-sharepoint/105-limit-who-can-use-the-catenda/EN_DRAFT_limit-who-can-use-the-catenda-mvypnmta.md). A security group assigned to the app gives a whole team access at once, as described in [groups for the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/104-use-entra-id-security/EN_DRAFT_use-entra-id-security-wrfd8vp6.md#catenda-sharepoint).
+Who in the organization can use the app is set in Microsoft Entra ID, as described in [Limit who can use the Catenda SharePoint app](https://support.catenda.com/en/articles/18706832-limit-who-can-use-the-catenda-sharepoint-app). A security group assigned to the app gives a whole team access at once, as described in [groups for the Catenda SharePoint app](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint).
 
 ## 3. **App availability**
 
@@ -110,4 +110,4 @@ For the app to be added to teams it has to be added to all sites first.
 
 ## 5. **Further reading**
 
-See [here](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application) for information about how this application works after it is installed See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful. See [Catenda and Microsoft Entra ID](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/206-frequently-asked-questions/203-product-features-faq/205-plugins-and-integrations-faq/103-catenda-and-microsoft-entra/EN_DRAFT_catenda-and-microsoft-entra-1r28rgm2.md) for every Catenda setting in Microsoft Entra ID. See [Troubleshoot the Catenda SharePoint app](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/208-troubleshooting/201-plugins-and-integrations-troubleshooting/111-troubleshoot-the-catenda-sharepoint-app/EN_DRAFT_troubleshoot-the-catenda-sharepoint-app-7b086gq7.md) when **Publish to Catenda** does not work.
+See [here](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application) for information about how this application works after it is installed See [here](https://support.catenda.com/en/articles/9419678-catenda-sharepoint-faq) for more information about how this application can be useful. See [Catenda and Microsoft Entra ID](https://support.catenda.com/en/articles/18706834-catenda-and-microsoft-entra-id) for every Catenda setting in Microsoft Entra ID. See [Troubleshoot the Catenda SharePoint app](https://support.catenda.com/en/articles/18706839-troubleshoot-the-catenda-sharepoint-app) when **Publish to Catenda** does not work.

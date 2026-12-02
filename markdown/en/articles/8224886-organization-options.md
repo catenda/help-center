@@ -78,13 +78,13 @@ Enterprise customers can request the enforcement of MFA for users participating 
 
 ### 5.2 **Internal SSO users do not require MFA**
 
-This option is set together with **Enforce that all users require MFA**. People who sign in through [single sign-on (SSO)](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md) on the organization's own domains then skip Catenda MFA and sign in with the organization's own sign-in procedure. Whether that sign-in requires MFA is set in the organization's own identity provider. Everyone else still uses Catenda MFA in the organization's projects.
+This option is set together with **Enforce that all users require MFA**. People who sign in through [single sign-on (SSO)](https://support.catenda.com/en/articles/18706830-single-sign-on-sso) on the organization's own domains then skip Catenda MFA and sign in with the organization's own sign-in procedure. Whether that sign-in requires MFA is set in the organization's own identity provider. Everyone else still uses Catenda MFA in the organization's projects.
 
 ### 5.3 **Require non SSO users to have MFA**
 
 Everyone who signs in with a Catenda password uses Catenda MFA in the organization's projects. Everyone who signs in through SSO skips Catenda MFA and signs in with their own company's sign-in procedure, whether they are from the organization's own domains or from another company. This option fits an organization whose projects include people from other companies who sign in through their own company's SSO, such as consultants or resellers. By choosing it, the organization trusts every company whose people it invites to its projects to have MFA set up correctly in their own identity provider. Whether those companies require MFA, and how, is their own decision.
 
-Read more about [which MFA option fits which situation](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/202-account-management/202-organizations/111-single-sign-on-sso/EN_DRAFT_single-sign-on-sso-v0v0kkw4.md#sso-and-mfa).
+Read more about [which MFA option fits which situation](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#sso-and-mfa).
 
 ### 5.4 **Disable public sharing feature**
 
@@ -96,7 +96,7 @@ This option lets you disable the public sharing feature for all projects in your
 
 ### 5.5 **Restricted SharePoint access**
 
-This option lets the [SharePoint libraries](https://github.com/catenda/help-center-ops/blob/article/entra-id/content/203-product-features/206-libraries/201-document-libraries/101-sharepoint-library/EN_DRAFT_sharepoint-library-xt4043w9.md#restricted-sharepoint-access) in the organization's projects connect with restricted access. It is available for enterprise customers. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it, instead of every site the library creator can read. The library creator pastes the URL of the SharePoint site instead of choosing it from a list. SharePoint libraries that were connected before the option was set are connected again by their library creator.
+This option lets the [SharePoint libraries](https://support.catenda.com/en/articles/5744548-sharepoint-library#restricted-sharepoint-access) in the organization's projects connect with restricted access. It is available for enterprise customers. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it, instead of every site the library creator can read. The library creator pastes the URL of the SharePoint site instead of choosing it from a list. SharePoint libraries that were connected before the option was set are connected again by their library creator.
 
 ## 6. **Per-project features**
 
