@@ -118,6 +118,14 @@ After opening up a document you will be able to see the topics menu. Here you wi
 
 When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project. With [restricted SharePoint access](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ is used instead of _Sites.Read.All_.
 
+When a user connects a library, Microsoft asks them to accept these permissions.
+
+![The Permissions requested dialog of Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Once an administrator has approved the app, **Bimsync Sharepoint Library**, for the organization, it is listed in the Microsoft Entra admin center under **Enterprise applications**. Its **Permissions** page, under **Security**, shows the permissions an administrator approved on the **Admin consent** tab, each with **Admin consent** under **Granted through**. An approval for the whole organization also lists _Files.Read.All_. When a user signs in, the app itself asks only for _Files.Read_, shown as **Read your files**. To withdraw the approval later, click the three dots at the end of a row and click **Revoke permission**. _Access required:_ Global Administrator or Cloud Application Administrator
+
+![The Admin consent tab of Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Restricted SharePoint access**
 
 Restricted SharePoint access is available for enterprise customers. A Catenda organization can ask for the SharePoint libraries in its projects to use restricted access. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it. Without it, Catenda can read every site the signed-in library creator can read. Restricted access fits an IT department that gives apps only the access they need.
@@ -126,12 +134,20 @@ The option is set per Catenda organization, for every project that organization 
 
 ### 8.1 **Granting a site**
 
-Before a site can be shared, the Microsoft 365 administrator grants the restricted app, **Bimsync Sharepoint Library (Restricted access)**, access to that site, with the _Sites.Selected_ permission. When the library creator grants access, Microsoft shows this restricted app, with a shorter list of permissions.
+Before a site can be shared, the Microsoft 365 administrator grants the restricted app, **Bimsync Sharepoint Library (Restricted access)**, access to that site, with the _Sites.Selected_ permission. When the library creator grants access, Microsoft shows this restricted app. Its list differs in one line: **Access selected Sites, on behalf of the signed-in user** in place of **Read items in all site collections**.
 
-### 8.2 **Choosing the site**
+![The Permissions requested dialog of Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **Checking the approval**
+
+The approval of the restricted app is checked [the same way](#permissions), on its own **Permissions** page. Its **Admin consent** tab shows _Sites.Selected_ in place of _Sites.Read.All_.
+
+![The Admin consent tab of Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **Choosing the site**
 
 Under **Shared folder** in the library settings, the library creator pastes the address of the SharePoint site, copied from the browser with the site open. The settings page reminds them that the administrator grants that site first. Once the site is found, the document library and the folder are chosen as usual.
 
-### 8.3 **Existing libraries**
+### 8.4 **Existing libraries**
 
 A SharePoint library that was connected before restricted access was set is connected again. The library creator grants access once more in the library settings and pastes the site URL. The same applies when restricted access is turned off again.

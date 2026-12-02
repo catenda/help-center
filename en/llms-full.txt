@@ -5282,7 +5282,23 @@ Under **Security**, click **Permissions**. Click **Grant admin consent for** fol
 
 ![Grant admin consent on the Permissions page of Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
 
-## 4. **Let users approve it themselves**
+## 4. **See who has approved the app**
+
+The **Permissions** page of **Catenda Hub Office Integration** shows who has approved the app so far. Open the app in **Enterprise applications** and, under **Security**, click **Permissions**. _Access required:_ Global Administrator or Cloud Application Administrator
+
+### 4.1 **Admin consent**
+
+The **Admin consent** tab shows an approval for the whole organization. It appears here once an administrator has [approved the app for the organization](#approve-for-the-whole-organization), with **Admin consent** under **Granted through**. To withdraw that approval later, click the three dots at the end of the row and click **Revoke permission**.
+
+![The Admin consent tab on the Permissions page of Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/09-admin-consent.png)
+
+### 4.2 **User consent**
+
+The **User consent** tab shows the users who approved the app themselves. **Granted by** shows how many users have approved it so far. Click that number to see which users they are.
+
+![The number of users under Granted by on the User consent tab](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/10-user-consent.png)
+
+## 5. **Let users approve it themselves**
 
 Where the organization allows users to approve apps from verified publishers, no administrator step is needed. Each user clicks **Accept** the first time they edit a file.
 
@@ -5290,7 +5306,7 @@ The setting is in the Entra admin center under **Enterprise applications** > **S
 
 ![Consent and permissions under Security in Enterprise applications](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
 
-## 5. **Limit to specific users or groups**
+## 6. **Limit to specific users or groups**
 
 By default, every licensed user can edit once the app is approved. The app can be limited to specific users or security groups instead. _Access required:_ Global Administrator or Cloud Application Administrator
 
@@ -5310,7 +5326,7 @@ A user who is not assigned sees the error `AADSTS50105` when they try to edit.
 
 A security group keeps this list short: people are added to the group, and the group is assigned once. Creating one is described in [Use Entra ID security groups with Catenda](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#create-a-security-group).
 
-## 6. **What the app can access**
+## 7. **What the app can access**
 
 The app uses Microsoft sign-in only to confirm who the user is and that they hold a license that can edit. It does not read the organization's email, calendars, SharePoint sites, OneDrive files or user directory.
 
@@ -18377,6 +18393,14 @@ After opening up a document you will be able to see the topics menu. Here you wi
 
 When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project. With [restricted SharePoint access](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ is used instead of _Sites.Read.All_.
 
+When a user connects a library, Microsoft asks them to accept these permissions.
+
+![The Permissions requested dialog of Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Once an administrator has approved the app, **Bimsync Sharepoint Library**, for the organization, it is listed in the Microsoft Entra admin center under **Enterprise applications**. Its **Permissions** page, under **Security**, shows the permissions an administrator approved on the **Admin consent** tab, each with **Admin consent** under **Granted through**. An approval for the whole organization also lists _Files.Read.All_. When a user signs in, the app itself asks only for _Files.Read_, shown as **Read your files**. To withdraw the approval later, click the three dots at the end of a row and click **Revoke permission**. _Access required:_ Global Administrator or Cloud Application Administrator
+
+![The Admin consent tab of Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Restricted SharePoint access**
 
 Restricted SharePoint access is available for enterprise customers. A Catenda organization can ask for the SharePoint libraries in its projects to use restricted access. Catenda then only reads the SharePoint sites that the company's Microsoft 365 administrator has granted to it. Without it, Catenda can read every site the signed-in library creator can read. Restricted access fits an IT department that gives apps only the access they need.
@@ -18385,13 +18409,21 @@ The option is set per Catenda organization, for every project that organization 
 
 ### 8.1 **Granting a site**
 
-Before a site can be shared, the Microsoft 365 administrator grants the restricted app, **Bimsync Sharepoint Library (Restricted access)**, access to that site, with the _Sites.Selected_ permission. When the library creator grants access, Microsoft shows this restricted app, with a shorter list of permissions.
+Before a site can be shared, the Microsoft 365 administrator grants the restricted app, **Bimsync Sharepoint Library (Restricted access)**, access to that site, with the _Sites.Selected_ permission. When the library creator grants access, Microsoft shows this restricted app. Its list differs in one line: **Access selected Sites, on behalf of the signed-in user** in place of **Read items in all site collections**.
 
-### 8.2 **Choosing the site**
+![The Permissions requested dialog of Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **Checking the approval**
+
+The approval of the restricted app is checked [the same way](#permissions), on its own **Permissions** page. Its **Admin consent** tab shows _Sites.Selected_ in place of _Sites.Read.All_.
+
+![The Admin consent tab of Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **Choosing the site**
 
 Under **Shared folder** in the library settings, the library creator pastes the address of the SharePoint site, copied from the browser with the site open. The settings page reminds them that the administrator grants that site first. Once the site is found, the document library and the folder are chosen as usual.
 
-### 8.3 **Existing libraries**
+### 8.4 **Existing libraries**
 
 A SharePoint library that was connected before restricted access was set is connected again. The library creator grants access once more in the library settings and pastes the site URL. The same applies when restricted access is turned off again.
 
