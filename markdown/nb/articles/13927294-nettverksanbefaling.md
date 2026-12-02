@@ -41,6 +41,13 @@ Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problem
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365-redigering** Redigering av Word-, Excel- og PowerPoint-filer i Catenda Hub krever også følgende Microsoft-domener.
+
+- `login.microsoftonline.com`<br>Pålogging med Microsoft 365-jobbkonto.
+- `*.officeapps.live.com`<br>Redigeringsprogrammene for Word, Excel og PowerPoint.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** Hvis du bare har til hensikt å bruke Catenda Hub gjennom ett av våre plugins, er disse de eneste domenene du trenger å tillate gjennom brannmuren din.
 
 - For autentisering av plugins og integrasjoner
@@ -61,15 +68,17 @@ Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problem
   - Tekla-plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- For bruk av plugins og integrasjoner som bruker saker som er oppført [her](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner)
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- For Solibri, som synkroniserer saker og dokumenter<br>Andre [plugins og integrasjoner som synkroniserer saker eller dokumenter](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner) kan også trenge disse.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Saker via BCF, og dokumenter via OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Velge dokumenter, som åpner Catenda Hub i nettleseren.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Saker, for tilkoblinger satt opp med den eldre adressen.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Dokumenter, for tilkoblinger satt opp med den eldre adressen.
 
 ## 3. **Portkonfigurasjon**
 
 ### 3.1 **Port 80**
 
-Denne porten er valgfri, men anbefalt for best brukeropplevelse i nettleseren. Protokoll: TCP (kun for hub.catenda.com og [www.hub.catenda.com](http://www.hub.catenda.com)) Klienter som forsøker å foreta en forespørsel på 80, blir omdirigert til å gjøre den tilsvarende krypterte anropet på port 443.
+Denne porten er valgfri, men anbefales for best mulig brukeropplevelse i nettleseren. Protokoll: TCP (kun for hub.catenda.com og [www.hub.catenda.com](http://www.hub.catenda.com)) Klienter som forsøker å sende en forespørsel på port 80, blir omdirigert til å gjøre det tilsvarende krypterte kallet på port 443.
 
 ### 3.2 **Port 443**
 

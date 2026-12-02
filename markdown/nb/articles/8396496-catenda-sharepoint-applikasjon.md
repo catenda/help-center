@@ -2,7 +2,7 @@
 
 > **Merk:** Installasjonsfilen for programtillegget finnes i [denne artikkelen](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner).
 
-Hvis Catenda SharePoint Application legges til på et SharePoint-nettsted, kan filer publiseres fra SharePoint til Catenda og Catenda-dokumentstrukturen kan vises i SharePoint. Når den er konfigurert, kan applikasjonen se slik ut: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Denne artikkelen inneholder informasjon om hvordan denne applikasjonen fungerer Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan denne applikasjonen kan være nyttig. Se [her](https://support.catenda.com/nb/articles/9453368-legge-til-og-fjerne-catendasp-appen) for hvordan du legger til SharePoint-applikasjonen på et nettsted.
+Hvis Catenda SharePoint-applikasjonen legges til på et SharePoint-nettsted, kan filer publiseres fra SharePoint til Catenda, og Catenda-dokumentstrukturen kan vises i SharePoint. Når den er konfigurert, kan applikasjonen se slik ut: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Denne artikkelen inneholder informasjon om hvordan denne applikasjonen fungerer Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan denne applikasjonen kan være nyttig. Se [her](https://support.catenda.com/nb/articles/9453368-legge-til-og-fjerne-catendasp-appen) for hvordan du legger til SharePoint-applikasjonen på et nettsted.
 
 ## 1. **Publisering til Catenda med listkommandoen**
 
@@ -75,3 +75,5 @@ Ved å tillate appen tilgang til kontoen din kan du publisere dokumenter fra Sha
 > **Merknad:** Catenda vil ikke ha tilgang til SharePoint-dokumentene dine. Hvis du publiserer et dokument til Catenda, mottar Catenda det i en enveistransaksjon.
 
 Hvis du ikke lenger ønsker å gi appen tilgang til Catenda-kontoen din, kan du alltid tilbakekalle tilgangen på [applikasjonssiden](https://support.catenda.com/nb/articles/6880968-kontosida#h_fd54e5a82e) i Catenda-kontoen din.
+
+Hvis **Publish to Catenda** feiler før Catenda-innlogging, for eksempel med `AADSTS50105`, må en innstilling i organisasjonens Microsoft 365 endres. Hva du bør sjekke, og hva du bør spørre IT-teamet om, står i [Feilsøk Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen).

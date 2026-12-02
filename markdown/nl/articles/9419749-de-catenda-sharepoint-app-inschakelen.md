@@ -16,13 +16,9 @@ In de SharePoint Store kunt u ook naar de Catenda SharePoint-toepassing zoeken:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 De SharePoint Store-vermelding kan er ongeveer zo uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Normale SharePoint-gebruikers**
 
@@ -30,17 +26,15 @@ Normale SharePoint-gebruikers kunnen verzoeken om de Catenda SharePoint-app in t
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint-beheerders**
 
-Als beheerder in een SharePoint-omgeving kunt u de app inschakelen door op App aan site toevoegen te klikken. Hier wordt u gevraagd om gegevenstoegang te bevestigen.
+Als beheerder in een SharePoint-omgeving kunt u de app inschakelen door op Toevoegen aan Apps-site te klikken. Hier wordt u gevraagd de gegevenstoegang te bevestigen. _Vereiste toegang:_ [SharePoint Administrator](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#sharepoint-administrator) of Global Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Gegevenstoegang bevestigen**
 
-De app die u gaat inschakelen, heeft toegang tot gegevens via de identiteit van de persoon die deze gebruikt. Schakel deze app alleen in als u de ontwikkelaar of uitgever vertrouwt. De app heeft deze machtiging nodig om te weten welke bestanden van gebruikers moeten worden gepubliceerd wanneer zij ervoor kiezen deze te publiceren. Het eindpunt is: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+De app die u gaat inschakelen krijgt toegang tot gegevens met behulp van de identiteit van de persoon die deze gebruikt. Schakel deze app alleen in als u de ontwikkelaar of uitgever vertrouwt. De app heeft deze toestemming nodig om te bepalen welke bestanden van de gebruiker moeten worden gepubliceerd wanneer ze daarvoor kiezen. Het eindpunt is: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API-toegang**
 
@@ -48,7 +42,7 @@ Als API-toegang niet eerder is ingeschakeld, moet deze worden ingeschakeld om de
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Als u API-toegang wilt goedkeuren, gaat u naar de pagina API-toegang in uw admin center https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+Om API-toegang goed te keuren, gaat u naar de pagina **API-toegang** in het SharePoint-beheercentrum. Het adres van het beheercentrum is het eigen SharePoint-adres van de organisatie, met `-admin` toegevoegd na de tenantnaam.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -72,11 +66,13 @@ Klik in het volgende menu op Verwijderen
 
 Hoewel de Catenda-toepassing ingeschakeld kan zijn, kunnen gebruikers zich na verwijdering van deze toegang niet verbinden met Catenda.
 
+Wie in de organisatie de app mag gebruiken, wordt ingesteld in Microsoft Entra ID, zoals beschreven in [Beperken wie de Catenda SharePoint-app kan gebruiken](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken). Een beveiligingsgroep die is toegewezen aan de app, geeft een heel team in één keer toegang, zoals beschreven in [groepen voor de Catenda SharePoint-app](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#catenda-sharepoint).
+
 ## 3. **App-beschikbaarheid**
 
 ### 3.1 **Alleen deze app inschakelen**
 
-Deze optie schakelt de app in voor de SharePoint-omgeving, waardoor site-eigenaren in uw omgeving de app van de pagina Mijn apps aan hun site kunnen toevoegen. De app doet niets totdat deze aan een site wordt toegevoegd. Hoewel deze optie uitstekend is, kunt u, als u meer controle wilt over welke sites gebruikers Documenten naar Catenda kunnen publiceren, dit verwarrend maken voor gebruikers als sommige sites de optie hebben om te publiceren en andere niet. Voor nog meer controle kunt u de [app-catalogus van siteverzameling](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) inschakelen, waarmee u kunt kiezen welke apps site-eigenaren kunnen installeren. Met deze optie is de app ook standaard niet ingeschakeld op nieuwe sites, wat meer werk betekent om een nieuwe site te configureren wanneer deze wordt gemaakt.
+Met deze optie wordt de app ingeschakeld voor de SharePoint-omgeving, waardoor sitebeheerders binnen uw omgeving de app vanaf de pagina Mijn apps aan hun sites kunnen toevoegen. De app doet niets totdat deze aan een site is toegevoegd. Deze optie is handig, maar als u beter wilt bepalen vanaf welke sites gebruikers Documenten naar Catenda kunnen publiceren, kan het voor gebruikers verwarrend zijn als sommige sites wel en andere niet de mogelijkheid hebben om te publiceren. Voor nog meer controle kunt u de [sitecollectie-appcatalogus](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) inschakelen, waarmee u kunt bepalen welke apps sitebeheerders mogen installeren. Bij deze optie wordt de app ook niet standaard op nieuwe sites ingeschakeld, wat betekent dat het meer werk is om een nieuwe site te configureren wanneer deze wordt aangemaakt.
 
 ### 3.2 **Deze app inschakelen en aan alle sites toevoegen**
 
@@ -88,7 +84,7 @@ Met deze optie wordt de app ook aan Teams toegevoegd. Hierdoor kunnen gebruikers
 
 ## 4. **Apps beheren**
 
-Nadat u de app hebt ingeschakeld, kunnen SharePoint-beheerders uw app in het gebied Apps beheren zien. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Nadat u de app heeft ingeschakeld, kunnen SharePoint-beheerders uw app zien in het gebied Apps beheren.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -114,4 +110,4 @@ Voordat de app aan Teams kan worden toegevoegd, moet deze eerst aan alle sites w
 
 ## 5. **Verder lezen**
 
-Zie [hier](https://support.catenda.com/nl/articles/8396496-catenda-sharepoint-toepassing) voor informatie over hoe deze toepassing na de installatie werkt. Zie [hier](https://support.catenda.com/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen) voor meer informatie over hoe deze toepassing nuttig kan zijn.
+Zie [hier](https://support.catenda.com/nl/articles/8396496-catenda-sharepoint-toepassing) voor informatie over hoe deze toepassing werkt nadat deze is geïnstalleerd. Zie [hier](https://support.catenda.com/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen) voor meer informatie over hoe deze toepassing nuttig kan zijn. Zie [Catenda en Microsoft Entra ID](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id) voor elke Catenda-instelling in Microsoft Entra ID. Zie [Problemen oplossen met de Catenda SharePoint-app](https://support.catenda.com/nl/articles/18706839-problemen-oplossen-voor-de-catenda-sharepoint-app) wanneer **Publiceren naar Catenda** niet werkt.

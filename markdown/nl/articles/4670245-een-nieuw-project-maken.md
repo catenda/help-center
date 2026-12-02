@@ -68,7 +68,7 @@ Sommige items worden verplicht wanneer een ander item is ingeschakeld, zoals in 
 
 ### 5.1 **Modellen (geen revisies)**
 
-De modellen van het templateproject worden zonder hun revisies gekopieerd, dus ze zijn leeg en klaar om nieuwe revisies te ontvangen. _Selectie:_ Optioneel
+De modellen van het template-project worden zonder hun revisies gekopieerd, zodat ze leeg zijn en klaar om nieuwe revisies te ontvangen. De documenten zonder revisies die aan deze modellen zijn gekoppeld, worden samen met hen gekopieerd. _Selectie:_ Optioneel
 
 ### 5.2 **Labels**
 
@@ -88,7 +88,7 @@ De Topic boards van het templateproject worden met hun statussen en typen gekopi
 
 ### 5.6 **Mappenstructuur**
 
-De namen en structuur van de mappen van het templateproject worden zonder hun Documenten gekopieerd. _Vereiste toegang:_ Volledige toegang tot het templateproject _Selectie:_ Optioneel
+De namen en structuur van de mappen van het template-project worden gekopieerd zonder hun documenten. [Lege documenten](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_9315fd3ce5) die niet aan een model zijn gekoppeld, worden ook niet gekopieerd. Lege documenten die aan een model zijn gekoppeld, worden alleen gekopieerd wanneer **Modellen (zonder revisies)** is geselecteerd. _Vereiste toegang:_ Volledige toegang tot het template-project _Selectie:_ Optioneel
 
 ### 5.7 **Configuratie documentstatus**
 
@@ -111,7 +111,7 @@ Wanneer deze optie niet is ingeschakeld, krijgt het nieuwe project in plaats daa
 
 ### 5.9 **Meta data, naamgevingsafspraken en QR code**
 
-De [mapconfiguratie](https://support.catenda.com/nl/articles/12302595-mapconfiguratie-documentinstellingen) van het templateproject wordt gekopieerd: de aangepaste velden, naamgevingsafspraken en QR code-stempelinstellingen. Aangepaste velden kunnen in issues worden weergegeven en in naamgevingsafspraken worden gebruikt. _Selectie:_ Optioneel
+De [mapconfiguratie](https://support.catenda.com/nl/articles/12302595-mapconfiguratie-documentinstellingen) van het template-project wordt gekopieerd: de aangepaste velden, naamgevingsafspraken en QR-codestempelinstellingen. Aangepaste velden kunnen in issues worden getoond en in naamgevingsafspraken worden gebruikt. _Selectie:_ Optioneel
 
 ### 5.10 **Topic templates**
 

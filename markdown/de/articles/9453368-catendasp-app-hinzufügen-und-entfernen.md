@@ -16,13 +16,9 @@ Dies öffnet den Bereich "Meine Apps" Ihres SharePoint App Store, in dem Sie auf
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 Sie können auch auf den App-Namen klicken, um weitere Informationen zur App zu erhalten und die App von ihrer Store-Eintrag-Seite hinzuzufügen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Klassische Benutzeroberfläche**
 
@@ -30,19 +26,13 @@ Wenn Sie mit der klassischen SharePoint-Benutzeroberfläche vertraut sind, könn
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 Dies öffnet den Bereich "Ihre Apps" des Inhalts Ihrer Website. Es könnte etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 Wenn Sie auf die App auf dieser Seite klicken, wird sie zu Ihrer Website hinzugefügt. Wenn Sie auf "App-Details" klicken, werden Sie zum klassischen SharePoint Store-Eintrag weitergeleitet. Es könnte etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Wenn Sie auf dieser Seite auf "Anfordern" klicken, wird die App zu Ihrer Website hinzugefügt.
 
@@ -52,17 +42,17 @@ Unmittelbar nach dem Hinzufügen der Catenda SharePoint-App wird sie als ausgegr
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **Was Sie das IT-Team fragen sollten**
 
-## 3. **App entfernen**
+Durch das Hinzufügen der App zu einer Website wird die Schaltfläche **In Catenda veröffentlichen** angezeigt. Damit die Schaltfläche funktioniert, muss die IT-Abteilung der Organisation außerdem den API-Zugriff der App genehmigt und den Benutzern der Website die Nutzung der App in Microsoft Entra ID erlaubt haben. Am schnellsten geht dies über eine Sicherheitsgruppe für die Benutzer der Website, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben. Einen Text zum Senden an das IT-Team finden Sie unter [Text zum Senden an das IT-Team](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app#text-to-send-to-the-it-team).
 
-### 3.1 **Neue Benutzeroberfläche**
+## 4. **App entfernen**
+
+### 4.1 **Neue Benutzeroberfläche**
 
 In Zukunft wird es möglich sein, die App von einer Website aus über das Hamburger-Menü im Abschnitt "Inhalte der Website" zu entfernen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 Derzeit ist es nur möglich, die App in der alten Benutzeroberfläche zu entfernen.
 
@@ -72,13 +62,11 @@ Klicken Sie auf "Zur klassischen SharePoint-Version zurückkehren" oder suchen S
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Alte Benutzeroberfläche**
+### 4.2 **Alte Benutzeroberfläche**
 
 Um die Catenda-App zu entfernen, zeigen Sie auf das App-Element auf der Seite "Inhalte der Website". Klicken Sie auf die drei Punkte, die oben rechts in der App angezeigt werden.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 Klicken Sie im angezeigten Menü auf "Entfernen" und die App wird von der Website entfernt.
 

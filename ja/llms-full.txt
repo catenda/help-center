@@ -506,6 +506,87 @@ Catendaプロジェクトを所有する企業は、組織内のCatendaユーザ
 
 **招待なしでプロジェクトに新規ユーザーを追加** Catendaプロジェクトを所有する組織に属するユーザーは、組織所有者によってアカウントが組織のプロジェクトの1つに追加されていることに気付く場合があります。
 
+# シングルサインオン (SSO)
+
+> ユーザーが企業のアイデンティティプロバイダーを通じてCatenda Hubにサインインする方法、SSOの設定方法、およびCatenda組織のプロジェクトにおけるSSOとMFAの連携について説明します。
+
+シングルサインオン(SSO)を使用すると、ユーザーはCatendaパスワードではなく、企業アカウントでCatenda Hubにサインインします。Microsoft Entra IDやGoogle Workspaceなどの企業のアイデンティティプロバイダーがユーザーの本人確認を行います。SSOはエンタープライズ顧客のみ利用できます。
+
+この記事では混同しやすい用語があるので注意してください。**企業**とは、ユーザーがサインインに使用するメールドメインと、そのアイデンティティプロバイダーを指します。**Catenda組織**とは、Catenda Hubのプロジェクトを所有する組織であり、そのルールはプロジェクト内のすべてのユーザーに適用されます。SSOは企業に属し、MFAのルールはCatenda組織に属します。
+
+## 1. **SSOでのサインイン**
+
+SSOは、メールドメインごとに、そのドメインのすべてのユーザー、または[一部のユーザー](#test-users-and-who-uses-sso)に対して設定されます。該当するユーザーが[サインインページ](https://support.catenda.com/ja/articles/7891486-サインインページ)でメールアドレスを入力すると、パスワード欄が表示されなくなります。Catenda Hubには**This account uses SSO. Click on continue to sign in.**と表示されます。**Continue**をクリックすると企業独自のサインインページが開き、そこでサインインすると、ユーザーはCatenda Hubに戻ります。
+
+ユーザーは、ブラウザーセッションごとに一度サインインします。企業アカウントでサインインすると、別のアプリケーションであっても、パスワードの再入力を求められることなくCatenda Hubがすぐに開きます。ブラウザーを閉じて再度開いた後は、再度サインインが必要です。
+
+アイデンティティプロバイダーはCatenda Hubにユーザーのメールアドレスを送信します。そのアドレスは、Catendaアカウントのメールアドレスと完全に一致している必要があります。企業がユーザーのメールアドレスまたはドメインを変更した場合は、Catendaアカウントも同様に変更する必要があります。
+
+### 1.1 **他社のユーザー**
+
+Catendaプロジェクトには、他社のユーザーが参加することがよくあります。各ユーザーは自社の設定に従ってサインインします。自社にSSOがある場合はそのSSOを、ない場合はCatendaパスワードを使用します。プロジェクトへの招待は、ユーザーのサインイン方法を変更しません。
+
+## 2. **ユーザーアカウント**
+
+Catenda Hubは独自のユーザーアカウントの一覧を管理しており、SSOは同じメールアドレスを持つアカウントを使用します。
+
+### 2.1 **SCIMなしの場合**
+
+Catendaアカウントがまだない人は、初回のみ、通常の方法でユーザー名とパスワードを使ってアカウントを作成します。次回のサインインからはSSOを使用してサインインします。組織の所有者は、[usersページ](https://support.catenda.com/ja/articles/8508311-ユーザーページ-組織ツール)から企業のユーザーを組織のプロジェクトに追加できます。
+
+### 2.2 **SCIMの場合**
+
+SCIMを使用すると、企業のアイデンティティプロバイダーは、Catenda SCIM APIを通じてCatendaアカウントの作成、更新、削除を自動的に行えます。そのため、ユーザーが初めてサインインする時点ですでにアカウントが存在し、すぐにSSOを利用できます。従業員が企業を離れた場合、アイデンティティプロバイダーでその人を削除すると、Catendaへのアクセス権も削除されます。SCIMはCatenda組織に紐づいており、SCIMが管理するドメインはその組織に属します。SCIM APIの開発者向け説明は、[developers.catenda.com](https://developers.catenda.com/)に掲載されています。
+
+詳細は、[Microsoft Entra IDでのサインインおよびSCIMについて](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id#users-in-catenda)をご覧ください。
+
+## 3. **SSOとMFA**
+
+Catenda組織は、所有するプロジェクトで多要素認証（MFA）を必須にできます。このルールは、他社のユーザーを含め、それらのプロジェクトを開くすべてのユーザーに適用されます。SSOでサインインするユーザーは、自社独自のサインイン手順を使用します。そのサインインにMFAが必要かどうかは、企業が自社のアイデンティティプロバイダーで決定します。
+
+三つのMFAオプションは、組織からの要請に基づいてCatendaサポートが設定する[組織オプション](https://support.catenda.com/ja/articles/8224886-組織オプション#project-owner-rules)です。
+
+### 3.1 **すべてのユーザーにMFAを必須とする**
+
+組織のプロジェクトを開くすべてのユーザーは、Catenda MFAを使用します。このオプションは、プロジェクト内のすべてのユーザーがCatendaパスワードでサインインする組織に適しています。
+
+### 3.2 **社内SSOユーザーはMFAを必要としない**
+
+このオプションは**Enforce that all users require MFA**と併せて設定します。組織自身のドメイン上でSSOによりサインインするユーザーは、Catenda MFAをスキップし、組織自身のサインイン手順を使用してサインインします。そのサインインにMFAが必要かどうかは、組織自身のアイデンティティプロバイダーで設定されます。それ以外のユーザーはCatenda MFAを使用します。このオプションは、独自のSSOを持ち、そのプロジェクトに他社からSSOでサインインするユーザーがいない組織に適しています。
+
+### 3.3 **SSO以外のユーザーにMFAを必須とする**
+
+Catendaパスワードでサインインするすべてのユーザーは、Catenda MFAを使用します。SSOでサインインするすべてのユーザーは、組織自身のドメインのユーザーか他社のユーザーかにかかわらず、Catenda MFAをスキップし、自社のサインイン手順を使用してサインインします。このオプションは、コンサルタントや販売代理店など、他社から参加するユーザーがプロジェクトに含まれ、それらのユーザーが自社のSSOでサインインする組織に適しています。このオプションを選択すると、組織は、ユーザーを招待するすべての企業が自社のアイデンティティプロバイダーでMFAを正しく設定していることを信頼することになります。これらの企業がMFAを必要とするかどうか、またその方法は、各社の判断に委ねられます。
+
+> **重要:** MFAを必須にする前に、組織のプロジェクトに他社のSSOでサインインするユーザーが含まれていないか確認してください。そのようなユーザーは、**Require non SSO users to have MFA**を選択した場合にのみ、プロジェクトへのアクセスを維持できます。
+
+## 4. **SSOの設定**
+
+SSOは、エンタープライズ顧客向けに、Catendaサポートに依頼することで設定されます。SSOの標準規格であるSAMLに対応するすべてのアイデンティティプロバイダーで利用できます。
+
+### 4.1 **Microsoft Entra ID**
+
+Microsoft Entra IDは、Azure Active Directory（Azure AD）の新しい名称です。企業の管理者は、Microsoft Entra IDでCatenda用のエンタープライズアプリケーションを作成し、SAMLサインインを設定して、以下の値を入力します:
+
+- **Entity ID:** `https://hub.catenda.com/metadata.xml`
+- **Assertion Consumer Service (ACS) URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
+- **サインオンURL:** `https://hub.catenda.com/signin`
+
+ACS URLはアイデンティティプロバイダーのサインインデータのみを受け付けるため、ブラウザで開くとエラーが表示されます。その後、管理者は新しいアプリケーションの**App Federation Metadata URL**と**Federation Metadata XML**をCatendaサポートに送信します。
+
+### 4.2 **Google Workspace**
+
+Google WorkspaceでのSSOは、Googleの[Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en)に記載された手順に従って設定します。
+
+### 4.3 **テストユーザーとSSOの利用者**
+
+まず、テストユーザーのリストに対してSSOが有効になります。テストユーザーが正常にサインインした後、企業の残りのユーザーに対してSSOが有効になります。
+
+SSOの利用は、以下のいずれかのリストをメタデータとともに送信することで制限できます:
+
+- **Allow list:** リストに記載されたユーザーのみがSSOでサインインします。
+- **Block list:** ドメイン内のすべてのユーザーがSSOでサインインします。ただし、リストに記載されたユーザーを除きます。
+
 # チームの作成
 
 建設プロジェクトではチームが重要です。人が出入りしたり、役割を変更したり、異なるワークグループから去ったりすることが多いためです。チームを設定することで、プロジェクトで役割が変わった後の誤解通を防ぐことができます。
@@ -1712,7 +1793,7 @@ Catenda HubでコードをMFAから削除した後、コードは接続したア
 
 ### 5.1 **モデル (リビジョンは含まれません)**
 
-テンプレートプロジェクトのモデルはリビジョンなしでコピーされるため、空になり、新しいリビジョンを受け取る準備ができています。_選択：_ オプション
+テンプレートプロジェクトのモデルは、リビジョンなしでコピーされるため、空の状態で新しいリビジョンを受け入れる準備ができています。これらのモデルにリンクされている、リビジョンのないドキュメントも一緒にコピーされます。_選択:_ 任意
 
 ### 5.2 **ラベル**
 
@@ -1732,7 +1813,7 @@ Catenda HubでコードをMFAから削除した後、コードは接続したア
 
 ### 5.6 **フォルダ構造**
 
-テンプレートプロジェクトのフォルダの名前と構造はドキュメントなしでコピーされます。_必要なアクセス：_ テンプレートプロジェクトへのフルアクセス _選択：_ オプション
+テンプレートプロジェクトのフォルダーの名前と構造は、ドキュメントなしでコピーされます。[空のドキュメント](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_9315fd3ce5)で、モデルにリンクされていないものはコピーされません。モデルにリンクされている空のドキュメントは、\*\*モデル（リビジョンなし）\*\*が選択されている場合にのみコピーされます。_必要なアクセス権:_ テンプレートプロジェクトへのフルアクセス _選択:_ 任意
 
 ### 5.7 **ドキュメントステータス設定**
 
@@ -1755,7 +1836,7 @@ Catenda HubでコードをMFAから削除した後、コードは接続したア
 
 ### 5.9 **カスタムフィールド、命名規則、QRコード**
 
-テンプレートプロジェクトの[フォルダ設定](https://support.catenda.com/ja/articles/12302595-フォルダ設定-ドキュメント設定)がコピーされます：カスタムフィールド、命名規則、QRコードスタンピング設定。カスタムフィールドはイシューに表示でき、命名規則で使用できます。_選択：_ オプション
+テンプレートプロジェクトの[フォルダー構成](https://support.catenda.com/ja/articles/12302595-フォルダ設定-ドキュメント設定)がコピーされます。カスタムフィールド、命名規則、QRコードのスタンプ設定が含まれます。カスタムフィールドはイシューに表示したり、命名規則で使用したりできます。_選択:_ 任意
 
 ### 5.10 **トピックテンプレート**
 
@@ -1811,21 +1892,21 @@ Catendaで積極的な建設プロジェクトを開始する場合、新しい�
 
 # 組織オプション
 
-組織に対して以下のオプションを設定するよう要求することができます。これらのオプションは、組織が所有するすべてのプロジェクトに適用されます。
+組織はCatendaによって設定され、そのオプションはCatendaサポートによって変更されます。お客様の組織に対して以下のオプションの設定をリクエストすることができます。これらのオプションは、組織が所有するすべてのプロジェクトに適用されます。
 
 ## 1. **プロフィール**
 
-組織の名前を変更したい場合は、プロフィール画像の横にある黒いチャットボタンをクリックするか、[support@catenda.com](mailto:support@catenda.com)でサポートにお問い合わせください。
+組織名を変更したい場合は、プロフィール写真の右上にある黒いチャットボタンからサポートにお問い合わせいただくか、[support@catenda.com](mailto:support@catenda.com)までご連絡ください。
 
 ## 2. **プラン**
 
-プランに関するご質問は[sales@catenda.com](mailto:sales@catenda.com)にお問い合わせください。プランは、組織内のいかなる時点でも所有できるプロジェクト数を決定します。プランはまた、新しいプロジェクトがいつ期限切れになるかも決定します。
+プランに関するご質問は、[sales@catenda.com](mailto:sales@catenda.com)までご連絡ください。プランによって、組織内で同時に持てるプロジェクト数と、新規プロジェクトの有効期限が決まります。
 
 ## 3. **新しいプロジェクトのデフォルト**
 
 ### 3.1 ドキュメントダウンロードタイトルオプション
 
-ドキュメントダウンロードタイトルオプションは、ダウンロードされたファイルが取得するファイル名を決定します。ファイルに[revision名](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム#h_01e7f2d654)を保持させることも、Catendaのドキュメント名を使用することもできます。これは命名規則と組み合わせて使用する場合、またはrevisionナンバーが異なるたびに同じ名前のドキュメントを上書きする場合に便利です。
+ドキュメントのダウンロードタイトルオプションは、ダウンロードされたファイルに付けられるファイル名を決定します。ファイルには[リビジョン名](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム#h_01e7f2d654)をそのまま使用するか、Catenda内でのドキュメント名を使用するかを選択できます。これは命名規則と組み合わせる場合や、リビジョン番号が毎回異なるのではなく同じ名前のドキュメントを上書きする場合に便利です。
 
 このオプションは、新しいプロジェクトのデフォルトの1つです。組織がこれを変更すると、変更はその後に作成されたプロジェクトにのみ適用されます。既存のプロジェクトは、すでに持っている設定を保持します。
 
@@ -1867,19 +1948,7 @@ Catendaで積極的な建設プロジェクトを開始する場合、新しい�
 
 所有プロジェクトの感染ファイルの隔離処理。ドキュメントが感染していることが判明した場合、デフォルトではダウンロード可能です。ユーザーは、このドキュメントがウイルスを含んでいることを警告されます。組織ごとにオプションを設定して、管理者であってもだれも感染したドキュメントをダウンロードできないようにすることができます。
 
-**オプション:** _ダウンロード時に警告_ - デフォルト
-
-**ダウンロードをブロック**
-
-### 3.6 **ドキュメントとしてのモデル**
-
-この機能がオンの場合、組織内で作成されたすべての新しいプロジェクトは、[ドキュメントとしてのモデル](https://support.catenda.com/ja/articles/8064548-モデルとドキュメント)機能が有効になります。
-
-> **注:** 11月24日: この機能はすべての新しい組織で有効になります。すべてのプロジェクトが移行される前に、約1年間、古いビューをサポートします。
-
-### 3.7 **ドキュメントアップロードドラフトオプション**
-
-承認フローが有効にされ、ドキュメント設定にドラフトステータスがある場合、ドキュメントアップロード時にデフォルトでドラフトチェックボックスとしてアップロードがチェックされます。リクエストによって、このチェックボックスを組織内のすべてのプロジェクトのデフォルトでチェックされていない状態に設定できます。
+**オプション:**ダウンロード時に警告 - デフォルト: ダウンロードをブロック
 
 ## 4. **メンバー**
 
@@ -1887,7 +1956,7 @@ Catendaで積極的な建設プロジェクトを開始する場合、新しい�
 
 ### 4.1 **オーナー**
 
-組織のオーナーは、[組織ツール](http://hub.catenda.com/orgs)で組織の概要を表示できます。このツールを使用すると、次のことができます: 所有している他の組織にプロジェクトを移動します(アーカイブは多くの場合、別の組織です)。プランが許可する場合は、組織内に新しいプロジェクトを作成します。組織が所有するプロジェクトを削除します。招待することなく、組織メンバーをプロジェクトに追加します。プロジェクトの一部である必要がない場合でも、ユーザーを組織プロジェクトに招待します。プロジェクトを頻繁に移動する必要がないため、組織のオーナーを少なく保つことが推奨されます。
+組織のオーナーは、[組織ツール](http://hub.catenda.com/orgs)で組織の概要を確認できます。このツールでは、次のことができます：所有する他の組織へのプロジェクトの移動（アーカイブは多くの場合、別の組織になります）、プランで許可されている場合の組織内での新規プロジェクトの作成、組織が所有するプロジェクトの削除、プロジェクトに招待せずに組織のメンバーを追加、プロジェクトのメンバーでなくても組織のプロジェクトへのユーザーの招待。プロジェクトを頻繁に移動する必要はないため、組織のオーナーは少人数に保つことをお勧めします。
 
 ### 4.2 **メンバー**
 
@@ -1897,37 +1966,43 @@ Catendaで積極的な建設プロジェクトを開始する場合、新しい�
 
 ### 5.1 **すべてのユーザーにMFAを要求することを実施する**
 
-エンタープライズ顧客は、プロジェクトに参加するユーザーのMFA実施を要求できます。このオプションを使用して、組織が所有するプロジェクトに参加するには、すべてのユーザーがMFAをセットアップする必要があります。
+エンタープライズのお客様は、プロジェクトに参加するユーザーに対してMFAの強制適用をリクエストできます。このオプションを有効にすると、組織が所有するプロジェクトに参加するすべてのユーザーはMFAの設定が必須になります。複数の組織を持つ企業は、すべての組織でMFAを強制することをお勧めします。プロジェクト群のセキュリティは、最も弱い部分と同じ水準になるためです。
 
 ### 5.2 **内部SSOユーザーはMFAを要求しない**
 
-エンタープライズ顧客は、[シングルサインオン](https://en.wikipedia.org/wiki/Single_sign-on)のセットアップをリクエストできます。開発者がコンフィギュレーションをセットアップするのに時間がかかるため、料金が関係しています。
+このオプションは**すべてのユーザーにMFAを必須とする**と合わせて設定されます。組織自身のドメインで[シングルサインオン（SSO）](https://support.catenda.com/ja/articles/18706830-シングルサインオン-sso)を使用してサインインするユーザーは、Catenda MFAをスキップし、組織独自のサインイン手順を使用します。そのサインインでMFAが必要かどうかは、組織自身のIDプロバイダーで設定します。その他のユーザーは、組織のプロジェクトで引き続きCatenda MFAを使用します。
 
-_このルールは何をしますか?_ デフォルトでは、SSOでログインするユーザーと通常ログインするユーザーは同じ方法で扱われます。組織に対してMFAが実施される場合、通常ユーザーとSSOユーザーの両方がMFAコードを入力してログインしてプロジェクトにアクセスする必要があります。組織に対してこのオプションがチェックされている場合、SSOユーザーはプロジェクトへのアクセスにMFAを使用する必要はありません。通常ユーザーはコードなしでログインできるようにMFAコードを入力する必要があり、SSOユーザーはコードを使用せずにログインできます。
+### 5.3 **SSO以外のユーザーにMFAを必須とする**
 
-_SSOとは何ですか?_ [シングルサインオン](https://en.wikipedia.org/wiki/Single_sign-on)により、ユーザーは一度ログインして、認証係数を再入力することなくサービスにアクセスできます。このオプションを使用して、組織のユーザーがMFAをセットアップする必要がないようにすることができます。組織のプロジェクトの一部である異なる組織からのユーザーは、上記のオプションが有効になっている場合、MFAを有効にする必要があります。
+Catendaパスワードでサインインするすべてのユーザーは、組織のプロジェクトでCatenda MFAを使用します。組織自身のドメインのユーザーであれ、他社のユーザーであれ、SSOでサインインするすべてのユーザーはCatenda MFAをスキップし、自社のサインイン手順でサインインします。このオプションは、コンサルタントや販売代理店など、他社のSSOでサインインする人がプロジェクトに含まれる組織に適しています。このオプションを選択すると、組織は、プロジェクトに招待する人が所属する各社が自社のIDプロバイダーでMFAを正しく設定していることを信頼することになります。それらの企業がMFAを必要とするかどうか、またその方法は、各社自身の判断に委ねられます。
 
-_SSOのセットアップ:_ 任意のSSOプロバイダーでSSOをセットアップすることが可能です。これは標準化されたプロセスであるため、最も一般的なSSOプロバイダーの一部を以下に示します:
+[どのMFAオプションがどの状況に適しているか](https://support.catenda.com/ja/articles/18706830-シングルサインオン-sso#sso-and-mfa)について詳しくはこちらをご覧ください。
 
-_Microsoft Active Directory:_ Microsoft Active DirectoryでSSOを構成するには、Azure AD環境で新しいAzure Enterprise Applicationを構成する必要があります。通常、これはエンティティのシステム管理者がこの構成を実行します。Azure AD環境では、システム管理者がSAML認証で以下のフィールドを入力する必要があります: エンティティID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) このXMLファイルはダウンロード可能ですが、通常はURLのみをフィールドに貼り付ける必要があります。Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) このリンクもフィールドに投稿されるべきであり、ブラウザで開くことによってアクセスできません。構成されると、Identity providerはこのエンドポイントにPOSTリクエストを発行します。このエンドポイントが通常のブラウザ(GETリクエスト)から呼び出された場合、またはPOSTリクエストが正しいデータなしで呼び出された場合、ページは読み込まれません。サインオンURL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) これはサインインページで、構成されたIdentity providerにリダイレクトされてからCatendaへのアクセスが付与されます。
-
-それが完了したら、システム管理者は、新しいアプリケーションのAppフェデレーションメタデータURLおよびフェデレーションメタデータXMLでに戻してください。
-
-**GSuite:** [この記事](https://support.google.com/a/answer/12032922?hl=en)のようにSSOをセットアップしてください
-
-**テストユーザー:** SSOセットアップが構成されたら、SSOを最初に有効にできるテストユーザーのリストを入力してください。テストユーザーがテストされたら、残りのユーザーを有効にすることができます。
-
-**ブラックリストとホワイトリスト:**ブラック/ホワイトリストを構成することも可能です: 例: X、Yなど以外のすべてのユーザーはSSOでログインすることを許可されるべきです。または、X、Yなど以外のユーザーのみがSSOでログインすることを許可されるべきです。この情報は、上記で指定されたXMLファイルに加えて提供される必要があります。
-
-### 5.3 **公開共有機能を無効にする**
+### 5.4 **公開共有機能を無効にする**
 
 このオプションを使用すると、組織内のすべてのプロジェクトの公開共有機能を無効にできます。このオプションが有効になっている場合、次のことはできなくなります:
 
 - [ブックマークの公開URLを有効にする](https://support.catenda.com/ja/articles/6423215-公開ブックマーク-ショートビデオ)。
 - [ドキュメントコレクションの公開URLを有効にする](https://support.catenda.com/ja/articles/6344318-コレクションページ#h_c1e1a2a402)。
-- [ドキュメントコレクションをメール経由で共有する](https://support.catenda.com/ja/articles/6344318-コレクションページ#h_c1e1a2a402)。
+- [ドキュメントコレクションをメールで共有する](https://support.catenda.com/ja/articles/6344318-コレクションページ#h_c1e1a2a402)。
 
-## 6. **ドメイン**
+### 5.5 **SharePointアクセスの制限**
+
+このオプションにより、組織のプロジェクト内の[SharePointライブラリ](https://support.catenda.com/ja/articles/5744548-sharepointライブラリ#restricted-sharepoint-access)は制限付きアクセスで接続されます。エンタープライズのお客様のみ利用できます。Catendaは、ライブラリ作成者が読み取れるすべてのサイトではなく、企業のMicrosoft 365管理者が許可したSharePointサイトのみを読み取ります。ライブラリ作成者は、リストから選択する代わりにSharePointサイトのURLを貼り付けます。このオプションを設定する前に接続されていたSharePointライブラリは、ライブラリ作成者が再度接続する必要があります。
+
+## 6. **プロジェクトごとの機能**
+
+一部の機能は組織全体ではなく、個々のプロジェクト単位で有効になります。これらの機能はCatendaサポートが有効にします。
+
+### 6.1 **レポートページ**
+
+[レポートページ](https://support.catenda.com/ja/articles/12303098-レポートページ)はオンデマンド機能です。プロジェクトを所有する組織からの依頼に応じて、建設プロジェクトを含むすべてのプロジェクトで有効になります。
+
+### 6.2 **現場管理**
+
+現場管理は、プロジェクトに場所の構造とフォームのページを追加します。機能の開発に協力する共同制作パートナーや、デモプロジェクトで試用するアクセス権を付与されたユーザーを対象としています。
+
+## 7. **ドメイン**
 
 ドメインを組織に追加するようリクエストできます。ドメインが組織に登録されている場合、[組織ツール](http://hub.catenda.com/orgs)の組織のユーザーページに「ドメインから追加」オプションが表示されます。これにより、[メール招待](https://support.catenda.com/ja/articles/4670319-メンバーを招待するにはどうすればよいですか)を通じて招待することなく、組織からユーザーをプロジェクトに追加できます。組織からユーザーが見つからない場合、これはほとんどの場合、まだCatendaアカウントを作成していないため、当社のシステムに記録がないためです。アカウントをまだ持っていないドメインのユーザーは、プロジェクトに参加してアカウントを作成できるように[招待](https://support.catenda.com/ja/articles/4670319-メンバーを招待するにはどうすればよいですか)される通常の方法である必要があります。追加されていないドメインからのユーザーは、引き続き通常の[メール招待](https://support.catenda.com/ja/articles/4670319-メンバーを招待するにはどうすればよいですか)で招待される必要があります。
 
@@ -5562,6 +5637,57 @@ Webpartの左上に、以下のアクションがあります：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/aq5swdfr/17-no-access-to-uploading-files.png)
 
+# Catenda SharePoint アプリを使用できるユーザーを制限する
+
+> Microsoft Entra ID 管理者が Catenda SharePoint アプリを特定のユーザーとグループに制限する方法、および Publish to Catenda で発生するエラー AADSTS50105 の意味。
+
+Catenda SharePoint アプリは、SharePoint ドキュメント ライブラリに **Publish to Catenda** ボタンを、SharePoint ページに Catenda Web パーツを追加します。アプリの有効化は SharePoint 管理センターで行い、その手順は [Catenda SharePoint アプリの有効化](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする) に記載されています。この記事では、アプリが有効になった後に誰がアプリを使用できるかという、Microsoft Entra ID 側について説明します。
+
+## 1. **アプリの表示と使用**
+
+アプリを表示する場所は SharePoint が決定します。アプリが有効になると、サイト所有者は誰でもそのアプリを自分のサイトに追加でき、その後、そのサイトのドキュメント ライブラリに **Publish to Catenda** ボタンが表示されます。SharePoint には、有効になっているアプリを追加できるサイト所有者を制限する設定はありません。
+
+使用できるユーザーは Entra ID が決定します。**Assignment required** が有効な場合、アプリに担当者として割り当てられたユーザーとグループのみがアプリを通じてサインインできます。それ以外のユーザーは、ボタンが表示されていても、サインイン時にエラー `AADSTS50105` でブロックされます。このエラーへの対処方法は、[Catenda SharePoint アプリのトラブルシューティング](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング)で説明しています。
+
+## 2. **Catenda に接続されるアカウント**
+
+発行するには、アプリがユーザーの Catenda アカウントを必要とします。アプリはユーザーの Microsoft 職場アカウントでサインインし、同じメールアドレスを持つ Catenda アカウントを検索します。その後ユーザーは、その Catenda アカウントへのアクセスを一度だけアプリに許可すれば、以降は発行できます。
+
+職場アカウントは、このサインインを通じてのみ Catenda に接続され、サインインできるユーザーは Entra ID が決定します。**Assignment required** が有効な場合、Entra ID はアプリに担当者として割り当てられたユーザーとグループのみをサインインさせます。それ以外のユーザーについては、アカウント情報は Catenda と共有されず、Catenda アカウントとも接続されません。これにより、アプリの使用は発行を行うユーザーに限定され、サイト所有者は引き続き自分のサイトにアプリを追加できます。
+
+## 3. **割り当ての必須化**
+
+_必要なアクセス権:_ グローバル管理者またはクラウド アプリケーション管理者
+
+1. [Microsoft Entra 管理センター](https://entra.microsoft.com)にサインインします。
+1. **エンタープライズ アプリケーション** > **すべてのアプリケーション** に移動し、**Catenda SharePoint** を開きます。
+1. **管理** > **プロパティ** に移動します。
+1. **Assignment required?** を **はい** に設定し、**保存** をクリックします。
+
+![エンタープライズ アプリケーションの 「プロパティ」 ページで 「Assignment required」 が 「はい」 に設定されている](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/01-assignment-required.png)
+
+スクリーンショットは **Catenda Hub Office Integration** アプリを示しています。**Catenda SharePoint** の **プロパティ** ページにも、同じ場所に同じ設定があります。
+
+## 4. **ユーザーとグループの追加**
+
+_必要なアクセス権:_ グローバル管理者またはクラウド アプリケーション管理者
+
+**Catenda SharePoint** で、**管理** > **ユーザーとグループ** に移動し、**Add user/group** をクリックします。
+
+![エンタープライズ アプリケーションの 「ユーザーとグループ」 ページにある 「Add user/group」](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/02-add-user-or-group.png)
+
+スクリーンショットは **Catenda Hub Office Integration** アプリを示しており、このページは **Catenda SharePoint** でも同じです。
+
+**ユーザーとグループ** で **None Selected** をクリックします。アプリの使用を許可するユーザーまたはセキュリティ グループを選択し、**Select** をクリックします。**Assign** をクリックします。
+
+![Add Assignment ページでユーザーとグループを選択する](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/03-add-assignment.png)
+
+セキュリティ グループを使うと、ユーザーをグループに追加し、そのグループを一度割り当てるだけで済むため、このリストを短く保てます。セキュリティ グループの作成や、Catenda でグループを使用するその他の方法については、[Catenda で Entra ID セキュリティ グループを使用する](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する)で説明しています。
+
+## 5. **サイトへのアプリの追加**
+
+SharePoint サイトへのアプリの追加は、サイト所有者が [CatendaSP アプリの追加と削除](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除) に記載された手順で行います。_必要なアクセス権:_ SharePoint サイトのサイト所有者またはサイト コレクション管理者
+
 # Catenda SharePoint アプリを有効にする
 
 > **注:** プラグインのインストールファイルは、[こちらの記事](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)に記載されています。
@@ -5580,13 +5706,9 @@ SharePointストアでは、CatendaSharePointアプリケーションを検索�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 SharePointストアエントリの外観は以下のようなものです：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **通常の SharePoint ユーザー**
 
@@ -5594,17 +5716,15 @@ SharePointストアエントリの外観は以下のようなものです：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint 管理者**
 
-SharePoint 環境の管理者として、「アプリにサイトを追加」をクリックしてアプリを有効にできます。ここでは、データ アクセスを確認するよう求められます。
+SharePoint 環境の管理者は、「Apps サイトに追加」をクリックしてアプリを有効にできます。その際、データアクセスの確認が求められます。_必要なアクセス権:_ [SharePoint 管理者](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#sharepoint-administrator) または グローバル管理者
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **データ アクセスを確認**
 
-有効にしようとしているアプリは、そのアプリを使用する人のIDを使用することでデータにアクセスできます。開発者またはパブリッシャーを信頼する場合にのみ、このアプリを有効にしてください。このアプリは、ユーザーがファイルを公開することを選択したときに、ユーザーのどのファイルを公開するかを知るためにこの権限が必要です。エンドポイント：[https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+このアプリを有効にすると、利用者の ID を使用してデータにアクセスします。開発元または発行元を信頼する場合にのみ、このアプリを有効にしてください。このアクセス許可は、ユーザーがファイルの発行を選択したときに、どのファイルを発行するかを判断するために必要です。エンドポイント: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API アクセス**
 
@@ -5612,7 +5732,7 @@ API アクセスが以前有効にされていない場合は、アプリケー�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-API アクセスを承認するには、管理センターの API アクセス ページに移動します https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+API アクセスを承認するには、SharePoint 管理センターの **API アクセス** ページに移動します。管理センターのアドレスは、組織独自の SharePoint アドレスのテナント名の後に `-admin` を追加したものです。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -5636,11 +5756,13 @@ API アクセスがない場合、Catenda SharePoint アプリケーションを
 
 Catenda アプリケーションが有効になっている可能性がありますが、このアクセスが削除されると、ユーザーは Catenda に接続できなくなります。
 
+組織内で誰がこのアプリを使用できるかは、Microsoft Entra ID で設定します。詳細は [Catenda SharePoint アプリの利用者を制限する](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する) を参照してください。アプリに担当者として割り当てられたセキュリティ グループを使用すると、チーム全体に一度にアクセス権を付与できます。詳細は [Catenda SharePoint アプリのグループ](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#catenda-sharepoint) を参照してください。
+
 ## 3. **アプリの可用性**
 
 ### 3.1 **このアプリのみを有効にする**
 
-このオプションは、SharePoint 環境に対してアプリを有効にし、環境内のサイト所有者がお使いのアプリから「マイ アプリ」ページにアプリを追加できるようにします。アプリをサイトに追加するまで、アプリは何も実行しません。このオプションは優れていますが、ユーザーが Catenda にドキュメントを公開できるサイトをより細かく制御したい場合は、一部のサイトに公開オプションがあり、他のサイトにはない場合、ユーザーが混乱する可能性があります。さらに細かく制御するために、[サイト コレクション アプリ カタログ](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog)を有効にすることができます。これにより、サイト所有者がインストールできるアプリを選択できます。このオプションでは、新しいサイトではデフォルトではアプリもオンになりません。つまり、新しいサイトを作成する場合、構成により多くの作業が必要になります。
+このオプションでは、SharePoint 環境でアプリが有効になり、環境内のサイト所有者は「マイ アプリ」ページから自分のサイトにアプリを追加できます。サイトに追加されるまで、アプリは何も行いません。このオプションは、ドキュメントを Catenda に発行できるサイトを細かく管理したい場合に便利ですが、一部のサイトでは発行でき、他のサイトではできない状態になると、ユーザーが混乱する可能性があります。さらに細かく管理するには、[サイト コレクション アプリ カタログ](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) を有効にすると、サイト所有者がインストールできるアプリを選択できます。このオプションを使用すると、新しいサイトではアプリがデフォルトで有効になりません。そのため、新しいサイトを作成するたびに設定する手間が増えます。
 
 ### 3.2 **このアプリを有効にしてすべてのサイトに追加**
 
@@ -5652,7 +5774,7 @@ Catenda アプリケーションが有効になっている可能性がありま
 
 ## 4. **アプリを管理**
 
-アプリを有効にすると、SharePoint 管理者は、アプリ管理エリアでアプリを確認できます。https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+アプリを有効にすると、SharePoint 管理者は「アプリの管理」領域でアプリを確認できます。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -5678,13 +5800,13 @@ Catenda アプリケーションが有効になっている可能性がありま
 
 ## 5. **参考資料**
 
-インストール後のこのアプリケーションの動作方法については、[こちら](https://support.catenda.com/ja/articles/8396496-catenda-sharepoint-アプリケーション)を参照してください。このアプリケーションがどのように役立つかについての詳細情報は、[こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq)を参照してください。
+このアプリのインストール後の動作については [こちら](https://support.catenda.com/ja/articles/8396496-catenda-sharepoint-アプリケーション) を、このアプリの活用方法については [こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq) を参照してください。Microsoft Entra ID におけるすべての Catenda の設定については [Catenda と Microsoft Entra ID](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id) を参照してください。**Publish to Catenda** が機能しない場合は [Catenda SharePoint アプリのトラブルシューティング](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング) を参照してください。
 
 # Catenda SharePoint アプリケーション
 
 > **注:** プラグインのインストールファイルは[こちらの記事](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)に掲載されています。
 
-Catenda SharePoint アプリケーションが SharePoint サイトに追加されると、SharePoint から Catenda にファイルを公開でき、Catenda ドキュメント構造を SharePoint で表示できます。設定すると、アプリケーションは次のようになります: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>この記事には、このアプリケーションがどのように機能するかについての情報が含まれていますこのアプリケーションが有用な方法の詳細については、[こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq)を参照してください。SharePoint アプリケーションをサイトに追加する方法については、[こちら](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除)を参照してください。
+Catenda SharePoint アプリケーションを SharePoint サイトに追加すると、SharePoint から Catenda にファイルを公開でき、SharePoint 内で Catenda のドキュメント構造を表示できます。設定後、アプリケーションは次のように表示されます: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>この記事では、このアプリケーションの動作に関する情報を説明します。このアプリケーションがどのように役立つかについての詳細は、[こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq)をご覧ください。SharePoint アプリケーションをサイトに追加する方法については、[こちら](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除)をご覧ください。
 
 ## 1. **リストコマンドを使用したCatendaへの公開**
 
@@ -5757,6 +5879,8 @@ _アクセス必須:_ アプリケーションをインストールするとき�
 > **注:** CatendaはSharePointドキュメントにアクセスできません。ドキュメントをCatendaに公開する場合、Catendaはそれを一方通行のトランザクションで受け取ります。
 
 このアプリによる Catenda アカウントへのアクセスが不要になった場合は、Catenda アカウントの[アプリケーションページ](https://support.catenda.com/ja/articles/6880968-アカウントページ#h_fd54e5a82e)でいつでもアクセスを取り消すことができます。
+
+Catenda へのサインイン前に **Publish to Catenda** で `AADSTS50105` などのエラーが発生した場合、組織の Microsoft 365 の設定を変更する必要があります。確認すべき事項と IT チームへの問い合わせ内容は、[Troubleshoot the Catenda SharePoint app](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング)に記載されています。
 
 # Catenda Siteのオフラインモード
 
@@ -6129,13 +6253,9 @@ Catenda SharePoint アプリケーションは、SharePoint 管理者がテナ�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 アプリ名をクリックしてアプリに関する詳細情報を取得し、ストア エントリ ページからアプリを追加することもできます：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **クラシック エクスペリエンス**
 
@@ -6143,19 +6263,13 @@ https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/ap
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 これにより、サイト コンテンツの [アプリ] エリアに移動します。以下のような表示になります：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 このページでアプリをクリックするとサイトに追加されます。[アプリの詳細] をクリックすると、クラシック SharePoint ストア エントリに移動します。以下のような表示になります：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 このページの [要求] をクリックするとアプリがサイトに追加されます。
 
@@ -6165,17 +6279,17 @@ Catenda SharePoint アプリを追加した直後、サイト コンテンツ内
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **IT チームに確認する内容**
 
-## 3. **アプリの削除**
+アプリをサイトに追加すると、**Catenda に公開** ボタンが表示されます。このボタンを機能させるには、組織の IT チームがアプリの API アクセスを承認し、サイトのユーザーが Microsoft Entra ID でアプリを使用できるように許可している必要があります。最も手早い方法は、サイトのユーザー向けのセキュリティ グループを使用することです。詳細は[Catenda SharePoint アプリのグループ](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#catenda-sharepoint)を参照してください。IT チームに送るテキストは[IT チームに送るテキスト](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング#text-to-send-to-the-it-team)にあります。
 
-### 3.1 **新しいエクスペリエンス**
+## 4. **アプリの削除**
+
+### 4.1 **新しいエクスペリエンス**
 
 将来的には、ページのサイト コンテンツ セクションのハンバーガー メニューからサイトのアプリを削除することが可能になります。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 現在は、旧エクスペリエンスでのみアプリの削除が可能です。
 
@@ -6185,13 +6299,11 @@ https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.asp
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **旧エクスペリエンス**
+### 4.2 **旧エクスペリエンス**
 
 Catenda アプリを削除するには、[サイト コンテンツ] ページのアプリ アイテムの上にマウスを置きます。アプリの右上に表示される 3 つのドットをクリックします。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 表示されるメニューで [削除] をクリックするとアプリがサイトから削除されます。
 
@@ -7427,6 +7539,8 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 > **注:** フォルダがこのリストに表示されるには、SharePointで公開に設定する必要があります
 
+[制限付きSharePointアクセス](#restricted-sharepoint-access)を使用すると、ライブラリの作成者は、一覧から選択する代わりにSharePointサイトのURLを貼り付けます。
+
 ### 2.4 **アクセス制御**
 
 ここで、プロジェクト内のこのライブラリにアクセスできるユーザーを決定できます。
@@ -7443,7 +7557,7 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ### 4.1 **保存済みフィルタ**
 
-[ここ](https://support.catenda.com/ja/articles/8551755-フィルター結果の制限)をクリックして、フィルタセットを保存する方法の詳細をご覧ください
+[こちら](https://support.catenda.com/ja/articles/8551755-フィルター結果の制限)をクリックして、フィルターのセットを保存する方法の詳細をご確認ください
 
 ### 4.2 **リンクなし -** `link=unlinked`
 
@@ -7489,7 +7603,7 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ## 6. **右側の情報メニュー**
 
-ドキュメントをドキュメントリストで最初に開いて選択すると、右側のメニューが閉じている場合があります。[ドキュメントバナー](https://support.catenda.com/ja/articles/8461918-ドキュメントバナー-ナビゲーション)の右下にある情報ボタンをクリックして、このメニューを展開できます。
+ドキュメントリストでドキュメントを初めて選択するとき、右側のメニューが閉じている場合があります。[ドキュメントバナー](https://support.catenda.com/ja/articles/8461918-ドキュメントバナー-ナビゲーション)の右下にある情報ボタンをクリックすると、このメニューを展開できます。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -7503,7 +7617,25 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ## 7. **権限**
 
-SharePoint のドキュメントライブラリから Catenda にドキュメントをアップロードする際には、SharePoint REST API（[pnpjs](https://pnp.github.io/pnpjs/) ライブラリ経由）が使用されます。これらの権限は spfx ソリューションに標準で付与されているため、追加の許可は必要ありません。アプリが Catenda バックエンドにアクセスするには、以下の許可が必要になります。以下のスコープを持つ委任されたアクセス許可のみが使用されます：_[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーの Catenda プロジェクトへのドキュメント共有を承認するためにのみ使用されます。
+SharePointドキュメントライブラリからCatendaにドキュメントをアップロードする際は、([pnpjs](https://pnp.github.io/pnpjs/)ライブラリを介して)SharePoint REST APIが使用されます。これらの権限はspfx-solutionsにOOTBで付与されるため、追加の付与は必要ありません。Catendaバックエンドにアクセスするために、アプリには以下の権限が必要です。委任権限のみが次のスコープで使用されます: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーのCatendaプロジェクトへのドキュメント共有の承認のみに使用されます。[制限付きSharePointアクセス](#restricted-sharepoint-access)の場合、_Sites.Read.All_の代わりに_[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_が使用されます。
+
+## 8. **制限付きSharePointアクセス**
+
+制限付きSharePointアクセスは、エンタープライズのお客様にご利用いただけます。Catendaの組織は、プロジェクト内のSharePointライブラリに制限付きアクセスを使用するよう要求できます。その場合、Catendaは、会社のMicrosoft 365管理者が付与したSharePointサイトのみを読み取ります。これがない場合、Catendaは、サインインしたライブラリ作成者が読み取れるすべてのサイトを読み取ることができます。制限付きアクセスは、アプリに必要なアクセス権のみを付与するIT部門に適しています。
+
+この設定は、Catenda組織ごとに、その組織が所有するすべてのプロジェクトに対して、[組織のオプション](https://support.catenda.com/ja/articles/8224886-組織オプション#restricted-sharepoint-access)として設定されます。複数のCatenda組織を持つ企業は、SharePointライブラリを持つプロジェクトを所有する各組織でこの設定を行います。
+
+### 8.1 **サイトの付与**
+
+サイトを共有する前に、Microsoft 365管理者は、_Sites.Selected_権限を使用して、制限付きアプリ\*\*Bimsync Sharepoint Library (Restricted access)\*\*に、そのサイトへのアクセスを付与します。ライブラリ作成者がアクセスを付与する際、Microsoftには、権限の少ないこの制限付きアプリが表示されます。
+
+### 8.2 **サイトの選択**
+
+ライブラリ設定の**共有フォルダー**で、ライブラリ作成者は、サイトを開いたブラウザーからコピーしたSharePointサイトのアドレスを貼り付けます。設定ページには、管理者がまずそのサイトを付与する必要があることが表示されます。サイトが見つかると、通常どおりドキュメントライブラリとフォルダーを選択します。
+
+### 8.3 **既存のライブラリ**
+
+制限付きアクセスが設定される前に接続されたSharePointライブラリは、再度接続する必要があります。ライブラリ作成者は、ライブラリ設定で再度アクセスを付与し、サイトのURLを貼り付けます。制限付きアクセスがオフに戻された場合も同様です。
 
 # Solibri Topics統合
 
@@ -12935,13 +13067,23 @@ _消しゴム - ショートカット:_ (E) 消しゴムツールを選択して
 
 ## 1. **新しい項目のアクション**
 
-新しい項目のアクションはページの右上に表示されます。異なるアクションが何をするかについては、[ここ](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)を参照してください。
+新規アイテムのアクションは、ページ右上にあります。新規アイテムアクションメニューは次のようになります:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![アップロード、空のドキュメントを作成、新規フォルダ、Zipファイルをアップロード、マイZipアップロードを含む新規アイテムアクションメニュー](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| アクション                     | 機能                                                              |
+| ------------------------- | --------------------------------------------------------------- |
+| [アップロード](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_ff4085ad15)             | 開いているフォルダに、新しいドキュメント、または既存ドキュメントの新しいリビジョンをアップロードします。            |
+| [空のドキュメントを作成](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_708d59beec)        | 名前とファイルタイプを指定したドキュメントを作成します。リビジョンはまだありませんが、後からリビジョンをアップロードできます。 |
+| [新規フォルダ](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_59ac33b1a8)             | 開いているフォルダに新しいフォルダを作成します。                                        |
+| [Zipファイルをアップロード/解凍](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_023d05d4ce)  | Zipファイルをアップロードし、そのフォルダとドキュメントを開いているフォルダに解凍します。                  |
+| [Zipファイルのアップロード履歴](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_3f925efa22) | これまでのZipファイルのアップロードの概要を表示します。                                   |
+
+メニューには、開いているフォルダへのアクセス権で許可されているアクションのみが表示されます。各アクションの詳細は[各アクションの説明](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション)をご覧ください。
 
 ## 2. **検索またはフィルタオプション**
 
-ドキュメントセクションで検索またはフィルタの最適な方法については、[ここ](https://support.catenda.com/ja/articles/4670283-ドキュメントページのフィルタリング)を参照してください。
+ドキュメントセクションで検索やフィルターを最適に行う方法については、[こちら](https://support.catenda.com/ja/articles/4670283-ドキュメントページのフィルタリング)を参照してください
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/03-search-or-filter-options.png)
 
@@ -12951,19 +13093,21 @@ _消しゴム - ショートカット:_ (E) 消しゴムツールを選択して
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-右側メニューでは、以下に関する情報を見ることができます。
+右側メニューには以下のセクションがあります:
 
-- ドキュメント情報
-- リビジョン情報
-- アクセス制御
-- 未解決の承認
-- リビジョン
-- 履歴
-- コレクション
-- リンクされたオブジェクト
-- トピック
+| 断面図                   | 表示内容                                       |
+| --------------------- | ------------------------------------------ |
+| [ドキュメント情報](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_9785682557)     | ドキュメント名、ラベル、およびドキュメントのカスタムフィールドの値。         |
+| [リビジョン情報](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_d63b860f40)      | 最新リビジョンのリビジョン番号、名前、公開者、サイズ。                |
+| [アクセス権設定](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_c393a69167)      | 誰がドキュメントに対してどのアクセス権を持っているか。                |
+| [承認待ち](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_4481c86ded)         | ステータスワークフローが有効なプロジェクトで、ドキュメントが含まれる承認リクエスト。 |
+| [リビジョン](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_437f95fdee)        | ドキュメント内のすべてのリビジョン。それぞれダウンロードできます。          |
+| [履歴](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_259aa8ef98)           | ドキュメントの履歴。                                 |
+| [コレクション](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_00699f600c)       | ドキュメントが含まれているコレクション。                       |
+| [リンクされたオブジェクト](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_32ad448036) | ドキュメントにリンクされているオブジェクト。                     |
+| [トピック](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_f013aa4b8d)         | ドキュメントに関連する各トピックのトピックカード。                  |
 
-右側メニューについて詳しくは、[ここ](https://support.catenda.com/ja/articles/8345396-ドキュメントページの右側メニュー)をクリックしてください。
+セクションは選択内容によって異なります。詳細は[フォルダと複数選択時の右側メニュー](https://support.catenda.com/ja/articles/8345396-ドキュメントページの右側メニュー)をご覧ください。
 
 ## 4. **ドキュメントテーブル**
 
@@ -12971,17 +13115,29 @@ _消しゴム - ショートカット:_ (E) 消しゴムツールを選択して
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/05-documents-table.png)
 
-Catendaのテーブルの操作方法については、[ここ](https://support.catenda.com/ja/articles/11748020-catendaのテーブル)をクリックして詳しくお読みください。ドキュメントまたはフォルダが作成されるとすぐに、その人のドキュメントテーブルに行として表示されます。
+[こちら](https://support.catenda.com/ja/articles/11748020-catendaのテーブル)で、Catendaでのテーブルの操作方法について詳しく確認できます。フォルダまたはドキュメントが作成されると、ユーザー用のドキュメントテーブルに行として表示されます。
 
 ### 4.1 **選択した項目のアクション**
 
-要素行を選択した後、選択した項目のアクションがドキュメントテーブルの上部に表示されます。選択した項目のアクションメニューは次のようになります。
+一つ以上の行を選択すると、ドキュメントテーブルの上部に選択したアイテムのアクションが表示されます。選択したアイテムのアクションメニューは次のようになります：
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![ダウンロード、移動、レポートを作成、リンク、リンク解除、リンクをコピー、公開、プレビュー、新規リビジョン、図面を作成、削除を含む選択したアイテムのアクションメニュー](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-ドキュメントページの選択した項目のアクションについて詳しくは、[ここ](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)をクリックしてください。
+| アクション            | 機能                                                          |
+| ---------------- | ----------------------------------------------------------- |
+| [ダウンロード](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_68ff63fb82)  | 選択したドキュメントをダウンロードします。フォルダまたは複数の行を選択した場合は、Zipファイルをダウンロードします。 |
+| [移動](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_683a62ce15)      | 選択したドキュメントとフォルダを別のフォルダに移動します。                               |
+| [レポートを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_845e918313) | レポートページが有効なプロジェクトで、選択したドキュメントのレポートを作成します。                   |
+| [リンク](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_d33bc8042b)     | 選択したドキュメントを、3Dビューアで選択したオブジェクトにリンクします。                       |
+| [リンク解除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_d33bc8042b)   | 選択したドキュメントと、3Dビューアで選択したオブジェクトとの間のリンクを削除します。                 |
+| [リンクをコピー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_894ecbd672) | 選択した行のみを表示するリンクをコピーします。                                     |
+| [公開](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_a5d47a4311)      | 共有ステータスが有効なプロジェクトで、最新の共有リビジョンを公開します。                        |
+| [プレビュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_5975cf1bba)   | 選択したドキュメントをプレビューダイアログで開きます。                                 |
+| [新規リビジョン](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_6f2e84666e) | 選択したドキュメントに新規リビジョンをアップロードします。                               |
+| [図面を作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_a942c53791)   | 選択したPDFドキュメントを3Dビューアの図面に変換します。                              |
+| [削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_b4e91f2bbe)      | 確認後、選択したドキュメントとフォルダを削除します。                                  |
 
-レポートページが有効になっているプロジェクトでは、ドキュメントのみを選択した場合に、選択項目のアクションメニューにオプションがもう一つ追加されます：**レポートを作成**。詳細は[レポート作成アクション](https://support.catenda.com/ja/articles/13973721-レポート作成アクション)をご覧ください _(レポートエディターのお客様向け)_。
+メニューには、選択した項目とそのアクセス権に適用されるアクションのみが表示されます。[各アクションの詳細](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_8472c3104b)をご覧ください。
 
 ### 4.2 **行のコンテンツ**
 
@@ -12999,7 +13155,7 @@ Catendaのテーブルの操作方法については、[ここ](https://support.
 
 ### 4.3 **ステータスワークフローを持つ行のコンテンツ -** ドラフトリビジョン
 
-ドラフトリビジョンのみを含むドキュメント行のコンテンツを開くと、そのドキュメントの最新ドラフトリビジョンの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)が開きます。公開されたリビジョンのみが3Dに読み込まれるため、リビジョンが公開されるまで、ビューアの列に2Dおよび3Dボタンは表示されません。
+下書きリビジョンのみを持つドキュメント行のコンテンツを開くと、そのドキュメントの最新の下書きリビジョンの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)が開きます。3Dで読み込めるのは公開済みリビジョンのみのため、リビジョンが公開されるまで、ビューア列に2Dボタンと3Dボタンは表示されません。
 
 ドラフトと公開済みのリビジョンを含むドキュメント行のコンテンツを開くと、より新しいドラフトリビジョンがある場合でも、最新の公開済みリビジョンが開きます。最新の公開済みリビジョンの2Dおよび3Dビューは、より最新のドラフトリビジョンがある場合でも開きます。
 
@@ -13009,7 +13165,7 @@ Catendaのテーブルの操作方法については、[ここ](https://support.
 
 共有リビジョンを表示するアクセス権がない場合、最新の公開済みリビジョンが表示されます。より新しい共有リビジョンがある場合でも、表示されます。_必要なアクセス -_ ドキュメントへの読み取りアクセス
 
-**ドキュメントコンテンツ**ワークスペースタブでドキュメント行のコンテンツを開くと、ドキュメント内のリビジョンが以前に公開されていた場合でも、最新の共有リビジョンの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)が開きます。
+**ドキュメントコンテンツ**ワークスペースタブでドキュメント行のコンテンツを開くと、ドキュメント内のリビジョンが以前に公開されていても、最新の共有リビジョンの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)が開きます。
 
 **モデルドキュメント用の2Dおよび3Dボタン**ユーザーがアクセスできる最新リビジョンの2Dおよび3Dビューが開きます。
 
@@ -13017,7 +13173,7 @@ Catendaのテーブルの操作方法については、[ここ](https://support.
 
 **アクセス**ドキュメントページの行は、要素へのアクセスに基づいて表示されます。少なくとも1つの公開済みリビジョンを持つドキュメント行が表示されます。_必要なアクセス -_ 読み取り
 
-**ドキュメントコンテンツ**公開タブでドキュメント行のコンテンツを開くと、より新しい共有リビジョンがある場合でも、ドキュメントの最新公開済みリビジョンの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)が開きます。
+**ドキュメントコンテンツ**公開済みタブでドキュメント行のコンテンツを開くと、より新しい共有リビジョンがあっても、ドキュメントの最新の公開済みリビジョンの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)が開きます。
 
 **モデルドキュメント用の2Dおよび3Dボタン**最新の公開済みリビジョンの2Dおよび3Dビューは、より新しい共有リビジョンがある場合でも開きます。
 
@@ -13025,16 +13181,30 @@ Catendaのテーブルの操作方法については、[ここ](https://support.
 
 ドキュメントテーブルの一部の列はデフォルトで有効になっており、他の列は非表示にして有効にする必要があります。設定された列の順序に基づいて、最初の列が表示されますが、テーブルを横にスクロールして他の有効な列を表示する必要がある場合があります。ドキュメントページの列のデフォルト順序と表示設定は以下の通りです。
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>ドキュメントテーブルの列</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>チェックボックス - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>この列のチェックボックスをクリックして、ドキュメントを選択に追加します。</p><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/6941099-topic-board内のテーブルビュー#h_e2ba9177de">選択オプション</a>を参照してください。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>名前</i> - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドキュメントまたはフォルダの名前。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>リビジョン - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>テーブルに表示されている最新リビジョンのリビジョン番号。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>リビジョン名</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドキュメントにアップロードされた最新リビジョンのファイル名。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>短い名前</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>モデルページの3Dビューアのリビジョンセレクタの接続されたモデルの名前。ドキュメントでのみ設定できます。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ステータス - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドキュメントのステータス。デフォルトでは空白です。ドキュメントでのみ設定できます。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>サイズ - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドキュメントのファイルサイズ。フォルダは空白です。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ラベル - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>要素に適用されたラベル</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>作成日時</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドキュメントを作成したメンバーと作成日時。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>公開日時 - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドキュメントを公開したメンバーと公開日時。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>リンク - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>オブジェクトがドキュメントまたはフォルダにリンクされている場合、リンクされたオブジェクトの数とともにボタンが表示されます。ボタンをクリックして、3D内のオブジェクトを選択します。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ビューア - <i>デフォルト</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D、3D、および倍率100%ボタンはこの列の3Dドキュメントで利用できます。</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>カスタムフィールド列</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>現在のフォルダに対して設定されているカスタムフィールドごとに1つの列。</p></td></tr></tbody></table></div>
+| 列          | デフォルトで表示 | 説明                                                          |
+| ---------- | -------- | ----------------------------------------------------------- |
+| チェックボックス   | はい       | ドキュメントを選択項目に追加します。[選択オプション](https://support.catenda.com/ja/articles/6941099-topic-board内のテーブルビュー#h_e2ba9177de)をご覧ください。                  |
+| 名前         | はい       | ドキュメントまたはフォルダの名前。                                           |
+| リビジョン      | はい       | テーブルに表示されている最新リビジョンのリビジョン番号。                                |
+| リビジョン名     | いいえ      | ドキュメントにアップロードされた最新リビジョンのファイル名。                              |
+| 短い名前       | いいえ      | モデルページの3Dビューアのリビジョンセレクタの接続されたモデルの名前。ドキュメントでのみ設定できます。        |
+| ステータス      | はい       | ドキュメントのステータス。デフォルトでは空白です。ドキュメントでのみ設定できます。                   |
+| サイズ        | はい       | ドキュメントのファイルサイズです。フォルダの場合は空欄です。                              |
+| ラベル        | はい       | 要素に適用されたラベルです。                                              |
+| 作成日時       | いいえ      | ドキュメントを作成したメンバーと作成日時です。                                     |
+| 公開済み       | はい       | ドキュメントを公開したメンバーと公開日時です。                                     |
+| リンク        | はい       | ドキュメントまたはフォルダにリンクされたオブジェクトの数です。ボタンをクリックすると、3Dでオブジェクトを選択します。 |
+| ビューア       | はい       | 3Dドキュメント用の2D、3D、およびズーム・トゥ・エクステント・ボタンです。                     |
+| カスタムフィールド列 | いいえ      | 現在のフォルダに対して設定されているカスタムフィールドごとに1つの列。                         |
 
-ドキュメントテーブルの異なる列について詳しくは、[ここ](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム)をクリックしてください。
+[ドキュメント表の列](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム)の詳細をご覧ください。
 
 ## 5. **サブページ**
 
 次のページはドキュメントページのサブページとして表示されます。
 
 - [コレクション](https://support.catenda.com/ja/articles/6344318-コレクションページ)
-- [承認](https://support.catenda.com/ja/articles/8349340-承認ページ-レガシー)
+- [承認ワークフロー](https://support.catenda.com/ja/articles/8349340-承認ページ-レガシー)
 - [設定](https://support.catenda.com/ja/articles/7831371-ドキュメント設定ページ)
 
 # ドキュメントページのカラム
@@ -20529,6 +20699,109 @@ _準備ができたら1段階目のレビュー期間を開始_ 承認リクエ�
 
 新しいステータスワークフローが有効にされる前にドラフトrevisionが送信されたプロジェクトでは、新しいドラフト承認リクエストアクションで承認にドラフトを追加し続けることができます。ヘッダーとボディの両方は、新しいステータスワークフローが有効になる前の通常の承認リクエストと同じように機能します。
 
+# 新規アイテムのアクション
+
+> ドキュメントページの新規アイテムアクションのメニューには、新しいドキュメント、フォルダ、Zipアップロードを作成するためのアクションがあります
+
+[ドキュメントページ](https://support.catenda.com/ja/articles/8204673-ドキュメントページ)の新規アイテムアクションでは、開いているフォルダに新しいドキュメントやフォルダを作成できます。
+
+![ドキュメントページと、プラスボタンの横に開いた新規アイテムアクションのメニュー](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/01-intro.png)
+
+プラスボタンとハンバーガーメニューの項目は、ページ右上付近にあり、次のような外観です:
+
+![アップロード、空のドキュメントを作成、新しいフォルダ、Zipファイルをアップロード、自分のZipアップロードを含む新規アイテムアクションのメニュー](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
+
+ここに表示されるアクションはすべて、新しい情報の作成に関するものです。表示されるアクションは、開いているフォルダへのアクセス権とプロジェクトの設定によって異なります。ページ上の既存アイテムに関する[選択アイテムのアクション](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_8472c3104b)は、項目を選択すると、リストの上部付近に表示されます。
+
+## 1. **アップロード**
+
+プラスボタンとアップロードアクションはどちらも「ドキュメントをアップロード」メニューを開きます。アップロードダイアログの仕組みについては、[こちら](https://support.catenda.com/ja/articles/4670278-ドキュメントをアップロード#h_00fa77db3e)をクリックしてご確認ください。プロジェクトで[共有ステータス](https://support.catenda.com/ja/articles/12495583-ステータスワークフロー-ドキュメント設定#h_dd4ba77a98)が有効になっている場合、アップロードダイアログの表示が異なります。_必要なアクセス権:_ 現在のフォルダ、または現在のフォルダ内のドキュメントやフォルダへの書き込みアクセス。[読み取り専用アクセスでのドラフトリビジョンのアップロード](https://support.catenda.com/ja/articles/4670273-プロジェクト設定ページ#h_f82a1850f3)も、プロジェクト設定で許可できます。
+
+## 2. **空のドキュメントを作成**
+
+「空のドキュメントを作成」アクションは、開いているフォルダにリビジョンのないドキュメントを追加します。ドキュメントの名前とファイルタイプはこの時点で設定され、最初のリビジョンは後からアップロードできます。
+
+これは、作成者がアップロードされる前にドキュメントの名前を決めたい場合に便利です。その後、他の人に空のドキュメントを指定し、リビジョンをアップロードするよう依頼できます。ドキュメントは作成者が付けた名前を保持します。
+
+リビジョンのないドキュメントは、Catenda Hubで新しく作成されるものではありません。[モデルページ](https://support.catenda.com/ja/articles/9431936-モデルページアクション)でモデルを作成すると、リビジョンのないドキュメントがドキュメントページに作成され、そのモデルにリンクされます。「空のドキュメントを作成」アクションでは、モデルなしでそのようなドキュメントを作成します。
+
+「空のドキュメントを作成」ダイアログは、次のような外観です:
+
+![場所、ドキュメント名フィールド、ファイルタイプリストを含む「空のドキュメントを作成」ダイアログ](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/03-create-empty-document.png)
+
+ダイアログには、ドキュメントが作成されるフォルダの場所が表示されます。**ドキュメント名**を入力し、**ファイルタイプ**を選択します。両方に入力すると、**作成**ボタンが利用可能になります。
+
+ファイルタイプは名前に追加されます。ダイアログに表示されるとおり、アップロードはファイルタイプを含む完全な名前でドキュメントと照合されます。_必要なアクセス権:_ ドキュメントが作成されるフォルダへの書き込みアクセス、またはトップレベルに作成される場合はドキュメントルートへの書き込みアクセス
+
+### 2.1 **ファイルタイプの選択**
+
+**ファイルタイプを選択**をクリックすると、ファイルタイプのリストが開きます。検索フィールドに入力すると、ファイルタイプをすばやく見つけられます。
+
+![検索フィールドと「ドキュメント」「図面」グループを表示した、開いたファイルタイプリスト](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/04-choosing-a-file-type.png)
+
+ファイルタイプは以下のようにグループ分けされています。✓マークは、空のドキュメントにリビジョンがアップロードされた後に Catenda Hub でプレビューできるファイルタイプを示します。
+
+| グループ   | ファイルタイプ            | Catendaプレビュー |
+| ------ | ------------------ | :----------: |
+| ドキュメント | PDF (.pdf)         |       ✓      |
+|        | Word (.docx)       |       ✓      |
+|        | Excel (.xlsx)      |       ✓      |
+|        | PowerPoint (.pptx) |       ✓      |
+| 図面     | DWG (.dwg)         |       ✓      |
+|        | DXF (.dxf)         |       ✓      |
+|        | DGN (.dgn)         |       ✓      |
+| モデル    | IFC (.ifc)         |       ✓      |
+|        | IFC zip (.ifczip)  |       ✓      |
+|        | Revit (.rvt)       |              |
+|        | Navisworks (.nwd)  |              |
+|        | Navisworks (.nwc)  |              |
+|        | ArchiCAD (.pln)    |              |
+|        | Solibri (.smc)     |              |
+| 点群     | E57 (.e57)         |       ✓      |
+|        | LAS (.las)         |       ✓      |
+| 都市モデル  | GML（.gml）          |       ✓      |
+|        | GML zip（.gmlzip）   |       ✓      |
+| 画像     | JPG（.jpg）          |       ✓      |
+|        | JPEG（.jpeg）        |       ✓      |
+|        | PNG（.png）          |       ✓      |
+|        | TIF（.tif）          |       ✓      |
+|        | TIFF（.tiff）        |       ✓      |
+| その他    | ZIP（.zip）          |              |
+
+詳細は[Catenda Hubでプレビューできるファイルの種類](https://support.catenda.com/ja/articles/4670320-catenda-hubのファイルタイプのプレビュー)をご覧ください。
+
+ファイルの種類によって、空のドキュメントでその後に実行できる操作が決まります。`.ifc`または`.ifczip`のファイルの種類を持つ空のドキュメントは、アップロードされたIFCドキュメントと同様に、[モデルを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_71ef193b36)アクションで新しいモデルにリンクできます。
+
+### 2.2 **空のドキュメントとテンプレート**
+
+モデルにリンクされているリビジョンのないドキュメントと、モデルにリンクされていないリビジョンのないドキュメントは、ドキュメントページではほぼ同じに見えます。ただし、[テンプレートプロジェクトから新しいプロジェクトを作成](https://support.catenda.com/ja/articles/4670245-新しいプロジェクトを作成する#select-a-project-to-use-as-template)するときの動作は異なります。
+
+**モデルにリンクされている場合** **モデル（リビジョンなし）**オプションを選択すると、テンプレートプロジェクトのモデルがコピーされ、それらにリンクされたリビジョンのないドキュメントもコピーされます。
+
+**モデルにリンクされていない場合** **フォルダ構造**オプションでは、テンプレートプロジェクトのフォルダのみがコピーされ、その中のドキュメントはコピーされません。そのため、モデルにリンクされていない空のドキュメントはテンプレートプロジェクトに残ります。
+
+空のドキュメントを新しいプロジェクトにコピーさせるには、`.ifc`または`.ifczip`のファイルの種類を設定し、[モデルを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_71ef193b36)アクションでモデルにリンクします。次に、新しいプロジェクトを作成する際に**モデル（リビジョンなし）**を選択します。
+
+## 3. **新しいフォルダ**
+
+現在のドキュメントの場所に新しいフォルダを作成するには、新しいフォルダアクションボタンを使用します。開く新しいフォルダダイアログは、次のような外観です:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/05-new-folder.png)
+
+ドキュメント構造を作成している場合や、一度に多数のフォルダを作成する必要がある場合、新しいフォルダボタンを何度もクリックするのは面倒です。多数のフォルダを一度に作成するには、フォルダを外部で準備し、Zipファイルをアップロードアクションで一括アップロードすると便利です。_必要なアクセス権:_ 新しいフォルダが作成されるフォルダへの書き込みアクセス、またはトップレベルに作成される場合はドキュメントルートへの書き込みアクセス
+
+> **注意:** フォルダ名には次の文字を含めることはできません: `< > : " / \ | ? *` 新しい名前にこれらの文字のいずれかが含まれている場合、保存できません。
+
+## 4. **Zipファイルをアップロード/解凍**
+
+「zipをアップロード」アクションを使用すると、zipファイルの内容をドキュメント構造に展開できます。「アップロード」ボタンでzipドキュメントをアップロードすることもできますが、その場合はzipファイルとして保存されるだけで、zipファイルの内容は表示されません。Catenda Hubへのzipのアップロード方法の詳細は、[こちら](https://support.catenda.com/ja/articles/7945410-zipファイル-ファイル構造をアップロード#h_54ace27f24)をご覧ください。
+
+**必要なアクセス権:**現在開いているフォルダへの書き込みアクセス。「ドラフトリビジョンを作成」オプションを使用する場合: Zipをアップロードする場所を基準とした、Zip内のフォルダと同じ名前・構造位置にあるフォルダへの書き込みアクセス、およびリビジョンを追加する可能性のあるドキュメントへの書き込みアクセス。
+
+## 5. **Zipファイルのアップロード履歴**
+
+自分のZipアップロードアクションでは、以前のZipアップロードの一覧を確認できます
+
 # 既存のトピックリストからのトピックリスト
 
 新しいトピックリストの作成は、[ボードページ](https://support.catenda.com/ja/articles/9413644-ボードページ)の新しいトピックリストアクションをクリックして行えます。このアクションは、右上の緑色のプラスボタンまたはその隣のアクションメニューから見つかります。必要なアクセス権：[プロジェクト設定ページ](https://support.catenda.com/ja/articles/4670273-プロジェクト設定ページ)のアクセスメニューで新しいトピックリストを作成するための書き込みアクセス権。
@@ -23088,7 +23361,7 @@ IFCバージョンのステータスに応じて、異なる方法でバージ�
 
 ## 3. **ベンダーニュートラル2Dファイル形式**
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>ベンダーバック2D形式</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">拡張機能</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">標準タイプ、ガバナンス</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">コメント</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">アーカイブPDF：PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf<br/>（pdf/A 1,2,3）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>PDF協会</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>pdf/A形式のみがベンダーニュートラルです。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF<br/>ベンダーバック</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCFトピック</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip<br/>（bcf 2.0）<br/>bcf<br/>（bcf 2.1、bcf 3.0）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>buildingSMART（各国の章または国際的）</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">画像ドキュメント</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360度画像はパノラマとして表示されます。</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">画像ドキュメント</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif（アニメーション）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>レガシー、ガバナンスなし</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">トピックの説明とコメント内に挿入された画像</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png、jpg、jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C<br/>JPEGグループ</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8430847-投稿フォーマットツールボックス#h_65e9775fd0">リンクを追加</a>してトピックの<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_952e4743da">説明</a>または<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_f76b44d3ca">コメント</a>のテキストのコメント内で公開画像に追加します。<br/>360度画像はパノラマとして表示されます。</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">トピックの説明とコメント内に挿入された画像</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif（アニメーション）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>レガシー、ガバナンスなし</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8430847-投稿フォーマットツールボックス#h_65e9775fd0">リンクを追加</a>してトピックの<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_952e4743da">説明</a>または<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_f76b44d3ca">コメント</a>のテキストのコメント内で公開画像に追加します。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">トピックビューポイント内の画像</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png、jpg、jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C<br/>JPEGグループ</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_fb43bacd99">画像を添付</a>することができます。トピックのコメントに<br/>360度画像はパノラマとして表示されます。</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">トピックビューポイント内の画像</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif（静止画）、</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>レガシー、ガバナンスなし</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8430847-投稿フォーマットツールボックス#h_65e9775fd0">リンクを追加</a>してトピックの<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_952e4743da">説明</a>または<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_f76b44d3ca">コメント</a>のテキストのコメント内で公開画像に追加します。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">画像</a><br/><a class="intercom-content-link" href="#h_0306066baa">ベンダーバック</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a03f696bba">Open officeドキュメント</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>odt、ods</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">オフィス</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">ベンダーバック</a> </h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">リッチテキストドキュメント</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>IETF/W3C/OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">プレーンテキストドキュメント</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>カンマ区切り値</b></h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>IETF</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>ベンダーバック2D形式</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">拡張機能</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">標準タイプ、ガバナンス</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">コメント</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">アーカイブPDF：PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf<br/>（pdf/A 1,2,3）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>PDF協会</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>pdf/A形式のみがベンダーニュートラルです。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF<br/>ベンダーバック</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCFトピック</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip<br/>（bcf 2.0）<br/>bcf<br/>（bcf 2.1、bcf 3.0）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>buildingSMART（各国の章または国際的）</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">画像ドキュメント</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png、jpg、jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360度画像はパノラマとして表示されます。</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">画像ドキュメント</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif（アニメーション）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>レガシー、ガバナンスなし</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">トピックの説明とコメント内に挿入された画像</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png、jpg、jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C<br/>JPEGグループ</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8430847-投稿フォーマットツールボックス#h_65e9775fd0">リンクを追加</a>してトピックの<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_952e4743da">説明</a>または<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_f76b44d3ca">コメント</a>のテキストのコメント内で公開画像に追加します。<br/>360度画像はパノラマとして表示されます。</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">トピックの説明とコメント内に挿入された画像</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif（アニメーション）</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>レガシー、ガバナンスなし</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8430847-投稿フォーマットツールボックス#h_65e9775fd0">リンクを追加</a>してトピックの<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_952e4743da">説明</a>または<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_f76b44d3ca">コメント</a>のテキストのコメント内で公開画像に追加します。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">トピックビューポイント内の画像</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png、jpg、jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C<br/>JPEGグループ</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_fb43bacd99">画像を添付</a>することができます。トピックのコメントに<br/>360度画像はパノラマとして表示されます。</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">トピックビューポイント内の画像</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif（静止画）、</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>レガシー、ガバナンスなし</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8430847-投稿フォーマットツールボックス#h_65e9775fd0">リンクを追加</a>してトピックの<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_952e4743da">説明</a>または<a class="intercom-content-link" href="https://support.catenda.com/ja/articles/8053352-トピック本体-トピックのコンテンツ#h_f76b44d3ca">コメント</a>のテキストのコメント内で公開画像に追加します。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">画像</a><br/><a class="intercom-content-link" href="#h_0306066baa">ベンダーバック</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">オフィス</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">ベンダーバック</a> </h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">リッチテキストドキュメント</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>IETF/W3C/OASIS</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">プレーンテキストドキュメント</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>W3C</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>カンマ区切り値</b></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オープン<br/>IETF</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
 
 ## 4. **ベンダーニュートラルマルチメディアファイル形式**
 
@@ -23104,7 +23377,7 @@ IFCバージョンのステータスに応じて、異なる方法でバージ�
 
 以下の形式は、単にダブルクリックして開く場合、有害になる可能性があります。これらのファイルタイプは、単一のドキュメントアップロードまたはzipインポート機能でアップロードできません。
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>有害な形式</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">拡張機能</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">コメント</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows実行可能ファイル</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windowsインストーラパッケージ</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">バッチスクリプト</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">コマンドスクリプト</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS実行可能ファイル</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">スクリーンセーバー実行可能ファイル</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>プログラムとして実行された場合、有害な可能性があります。</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShellスクリプト</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スクリプトホストで開いた場合、有害な可能性があります。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windowsショートカット</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>実行可能ファイルのように見えない実行可能ファイルにリンクする場合、有害になる可能性があります。</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java実行可能ファイル</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Javaがインストールされている場合、有害な可能性があります。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHPスクリプト</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>有害な形式</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">拡張機能</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">コメント</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows実行可能ファイル</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windowsインストーラパッケージ</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">バッチスクリプト</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">コマンドスクリプト</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS実行可能ファイル</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">スクリーンセーバー実行可能ファイル</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>プログラムとして実行された場合、有害な可能性があります。</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShellスクリプト</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スクリプトホストで開いた場合、有害な可能性があります。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windowsショートカット</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>実行可能ファイルのように見えない実行可能ファイルにリンクする場合、有害になる可能性があります。</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java実行可能ファイル</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Javaがインストールされている場合、有害な可能性があります。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHPスクリプト</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_74f9709d78"><b>HTMLアプリケーション</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hta</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スタンドアロンアプリケーションとしてスクリプトを実行するため、有害となる可能性があります。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_26c69585f1"><b>エンコードされたJavaScriptファイル</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jse</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スクリプトホストで開くと有害となる可能性があります。</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1f3c5004a2"><b>Windowsスクリプトファイル</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>wsf</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スクリプトホストで開くと有害となる可能性があります。</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7e26831c36"><b>コントロール パネル項目</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cpl</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Windowsがプログラムとして実行するため、有害となる可能性があります。</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d7a0d2b79"><b>レジストリ ファイル</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>reg</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>開くとWindowsレジストリが変更されるため、有害となる可能性があります。</p></td></tr></tbody></table></div>
 
 # Catenda SharePoint FAQ
 
@@ -23176,6 +23449,82 @@ Catenda SharePoint アプリには次のコンポーネントが含まれてい�
 
 **リストビューコマンドセット**
 
+# Catenda で Entra ID セキュリティ グループを使用する
+
+> Microsoft Entra ID セキュリティ グループが、Catenda の Microsoft 統合機能を誰が使用できるか、またそれらを管理する管理者ロールを誰が保持するかを、一か所で決定する方法を説明します。
+
+Microsoft Entra ID のセキュリティ グループは、複数の人を一つの名前にまとめます。Catenda では、グループは二通りの方法で使用されます。Catenda アプリに割り当てて、そのメンバーがそのアプリを使用できるようにすることができます。また、管理者ロールを保持させて、メンバーがアプリを管理できるようにすることもできます。その後、ある人にアクセスを許可するには、その人をグループに追加するだけです。この記事は、組織の Microsoft 365 管理者向けに書かれています。
+
+## 1. **セキュリティ グループの作成**
+
+_必要なアクセス権:_ グループ管理者、ユーザー管理者、またはグローバル管理者
+
+[Microsoft Entra 管理センター](https://entra.microsoft.com) にサインインします。**グループ** > **すべてのグループ** に移動し、**新しいグループ** をクリックします。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/01-a-group-for-an-app.png)
+
+**グループの種類** を **セキュリティ** に設定します。**グループ名** と、例えば `Catenda SharePoint users` のような **グループの説明** を入力します。**メンバー** で、ユーザーを追加します。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/02-a-group-for-an-app.png)
+
+**作成** をクリックします。
+
+グループのメンバーは手動で追加することも、**メンバーシップの種類** を **動的ユーザー** に設定したルールから自動的に更新させることもできます。動的グループには Microsoft Entra ID P1 ライセンスが必要です。
+
+## 2. **Catenda アプリ用のグループ**
+
+Catenda アプリに割り当てられたグループによって、そのアプリを使用できるユーザーが決まります。これは通常のセキュリティ グループであり、[セキュリティ グループの作成](#create-a-security-group) で説明した手順で作成します。
+
+### 2.1 **Catenda SharePoint**
+
+**Catenda SharePoint** アプリは、SharePoint に **Publish to Catenda** ボタンと Catenda Web パーツを追加します。サイト所有者がサイトにアプリを追加すると、そのサイトの全員にボタンが表示されます。公開するには、ユーザーが職場アカウントでサインインし、アプリが同じメール アドレスを使って Catenda アカウントを見つけます。
+
+**Assignment required** をオンにすると、アプリに直接、またはユーザーが所属するグループを通じて割り当てられたユーザーのみがサインインできます。それ以外のユーザーは、**Publish to Catenda** をクリックすると `AADSTS50105` エラーが表示され、職場アカウントは Catenda と共有されません。アプリにセキュリティ グループを割り当てると、手順は一つで済みます。公開が必要なユーザーをグループに追加するだけです。手順は [Catenda SharePoint アプリを使用できるユーザーを制限する](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#require-assignment) に記載されています。
+
+### 2.2 **SharePoint ライブラリ**
+
+[SharePoint ライブラリ](https://support.catenda.com/ja/articles/5744548-sharepointライブラリ)は、Catenda Hub プロジェクト内の SharePoint フォルダーを表示します。**Bimsync Sharepoint Library** アプリ、または企業顧客向けの [制限付きの SharePoint アクセス](https://support.catenda.com/ja/articles/5744548-sharepointライブラリ#restricted-sharepoint-access) を使用する **Bimsync Sharepoint Library (Restricted access)** アプリを通じて接続します。そのアプリに割り当てられたグループが、SharePoint ライブラリを追加する際に Catenda へのアクセスを許可できるユーザーを決定します。手順は [Catenda SharePoint](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#require-assignment) の場合と同じですが、ライブラリ アプリで行います。
+
+### 2.3 **Office 365 での編集**
+
+**Catenda Hub Office Integration** アプリに割り当てられたグループが、Catenda Hub 内の Word、Excel、PowerPoint ファイルを編集できるユーザーを決定します。手順は [特定のユーザーまたはグループに制限する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups) に記載されています。
+
+### 2.4 **Copilot の Catenda エージェント**
+
+グループによって、Copilot Studio でエージェントを作成できるユーザー、会社ストアに公開される前にエージェントをテストできるユーザー、公開後にインストールできるユーザーが決まります。各グループの選択方法は [グループの使用場所](https://support.catenda.com/ja/articles/18706831-copilot-で-catenda-エージェントのロールとグループ#where-the-groups-are-used) に記載されています。
+
+## 3. **管理者ロール用のグループ**
+
+SharePoint 管理者や AI 管理者などの管理者ロールは、個々のユーザーではなくグループに付与できます。その場合、グループのすべてのメンバーがそのロールを保持します。_必要なアクセス権:_ 特権ロール管理者またはグローバル管理者
+
+### 3.1 **グループにロールを割り当てる**
+
+ロールを保持するグループは、作成時にロール割り当て可能に設定します:
+
+1. [セキュリティ グループの作成](#create-a-security-group) の説明に従ってグループを作成します。
+1. **作成** をクリックする前に、**Microsoft Entra roles can be assigned to the group** を **はい** に設定します。
+
+次に、グループにロールを割り当てます:
+
+1. **Roles & admins** > **Microsoft Entra ID roles** に移動し、ロールを検索して開きます。
+1. **Add assignments** をクリックし、グループを選択して **Add** をクリックします。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
+
+この設定はグループの作成時に選択し、グループに保持されます。ロール割り当て可能なグループのメンバーは手動で追加します。ロール割り当て可能なグループには Microsoft Entra ID P1 ライセンスが必要です。
+
+### 3.2 **SharePoint 管理者**
+
+**SharePoint 管理者** ロールを保持するグループのメンバーは、Catenda SharePoint アプリをオンにし、その API アクセスを承認できます。アプリのオン化は [Catenda SharePoint アプリの有効化](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする) に記載されています。
+
+### 3.3 **クラウド アプリケーション管理者**
+
+**Cloud Application Administrator** ロールを保持するグループのメンバーは、Catenda など確認済みの発行元のアプリを承認し、利用できるユーザーを選択できます。これには、Entra ID 内の Catenda Hub Office Integration と Catenda SharePoint アプリの両方が含まれます。Office Integration の承認は [組織全体での承認](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) に記載されています。
+
+### 3.4 **AI 管理者**
+
+**AI Administrator** ロールを保持するグループのメンバーは、Catenda エージェントを会社ストアに公開し、その更新を承認できます。このロールは [会社ストアへの公開](https://support.catenda.com/ja/articles/18706831-copilot-で-catenda-エージェントのロールとグループ#publish-to-the-company-store) に記載されています。
+
 # Catendaでの入札
 
 入札の設定は建設プロセスの重要な部分です。当然のことながら、ドキュメントがCatenda Hubで既に利用可能であるため、ユーザーはプロジェクトを入札に使用するように設定したいと考えています。プロジェクトメンバーとのコラボレーションでのCatendaの通常の使用と比較すると、これはいくつかの課題をもたらします。入札を作成する当事者は公正な競争を確保したいと考えます。この記事には以下が含まれています
@@ -23219,6 +23568,121 @@ Catendaではすべてのアカウントがメールアドレスに接続され�
 ## 4. **公開共有を無効にする**
 
 入札プロジェクトは多くの場合プライベートであり、情報が他の当事者と共有されないことが重要です。ダウンロード以外にエクスポートする方法がないことを確認する方法の1つは、プロジェクトの公開共有機能を無効にするよう要求することです。このオプションが無効になると、ドキュメントコレクションやブックマークで共有可能なリンクを作成できなくなり、機密情報がダウンロード以外の方法でプロジェクトから流出することがなくなります。このオプションの詳細については、[ここ](https://support.catenda.com/ja/articles/8224886-組織オプション#h_1027778040)をご覧ください。
+
+# CatendaとMicrosoft Entra ID
+
+> 管理者がMicrosoft Entra IDで見つけるCatendaアプリ、ロール、セキュリティグループと、設定を行うエンタープライズ顧客向けのシングルサインオンおよびSCIMの仕組みについて説明します。
+
+Microsoft Entra IDは、Azure Active Directory（Azure AD）の新しい名称であり、多くのIT部門では今でもそう呼ばれています。Microsoft Entra IDには、誰がCatendaのMicrosoft連携を使用できるかを決める設定が含まれています。連携対象は、Catenda HubでのOfficeファイルの編集、Catenda SharePointアプリ、そしてCopilot内のCatendaエージェントです。これらの設定は、Microsoft 365の職場アカウントを使用する人がいるすべての組織にとって重要です。Entra IDをIDプロバイダーとしてシングルサインオンを設定しているエンタープライズ顧客の場合、Entra IDはユーザーがCatendaにサインインする場所でもあります。この記事では、組織のMicrosoft 365管理者向けに両方について説明します。
+
+## 1. **Catendaのユーザー**
+
+Catendaでは、組織のユーザーの一覧を独自に管理しており、ユーザーは各自のCatendaアカウントでサインインします。Entra IDをIDプロバイダーとしてシングルサインオンを設定しているエンタープライズ顧客の場合、サインインできるユーザーはEntra IDが決定します。IT部門がSCIMも設定している場合、Entra IDはCatendaのアカウントの作成と削除も行います。
+
+### 1.1 **シングルサインオン**
+
+シングルサインオン（SSO）はエンタープライズ顧客向けに利用可能で、[設定された対象](https://support.catenda.com/ja/articles/18706830-シングルサインオン-sso#setting-up-sso)にのみ適用されます。SSOは複数のIDプロバイダーに対応しており、Entra IDもその一つです。プロバイダーとしてEntra IDを使用する場合、企業のユーザーは、会社のMicrosoftサインインページで、Microsoft職場アカウントを使ってCatendaにサインインします。サインインできるのは、IT部門がCatendaへのアクセスを許可したセキュリティグループのユーザーのみです。SCIMを使用しない場合、ユーザーは初回に通常の方法でCatendaアカウントを作成し、それ以降はSSOでサインインします。パスワードと多要素認証はEntra IDが処理します。
+
+ユーザーはブラウザーセッションごとに一度サインインします。Microsoft職場アカウントでサインインすると、別のアプリケーションであっても、再度パスワードを求められることなくCatendaがすぐに開きます。ブラウザーを閉じて再度開いた後は、もう一度サインインします。
+
+SSOはメールドメインごとに設定されるため、同じプロジェクトに参加している他社のユーザーは、自社のSSO、またはCatendaパスワードを使用してサインインします。[SSOと多要素認証の連携の仕組み](https://support.catenda.com/ja/articles/18706830-シングルサインオン-sso#sso-and-mfa)について詳しくはこちらをご覧ください。
+
+### 1.2 **SCIMを使用する組織のユーザー**
+
+SCIMはSSOとは別に設定され、SSOを使用している組織が必ずしもSCIMを使用する必要はありません。SCIMを使用しない場合、[シングルサインオン](#single-sign-on)に記載のとおり、ユーザーは初回にCatendaアカウントを作成します。
+
+SCIMは、Entra IDなどのIDシステムが他のサービス内のユーザーを追加、更新、削除するために使用する標準規格です。CatendaのSCIM APIを使用すると、IT部門は、ユーザーの参加時にCatendaの組織へユーザーを追加し、退職時に削除する自動化を設定できます。SSOと組み合わせると、組織のユーザーを一元管理できます。
+
+SCIM APIについては、[developers.catenda.com](https://developers.catenda.com/)で開発者向けに説明されています。
+
+### 1.3 **Catendaで追加されたユーザー**
+
+組織のオーナーは、Catenda上で、一人ずつ、または組織のメールドメインのすべてのユーザーを追加します。SSOもSCIMも使用しない組織は、この方法でユーザーを管理します。手順については、[組織ツールのユーザーページ](https://support.catenda.com/ja/articles/8508311-ユーザーページ-組織ツール)を参照してください。
+
+## 2. **Entra IDのCatendaアプリ**
+
+Catendaアプリは、Microsoft Entra管理センターの**エンタープライズアプリケーション**に表示されます。アプリは、組織内の誰かが承認した後、または管理者が追加した後に表示されます。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
+
+### 2.1 **Catenda Hub Office Integration**
+
+ユーザーはCatenda Hub内で、ブラウザーからWord、Excel、PowerPointファイルを編集できます。ファイルはCatenda Hub内に保存され、SharePointやOneDriveには保存されません。
+
+設定方法については、[CatendaでのOffice 365編集の許可](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda)を参照してください。
+
+### 2.2 **Catenda SharePoint**
+
+SharePointドキュメントライブラリに**Publish to Catenda**ボタンを、SharePointページにCatendaのWebパーツを追加します。このアプリはSharePoint管理センターでオンにされ、誰が使用できるかはEntra IDによって決定されます。
+
+利用者の指定方法については、[Catenda SharePointアプリの利用者を制限する](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する)を参照してください。
+
+### 2.3 **Bimsync Sharepoint Library**
+
+Catenda Hubプロジェクト内の[SharePointライブラリ](https://support.catenda.com/ja/articles/5744548-sharepointライブラリ)を、SharePointのフォルダーに接続します。[SharePointへの制限付きアクセス](https://support.catenda.com/ja/articles/5744548-sharepointライブラリ#restricted-sharepoint-access)を使用する場合は、代わりに**Bimsync Sharepoint Library (Restricted access)**を介してライブラリが接続されます。SharePointへの制限付きアクセスはエンタープライズ顧客向けに利用可能です。このアプリは、ライブラリの追加中に誰かがアクセスを許可すると表示されます。
+
+### 2.4 **CopilotのCatendaエージェント**
+
+Copilot Studioで構築されたエージェントは、Microsoft 365 CopilotとチームをCatenda Hubに接続します。エージェントを公開する管理者ロールと、誰がエージェントを利用できるかを決定するセキュリティグループは、Entra IDで管理されます。
+
+ロールとグループについては、[CopilotのCatendaエージェントのロールとグループ](https://support.catenda.com/ja/articles/18706831-copilot-で-catenda-エージェントのロールとグループ)を参照してください。
+
+## 3. **他の組織のユーザー**
+
+Catendaのプロジェクトには、他社の人が含まれることがよくあります。各ユーザーは、自身の組織の職場アカウントでMicrosoftにサインインします。そのため、そのユーザーの承認と割り当ては、プロジェクトに招待した会社のEntra IDではなく、ユーザー自身の組織のEntra IDで行われます。
+
+他社の人を招待する組織は、その会社のIT部門にこの記事へのリンクを送信できます。
+
+## 4. **管理者ロール**
+
+以下は、Catendaアプリを管理するMicrosoftのロールです:
+
+**グローバル管理者**この記事のすべての手順。
+
+**クラウドアプリケーション管理者** Catenda Hub Office IntegrationおよびCatenda SharePointアプリを承認し、それらを使用できるユーザーを選択します。
+
+**SharePoint管理者** SharePoint管理センターでCatenda SharePointアプリをオンにします。
+
+**AI管理者** Catendaエージェントを会社のストアに公開します。
+
+**Power Platform管理者**エージェントビルダーにPower Platform環境でのロールを付与します。
+
+## 5. **セキュリティグループ**
+
+セキュリティグループを使用すると、チーム全体に、ひとつの手順でCatendaアプリまたは管理者ロールへのアクセス権を付与できます。Catendaでグループを使用できるすべての場所については、[CatendaでのEntra IDセキュリティグループの使用](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する)を参照してください。
+
+## 6. **アクセス権を持つユーザーの確認**
+
+Microsoft Entra管理センターを開き、**エンタープライズアプリケーション** > **すべてのアプリケーション**に移動してから、Catendaアプリを開きます。_必要なアクセス権:_ グローバル管理者、クラウドアプリケーション管理者、またはグローバル閲覧者
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/02-check-who-has-access.png)
+
+**権限** **セキュリティ** > **権限**で、**管理者の同意**タブには組織全体に対する承認が表示され、**ユーザーの同意**タブにはアプリを自分で承認したユーザーが表示されます。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/03-check-who-has-access.png)
+
+**ユーザーとグループ** **管理** > **ユーザーとグループ**で、アプリに担当者として割り当てられたユーザーとグループが一覧表示されます。
+
+## 7. **サインインを再びオンにする**
+
+Catendaアプリのサインインがオフになっている場合、組織の誰もそのアプリにサインインできません。その場合、ユーザーにはエラー`AADSTS7000112`が表示されます。_必要なアクセス権:_ グローバル管理者またはクラウドアプリケーション管理者
+
+1. **エンタープライズアプリケーション**でCatendaアプリを開きます。
+1. **管理** > **プロパティ**に移動します。
+1. **Enabled for users to sign-in?**を**Yes**に設定します。
+1. **保存**をクリックします。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/04-turn-sign-in-back-on.png)
+
+## 8. **権限を再度承認する**
+
+Catendaアプリの承認が削除されると、ユーザーには再び権限の確認画面が表示されます。ユーザー自身がアプリを承認できない場合は、代わりに**Need admin approval**と表示されます。_必要なアクセス権:_ グローバル管理者またはクラウドアプリケーション管理者
+
+**Catenda Hub Office Integration** [組織全体のための承認](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization)に記載のとおり、再度承認されます。
+
+**Catenda SharePoint** [APIアクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載のとおり、SharePoint管理者がそのAPIアクセスを再度承認します。
+
+**ユーザーとグループ**アプリで割り当てが必要な場合に、そのアプリからユーザーが削除されていたときは、[ユーザーとグループの追加](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#add-users-and-groups)に記載のとおり、再度追加します。
 
 # Catendaのテーブル
 
@@ -24435,6 +24899,13 @@ _ファイル構造の例_
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365の編集** Catenda Hubで Word、Excel、PowerPoint ファイルを編集するには、次の Microsoft ドメインも必要です。
+
+- `login.microsoftonline.com`<br>Microsoft 365 の職場アカウントでのサインイン。
+- `*.officeapps.live.com`<br>Word、Excel、PowerPoint のエディター。
+- `*.office.com`
+- `*.office.net`
+
 **プラグイン** Catenda Hubをプラグインを通じてのみ使用する予定の場合、これらはファイアウォール経由で許可する必要があるドメインのみです。
 
 - プラグインと統合の認証用
@@ -24455,15 +24926,17 @@ _ファイル構造の例_
   - Teklaプラグイン
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- ここで[リストされている](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)トピックを使用するプラグインと統合の使用用
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- トピックとドキュメントを同期する Solibri 向け<br>[トピックまたはドキュメントを同期する、その他のプラグインおよび統合機能](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)でも、これらが必要になる場合があります。
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>BCF 経由のトピック、および OpenCDE 経由のドキュメント。
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>ドキュメントを選択すると、ブラウザーで Catenda Hub が開きます。
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>旧アドレスで設定された接続のトピック。
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>旧アドレスで設定された接続のドキュメント。
 
 ## 3. **ポート設定**
 
 ### 3.1 **ポート80**
 
-このポートはオプションですが、最適なブラウザ内ユーザーエクスペリエンスのために推奨されます。プロトコル: TCP (hub.catenda.comと[www.hub.catenda.com](http://www.hub.catenda.com)のみ) ポート80でリクエストを試行するクライアントは、ポート443で同等の暗号化されたコールを実行するようにリダイレクトされます。
+このポートは任意ですが、ブラウザー内での最適なユーザー エクスペリエンスのために推奨されます。プロトコル: TCP（hub.catenda.com および [www.hub.catenda.com](http://www.hub.catenda.com) のみ）ポート 80 へのリクエストは、ポート 443 での暗号化された同等の呼び出しにリダイレクトされます。
 
 ### 3.2 **ポート443**
 
@@ -27020,53 +27493,73 @@ Q3 2025 にリリースされた新しいバリデーション フローは、�
 
 ### 1.1 **3D での図面**
 
-PDF 図面をモデルとともに [3D ビューア](https://support.catenda.com/ja/articles/8227211-3dビューア) に表示できるようになりました。図面は一度調整すれば、その後は何度でも 3D で開くことができます。
+PDF図面を[3Dビューア](https://support.catenda.com/ja/articles/8227211-3dビューア)でモデルと一緒に表示できるようになりました。図面は一度位置合わせすると、以降は必要なだけ3Dで開くことができます。
 
 ![3D ビューアでモデルの下に表示された PDF 図面、ドキュメント テーブルのビューア列に 3D ボタンがある](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/01-drawings-in-3d.png)
 
-**図面を配置する** [ドキュメント ページ](https://support.catenda.com/ja/articles/8204673-ドキュメントページ) のドキュメント テーブルから単一の PDF を選択し、テーブルの上部のアクション メニューから「図面を作成」を選択します。図面に標高を設定し、マーカー A と B を配置してその位置と回転を設定します。これは [ストーリー コンフィギュレーター](https://support.catenda.com/ja/articles/6921756-フロア設定ページ) での方法と同じです。ストーリー コンフィギュレーターまたは IFC モデルからのストーリーで図面を配置します。
+**図面の位置合わせ** [ドキュメントページ](https://support.catenda.com/ja/articles/8204673-ドキュメントページ)のドキュメントテーブルで単一のPDFを選択し、テーブル上部のアクションメニューから「図面を作成」を選択します。図面に標高を設定し、マーカーAとBを配置して位置と回転を設定します。これは[階高コンフィギュレーター](https://support.catenda.com/ja/articles/6921756-フロア設定ページ)と同じ方法で行います。図面は、階高コンフィギュレーターまたはIFCモデルの階と位置合わせされます。
 
-**3D で図面を開く**ドキュメント テーブルの上部にあるアクション メニューから 1 つ以上の配置済み図面を選択して、「3D」を選択します。単一の配置済み図面の 3D ビューは、[ビューア列](https://support.catenda.com/ja/articles/8204673-ドキュメントページ#h_face62c318)の「3D」ボタンでオン/オフにすることもできます。ビューア列が表示されていない場合は、「[ドキュメント ページの列](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム)」で説明されている通り、最初に表示します。3D ビューアに読み込まれた図面は、ポイント クラウドと GML ファイルと同じ方法で、上部の model ドロップダウンにリストされています。3D での図面は PDF ファイルで機能します。📽️ **[チュートリアル ビデオ](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
+**3Dで図面を開く**位置合わせ済みの図面を1つ以上選択し、ドキュメントテーブル上部のアクションメニューから3Dを選択します。単一の位置合わせ済み図面の3D表示は、[ビューア列](https://support.catenda.com/ja/articles/8204673-ドキュメントページ#h_0e624a1a13)の3Dボタンでオン/オフすることもできます。ビューア列が表示されていない場合は、まず[ドキュメントページの列](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム)で説明されているとおりに表示してください。3Dビューアに読み込まれた図面は、上部のモデルドロップダウンに、点群やGMLファイルと同様に一覧表示されます。3D図面はPDFファイルで動作します。📽️ **[チュートリアル動画](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
 
 ### 1.2 **アクセシビリティ**
 
-**キーボードとスクリーン リーダー** Catenda Hub は、キーボード単独で、またはスクリーン リーダーで使用できるようになりました。メイン コンテンツにスキップするリンクと F6 キーは、画面の主要領域間を移動し、目に見えるアウトラインはフォーカスの場所を示します。トピック、ドキュメント、承認、モデルはすべて、テーブル、フォーム、ポップアップ、3D ビューア、PDF ビューアを含む、キーボードとスクリーン リーダーで機能します。アイコンのみを表示するボタンには、ユーザーの [インターフェース言語](https://support.catenda.com/ja/articles/4670248-推奨言語の変更) でスクリーン リーダーが読み上げる名前が付いています。エラーメッセージと成功メッセージも読み上げられます。
+**キーボードとスクリーンリーダー** Catenda Hubはキーボードのみ、またはスクリーンリーダーで使用できるようになりました。「メインコンテンツへスキップ」リンクとF6キーで画面の主要エリア間を移動でき、フォーカスの位置は目に見える枠線で示されます。トピック、ドキュメント、承認、モデルはすべて、テーブル、フォーム、ポップアップ、3Dビューア、PDFビューアを含めてキーボードとスクリーンリーダーで操作できます。アイコンのみのボタンにも、スクリーンリーダーが読み上げる名前が付くようになり、[インターフェース言語](https://support.catenda.com/ja/articles/4670248-推奨言語の変更)でその名前が表示されます。エラーメッセージと成功メッセージも読み上げられます。
 
-**色覚異常モード** [アカウント ページ](https://support.catenda.com/ja/articles/6880968-アカウントページ) の「色覚」の下で、色覚異常モードから選択できます。これらは、プロタノピア、デューテラノピア、トリタノピアです。各モードは、区別しやすい色パレットを使用しており、「標準」はデフォルトの色を保持しています。
+**色覚補助モード** [アカウントページ](https://support.catenda.com/ja/articles/6880968-アカウントページ)の「Color vision」で、プロタノピア、ドイテラノピア、トリタノピアから選択できます。各モードは区別しやすい配色を使用し、「Standard」はデフォルトの色を維持します。
 
 ![標準、プロタノピア、デューテラノピア、トリタノピアのパレットを使用した色覚設定](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/02-accessibility.png)
+
+### 1.3 **空のドキュメントを作成**
+
+[ドキュメントページ](https://support.catenda.com/ja/articles/8204673-ドキュメントページ)の新規メニューに、新しいアクション**空のドキュメントを作成**が追加されました。これは名前とファイルタイプを持つが、リビジョンのないドキュメントを作成します。名前は事前に決めておき、その後、別のユーザーに最初のリビジョンのアップロードを依頼できます。モデルにリンクされた空のドキュメントは、テンプレートプロジェクトで**Models (no revisions)**が選択されている場合、新しいプロジェクトにコピーされます。[空のドキュメントの作成](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_708d59beec)について詳しくはこちら。
+
+### 1.4 **Office 365編集**
+
+Catenda Hub内のWord、Excel、PowerPointファイルを、Office on the webアプリでブラウザー上から編集できるようになりました。ファイルはCatenda Hub内に残るため、ダウンロード、編集、再アップロードの必要がなくなります。各ユーザーは初回編集時に、自身のMicrosoft 365職場アカウントでサインインします。編集にはOffice on the webアプリを含むMicrosoft 365ライセンスが必要です。一部の組織では、[CatendaでのOffice 365編集の許可](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda)に記載されているとおり、まずMicrosoft Entra IDでアプリの承認が必要です。
 
 ## 2. **更新された機能**
 
 ### 2.1 **承認の改善**
 
-**クリック可能な承認ステップ**承認の上部にある [ステップ リボン](https://support.catenda.com/ja/articles/12495212-承認依頼のステップ-リボン) のステップをクリックできるようになりました。ステップをクリックすると、そのステータス、レビュー チーム、日付が表示されます。現在のステップは緑色のアウトラインのままなので、レビューが実際にどこにあるかは明確になります。
+**クリック可能な承認ステップ**承認の上部にある[ステップリボン](https://support.catenda.com/ja/articles/12495212-承認依頼のステップ-リボン)のステップをクリックできるようになりました。ステップをクリックすると、そのステータス、レビューチーム、日付が表示されます。現在のステップは緑色の枠線を維持するため、レビューが実際にどの段階にあるかが分かりやすくなっています。
 
-**切り替え後のクローズされたレガシー承認**レガシー承認から新しい承認ワークフローに切り替えたプロジェクトは、[承認ページ](https://support.catenda.com/ja/articles/12495047-承認ページ) でクローズされたレガシー承認を確認できるようになりました。これらの承認のドキュメント化と監査証跡は、切り替え後も維持されます。
+**切り替え後の旧承認の表示**旧承認から新しい承認ワークフローに切り替えたプロジェクトでは、完了した旧承認を[承認ページ](https://support.catenda.com/ja/articles/12495047-承認ページ)で表示できるようになりました。切り替え後も、それらの承認のドキュメントと監査証跡は維持されます。
 
 ### 2.2 **コレクション内の共有リビジョン**
 
-[コレクション](https://support.catenda.com/ja/articles/6344318-コレクションページ) は共有リビジョンをサポートするようになりました。これはユーザーから長年リクエストされていた機能であり、コレクションで使用できる用途を広げています。
+[コレクション](https://support.catenda.com/ja/articles/6344318-コレクションページ)で共有リビジョンがサポートされるようになりました。これはユーザーからの長年の要望で、コレクションの用途が広がります。
 
 ### 2.3 **Catenda AI Connect**
 
-Catenda AI Connectが更新されました。変更内容は[Catenda AI Connect変更履歴](https://support.catenda.com/ja/articles/17778717-catenda-ai-connect-チェンジログ) _(AI Connectのお客様向け)_ に記載されています。
+Catenda AI Connectが更新され、変更内容は[Catenda AI Connect変更履歴](https://support.catenda.com/ja/articles/17778717-catenda-ai-connect-チェンジログ)に記載されています _（AI Connectのお客様向け）_。
 
 ### 2.4 **3D ビューア**
 
-**パフォーマンス** 3D ビューアの新バージョンは、特に読み込み中により高速にモデルを読み込み、より少ないメモリを使用します。これにより、以前よりも大規模なプロジェクトを開くことが可能になります。測定ツールはより高速に応答し、大規模なプロジェクトではあまりフリーズしません。モデルはブラウザのズームレベルに関係なく、常に鮮明です。[3D ビューア設定](https://support.catenda.com/ja/articles/5784718-3d-ビューア設定)の表示品質設定は名前が変更され、動作が異なります。デフォルトは現在、適応品質です。
+**パフォーマンス** 3Dビューアの新バージョンでは、特に読み込み時に、モデルの読み込みが高速になり、メモリ使用量が減りました。これにより、以前よりも大規模なプロジェクトを開けるようになりました。測定ツールの応答速度が向上し、大規模プロジェクトでのフリーズも減りました。モデルは、ブラウザーのどのズームレベルでも鮮明に表示されます。[3Dビューア設定](https://support.catenda.com/ja/articles/5784718-3d-ビューア設定)の表示品質設定は名称が変更され、動作も変わりました。デフォルトは現在「Adaptive quality」です。
 
-**配置**配置テーブルから、[クリッピング平面](https://support.catenda.com/ja/articles/4670253-切断面)を[配置](https://support.catenda.com/ja/articles/4670327-スライディング-プレーン-ドロップダウン)上の特定のポイントに直接送信できるようになりました。平面を手動で作成してドラッグする必要がなくなりました。断面が配置に沿ってある位置の正確な距離も表示されます。距離を入力すると、断面がそこに直接移動します。
+**位置合わせ**位置合わせテーブルから、[クリッピング平面](https://support.catenda.com/ja/articles/4670253-切断面)を[位置合わせ](https://support.catenda.com/ja/articles/4670327-スライディング-プレーン-ドロップダウン)上の点へ直接送れるようになりました。平面を作成して手作業でドラッグする必要はありません。断面が位置する位置合わせ上の正確な距離も表示されます。距離を入力すると、断面がその位置へ直接移動します。
 
 **公開ブックマーク**測定ツールと[クリッピング平面](https://support.catenda.com/ja/articles/4670253-切断面)は、[公開ブックマーク](https://support.catenda.com/ja/articles/8471481-ブックマークコンテンツページ)で使用できるようになりました。
 
 ### 2.5 **ドキュメント ビューア言語**
 
-[ドキュメント ビューア](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)は、ユーザーアカウントで設定された[インターフェース言語](https://support.catenda.com/ja/articles/4670248-推奨言語の変更)に従うようになり、サポートされているすべての言語で動作します。
+[ドキュメントビューア](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)は、対応するすべての言語で、ユーザーアカウントに設定された[インターフェース言語](https://support.catenda.com/ja/articles/4670248-推奨言語の変更)に従うようになりました。
 
 ### 2.6 **通知**
 
-[アカウント通知ページ](https://support.catenda.com/ja/articles/7439223-アカウント通知ページ)、[プロジェクト通知ページ](https://support.catenda.com/ja/articles/4670295-プロジェクト通知ページ)、および右上隅のベルから開くポップアップが再構築されました。
+[アカウント通知ページ](https://support.catenda.com/ja/articles/7439223-アカウント通知ページ)、[プロジェクト通知ページ](https://support.catenda.com/ja/articles/4670295-プロジェクト通知ページ)、右上のベルから開くポップアップが再構築されました。
+
+### 2.7 **IFCインポートエラー**
+
+IFCファイルをインポートできない場合、Catenda Hubは無効であることだけでなく、何が問題なのかを表示するようになりました。[モデルページ](https://support.catenda.com/ja/articles/4670286-モデルページ)で、エラーのあるリビジョンにカーソルを合わせると、エラーメッセージが表示されます。メッセージには、どのIFC形式のルールに違反しているかが示されます。その下には、問題のあるIFCファイル内の行と、インポートが受け付けない部分の下線が表示されます。
+
+![IFCファイルの行を含む、モデルページの無効なIFCリビジョンのエラーメッセージ](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/03-ifc-error-message.png)
+
+このメッセージは、インポートが最初に検出した問題を示します。IFCファイルには複数の問題が含まれる場合があるため、修正したファイルを再アップロードすると、次の問題が表示されることがあります。インポート処理は、IFCファイルの無効な部分の多くをすでに自動的に修正しています。それでも正常にインポートできないファイルを報告していただくことは、インポートがその問題も修正できるよう学習する助けとなるため、引き続き有益です。
+
+リビジョンの処理中は、同じカーソル合わせで、そのステータスと処理の進行状況が表示されます。処理の開始タイミングはシステムの負荷によって異なります。処理が開始されると、所要時間はIFCファイルの複雑さによって決まります。
+
+![処理中のリビジョンのステータスと進行状況](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **オンデマンド機能の有効化**
 
@@ -27078,15 +27571,15 @@ Catenda AI Connectが更新されました。変更内容は[Catenda AI Connect�
 
 ### 3.2 **レポートエディター**
 
-トピックとドキュメントのレポートテンプレートを作成すると、プロジェクトメンバーはテーブルからトピックまたはドキュメントを選択し、レポートアクションを使用してレポートを生成できます。レポートページは、進行中のプロジェクトで有効化をリクエストできるオンデマンド機能です。この機能が有効になっているテンプレートプロジェクトをもとに作成された新規プロジェクトでは、この機能は有効になっていません。トピックとドキュメントには、それぞれ別々のテンプレートを作成できます。承認からも、[レポート作成アクション](https://support.catenda.com/ja/articles/13973721-レポート作成アクション) _(レポートエディターのお客様向け)_ を使用してレポートを作成できます。プロジェクトでテンプレートが利用可能な場合、選択したトピックやドキュメントに対してレポートアクションを使用し、選択したテンプレートに基づいてレポートを生成できます。ページ上で異なる値をどのように表示するかについては、Catendaがサポートを提供しています。会社向けにカスタマイズしたレポートが必要な場合は、コンサルタントをご紹介し、支援を受けられるようにいたします。トピック、ドキュメント、承認のサンプルレポートが、[既製のレポートテンプレート](https://support.catenda.com/ja/articles/17778911-既製のレポートテンプレート) _(レポートエディターのお客様向け)_ で利用可能になりました。レポートエディターの仕組みについては、[レポートエディター](https://support.catenda.com/ja/articles/17778656-レポートエディター) _(レポートエディターのお客様向け)_ をご覧ください。
+トピックおよびドキュメント用のレポートテンプレートを作成すると、プロジェクトメンバーはテーブルからトピックまたはドキュメントを選択し、レポートアクションを使用してレポートを生成できます。レポートページは、進行中のプロジェクトで有効化をリクエストできるオンデマンド機能です。この機能が有効になっているテンプレートプロジェクトを基に作成された新しいプロジェクトでは、この機能は有効になっていません。トピック用とドキュメント用に、別々のテンプレートを作成できます。[レポートアクションを作成](https://support.catenda.com/ja/articles/13973721-レポート作成アクション) _（レポートエディターのお客様向け）_を使用して、承認からレポートを作成することもできます。プロジェクトでテンプレートが利用可能な場合、選択したトピックおよびドキュメントに対してレポートアクションを使用し、選択したテンプレートに基づいてレポートを生成できます。ページ上で異なる値をどのように表示するかについては、Catendaがサポートを提供します。御社専用のカスタムレポートが必要な場合は、コンサルタントをご紹介できます。トピック、ドキュメント、承認のサンプルレポートが、[既製のレポートテンプレート](https://support.catenda.com/ja/articles/17778911-既製のレポートテンプレート) _（レポートエディターのお客様向け）_で利用できるようになりました。レポートエディターの動作については、[レポートエディター](https://support.catenda.com/ja/articles/17778656-レポートエディター) _（レポートエディターのお客様向け）_を参照してください。
 
 ### 3.3 **Catenda for Power BI（オンデマンド）**
 
-Catenda for Power BIのオンデマンド版が利用可能になりました。他のオンデマンド機能と同じ方法でリクエストできます。その目的については、[Catenda for Power BI (オンデマンド)の紹介](https://support.catenda.com/ja/articles/17778865-catenda-for-power-bi-on-demand-の紹介) _(Power BI オンデマンドを検討中のサインイン済みのお客様向け)_ に記載されています。セットアップ方法については、[Catenda for Power BI (オンデマンド)](https://support.catenda.com/ja/articles/17778868-catenda-for-power-bi-オンデマンド) _(Power BI オンデマンドをご利用の企業向け)_ に記載されています。
+Catenda for Power BIのオンデマンド版が利用可能になりました。他のオンデマンド機能と同じ方法でリクエストできます。その用途は[Catenda for Power BI（オンデマンド）の概要](https://support.catenda.com/ja/articles/17778865-catenda-for-power-bi-on-demand-の紹介) _（Power BI On Demandを確認中のサインイン済みのお客様向け）_に記載されています。設定方法は[Catenda for Power BI（オンデマンド）](https://support.catenda.com/ja/articles/17778868-catenda-for-power-bi-オンデマンド) _（Power BI On Demandの企業向け）_に記載されています。
 
 ### 3.4 **Catenda Desktop Connector for System Images（オンデマンド）**
 
-Catenda Desktop Connector for System Imagesのオンデマンド版が利用可能になりました。他のオンデマンド機能と同じ方法でリクエストできます。その目的については、[Catenda Desktop Connector for System Imagesの紹介](https://support.catenda.com/ja/articles/17778688-catenda-desktop-connector-for-system-images-の概要) _(システムイメージパッケージを検討中のサインイン済みのお客様向け)_ に記載されています。セットアップ方法については、[Catenda Desktop Connector for System Images (オンデマンド)](https://support.catenda.com/ja/articles/17778690-システムイメージ用-catenda-desktop-connector-オンデマンド) _(システムイメージパッケージを提供されたユーザー向け)_ に記載されています。
+Catenda Desktop Connector for System Imagesのオンデマンド版が利用可能になりました。他のオンデマンド機能と同じ方法でリクエストできます。その用途は[Catenda Desktop Connector for System Imagesの概要](https://support.catenda.com/ja/articles/17778688-catenda-desktop-connector-for-system-images-の概要) _（システムイメージパッケージを確認中のサインイン済みのお客様向け）_に記載されています。設定方法は[Catenda Desktop Connector for System Images（オンデマンド）](https://support.catenda.com/ja/articles/17778690-システムイメージ用-catenda-desktop-connector-オンデマンド) _（システムイメージパッケージを提供された方向け）_に記載されています。
 
 ## 4. **コクリエーションプログラム**
 
@@ -27100,7 +27593,7 @@ Catenda ライセンスの連絡先は、コクリエーションプログラム
 
 ### 4.2 **Catenda モバイル**
 
-[Catenda Mobile](https://support.catenda.com/ja/articles/17601630-catendaモバイルアプリをダウンロード)は、スマートフォンおよびタブレット向けの新しいモバイルアプリで、iPhoneおよびiPadではTestFlight経由、AndroidではGoogle Playから、早期アクセス版として提供されています。トピック、ロケーション、フォーム、ドキュメントを扱い、今後は[Catenda Site](https://support.catenda.com/ja/articles/6530821-モバイルアプリ-catenda-site-をダウンロード)のすべての機能に加え、さらに多くの機能が追加される予定です。トピックとドキュメントは、ユーザーがメンバーとして参加しているすべてのプロジェクトで利用できます。フォームとロケーションは、有効化されたプロジェクトでのみ利用でき、現時点では共同開発プログラムの顧客のプロジェクトに限られます。
+[Catenda Mobile](https://support.catenda.com/ja/articles/17601630-catendaモバイルアプリをダウンロード)は、スマートフォンおよびタブレット向けの新しいモバイルアプリです。iPhoneおよびiPadではTestFlight経由、AndroidではGoogle Play経由で早期アクセス版として提供されています。トピック、ロケーション、フォーム、ドキュメントに対応しており、今後は[Catenda Site](https://support.catenda.com/ja/articles/6530821-モバイルアプリ-catenda-site-をダウンロード)のすべての機能に加え、さらに多くの機能が提供される予定です。ユーザーがメンバーであるすべてのプロジェクトで、トピックとドキュメントを利用できます。フォームとロケーションは、有効化されたプロジェクトでのみ利用でき、現時点ではコ・クリエーションプログラムに参加しているお客様のプロジェクトのみが対象です。
 
 アプリはまだ最終版ではなく、かなり変更される可能性があります。Catenda Site は引き続き並行して使用でき、Catenda Mobile にまだない機能が必要な場合に使用するアプリです。
 
@@ -27932,6 +28425,55 @@ Revit LT が[サードパーティ アドインまたはプラグイン](https:/
 
 このパッケージの使用を開始する前に、これらのツールが個々のユーザーではなく、アプリケーションであるかのようにプロジェクト内でアクションを有効にするという警告が発行されます。大きな機能には大きな責任が伴います。削除などのアプリケーション レベルで実行されるアクションは、標準ユーザー アクションとは異なる方法で処理されます。アプリケーションによって削除された要素またはデータは復元できません。これらのツールをプロジェクト環境内で使用する場合は、細心の注意が必要です。API アクセスまたは Dynamo パッケージをリクエストするには、[support@catenda.com](mailto:support@catenda.com) またはプラットフォームの右上の黒いチャット バブル経由でお問い合わせください。
 
+# Catenda SharePoint アプリのトラブルシューティング
+
+> Publish to Catenda が SharePoint で表示されない、何もしない、または AADSTS50105 で終了する場合に確認すべき事項と、組織の IT チームに送信するテキスト。
+
+**Publish to Catenda** は、次の四つの条件がそろうと機能します。SharePoint 管理者がアプリを有効にし、その API アクセスを承認しています。サイト所有者がアプリをサイトに追加しています。Microsoft Entra ID で、ユーザーにアプリの使用が許可されています。初回は、各ユーザーが自身の Catenda アカウントも接続します。
+
+## 1. **問題**
+
+### 1.1 **Publish to Catenda が表示されない**
+
+このアプリはまだサイトに追加されていないか、インストール中です。サイト所有者が[CatendaSP アプリの追加と削除](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除)に記載の手順でアプリを追加します。追加直後は、インストールに時間がかかる場合があります。
+
+### 1.2 **Publish to Catenda は表示されるが接続しない**
+
+このアプリの API アクセスが承認されていません。その場合、ボタンとウェブパーツは表示されますが、Catenda とデータをやり取りできません。SharePoint 管理者が[API アクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載の手順で承認します。
+
+### 1.3 **AADSTS50105**
+
+ユーザーには **Publish to Catenda** ボタンが表示されますが、クリックするとエラー `AADSTS50105` で終了します。アプリはサイトで有効になっていますが、ユーザーが Entra ID の **Catenda SharePoint** の担当者に設定されていません。管理者が、[ユーザーとグループの追加](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#add-users-and-groups)に記載の手順で、ユーザー、またはユーザーが所属するグループを追加します。
+
+### 1.4 **AADSTS7000112**
+
+組織の Microsoft Entra ID で、このアプリのサインインがオフになっています。管理者が[サインインを再びオンにする](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id#turn-sign-in-back-on)に記載の手順でオンに戻します。
+
+## 2. **IT チームに送信するテキスト**
+
+サイト所有者またはユーザーは、このテキストをコピーし、必要事項を記入して、組織の IT チームに送信できます。
+
+```
+件名: Request: Catenda SharePoint app
+
+お疲れ様です、
+
+Catenda SharePoint アプリを使用して、当社の SharePoint サイトのファイルを Catenda に公開したいと考えています。動作させるには、当社の Microsoft 365 で以下の設定が必要です:
+
+[ ] Catenda SharePoint アプリが SharePoint 管理センターで有効になっていること
+[ ] Catenda の API アクセスが SharePoint 管理センターの Advanced > API access で承認されていること
+[ ] Microsoft Entra ID の Catenda SharePoint エンタープライズアプリケーションで "Assignment required" が有効になっている場合、私のアカウント、または私が所属するグループが担当者として割り当てられていること
+
+サイト: [site URL]
+表示されているメッセージ(ある場合): [message]
+
+SharePoint 管理センターの手順:
+https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする
+
+よろしくお願いいたします。
+[Your name]
+```
+
 # Catenda Site - トラブルシューティング
 
 ## 1. ネットワークに接続していない
@@ -27968,6 +28510,64 @@ Catenda Site で行われた変更が他のセッションで表示されない�
 1. デバイスのリストからスマートフォンまたはタブレットを選択し、**インストール**を再度選択します。
 
 アプリはスマートフォンまたはタブレットが次にインターネットに接続したときにインストールされます。その後、デバイス自体の Google Play から Catenda Site を更新、削除、再インストールできます。スマートフォンまたはタブレットがデバイスのリストにない場合は、[support@catenda.com](mailto:support@catenda.com) のサポートにお問い合わせください。
+
+# Catenda での Office 365 編集のトラブルシューティング
+
+> Catenda Hub 内の Word、Excel、PowerPoint ファイルを編集できない場合のエラーメッセージの意味と、組織の IT チームに送信するテキストについて説明します。
+
+Catenda Hub で Word、Excel、PowerPoint ファイルを編集するには、ユーザーの Microsoft 365 アカウントが必要です。編集できない場合、ユーザーに表示されるメッセージに原因が示されます。これらの大半は、[Catenda での Office 365 編集を許可する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) に記載のとおり、組織の IT チームが解決します。
+
+## 1. **エラーメッセージ**
+
+### 1.1 **管理者による承認が必要**
+
+組織内のユーザーは、アプリを自分で承認できない場合があります。管理者が、[組織全体に対して承認する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) の説明に従ってアプリを承認します。
+
+### 1.2 **AADSTS50105**
+
+このアプリは特定のユーザーに制限されており、このユーザーは対象に含まれていません。管理者が、[特定のユーザーまたはグループに制限する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups) の説明に従って、ユーザー、またはそのユーザーが所属するグループを追加します。
+
+### 1.3 **ファイルが読み取り専用で開く**
+
+ユーザーの Microsoft 365 ライセンスには Office apps on the web での編集が含まれていないか、ユーザーは Catenda Hub でファイルを閲覧のみできます。編集可能なライセンスは [要件](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements) に記載されています。
+
+### 1.4 **白い画面またはサインインのループ**
+
+ブラウザーが、エディターに必要なコンテンツをブロックしています。`*.office.com`、`*.catenda.com`、`login.microsoftonline.com` のサードパーティ Cookie を許可し、Catenda のポップアップ ブロッカーと広告ブロッカーを無効にしてください。ファイアウォールまたはプロキシによってエディターがブロックされている場合もあります。エディターに必要な Microsoft のドメインは、[Catenda Hub に必要なその他のドメイン](https://support.catenda.com/ja/articles/13927294-ネットワークの推奨設定#domains) に記載されています。
+
+### 1.5 **AADSTS7000112**
+
+アプリのサインインが、組織の Microsoft Entra ID で無効になっています。管理者が、[サインインを再度有効にする](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id#turn-sign-in-back-on) の説明に従ってサインインを再度有効にします。
+
+## 2. **IT チームに送信するテキスト**
+
+編集できないユーザーは、このテキストをコピーし、必要事項を記入して、組織の IT チームに送信できます。
+
+```
+Subject: 承認リクエスト: Catenda Hub Office Integration
+
+お疲れさまです。
+
+Catenda Hub 内で Word、Excel、PowerPoint ファイルを編集しようとしていますが、当社の Microsoft 365 設定によりブロックされています。表示されるメッセージは次のとおりです:
+
+[ ] "管理者による承認が必要": このアプリを当社の組織で承認する必要があります
+[ ] "AADSTS50105": 私のアカウントをこのアプリに割り当てる必要があります
+[ ] "AADSTS7000112": 当社の組織ではこのアプリのサインインが無効になっています
+[ ] ファイルが読み取り専用で開く: 私のライセンスには Office apps on the web での編集が含まれていない可能性があります
+
+アプリについて:
+- 名前: Catenda Hub Office Integration
+- 発行元: Catenda AS (Microsoft 認定発行元)
+- アクセス許可: User.Read (サインインとプロファイルの読み取り) および offline_access (提供済みデータへのアクセスの維持)、どちらも委任されたアクセス許可
+- ファイルは Catenda に保存されたままです。このアプリは当社のメール、OneDrive、SharePoint にはアクセスしません。
+
+グローバル管理者またはクラウド アプリケーション管理者は、当社の組織向けにこのアプリを承認できます。Catenda Hub で Word、Excel、PowerPoint ファイルを編集用に開き、発行元が Catenda AS であることを確認し、表示された場合は "組織に代わって同意する" を選択して、[承認] をクリックしてください。
+
+または Entra 管理センターで: エンタープライズ アプリケーション > Catenda Hub Office Integration > アクセス許可 > 管理者の同意を付与
+
+よろしくお願いします。
+[お名前]
+```
 
 # Desktop Connector - すべてのフォルダがダウンロードされていません
 

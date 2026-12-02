@@ -38,6 +38,8 @@ Open dit menu en klik op bewerken om een gedeelde map van een van uw SharePoint 
 
 > **Opmerking:** Voor een map om in deze lijst te worden weergegeven, moet deze in SharePoint op openbaar worden ingesteld
 
+Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) plakt de bibliotheekmaker de URL van de SharePoint-site in plaats van deze uit een lijst te kiezen.
+
 ### 2.4 **Toegangscontrole**
 
 Hier kunt u bepalen wie deze bibliotheek in uw project mag openen.
@@ -54,7 +56,7 @@ Klik op de knop Nieuwe bibliotheek om een nieuwe bibliotheek te maken
 
 ### 4.1 **Opgeslagen filters**
 
-Klik [hier](https://support.catenda.com/nl/articles/8551755-filterresultaten-beperken) voor meer informatie over hoe u een set filters opslaat
+Klik [hier](https://support.catenda.com/nl/articles/8551755-filterresultaten-beperken) voor meer informatie over het opslaan van een set Filters
 
 ### 4.2 **Niet gekoppeld -** `link=unlinked`
 
@@ -100,7 +102,7 @@ Als objecten aan uw documenten zijn gekoppeld, kunt u hier het aantal gekoppelde
 
 ## 6. **Rechts informatiemenu**
 
-Als u een document in de documentlijst selecteert, is het rechtermenu mogelijk gesloten. U kunt op de informatieknop rechtonder op de [documentbanner](https://support.catenda.com/nl/articles/8461918-documentbanner-navigatie) klikken om dit menu uit te vouwen.
+Wanneer u voor het eerst een document selecteert in de documentlijst, is het rechtermenu mogelijk gesloten. U kunt op de informatieknop rechtsonder in de [documentbanner](https://support.catenda.com/nl/articles/8461918-documentbanner-navigatie) klikken om dit menu uit te vouwen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -114,4 +116,22 @@ Nadat u een document hebt geopend, ziet u het menu Onderwerpen. Hier kunt u uw S
 
 ## 7. **Machtigingen**
 
-Wanneer documenten worden geüpload van een SharePoint-documentbibliotheek naar Catenda, wordt de SharePoint REST-API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze rechten standaard aan spfx-oplossingen worden verleend, hoeft er geen aanvullende toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang krijgt tot de Catenda-backend. Er worden alleen gedelegeerde rechten gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren.
+Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze machtigingen standaard aan spfx-solutions zijn toegekend, hoeft er geen extra toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang heeft tot de Catenda-backend. Er worden alleen gedelegeerde machtigingen gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
+
+## 8. **Beperkte SharePoint-toegang**
+
+Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. Een Catenda-organisatie kan vragen dat de SharePoint-bibliotheken in haar projecten beperkte toegang gebruiken. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend. Zonder deze optie kan Catenda elke site lezen die de aangemelde bibliotheekmaker kan lezen. Beperkte toegang past bij een IT-afdeling die apps alleen de toegang geeft die ze nodig hebben.
+
+De optie wordt ingesteld per Catenda-organisatie, voor elk project dat die organisatie bezit, als [een organisatie-instelling](https://support.catenda.com/nl/articles/8224886-organisatieopties#restricted-sharepoint-access). Een bedrijf met meerdere Catenda-organisaties stelt deze in voor elke organisatie die projecten met SharePoint-bibliotheken bezit.
+
+### 8.1 **Een site toekennen**
+
+Voordat een site gedeeld kan worden, kent de Microsoft 365-beheerder de beperkte app **Bimsync Sharepoint Library (Restricted access)** toegang tot die site toe, met de machtiging _Sites.Selected_. Wanneer de bibliotheekmaker toegang verleent, toont Microsoft deze beperkte app met een kortere lijst machtigingen.
+
+### 8.2 **De site kiezen**
+
+Onder **Gedeelde map** in de bibliotheekinstellingen plakt de bibliotheekmaker het adres van de SharePoint-site, gekopieerd uit de browser terwijl de site geopend is. De instellingenpagina herinnert eraan dat de beheerder eerst die site moet toekennen. Zodra de site is gevonden, worden de documentbibliotheek en de map zoals gebruikelijk gekozen.
+
+### 8.3 **Bestaande bibliotheken**
+
+Een SharePoint-bibliotheek die was verbonden voordat beperkte toegang was ingesteld, wordt opnieuw verbonden. De bibliotheekmaker verleent opnieuw toegang in de bibliotheekinstellingen en plakt de site-URL. Hetzelfde geldt wanneer beperkte toegang weer wordt uitgeschakeld.

@@ -38,6 +38,8 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 > **注:** フォルダがこのリストに表示されるには、SharePointで公開に設定する必要があります
 
+[制限付きSharePointアクセス](#restricted-sharepoint-access)を使用すると、ライブラリの作成者は、一覧から選択する代わりにSharePointサイトのURLを貼り付けます。
+
 ### 2.4 **アクセス制御**
 
 ここで、プロジェクト内のこのライブラリにアクセスできるユーザーを決定できます。
@@ -54,7 +56,7 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ### 4.1 **保存済みフィルタ**
 
-[ここ](https://support.catenda.com/ja/articles/8551755-フィルター結果の制限)をクリックして、フィルタセットを保存する方法の詳細をご覧ください
+[こちら](https://support.catenda.com/ja/articles/8551755-フィルター結果の制限)をクリックして、フィルターのセットを保存する方法の詳細をご確認ください
 
 ### 4.2 **リンクなし -** `link=unlinked`
 
@@ -100,7 +102,7 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ## 6. **右側の情報メニュー**
 
-ドキュメントをドキュメントリストで最初に開いて選択すると、右側のメニューが閉じている場合があります。[ドキュメントバナー](https://support.catenda.com/ja/articles/8461918-ドキュメントバナー-ナビゲーション)の右下にある情報ボタンをクリックして、このメニューを展開できます。
+ドキュメントリストでドキュメントを初めて選択するとき、右側のメニューが閉じている場合があります。[ドキュメントバナー](https://support.catenda.com/ja/articles/8461918-ドキュメントバナー-ナビゲーション)の右下にある情報ボタンをクリックすると、このメニューを展開できます。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -114,4 +116,22 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ## 7. **権限**
 
-SharePoint のドキュメントライブラリから Catenda にドキュメントをアップロードする際には、SharePoint REST API（[pnpjs](https://pnp.github.io/pnpjs/) ライブラリ経由）が使用されます。これらの権限は spfx ソリューションに標準で付与されているため、追加の許可は必要ありません。アプリが Catenda バックエンドにアクセスするには、以下の許可が必要になります。以下のスコープを持つ委任されたアクセス許可のみが使用されます：_[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーの Catenda プロジェクトへのドキュメント共有を承認するためにのみ使用されます。
+SharePointドキュメントライブラリからCatendaにドキュメントをアップロードする際は、([pnpjs](https://pnp.github.io/pnpjs/)ライブラリを介して)SharePoint REST APIが使用されます。これらの権限はspfx-solutionsにOOTBで付与されるため、追加の付与は必要ありません。Catendaバックエンドにアクセスするために、アプリには以下の権限が必要です。委任権限のみが次のスコープで使用されます: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーのCatendaプロジェクトへのドキュメント共有の承認のみに使用されます。[制限付きSharePointアクセス](#restricted-sharepoint-access)の場合、_Sites.Read.All_の代わりに_[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_が使用されます。
+
+## 8. **制限付きSharePointアクセス**
+
+制限付きSharePointアクセスは、エンタープライズのお客様にご利用いただけます。Catendaの組織は、プロジェクト内のSharePointライブラリに制限付きアクセスを使用するよう要求できます。その場合、Catendaは、会社のMicrosoft 365管理者が付与したSharePointサイトのみを読み取ります。これがない場合、Catendaは、サインインしたライブラリ作成者が読み取れるすべてのサイトを読み取ることができます。制限付きアクセスは、アプリに必要なアクセス権のみを付与するIT部門に適しています。
+
+この設定は、Catenda組織ごとに、その組織が所有するすべてのプロジェクトに対して、[組織のオプション](https://support.catenda.com/ja/articles/8224886-組織オプション#restricted-sharepoint-access)として設定されます。複数のCatenda組織を持つ企業は、SharePointライブラリを持つプロジェクトを所有する各組織でこの設定を行います。
+
+### 8.1 **サイトの付与**
+
+サイトを共有する前に、Microsoft 365管理者は、_Sites.Selected_権限を使用して、制限付きアプリ\*\*Bimsync Sharepoint Library (Restricted access)\*\*に、そのサイトへのアクセスを付与します。ライブラリ作成者がアクセスを付与する際、Microsoftには、権限の少ないこの制限付きアプリが表示されます。
+
+### 8.2 **サイトの選択**
+
+ライブラリ設定の**共有フォルダー**で、ライブラリ作成者は、サイトを開いたブラウザーからコピーしたSharePointサイトのアドレスを貼り付けます。設定ページには、管理者がまずそのサイトを付与する必要があることが表示されます。サイトが見つかると、通常どおりドキュメントライブラリとフォルダーを選択します。
+
+### 8.3 **既存のライブラリ**
+
+制限付きアクセスが設定される前に接続されたSharePointライブラリは、再度接続する必要があります。ライブラリ作成者は、ライブラリ設定で再度アクセスを付与し、サイトのURLを貼り付けます。制限付きアクセスがオフに戻された場合も同様です。

@@ -38,6 +38,8 @@ Klikk på blyantsymbolet for å endre navn på dette biblioteket.
 
 > **Merknad:** For at en mappe skal vises i denne listen, må den være satt til offentlig i SharePoint
 
+Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) limer den som oppretter biblioteket inn nettadressen til SharePoint-nettstedet i stedet for å velge det fra en liste.
+
 ### 2.4 **Tilgangskontroll**
 
 Her kan du bestemme hvem som har tillatelse til å få tilgang til dette biblioteket i prosjektet ditt.
@@ -100,7 +102,7 @@ Hvis noen objekter har blitt koblet til dokumentene dine, vil du kunne se antall
 
 ## 6. **Høyre informasjonsmeny**
 
-Når du først åpner og velger et dokument i dokumentlisten, kan høyre meny være lukket. Du kan klikke på informasjonsknappen nederst til høyre på [dokumentbanneret](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon) for å utvide denne menyen.
+Når du først åpner og velger et dokument i dokumentlisten, kan høyremenyen være lukket. Du kan klikke på informasjonsknappen nederst til høyre i [dokumentbanneret](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon) for å utvide denne menyen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -114,4 +116,22 @@ Etter at du åpner et dokument, vil du kunne se saksmenyalternativet. Her vil du
 
 ## 7. **Tillatelser**
 
-Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til SPFx-løsninger OOTB, trenger ingen ekstra tillatelse å gis. Følgende tillatelser vil være nødvendige for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun for å viderefør deling av dokumenter til brukerens Catenda-prosjekt.
+Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til spfx-solutions OOTB, må det ikke gjøres noen ekstra tillegg. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
+
+## 8. **Begrenset SharePoint-tilgang**
+
+Begrenset SharePoint-tilgang er tilgjengelig for bedriftskunder. En Catenda-organisasjon kan be om at SharePoint-bibliotekene i prosjektene sine bruker begrenset tilgang. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til. Uten dette kan Catenda lese alle nettsteder som den innloggede personen som oppretter biblioteket kan lese. Begrenset tilgang passer for en IT-avdeling som gir apper kun den tilgangen de trenger.
+
+Innstillingen angis per Catenda-organisasjon, for alle prosjekter som organisasjonen eier, som [et organisasjonsvalg](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#restricted-sharepoint-access). Et selskap med flere Catenda-organisasjoner angir den for hver organisasjon som eier prosjekter med SharePoint-bibliotek.
+
+### 8.1 **Gi tilgang til et nettsted**
+
+Før et nettsted kan deles, gir Microsoft 365-administratoren den begrensede appen **Bimsync Sharepoint Library (Restricted access)** tilgang til nettstedet, med _Sites.Selected_-tillatelsen. Når den som oppretter biblioteket gir tilgang, viser Microsoft denne begrensede appen med en kortere liste over tillatelser.
+
+### 8.2 **Velge nettstedet**
+
+Under **Shared folder** i bibliotekinnstillingene limer den som oppretter biblioteket inn adressen til SharePoint-nettstedet, kopiert fra nettleseren mens nettstedet er åpent. Innstillingssiden minner dem om at administratoren må gi tilgang til nettstedet først. Når nettstedet er funnet, velges dokumentbiblioteket og mappen som vanlig.
+
+### 8.3 **Eksisterende biblioteker**
+
+Et SharePoint-bibliotek som ble koblet til før begrenset tilgang ble aktivert, må kobles til på nytt. Den som oppretter biblioteket gir tilgang igjen i bibliotekinnstillingene og limer inn nettstedsadressen. Det samme gjelder når begrenset tilgang slås av igjen.

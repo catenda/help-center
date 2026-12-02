@@ -572,7 +572,7 @@ Sommige items worden verplicht wanneer een ander item is ingeschakeld, zoals in 
 
 ### 5.1 **Modellen (geen revisies)**
 
-De modellen van het templateproject worden zonder hun revisies gekopieerd, dus ze zijn leeg en klaar om nieuwe revisies te ontvangen. _Selectie:_ Optioneel
+De modellen van het template-project worden zonder hun revisies gekopieerd, zodat ze leeg zijn en klaar om nieuwe revisies te ontvangen. De documenten zonder revisies die aan deze modellen zijn gekoppeld, worden samen met hen gekopieerd. _Selectie:_ Optioneel
 
 ### 5.2 **Labels**
 
@@ -592,7 +592,7 @@ De Topic boards van het templateproject worden met hun statussen en typen gekopi
 
 ### 5.6 **Mappenstructuur**
 
-De namen en structuur van de mappen van het templateproject worden zonder hun Documenten gekopieerd. _Vereiste toegang:_ Volledige toegang tot het templateproject _Selectie:_ Optioneel
+De namen en structuur van de mappen van het template-project worden gekopieerd zonder hun documenten. [Lege documenten](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_9315fd3ce5) die niet aan een model zijn gekoppeld, worden ook niet gekopieerd. Lege documenten die aan een model zijn gekoppeld, worden alleen gekopieerd wanneer **Modellen (zonder revisies)** is geselecteerd. _Vereiste toegang:_ Volledige toegang tot het template-project _Selectie:_ Optioneel
 
 ### 5.7 **Configuratie documentstatus**
 
@@ -615,7 +615,7 @@ Wanneer deze optie niet is ingeschakeld, krijgt het nieuwe project in plaats daa
 
 ### 5.9 **Meta data, naamgevingsafspraken en QR code**
 
-De [mapconfiguratie](https://support.catenda.com/nl/articles/12302595-mapconfiguratie-documentinstellingen) van het templateproject wordt gekopieerd: de aangepaste velden, naamgevingsafspraken en QR code-stempelinstellingen. Aangepaste velden kunnen in issues worden weergegeven en in naamgevingsafspraken worden gebruikt. _Selectie:_ Optioneel
+De [mapconfiguratie](https://support.catenda.com/nl/articles/12302595-mapconfiguratie-documentinstellingen) van het template-project wordt gekopieerd: de aangepaste velden, naamgevingsafspraken en QR-codestempelinstellingen. Aangepaste velden kunnen in issues worden getoond en in naamgevingsafspraken worden gebruikt. _Selectie:_ Optioneel
 
 ### 5.10 **Topic templates**
 
@@ -1610,21 +1610,21 @@ Binnen geautoriseerde volume-gebaseerde instellingen kunnen projecten worden ove
 
 # Organisatieopties
 
-Het is mogelijk om de volgende opties voor uw organisatie in te stellen. Deze opties zijn van toepassing op alle projecten die eigendom zijn van de organisatie.
+Organisaties worden ingesteld door Catenda en hun opties worden gewijzigd door de Catenda-support. U kunt de volgende opties voor uw organisatie laten instellen. Deze opties gelden voor alle projecten die eigendom zijn van de organisatie.
 
 ## 1. **Profiel**
 
-Neem contact op met ondersteuning via de zwarte chatknop naast uw profielfoto in de rechterbovenhoek of via [support@catenda.com](mailto:support@catenda.com) als u de naam van uw organisatie wilt wijzigen.
+Neem contact op met de support via de zwarte chatknop naast uw profielfoto rechtsboven of via [support@catenda.com](mailto:support@catenda.com) als u de naam van uw organisatie wilt wijzigen.
 
 ## 2. **Plan**
 
-Neem contact op met [sales@catenda.com](mailto:sales@catenda.com) voor vragen over uw plan. Uw plan bepaalt hoeveel projecten u op een bepaald moment in een organisatie kunt hebben. Uw plan bepaalt ook wanneer nieuwe projecten verlopen.
+Neem contact op met [sales@catenda.com](mailto:sales@catenda.com) voor vragen over uw abonnement. Uw abonnement bepaalt hoeveel projecten u tegelijkertijd binnen een organisatie kunt hebben. Uw abonnement bepaalt ook wanneer nieuwe projecten verlopen.
 
 ## 3. **Standaardinstellingen voor nieuwe projecten**
 
 ### 3.1 Optie voor documentdownload-titel
 
-De optie Documenttitel downloaden bepaalt welke bestandsnaam een gedownload bestand krijgt. U kunt het bestand zijn [revisienaam](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina#h_01e7f2d654) laten behouden, of u kunt de naam van het document in Catenda gebruiken. Dit kan nuttig zijn in combinatie met de naamconventie en voor het overschrijven van Documenten met dezelfde naam in plaats van elke keer met een ander revisienummer.
+De optie voor de downloadtitel van documenten bepaalt welke bestandsnaam een gedownload bestand krijgt. U kunt het bestand zijn [revisienaam](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina#h_01e7f2d654) laten behouden, of u kunt de naam van het document in Catenda gebruiken. Dit kan nuttig zijn in combinatie met de naamgevingsafspraak en om documenten met dezelfde naam te overschrijven, in plaats van elke keer een ander revisienummer te gebruiken.
 
 De optie is een van de standaardwaarden voor nieuwe projecten. Wanneer de organisatie deze wijzigt, geldt de wijziging alleen voor projecten die daarna worden gemaakt. Bestaande projecten behouden de instelling die ze al hebben.
 
@@ -1666,19 +1666,7 @@ Met de optie **Revisiebestandsnaam** behoudt een bestand dat met een onduidelijk
 
 Quarantaineafhandeling voor geïnfecteerde bestanden in eigendomprojjecten. Als een document als geïnfecteerd wordt gedetecteerd, kan het standaard worden gedownload. De gebruiker ontvangt een waarschuwing dat dit document een virus bevat. Er kan een optie per organisatie worden ingesteld zodat niemand, zelfs niet beheerders, geïnfecteerde documenten kan downloaden.
 
-**Opties:** _Waarschuwing bij download_ - standaard
-
-**Download blokkeren**
-
-### 3.6 **Modellen als Documenten**
-
-Als deze functie is ingeschakeld, hebben alle nieuwe projecten die in de organisatie worden gemaakt, de functie [Modellen als Documenten](https://support.catenda.com/nl/articles/8064548-modellen-als-documenten) ingeschakeld.
-
-> **Opmerking:** 24 november: Deze functie wordt ingeschakeld voor alle nieuwe organisaties. We zullen de oude weergave ongeveer een jaar ondersteunen voordat alle projecten worden gemigreerd.
-
-### 3.7 **Optie voor documentupload als concept**
-
-Als de goedkeuringsstroom is ingeschakeld en er conceptstatussen in documentinstellingen zijn, wordt het selectievakje "als concept uploaden" standaard ingeschakeld bij documentupload. Op aanvraag kan dit selectievakje standaard uitgeschakeld worden voor alle projecten in een organisatie.
+**Opties:** Waarschuwen bij downloaden - standaard downloaden blokkeren
 
 ## 4. **Leden**
 
@@ -1686,7 +1674,7 @@ Gebruikers kunnen als leden of eigenaren van een organisatie worden toegevoegd.
 
 ### 4.1 **Eigenaren**
 
-Eigenaren van organisaties kunnen een overzicht van de organisatie zien in het [organisatiegebruikersvenster](http://hub.catenda.com/orgs). In dit gereedschap kunnen zij het volgende doen: Projecten verplaatsen naar andere organisaties die zij eigenaar zijn (Archieven zijn vaak afzonderlijke organisaties) Nieuwe projecten maken in de organisatie als uw plan dit toestaat. Projecten verwijderen die eigendom zijn van de organisatie. Organisatieleden aan projecten toevoegen zonder hen uit te nodigen. Gebruikers uitnodigen voor organisatieprojecten zonder deel uit te maken van het project. Het wordt aanbevolen dat organisatie-eigenaren gering in aantal blijven, aangezien projecten niet vaak hoeven te worden verplaatst.
+Eigenaren van organisaties kunnen een overzicht van de organisatie zien in de [organisatietool](http://hub.catenda.com/orgs). In deze tool kunnen zij: projecten verplaatsen naar andere organisaties die zij beheren (archieven zijn vaak aparte organisaties); nieuwe projecten binnen de organisatie aanmaken als uw abonnement dit toestaat; projecten die eigendom zijn van de organisatie verwijderen; leden van de organisatie aan projecten toevoegen zonder ze uit te nodigen; gebruikers uitnodigen voor projecten van de organisatie zonder dat ze deel hoeven uit te maken van het project. Het wordt aanbevolen om het aantal organisatie-eigenaren beperkt te houden, omdat projecten niet vaak verplaatst hoeven te worden.
 
 ### 4.2 **Leden**
 
@@ -1696,37 +1684,43 @@ Leden van organisaties kunnen eenvoudig door organisatie-eigenaren aan de projec
 
 ### 5.1 **Afdwingen dat alle gebruikers MFA vereisen**
 
-Ondernemingsklanten kunnen de afdwinging van MFA voor gebruikers die aan hun projecten deelnemen aanvragen. Met deze optie moeten alle gebruikers MFA hebben ingesteld om deel te nemen aan projecten die eigendom zijn van uw organisatie.
+Bedrijfsklanten kunnen het afdwingen van MFA aanvragen voor gebruikers die deelnemen aan hun projecten. Met deze optie moeten alle gebruikers MFA hebben ingesteld om deel te nemen aan projecten die eigendom zijn van uw organisatie. Een bedrijf met meerdere organisaties is het best af met het afdwingen van MFA voor al die organisaties, omdat een reeks projecten maar zo veilig is als de zwakste schakel.
 
 ### 5.2 **Interne SSO-gebruikers vereisen geen MFA**
 
-Enterprise-klanten kunnen een verzoek indienen om [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) in te stellen. Hieraan zijn kosten verbonden, omdat onze ontwikkelaars enige tijd nodig hebben om de configuratie in te stellen.
+Deze optie wordt samen met **Afdwingen dat alle gebruikers MFA vereisen** ingesteld. Personen die inloggen via [single sign-on (SSO)](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso) op de eigen domeinen van de organisatie slaan dan Catenda MFA over en loggen in met de eigen inlogprocedure van de organisatie. Of voor die inlog MFA vereist is, wordt ingesteld in de eigen identity provider van de organisatie. Alle anderen gebruiken nog steeds Catenda MFA in de projecten van de organisatie.
 
-_Wat doet deze regel?_ Standaard worden gebruikers die zich aanmelden met SSO en gebruikers die zich normaal aanmelden op dezelfde manier behandeld. Als MFA voor een organisatie wordt afgedwongen, moeten zowel normale gebruikers als SSO-gebruikers de MFA-code invoeren om zich aan te melden en toegang te krijgen tot het project. Als deze optie voor een organisatie is ingeschakeld, hoeven SSO-gebruikers geen MFA te gebruiken voor toegang tot het project. Normale gebruikers zouden nog steeds de MFA-code moeten invoeren, terwijl SSO-gebruikers zich zonder de code zouden kunnen aanmelden.
+### 5.3 **Vereisen dat niet-SSO-gebruikers MFA hebben**
 
-_Wat is SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) stelt de gebruiker in staat eenmaal in te loggen en toegang te krijgen tot diensten zonder opnieuw authenticatiefactoren in te voeren. Met deze optie kun je ervoor zorgen dat gebruikers van je organisatie geen MFA hoeven in te stellen. Gebruikers van andere organisaties die deel uitmaken van de projecten van je organisatie moeten nog steeds MFA hebben ingeschakeld als de bovenstaande optie is ingeschakeld.
+Iedereen die inlogt met een Catenda-wachtwoord gebruikt Catenda MFA in de projecten van de organisatie. Iedereen die inlogt via SSO slaat Catenda MFA over en logt in met de eigen inlogprocedure van het bedrijf, of ze nu van de eigen domeinen van de organisatie komen of van een ander bedrijf. Deze optie past bij een organisatie waarvan de projecten personen van andere bedrijven bevatten die via de eigen SSO van hun bedrijf inloggen, zoals consultants of wederverkopers. Door deze optie te kiezen vertrouwt de organisatie erop dat elk bedrijf waarvan personen voor haar projecten worden uitgenodigd, MFA correct heeft ingesteld in de eigen identity provider. Of die bedrijven MFA vereisen, en hoe, is hun eigen beslissing.
 
-_SSO instellen:_ Het is mogelijk om SSO in te stellen met elke SSO-provider, aangezien het een gestandaardiseerd proces is. Hieronder vindt u enkele van de meest voorkomende SSO-providers:
+Lees meer over [welke MFA-optie bij welke situatie past](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso#sso-and-mfa).
 
-_Microsoft Active Directory:_ Om SSO met Microsoft Active Directory te configureren, moet een nieuwe Azure Enterprise Application in de Azure AD-omgeving worden geconfigureerd. Dit is meestal de systeembeheerder van de organisatie die deze configuratie uitvoert. In de Azure AD-omgeving moeten de volgende velden met SAML-authenticatie door de systeembeheerder worden ingevuld: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) Dit XML-bestand kan worden gedownload, maar doorgaans mag alleen de URL in het veld worden geplakt. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) Deze link mag ook in het veld worden geplaatst en is niet toegankelijk door deze in een browser te openen. Nadat de identiteitsprovider is geconfigureerd, verzendt deze een POST-aanvraag naar dit eindpunt. Als dit eindpunt vanuit een normale browser (GET-aanvraag) of via een POST-aanvraag zonder de juiste gegevens wordt aangeroepen, laadt de pagina niet. Sign-on URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) Dit is de aanmeldpagina die vóór het verlenen van toegang tot Catenda naar de geconfigureerde identiteitsprovider wordt omgeleid.
-
-Als dat klaar is, moet uw systeembeheerder contact met ons opnemen met de App Federation Metadata URL en Federation Metadata XML voor de nieuwe toepassing.
-
-**GSuite:** Stel SSO in zoals in [dit artikel](https://support.google.com/a/answer/12032922?hl=en)
-
-**Testgebruikers:** Nadat de SSO-instelling is geconfigureerd, dient u een lijst met testgebruikers in te dienen waarvoor SSO eerst kan worden ingeschakeld, zodat u kunt zien hoe SSO voor hen werkt. Nadat de testgebruikers zijn getest, kunnen de overige gebruikers worden ingeschakeld.
-
-**Zwart- en Whitelist:** Het is ook mogelijk een zwart/witlijst in te stellen: Bijvoorbeeld: Alle gebruikers behalve: X, Y enzovoort mogen zich aanmelden met SSO of, Alleen X, Y enzovoort mogen zich aanmelden met SSO Deze informatie zal naast het XML-bestand zoals hierboven aangegeven moeten worden verstrekt.
-
-### 5.3 **Functie voor openbaar delen uitschakelen**
+### 5.4 **Functie voor openbaar delen uitschakelen**
 
 Met deze optie kunt u de functie voor openbaar delen voor alle projecten in uw organisatie uitschakelen. Als deze optie is ingeschakeld, is het niet langer mogelijk om:
 
-- [Openbare URL's voor Opgeslagen views inschakelen](https://support.catenda.com/nl/articles/6423215-opgeslagen-views-korte-video).
-- [Openbare URL's voor Documentverzamelingen inschakelen](https://support.catenda.com/nl/articles/6344318-collectiespagina#h_c1e1a2a402).
-- [Documentverzamelingen per e-mail delen](https://support.catenda.com/nl/articles/6344318-collectiespagina#h_c1e1a2a402).
+- [Openbare URL's voor opgeslagen views inschakelen](https://support.catenda.com/nl/articles/6423215-opgeslagen-views-korte-video).
+- [Openbare URL's voor documentverzamelingen inschakelen](https://support.catenda.com/nl/articles/6344318-collectiespagina#h_c1e1a2a402).
+- [Documentverzamelingen delen via e-mail](https://support.catenda.com/nl/articles/6344318-collectiespagina#h_c1e1a2a402).
 
-## 6. **Domeinen**
+### 5.5 **Beperkte SharePoint-toegang**
+
+Met deze optie kunnen de [SharePoint-bibliotheken](https://support.catenda.com/nl/articles/5744548-sharepoint-bibliotheek#restricted-sharepoint-access) in de projecten van de organisatie met beperkte toegang worden verbonden. Deze optie is beschikbaar voor bedrijfsklanten. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend, in plaats van elke site die de maker van de bibliotheek kan lezen. De maker van de bibliotheek plakt de URL van de SharePoint-site in plaats van deze uit een lijst te kiezen. SharePoint-bibliotheken die waren verbonden voordat de optie werd ingesteld, worden door hun maker opnieuw verbonden.
+
+## 6. **Functies per project**
+
+Sommige functies worden voor één project ingeschakeld in plaats van voor de hele organisatie. Catenda-support schakelt ze in.
+
+### 6.1 **Rapportpagina**
+
+De [rapportpagina](https://support.catenda.com/nl/articles/12303098-rapportenpagina) is een On Demand-functie. Deze wordt ingeschakeld op verzoek van de organisatie die het project bezit, voor elk project, inclusief bouwprojecten.
+
+### 6.2 **Sitebeheer**
+
+Met sitebeheer voeg je de pagina's voor locatiestructuren en formulieren toe aan een project. Het is bedoeld voor co-creatiepartners, die helpen het te ontwikkelen, en voor personen die toegang hebben gekregen om het uit te proberen in een demoproject.
+
+## 7. **Domeinen**
 
 U kunt aanvragen dat een domein aan uw organisatie wordt toegevoegd. Als een domein bij uw organisatie is geregistreerd, wordt de optie "toevoegen van domein" weergegeven op de gebruikerspagina van uw organisatie in het [organisatiegebruikersvenster](http://hub.catenda.com/orgs). Hiermee kunt u gebruikers van uw organisatie aan uw projecten toevoegen zonder hen via [e-mailuitnodigingen](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) uit te nodigen. Als u een gebruiker van uw organisatie niet kunt vinden, is dit waarschijnlijk omdat ze nog geen Catenda-account hebben gemaakt en we ze niet in ons systeem hebben. Gebruikers van uw domein die nog geen account hebben, zullen op de [normale manier](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) moeten worden uitgenodigd, zodat zij het project kunnen verlaten en een account kunnen maken. Gebruikers van domeinen die niet zijn toegevoegd, moeten nog steeds met de reguliere [e-mailuitnodiging](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) worden uitgenodigd.
 
@@ -2363,6 +2357,87 @@ Zowel de velden voor toevoegen als verwijderen van leden gedragen zich op dezelf
 Als een geselecteerd team een ander rol heeft dan de geselecteerde rol, wordt de rol van het team bijgewerkt. Leden in de selectie 'lid toevoegen' die nog geen deel uitmaken van een team dat in de teamtabel is geselecteerd, worden aan dat team toegevoegd. Leden in de selectie 'lid verwijderen' die deel uitmaken van een team dat in de teamtabel is geselecteerd, worden uit dat team verwijderd.
 
 **Verwijderen heeft prioriteit** Ongeacht of het lid deel uitmaakt van het team of niet, als een lid in zowel de velden 'lid toevoegen' als 'lid verwijderen' is geselecteerd, wordt het lid uit alle geselecteerde teams verwijderd waarvan het deel uitmaakte en wordt het niet aan teams toegevoegd waarvan het geen deel van uitmaakte.
+
+# Single sign-on (SSO)
+
+> Hoe mensen inloggen bij Catenda Hub via de identity provider van hun bedrijf, hoe SSO wordt ingesteld en hoe SSO en MFA samenwerken in de projecten van een Catenda-organisatie.
+
+Met single sign-on (SSO) loggen mensen in bij Catenda Hub met hun bedrijfsaccount in plaats van met een Catenda-wachtwoord. De identity provider van hun bedrijf, zoals Microsoft Entra ID of Google Workspace, controleert wie zij zijn. SSO is beschikbaar voor enterprise-klanten.
+
+Twee dingen worden in dit artikel gemakkelijk door elkaar gehaald. Het **bedrijf** is het e-maildomein waarmee een persoon inlogt, en de bijbehorende identity provider. De **Catenda-organisatie** is de eigenaar van de projecten in Catenda Hub, en haar regels gelden voor iedereen in die projecten. SSO hoort bij het bedrijf, terwijl de MFA-regels bij de Catenda-organisatie horen.
+
+## 1. **Inloggen met SSO**
+
+SSO wordt ingesteld per e-maildomein, voor iedereen op dat domein of voor [sommige personen op dat domein](#test-users-and-who-uses-sso). Wanneer zo'n persoon zijn e-mailadres invoert op de [inlogpagina](https://support.catenda.com/nl/articles/7891486-aanmeldingspagina), verdwijnt het wachtwoordveld. Catenda Hub toont **Dit account gebruikt SSO. Klik op continue om in te loggen.** Met **Continue** opent de eigen inlogpagina van het bedrijf, en na het inloggen daar keert de persoon terug naar Catenda Hub.
+
+Een persoon logt één keer in per browsersessie. Zodra iemand is ingelogd met het bedrijfsaccount, ook in een andere applicatie, opent Catenda Hub meteen zonder opnieuw om het wachtwoord te vragen. Nadat de browser is gesloten en opnieuw geopend, moet de persoon opnieuw inloggen.
+
+De identity provider stuurt Catenda Hub het e-mailadres van de persoon. Dat adres moet exact overeenkomen met het e-mailadres van hun Catenda-account. Wanneer het bedrijf het e-mailadres of het domein van een persoon wijzigt, moet hun Catenda-account daarin mee veranderen.
+
+### 1.1 **Personen van andere bedrijven**
+
+Catenda-projecten bevatten vaak personen van andere bedrijven. Elke persoon logt in op de manier waarop hun eigen bedrijf is ingericht: via de eigen SSO van het bedrijf als die er is, en anders met hun Catenda-wachtwoord. Een uitnodiging voor een project verandert de manier van inloggen van een persoon niet.
+
+## 2. **Gebruikersaccounts**
+
+Catenda Hub houdt een eigen lijst met gebruikersaccounts bij, en SSO gebruikt het account met hetzelfde e-mailadres.
+
+### 2.1 **Zonder SCIM**
+
+Een persoon die nog geen Catenda-account heeft, maakt de eerste keer een account aan op de gebruikelijke manier, met een gebruikersnaam en wachtwoord. Vanaf de volgende keer logt hij of zij in via SSO. Organisatie-eigenaren kunnen de gebruikers van het bedrijf via de [gebruikerspagina](https://support.catenda.com/nl/articles/8508311-gebruikerspagina-organisatietool) toevoegen aan de projecten van de organisatie.
+
+### 2.2 **Met SCIM**
+
+Met SCIM kan de identity provider van het bedrijf de Catenda-accounts zelf aanmaken, bijwerken en verwijderen, via de SCIM API van Catenda. Het account bestaat dan al de eerste keer dat een persoon inlogt, zodat die meteen via SSO kan inloggen. Als iemand het bedrijf verlaat, wordt de toegang tot Catenda ook ingetrokken wanneer de persoon in de identity provider wordt verwijderd. SCIM is gekoppeld aan een Catenda-organisatie, en de domeinen die het beheert horen bij die organisatie. De SCIM API is voor ontwikkelaars beschreven op [developers.catenda.com](https://developers.catenda.com/).
+
+Lees meer over [inloggen en SCIM met Microsoft Entra ID](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id#users-in-catenda).
+
+## 3. **SSO en MFA**
+
+Een Catenda-organisatie kan multi-factor authentication (MFA) verplicht stellen in de projecten die zij bezit. De regel geldt voor iedereen die die projecten opent, ook voor personen van andere bedrijven. Personen die via SSO inloggen, gebruiken de eigen inlogprocedure van hun bedrijf. Of voor die inlog MFA vereist is, bepaalt hun bedrijf in de eigen identity provider.
+
+De drie MFA-opties zijn [organisatie-opties](https://support.catenda.com/nl/articles/8224886-organisatieopties#project-owner-rules) die Catenda-support instelt op verzoek van de organisatie.
+
+### 3.1 **Vereis voor alle gebruikers MFA**
+
+Iedereen die de projecten van de organisatie opent, gebruikt Catenda MFA. Deze optie past bij een organisatie waarin iedereen in de projecten inlogt met een Catenda-wachtwoord.
+
+### 3.2 **Interne SSO-gebruikers vereisen geen MFA**
+
+Deze optie wordt ingesteld samen met **Vereis voor alle gebruikers MFA**. Personen die via SSO inloggen op de eigen domeinen van de organisatie, slaan dan Catenda MFA over en loggen in met de eigen inlogprocedure van de organisatie. Of voor die inlog MFA vereist is, wordt ingesteld in de eigen identity provider van de organisatie. Alle anderen gebruiken Catenda MFA. Deze optie past bij een organisatie met een eigen SSO, waarbij niemand van een ander bedrijf in haar projecten via SSO inlogt.
+
+### 3.3 **Vereis MFA voor niet-SSO-gebruikers**
+
+Iedereen die inlogt met een Catenda-wachtwoord, gebruikt Catenda MFA. Iedereen die via SSO inlogt, slaat Catenda MFA over en logt in met de eigen inlogprocedure van het bedrijf, of ze nu van de eigen domeinen van de organisatie komen of van een ander bedrijf. Deze optie past bij een organisatie wier projecten personen van andere bedrijven bevatten, zoals consultants of resellers, die inloggen via de eigen SSO van hun bedrijf. Door deze optie te kiezen, vertrouwt de organisatie erop dat elk bedrijf waarvan de personen zij uitnodigt voor haar projecten MFA correct heeft ingesteld in de eigen identity provider. Of die bedrijven MFA vereisen, en hoe, is hun eigen beslissing.
+
+> **Belangrijk:** Controleer voordat MFA verplicht wordt of de projecten van de organisatie personen bevatten die inloggen via de SSO van een ander bedrijf. Deze personen behouden hun toegang tot de projecten alleen met **Vereis MFA voor niet-SSO-gebruikers**.
+
+## 4. **SSO instellen**
+
+SSO wordt op verzoek ingesteld voor enterprise-klanten, via contact met Catenda-support. Het werkt met elke identity provider die SAML ondersteunt, de standaard voor SSO.
+
+### 4.1 **Microsoft Entra ID**
+
+Microsoft Entra ID is de nieuwe naam van Azure Active Directory (Azure AD). De beheerder van het bedrijf maakt in Microsoft Entra ID een enterprise-applicatie voor Catenda aan, met SAML-inlog en deze waarden:
+
+- **Entity ID:** `https://hub.catenda.com/metadata.xml`
+- **Assertion Consumer Service (ACS)-URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
+- **Sign-on-URL:** `https://hub.catenda.com/signin`
+
+De ACS-URL accepteert alleen de inloggegevens van de identity provider, dus die geeft een foutmelding wanneer je hem in een browser opent. De beheerder stuurt Catenda-support daarna de **App Federation Metadata URL** en de **Federation Metadata XML** van de nieuwe applicatie.
+
+### 4.2 **Google Workspace**
+
+SSO met Google Workspace wordt ingesteld zoals Google beschrijft in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+
+### 4.3 **Testgebruikers en wie SSO gebruikt**
+
+SSO wordt eerst ingeschakeld voor een lijst met testgebruikers. Zodra zij succesvol zijn ingelogd, wordt het ingeschakeld voor de rest van het bedrijf.
+
+SSO kan ook beperkt worden, met een van deze lijsten die samen met de metadata worden verstuurd:
+
+- **Allow list:** alleen de personen op de lijst loggen in met SSO.
+- **Block list:** iedereen op het domein logt in met SSO, behalve de personen op de lijst.
 
 # Teampagina
 
@@ -4657,6 +4732,57 @@ Ga naar de opmaaktool in Archicad en importeer de BCF via de importopmaakinvoere
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/5fgdptf6/09-intro.png)
 
+# Beperk wie de Catenda SharePoint-app kan gebruiken
+
+> Hoe een Microsoft Entra ID-beheerder de Catenda SharePoint-app beperkt tot specifieke gebruikers en groepen, en wat de fout AADSTS50105 bij Publiceren naar Catenda betekent.
+
+De Catenda SharePoint-app voegt de knop **Publiceren naar Catenda** toe aan SharePoint-documentbibliotheken en Catenda-webparts aan SharePoint-pagina's. Inschakelen gebeurt in het SharePoint-beheercentrum, zoals beschreven in [Enabling the Catenda SharePoint app](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen). Dit artikel gaat over de Microsoft Entra ID-kant: wie de app kan gebruiken zodra deze is ingeschakeld.
+
+## 1. **De app tonen en gebruiken**
+
+SharePoint bepaalt waar de app wordt getoond. Zodra de app is ingeschakeld, kan elke siteeigenaar deze aan zijn site toevoegen, waarna de knop **Publiceren naar Catenda** verschijnt in de documentbibliotheken van die site. SharePoint heeft geen instelling om te beperken welke siteeigenaren een ingeschakelde app kunnen toevoegen.
+
+Entra ID bepaalt wie de app kan gebruiken. Wanneer **Toewijzing vereist** is ingeschakeld, kunnen alleen de gebruikers en groepen die aan de app zijn toegewezen zich via de app aanmelden. Alle anderen worden bij het aanmelden tegengehouden met de fout `AADSTS50105`, ook als de knop wel zichtbaar is. Wat u aan die fout kunt doen, staat beschreven in [Troubleshoot the Catenda SharePoint app](https://support.catenda.com/nl/articles/18706839-problemen-oplossen-voor-de-catenda-sharepoint-app).
+
+## 2. **Welke accounts Catenda bereiken**
+
+Om te kunnen publiceren, heeft de app het Catenda-account van de persoon nodig. De app meldt de persoon aan met hun Microsoft-werkaccount en zoekt het Catenda-account met hetzelfde e-mailadres op. Vervolgens geeft de persoon de app eenmalig toegang tot dat Catenda-account en kan hij of zij daarna publiceren.
+
+Het werkaccount bereikt Catenda alleen via die aanmelding, en Entra ID bepaalt wie zich mag aanmelden. Wanneer **Toewijzing vereist** is ingeschakeld, meldt Entra ID alleen de gebruikers en groepen aan die aan de app zijn toegewezen. Voor alle anderen worden geen accountgegevens met Catenda gedeeld en wordt niets gekoppeld aan een Catenda-account. Zo blijft de app beperkt tot de personen die publiceren, terwijl siteeigenaren de app nog steeds aan hun sites kunnen toevoegen.
+
+## 3. **Toewijzing vereisen**
+
+_Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+1. Meld u aan bij het [Microsoft Entra admin center](https://entra.microsoft.com).
+1. Ga naar **Enterprise-applicaties** > **Alle applicaties** en open **Catenda SharePoint**.
+1. Ga naar **Beheren** > **Eigenschappen**.
+1. Stel **Toewijzing vereist?** in op **Ja** en klik op **Opslaan**.
+
+![Toewijzing vereist ingesteld op Ja op de pagina Eigenschappen van een enterprise-applicatie](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/01-assignment-required.png)
+
+De schermafbeelding toont de app **Catenda Hub Office Integration**. De pagina **Eigenschappen** van **Catenda SharePoint** heeft dezelfde instelling op dezelfde plek.
+
+## 4. **Gebruikers en groepen toevoegen**
+
+_Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+Ga in **Catenda SharePoint** naar **Beheren** > **Gebruikers en groepen** en klik op **Gebruiker/groep toevoegen**.
+
+![Gebruiker/groep toevoegen op de pagina Gebruikers en groepen van een enterprise-applicatie](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/02-add-user-or-group.png)
+
+De schermafbeelding toont de app **Catenda Hub Office Integration**, en de pagina is hetzelfde voor **Catenda SharePoint**.
+
+Klik onder **Gebruikers en groepen** op **None Selected**. Selecteer de gebruikers of beveiligingsgroepen die de app mogen gebruiken en klik op **Selecteren**. Klik op **Toewijzen**.
+
+![Gebruikers en groepen selecteren op de pagina Toewijzing toevoegen](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/03-add-assignment.png)
+
+Een beveiligingsgroep houdt deze lijst kort: personen worden aan de groep toegevoegd en de groep wordt één keer toegewezen. Het maken van een beveiligingsgroep en de andere manieren waarop een groep met Catenda kan worden gebruikt, worden beschreven in [Use Entra ID security groups with Catenda](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda).
+
+## 5. **De app aan een site toevoegen**
+
+Het toevoegen van de app aan een SharePoint-site wordt gedaan door een siteeigenaar, zoals beschreven in [Adding and removing the CatendaSP app](https://support.catenda.com/nl/articles/9453368-de-catendasp-app-toevoegen-en-verwijderen). _Vereiste toegang:_ Siteeigenaar of sitecollectiebeheerder op de SharePoint-site
+
 # Bestandsbeoordeling in een beoordelingsaanvraag
 
 De bestandsbeoordeling voor een beoordelingsaanvraag kan worden geopend door op beoordeling of weergave te klikken op de beoordelingsaanvraagpagina. Dit is hoe de beoordelingspagina van een bestand in een beoordelingsaanvraag eruit kan zien voor projecten waarvoor gedeelde revisions na 2 oktober 2025 zijn ingeschakeld:
@@ -6340,7 +6466,7 @@ Als u geen schrijftoegang hebt tot de map of het document en u probeert een best
 
 > **Opmerking:** Het installatiebestand voor de plugin is te vinden in [dit artikel](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties).
 
-Als de Catenda SharePoint-toepassing aan een SharePoint-site is toegevoegd, kunnen bestanden van SharePoint naar Catenda worden gepubliceerd en kan de Catenda-documentstructuur in SharePoint worden weergegeven. Wanneer geconfigureerd, kan de toepassing er als volgt uitzien: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Dit artikel bevat informatie over hoe deze toepassing werkt Zie [hier](https://support.catenda.com/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen) voor meer informatie over hoe deze toepassing nuttig kan zijn. Zie [hier](https://support.catenda.com/nl/articles/9453368-de-catendasp-app-toevoegen-en-verwijderen) voor het toevoegen van de SharePoint-toepassing aan een site.
+Wanneer de Catenda SharePoint Application aan een SharePoint-site wordt toegevoegd, kunnen bestanden vanuit SharePoint naar Catenda worden gepubliceerd en kan de Catenda-documentstructuur in SharePoint worden bekeken. Wanneer de applicatie is geconfigureerd, kan deze er als volgt uitzien: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Dit artikel bevat informatie over hoe deze applicatie werkt Zie [hier](https://support.catenda.com/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen) voor meer informatie over hoe deze applicatie nuttig kan zijn. Zie [hier](https://support.catenda.com/nl/articles/9453368-de-catendasp-app-toevoegen-en-verwijderen) voor hoe je de SharePoint-applicatie aan een site toevoegt.
 
 ## 1. **Publiceren naar Catenda met het lijstcommando**
 
@@ -6413,6 +6539,8 @@ Door de app toegang tot uw account te geven, kunt u documenten van SharePoint na
 > **Opmerking:** Catenda heeft geen toegang tot uw SharePoint-documenten. Als u een document naar Catenda publiceert, ontvangt Catenda het in een eenrichtingstransactie.
 
 Als u de app geen toegang meer wilt geven tot uw Catenda-account, kunt u de toegang altijd intrekken op de [applicatiepagina](https://support.catenda.com/nl/articles/6880968-accountpagina#h_fd54e5a82e) van uw Catenda-account.
+
+Als **Publish to Catenda** eindigt in een fout vóór de Catenda-aanmelding, zoals `AADSTS50105`, moet een instelling in de Microsoft 365 van de organisatie worden gewijzigd. Wat je moet controleren en wat je aan het IT-team moet vragen, staat in [Problemen oplossen met de Catenda SharePoint-app](https://support.catenda.com/nl/articles/18706839-problemen-oplossen-voor-de-catenda-sharepoint-app).
 
 # Catenda Tekla Plugin
 
@@ -6778,13 +6906,9 @@ In de SharePoint Store kunt u ook naar de Catenda SharePoint-toepassing zoeken:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 De SharePoint Store-vermelding kan er ongeveer zo uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Normale SharePoint-gebruikers**
 
@@ -6792,17 +6916,15 @@ Normale SharePoint-gebruikers kunnen verzoeken om de Catenda SharePoint-app in t
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint-beheerders**
 
-Als beheerder in een SharePoint-omgeving kunt u de app inschakelen door op App aan site toevoegen te klikken. Hier wordt u gevraagd om gegevenstoegang te bevestigen.
+Als beheerder in een SharePoint-omgeving kunt u de app inschakelen door op Toevoegen aan Apps-site te klikken. Hier wordt u gevraagd de gegevenstoegang te bevestigen. _Vereiste toegang:_ [SharePoint Administrator](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#sharepoint-administrator) of Global Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Gegevenstoegang bevestigen**
 
-De app die u gaat inschakelen, heeft toegang tot gegevens via de identiteit van de persoon die deze gebruikt. Schakel deze app alleen in als u de ontwikkelaar of uitgever vertrouwt. De app heeft deze machtiging nodig om te weten welke bestanden van gebruikers moeten worden gepubliceerd wanneer zij ervoor kiezen deze te publiceren. Het eindpunt is: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+De app die u gaat inschakelen krijgt toegang tot gegevens met behulp van de identiteit van de persoon die deze gebruikt. Schakel deze app alleen in als u de ontwikkelaar of uitgever vertrouwt. De app heeft deze toestemming nodig om te bepalen welke bestanden van de gebruiker moeten worden gepubliceerd wanneer ze daarvoor kiezen. Het eindpunt is: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API-toegang**
 
@@ -6810,7 +6932,7 @@ Als API-toegang niet eerder is ingeschakeld, moet deze worden ingeschakeld om de
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Als u API-toegang wilt goedkeuren, gaat u naar de pagina API-toegang in uw admin center https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+Om API-toegang goed te keuren, gaat u naar de pagina **API-toegang** in het SharePoint-beheercentrum. Het adres van het beheercentrum is het eigen SharePoint-adres van de organisatie, met `-admin` toegevoegd na de tenantnaam.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -6834,11 +6956,13 @@ Klik in het volgende menu op Verwijderen
 
 Hoewel de Catenda-toepassing ingeschakeld kan zijn, kunnen gebruikers zich na verwijdering van deze toegang niet verbinden met Catenda.
 
+Wie in de organisatie de app mag gebruiken, wordt ingesteld in Microsoft Entra ID, zoals beschreven in [Beperken wie de Catenda SharePoint-app kan gebruiken](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken). Een beveiligingsgroep die is toegewezen aan de app, geeft een heel team in één keer toegang, zoals beschreven in [groepen voor de Catenda SharePoint-app](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#catenda-sharepoint).
+
 ## 3. **App-beschikbaarheid**
 
 ### 3.1 **Alleen deze app inschakelen**
 
-Deze optie schakelt de app in voor de SharePoint-omgeving, waardoor site-eigenaren in uw omgeving de app van de pagina Mijn apps aan hun site kunnen toevoegen. De app doet niets totdat deze aan een site wordt toegevoegd. Hoewel deze optie uitstekend is, kunt u, als u meer controle wilt over welke sites gebruikers Documenten naar Catenda kunnen publiceren, dit verwarrend maken voor gebruikers als sommige sites de optie hebben om te publiceren en andere niet. Voor nog meer controle kunt u de [app-catalogus van siteverzameling](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) inschakelen, waarmee u kunt kiezen welke apps site-eigenaren kunnen installeren. Met deze optie is de app ook standaard niet ingeschakeld op nieuwe sites, wat meer werk betekent om een nieuwe site te configureren wanneer deze wordt gemaakt.
+Met deze optie wordt de app ingeschakeld voor de SharePoint-omgeving, waardoor sitebeheerders binnen uw omgeving de app vanaf de pagina Mijn apps aan hun sites kunnen toevoegen. De app doet niets totdat deze aan een site is toegevoegd. Deze optie is handig, maar als u beter wilt bepalen vanaf welke sites gebruikers Documenten naar Catenda kunnen publiceren, kan het voor gebruikers verwarrend zijn als sommige sites wel en andere niet de mogelijkheid hebben om te publiceren. Voor nog meer controle kunt u de [sitecollectie-appcatalogus](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) inschakelen, waarmee u kunt bepalen welke apps sitebeheerders mogen installeren. Bij deze optie wordt de app ook niet standaard op nieuwe sites ingeschakeld, wat betekent dat het meer werk is om een nieuwe site te configureren wanneer deze wordt aangemaakt.
 
 ### 3.2 **Deze app inschakelen en aan alle sites toevoegen**
 
@@ -6850,7 +6974,7 @@ Met deze optie wordt de app ook aan Teams toegevoegd. Hierdoor kunnen gebruikers
 
 ## 4. **Apps beheren**
 
-Nadat u de app hebt ingeschakeld, kunnen SharePoint-beheerders uw app in het gebied Apps beheren zien. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Nadat u de app heeft ingeschakeld, kunnen SharePoint-beheerders uw app zien in het gebied Apps beheren.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -6876,7 +7000,7 @@ Voordat de app aan Teams kan worden toegevoegd, moet deze eerst aan alle sites w
 
 ## 5. **Verder lezen**
 
-Zie [hier](https://support.catenda.com/nl/articles/8396496-catenda-sharepoint-toepassing) voor informatie over hoe deze toepassing na de installatie werkt. Zie [hier](https://support.catenda.com/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen) voor meer informatie over hoe deze toepassing nuttig kan zijn.
+Zie [hier](https://support.catenda.com/nl/articles/8396496-catenda-sharepoint-toepassing) voor informatie over hoe deze toepassing werkt nadat deze is geïnstalleerd. Zie [hier](https://support.catenda.com/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen) voor meer informatie over hoe deze toepassing nuttig kan zijn. Zie [Catenda en Microsoft Entra ID](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id) voor elke Catenda-instelling in Microsoft Entra ID. Zie [Problemen oplossen met de Catenda SharePoint-app](https://support.catenda.com/nl/articles/18706839-problemen-oplossen-voor-de-catenda-sharepoint-app) wanneer **Publiceren naar Catenda** niet werkt.
 
 # De CatendaSP-app toevoegen en verwijderen
 
@@ -6896,13 +7020,9 @@ Dit brengt u naar het gedeelte Mijn apps van uw SharePoint App Store waar u op T
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 U kunt ook op de app-naam klikken om meer informatie over de app te krijgen en de app toe te voegen vanaf de winkelitempagina:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Klassieke ervaring**
 
@@ -6910,19 +7030,13 @@ Voor degenen die meer vertrouwd zijn met de klassieke SharePoint-ervaring kunt u
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 Dit brengt u naar het gedeelte Uw apps van uw Siteinhoud, wat er ongeveer als volgt kan uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 Als u op de app op deze pagina klikt, wordt deze aan uw site toegevoegd. Als u op App-gegevens klikt, gaat u naar het klassieke SharePoint Store-item, wat er ongeveer als volgt kan uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Als u op deze pagina op 'Aanvragen' klikt, wordt de app aan uw site toegevoegd.
 
@@ -6932,17 +7046,17 @@ Direct na het toevoegen van de Catenda Sharepoint-app verschijnt deze als een ge
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **Wat te vragen aan het IT-team**
 
-## 3. **App verwijderen**
+Het toevoegen van de app aan een site zorgt ervoor dat de knop **Publiceren naar Catenda** wordt weergegeven. Om de knop te laten werken, moet het IT-team van de organisatie ook de API-toegang van de app hebben goedgekeurd en de gebruikers van de site toestaan de app te gebruiken in Microsoft Entra ID. Het snelste is een beveiligingsgroep voor de gebruikers van de site, zoals beschreven in [groepen voor de Catenda SharePoint-app](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#catenda-sharepoint). Een tekst om naar hen te sturen staat in [Tekst om naar het IT-team te sturen](https://support.catenda.com/nl/articles/18706839-problemen-oplossen-voor-de-catenda-sharepoint-app#text-to-send-to-the-it-team).
 
-### 3.1 **Nieuwe ervaring**
+## 4. **App verwijderen**
+
+### 4.1 **Nieuwe ervaring**
 
 In de toekomst zal het mogelijk zijn om de app van een site te verwijderen vanuit het hamburgermenu in het gedeelte Siteinhoud van uw pagina.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 Momenteel is het alleen mogelijk om de app in de oude ervaring te verwijderen.
 
@@ -6952,13 +7066,11 @@ Klik op 'Terug naar klassieke SharePoint' of zoek de oudere ervaring aan de link
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Oude ervaring**
+### 4.2 **Oude ervaring**
 
 Om de Catenda-app te verwijderen, houdt u de muisaanwijzer over het app-item op de Siteinhoud-pagina. Klik op de drie puntjes die rechtsboven in de app worden weergegeven.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 Klik in het menu dat verschijnt op Verwijderen en de app wordt van de site verwijderd.
 
@@ -7138,13 +7250,23 @@ De documentenpagina is te vinden als het vierde item in het linkermenu van navig
 
 ## 1. **Acties voor nieuw item**
 
-De acties voor nieuw item kunt u vinden in de rechterbovenhoek van de pagina. Zie [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) voor wat de verschillende acties doen.
+De acties voor nieuwe items vindt u rechtsboven op de pagina. Zo kan het menu met acties voor nieuwe items eruitzien:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![Het menu met acties voor nieuwe items met Uploaden, Leeg document maken, Nieuwe map, Zip bestand uploaden en Mijn zip-uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| Actie                       | Wat het doet                                                                                                                             |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| [Uploaden](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_ff4085ad15)             | Uploadt nieuwe documenten of nieuwe revisies van bestaande documenten naar de map die open is.                           |
+| [Leeg document maken](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_708d59beec)  | Maakt een document met een naam en bestandstype maar zonder revisies, zodat er later een revisie in kan worden geüpload. |
+| [Nieuwe map](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_59ac33b1a8)           | Maakt een nieuwe map in de map die open is.                                                                              |
+| [Zip bestand uploaden](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_023d05d4ce) | Uploadt een zipbestand en pakt de mappen en documenten ervan uit in de map die open is.                                  |
+| [Mijn zip-uploads](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_3f925efa22)   | Toont een overzicht van eerdere zip-uploads.                                                                             |
+
+Het menu toont alleen de acties die de toegang tot de open map toestaat. Lees meer over [wat elke actie doet](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties).
 
 ## 2. **Zoek- of filteropties**
 
-Zie [hier](https://support.catenda.com/nl/articles/4670283-filteren-op-de-documentenpagina) om erachter te komen hoe u het best in de documentensectie kunt zoeken of filteren
+Zie [hier](https://support.catenda.com/nl/articles/4670283-filteren-op-de-documentenpagina) om te lezen hoe u het beste kunt zoeken of filteren in de sectie Documenten
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/03-search-or-filter-options.png)
 
@@ -7154,19 +7276,21 @@ Als er documentrijen in de documenttabel zijn geselecteerd, verschijnt er een in
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-In het rechtermenu kunt u informatie zien over:
+Het rechtermenu heeft de volgende secties:
 
-- Documentinformatie
-- Revisie-informatie
-- Toegangsbeheer
-- Openstaande goedkeuringen
-- Revisies
-- Geschiedenis
-- Collecties
-- Gekoppelde objecten
-- Onderwerpen
+| Sectie                       | Wat het toont                                                                                                                |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| [Documentinformatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_9785682557)  | De documentnaam, labels en waarden van aangepaste velden van het document.                                   |
+| [Revisie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_d63b860f40)  | Het revisienummer, de naam, de uitgever en de grootte van de laatste revisie.                                |
+| [Toegangscontrole](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_c393a69167)    | Wie welke toegang tot het document heeft.                                                                    |
+| [Open beoordeling](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_4481c86ded)    | De beoordelingsaanvragen waar het document deel van uitmaakt, op projecten met ingeschakelde statusworkflow. |
+| [Revisies](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_437f95fdee)            | Alle revisies in het document, die elk gedownload kunnen worden.                                             |
+| [Geschiedenis](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_259aa8ef98)        | De geschiedenis van het document.                                                                            |
+| [Bundels](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_00699f600c)             | De bundels waar het document deel van uitmaakt.                                                              |
+| [Gekoppelde objecten](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_32ad448036) | De objecten die aan het document zijn gekoppeld.                                                             |
+| [Onderwerpen](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_f013aa4b8d)         | Een topic-kaart voor elk topic waaraan het document is gerelateerd.                                          |
 
-Klik [hier](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina) voor meer informatie over het rechtermenu.
+De secties zijn afhankelijk van wat is geselecteerd. Lees meer over [het rechtermenu voor mappen en meerdere selecties](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina).
 
 ## 4. **Documenttabel**
 
@@ -7174,17 +7298,29 @@ De documenttabel kan er als volgt uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/05-documents-table.png)
 
-Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor meer informatie over hoe u met tabellen in Catenda kunt werken. Zodra een document of map wordt aangemaakt, wordt deze als rij in de documenttabel voor de persoon weergegeven.
+Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om meer te lezen over hoe u met tabellen in Catenda werkt. Zodra een document of map is aangemaakt, verschijnt het als rij in de documententabel voor de gebruiker.
 
 ### 4.1 **Geselecteerde itemacties**
 
-Na het selecteren van een elementrij verschijnen geselecteerde itemacties boven aan de documenttabel. Dit is hoe het menu voor geselecteerde itemacties kan uitzien:
+Nadat u een of meer rijen heeft geselecteerd, verschijnen de acties voor geselecteerde items bovenaan de documententabel. Zo kan het menu met acties voor geselecteerde items eruitzien:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![Het menu met acties voor geselecteerde items met Downloaden, Verplaatsen, Rapport maken, Koppelen, Ontkoppelen, Link kopiëren, Publiceren, Voorbeeld, Nieuwe revisie, Tekening maken en Verwijderen](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-Klik [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) voor meer informatie over de geselecteerde itemacties op de documentenpagina.
+| Actie                      | Wat het doet                                                                                                                     |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| [Downloaden](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_68ff63fb82)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
+| [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)       | Verplaatst de geselecteerde documenten en mappen naar een andere map.                                            |
+| [Rapport maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_845e918313)     | Maakt een rapport van de geselecteerde documenten op projecten met ingeschakelde rapportagepagina.               |
+| [Koppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)          | Koppelt de geselecteerde documenten aan de objecten die zijn geselecteerd in de <b>3</b>D Viewer.                |
+| [Ontkoppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)       | Verwijdert de koppeling tussen de geselecteerde Documenten en de objecten die zijn geselecteerd in de 3D Viewer. |
+| [Kopieer koppeling](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_894ecbd672) | Kopieert een koppeling die alleen de geselecteerde rijen toont.                                                  |
+| [Publiceren](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311)        | Publiceert de laatste gedeelde revisie in projecten waarin gedeelde statussen zijn ingeschakeld.                 |
+| [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5975cf1bba)         | Opent de geselecteerde documenten in een voorbeelddialoogvenster.                                                |
+| [Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e)    | Laadt een nieuwe revisie van het geselecteerde document op.                                                      |
+| [Tekening maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a942c53791)    | Zet een geselecteerd PDF-document om in een tekening in de 3D Viewer.                                            |
+| [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_b4e91f2bbe)       | Verwijdert de geselecteerde documenten en mappen na een bevestiging.                                             |
 
-Op projecten met de rapportenpagina ingeschakeld heeft het menu met acties voor geselecteerde items één extra optie wanneer alleen **Documenten** zijn geselecteerd: **Rapport maken**. Lees meer hierover in [Actie Rapport maken](https://support.catenda.com/nl/articles/13973721-rapportactie-maken) _(voor klanten van de rapporteditor)_.
+Het menu toont alleen de acties die van toepassing zijn op wat is geselecteerd en op de toegang daartoe. Lees meer over [wat elke actie doet](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b).
 
 ### 4.2 **Rijinhoud**
 
@@ -7194,7 +7330,7 @@ Wanneer de tabel voor het eerst wordt geladen, worden er tot 100 rijen weergegev
 
 **Maprij** Als u de inhoud van een maprij opent, wordt de tabel gewijzigd zodat de inhoud van die map op de documentenpagina wordt weergegeven.
 
-**Documentrij** Als u de inhoud van een documentrij opent, wordt het [documentvoorbeeld](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de nieuwste revisie van dat document geopend.
+**Documentrij** Wanneer je de inhoud van een documentrij opent, wordt het [voorbeeld van het document](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de laatste revisie van dat document geopend.
 
 **Afbeelding- of 3D-documentpictogrammen** Als u de inhoud van een afbeelding- of 3D-documentpictogram opent, wordt een pop-upvoorbeelddialoogvenster geopend. In het voorbeelddialoogvenster kunt u door afbeeldingen die momenteel in de tabel staan bladeren.
 
@@ -7202,7 +7338,7 @@ Wanneer de tabel voor het eerst wordt geladen, worden er tot 100 rijen weergegev
 
 ### 4.3 **Rijinhoud met statuswerkstroom -** Conceptrevisies
 
-Als u de inhoud van een documentrij met alleen conceptrevisies opent, wordt het [documentvoorbeeld](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de nieuwste conceptrevisie van het document geopend. Alleen gepubliceerde revisies kunnen in 3D worden geladen, dus totdat een revisie wordt gepubliceerd, zijn er geen 2D- en 3D-knoppen in de viewerkolom.
+Wanneer je de inhoud van een documentrij met alleen concept-revisies opent, wordt het [voorbeeld van het document](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de laatste concept-revisie van het document geopend. Alleen gepubliceerde revisies kunnen in 3D worden geladen, dus totdat een revisie is gepubliceerd, zijn er geen 2D- en 3D-knoppen in de kolom Viewer.
 
 Als u de inhoud van een documentrij met concept- en gepubliceerde revisies opent, wordt de nieuwste gepubliceerde revisie van het document geopend, zelfs als er nieuwere conceptrevisies zijn. De 2D- en 3D-weergaven van de nieuwste gepubliceerde revisie worden geopend, zelfs als er meer recente conceptrevisies zijn.
 
@@ -7212,7 +7348,7 @@ Als u de inhoud van een documentrij met concept- en gepubliceerde revisies opent
 
 Zonder toegang tot het weergeven van gedeelde revisies, wordt de nieuwste gepubliceerde revisie weergegeven. Zelfs als er meer recente gedeelde revisies zijn. _Vereiste toegang -_ Leestoegang tot het document
 
-**Documentinhoud** Als u de inhoud van een documentrij in het werkruimtetabblad opent, wordt het [documentvoorbeeld](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de nieuwste gedeelde revisie geopend, zelfs als revisies in het document eerder waren gepubliceerd.
+**Documentinhoud** Wanneer je de inhoud van een documentrij in het tabblad Werkruimte opent, wordt het [voorbeeld van het document](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de laatste gedeelde revisie geopend, ook als revisies in het document eerder zijn gepubliceerd.
 
 **2D- en 3D-knoppen voor modeldocumenten** De 2D- en 3D-weergaven van de nieuwste revisie waartoe een gebruiker toegang heeft, worden geopend.
 
@@ -7220,7 +7356,7 @@ Zonder toegang tot het weergeven van gedeelde revisies, wordt de nieuwste gepubl
 
 **Toegang** Rijen op de documentenpagina worden weergegeven op basis van de toegang tot het element. Documentrijen met minstens één gepubliceerde revisie worden weergegeven. _Vereiste toegang -_ Lezen
 
-**Documentinhoud** Als u de inhoud van een documentrij in het gepubliceerde tabblad opent, wordt het [documentvoorbeeld](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de nieuwste gepubliceerde revisie van het document geopend, zelfs als er nieuwere gedeelde revisies zijn.
+**Documentinhoud** Wanneer je de inhoud van een documentrij in het tabblad Gepubliceerd opent, wordt het [voorbeeld van het document](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van de laatste gepubliceerde revisie van het document geopend, ook als er nieuwere gedeelde revisies zijn.
 
 **2D- en 3D-knoppen voor modeldocumenten** De 2D- en 3D-weergaven van de nieuwste gepubliceerde revisie worden geopend, zelfs als er meer recente gedeelde revisies zijn.
 
@@ -7228,16 +7364,30 @@ Zonder toegang tot het weergeven van gedeelde revisies, wordt de nieuwste gepubl
 
 Sommige kolommen in de documenttabel zijn standaard ingeschakeld, terwijl andere kunnen worden verborgen en moeten worden ingeschakeld. Op basis van de geconfigureerde kolomvolgorde worden de eerste kolommen weergegeven, terwijl de tabel mogelijk naar opzij moet worden gescrolld om andere ingeschakelde kolommen weer te geven. De standaardvolgorde en zichtbaarheidsinstelling van de kolommen op de documentenpagina is als volgt:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>Kolommen van de documenttabel</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Selectievakje - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Klik op het selectievakje in deze kolom om een document aan uw selectie toe te voegen.</p><p>Zie <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board#h_e2ba9177de">selectieopties</a>.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>Naam </i>- <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>De naam van het document of de map.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisie - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Het revisienummer van de nieuwste revisie die in de tabel wordt weergegeven.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisienaam</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>De bestandsnaam van de nieuwste revisie die naar het document is geüpload.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Korte naam</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>De naam van het gekoppelde model op de modelenpagina en in de revisiekiezer van de 3D-viewer. Kan alleen op documenten worden geconfigureerd.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Status - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>De status van het document. Standaard leeg. Kan alleen op documenten worden geconfigureerd.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Grootte - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>De bestandsgrootte van het document. Leeg voor mappen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Labels - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>De labels die op het element zijn toegepast</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Aangemaakt</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Het lid dat het document heeft aangemaakt en wanneer het document is aangemaakt.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Gepubliceerd - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Het lid dat het document heeft gepubliceerd en wanneer het document is gepubliceerd.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Koppelingen - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Als objecten aan een document of map zijn gekoppeld, wordt een knop weergegeven met het aantal gekoppelde objecten. Klik op de knop om de objecten in 3D te selecteren.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Viewer - <i>Standaard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D-, 3D- en zoomknoppen voor omvang zijn beschikbaar voor 3D-documenten in deze kolom.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kolommen met aangepaste velden</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Één kolom per aangepast veld dat is geconfigureerd voor de huidige map.</p></td></tr></tbody></table></div>
+| Kolom                          | Standaard weergegeven | Omschrijving                                                                                                                                                                  |
+| ------------------------------ | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Selectievakje                  | Ja                    | Voegt het document toe aan de selectie. Zie [selectieopties](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board#h_e2ba9177de).                                                                          |
+| Naam                           | Ja                    | De naam van het document of de map.                                                                                                                           |
+| Revisie                        | Ja                    | Het revisienummer van de nieuwste revisie die in de tabel wordt weergegeven.                                                                                  |
+| Revisienaam                    | Nee                   | De bestandsnaam van de nieuwste revisie die naar het document is geüpload.                                                                                    |
+| Korte naam                     | Nee                   | De naam van het gekoppelde model op de modelenpagina en in de revisiekiezer van de 3D-viewer. Kan alleen op documenten worden geconfigureerd. |
+| Status                         | Ja                    | De status van het document. Standaard leeg. Kan alleen op documenten worden geconfigureerd.                                   |
+| Grootte                        | Ja                    | De bestandsgrootte van het document. Leeg voor mappen.                                                                                        |
+| Labels                         | Ja                    | De labels die aan het element zijn toegekend.                                                                                                                 |
+| Aangemaakt                     | Nee                   | Het lid dat het document heeft gemaakt en wanneer het is gemaakt.                                                                                             |
+| Gepubliceerd                   | Ja                    | Het lid dat het document heeft gepubliceerd en wanneer het is gepubliceerd.                                                                                   |
+| Koppelingen                    | Ja                    | Het aantal objecten dat aan een document of map is gekoppeld. Klik op de knop om de objecten in 3D te selecteren.                             |
+| Viewer                         | Ja                    | 2D-, 3D- en zoom-naar-omvang-knoppen voor 3D-documenten.                                                                                                      |
+| Kolommen met aangepaste velden | Nee                   | Één kolom per aangepast veld dat is geconfigureerd voor de huidige map.                                                                                       |
 
-Klik [hier](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina) voor meer informatie over de verschillende kolommen in de documenttabel.
+Lees meer over [de kolommen in de documententabel](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina).
 
 ## 5. **Subpagina's**
 
 De volgende pagina's zijn te vinden als subpagina's van de documentenpagina:
 
-- [collecties](https://support.catenda.com/nl/articles/6344318-collectiespagina)
-- [goedkeuringen](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy)
+- [bundels](https://support.catenda.com/nl/articles/6344318-collectiespagina)
+- [beoordelingen](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy)
 - [instellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen)
 
 # Documentenpagina - Catenda Mobile
@@ -12471,6 +12621,109 @@ Zorg ervoor dat u een streepje _( - )_ tussen de twee [blokken](https://support.
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/getb0xqv/04-separator.png)
 
 Raadpleeg het volgende artikel om meer te weten te komen over naamgeving: [Geavanceerde naamgeving](https://support.catenda.com/nl/articles/7936947-geavanceerde-naamgevingsconventie)
+
+# Nieuwe itemacties
+
+> De acties in het menu voor nieuwe items op de documentenpagina waarmee nieuwe documenten, mappen en zip-uploads worden gemaakt
+
+De acties voor nieuwe items op de [documentenpagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) maken nieuwe documenten en mappen aan in de map die open is.
+
+![De documentenpagina met het geopende menu voor nieuwe items naast de plusknop](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/01-intro.png)
+
+De plusknop en de items van het hamburgermenu bevinden zich rechtsboven op de pagina en kunnen er ongeveer zo uitzien:
+
+![Het menu voor nieuwe items met Uploaden, Leeg document maken, Nieuwe map, Zip-bestand uploaden en Mijn zip-uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
+
+De acties die je hier vindt, hebben allemaal betrekking op het maken van nieuwe informatie. Welke van deze acties worden getoond, hangt af van je toegang tot de open map en van de instellingen van het project. [Acties voor geselecteerde items](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b) die betrekking hebben op bestaande items op de pagina, vind je ook bovenaan de lijst nadat een selectie is gemaakt.
+
+## 1. **Uploaden**
+
+Zowel de plusknop als de actie Uploaden openen het menu 'een document uploaden'. Klik [hier](https://support.catenda.com/nl/articles/4670278-een-document-uploaden#h_00fa77db3e) om te zien hoe de uploaddialoog werkt. De uploaddialoog ziet er anders uit wanneer [gedeelde statussen](https://support.catenda.com/nl/articles/12495583-statuswerkstroom-documenten-instellingen#h_dd4ba77a98) zijn ingeschakeld in het project. _Vereiste toegang:_ Schrijftoegang tot de map waarin je je bevindt, of tot het document(en) of de map(pen) in de map waarin je je bevindt. Toegang tot [het uploaden van concept-revisies met alleen-lezentoegang](https://support.catenda.com/nl/articles/4670273-pagina-met-projectinstellingen#h_f82a1850f3) kan ook worden verleend in de projectinstellingen.
+
+## 2. **Leeg document maken**
+
+Met de actie Leeg document maken wordt een document zonder revisies toegevoegd aan de open map. Het document krijgt nu zijn naam en bestandstype, en de eerste revisie kan later worden geüpload.
+
+Dit is handig wanneer de maker wil bepalen hoe een document heet voordat iemand het uploadt. Vervolgens kan iemand anders worden gevraagd om een revisie naar het lege document te uploaden. Het document behoudt de naam die de maker eraan heeft gegeven.
+
+Documenten zonder revisies zijn in Catenda Hub niet nieuw. Wanneer er een model wordt aangemaakt op de [modellenpagina](https://support.catenda.com/nl/articles/9431936-acties-op-de-pagina-modellen), wordt een document zonder revisies gemaakt op de documentenpagina en aan dat model gekoppeld. De actie Leeg document maken maakt zo'n document zonder model.
+
+De dialoog Leeg document maken kan er ongeveer zo uitzien:
+
+![De dialoog Leeg document maken met de locatie, een veld Documentnaam en een lijst Bestandstype](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/03-create-empty-document.png)
+
+De dialoog toont de locatie van de map waarin het document wordt gemaakt. Voer een **Documentnaam** in en kies een **Bestandstype**. De knop **Maken** wordt beschikbaar zodra beide zijn ingevuld.
+
+Het bestandstype wordt aan de naam toegevoegd. Zoals de dialoog aangeeft, worden uploads aan een document gekoppeld op basis van de volledige naam, inclusief het bestandstype. _Vereiste toegang:_ Schrijftoegang tot de map waarin het document wordt gemaakt, of tot de documentenroot wanneer het op het hoogste niveau wordt gemaakt
+
+### 2.1 **Een bestandstype kiezen**
+
+Klik op **Bestandstype selecteren** om de lijst met bestandstypen te openen. Typ in het zoekveld om snel een bestandstype te vinden.
+
+![De geopende lijst Bestandstype met een zoekveld en de groepen Documenten en Tekeningen](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/04-choosing-a-file-type.png)
+
+De bestandstypen zijn als volgt gegroepeerd. Een vinkje geeft de bestandstypen aan die Catenda Hub kan voorvertonen zodra een revisie is geüpload naar het lege document.
+
+| Groep         | Bestandstype       | Catenda-voorbeeld |
+| ------------- | ------------------ | :---------------: |
+| Documenten    | PDF (.pdf)         |         ✓         |
+|               | Word (.docx)       |         ✓         |
+|               | Excel (.xlsx)      |         ✓         |
+|               | PowerPoint (.pptx) |         ✓         |
+| Tekeningen    | DWG (.dwg)         |         ✓         |
+|               | DXF (.dxf)         |         ✓         |
+|               | DGN (.dgn)         |         ✓         |
+| modellen      | IFC (.ifc)         |         ✓         |
+|               | IFC zip (.ifczip)  |         ✓         |
+|               | Revit (.rvt)       |                   |
+|               | Navisworks (.nwd)  |                   |
+|               | Navisworks (.nwc)  |                   |
+|               | ArchiCAD (.pln)    |                   |
+|               | Solibri (.smc)     |                   |
+| Puntenwolken  | E57 (.e57)         |         ✓         |
+|               | LAS (.las)         |         ✓         |
+| Stadsmodellen | GML (.gml)         |         ✓         |
+|               | GML zip (.gmlzip)  |         ✓         |
+| Afbeeldingen  | JPG (.jpg)         |         ✓         |
+|               | JPEG (.jpeg)       |         ✓         |
+|               | PNG (.png)         |         ✓         |
+|               | TIF (.tif)         |         ✓         |
+|               | TIFF (.tiff)       |         ✓         |
+| Anders        | ZIP (.zip)         |                   |
+
+Lees meer over [welke bestandstypen Catenda Hub kan voorvertonen](https://support.catenda.com/nl/articles/4670320-bestandstypen-bekijken-op-catenda-hub).
+
+Het bestandstype bepaalt wat je daarna met het lege document kunt doen. Een leeg document met het bestandstype `.ifc` of `.ifczip` kan met de actie [model aanmaken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_71ef193b36) worden gekoppeld aan een nieuw model, net als een geüpload IFC-document.
+
+### 2.2 **Lege documenten en templates**
+
+Een document zonder revisies dat is gekoppeld aan een model en een document dat niet is gekoppeld aan een model zien er op de pagina Documenten bijna hetzelfde uit. Ze gedragen zich echter anders wanneer een [nieuw project wordt aangemaakt op basis van een Template-project](https://support.catenda.com/nl/articles/4670245-een-nieuw-project-maken#select-a-project-to-use-as-template).
+
+**Gekoppeld aan een model** Met de optie **Modellen (zonder revisies)** worden de modellen van het templateproject gekopieerd, en ook de documenten zonder revisies die eraan zijn gekoppeld.
+
+**Niet gekoppeld aan een model** De optie **Mapstructuur** kopieert de mappen van het templateproject en geen van de documenten erin. Een leeg document dat niet aan een model is gekoppeld, blijft daarom achter in het templateproject.
+
+Om ervoor te zorgen dat een leeg document wordt gekopieerd naar nieuwe projecten, geef je het het bestandstype `.ifc` of `.ifczip` en koppel je het aan een model met de actie [model aanmaken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_71ef193b36). Selecteer vervolgens **Modellen (zonder revisies)** wanneer het nieuwe project wordt aangemaakt.
+
+## 3. **Nieuwe map**
+
+Om een nieuwe map te maken in de documentlocatie waarin je je momenteel bevindt, gebruik je de knop voor de actie Nieuwe map. De dialoog Nieuwe map die dan opent, kan er ongeveer zo uitzien:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/05-new-folder.png)
+
+Wanneer je een documentstructuur opbouwt of veel mappen tegelijk moet maken, kan het vervelend zijn om vaak op de knop Nieuwe map te klikken. Om veel mappen tegelijk te maken, kan het helpen de mappen extern voor te bereiden en ze allemaal in één keer te uploaden met de actie Zip-bestand uploaden. _Vereiste toegang:_ Schrijftoegang tot de map waarin de nieuwe map wordt gemaakt, of tot de documentenroot wanneer deze op het hoogste niveau wordt gemaakt
+
+> **Let op:** Mapnamen mogen de volgende tekens niet bevatten: `< > : " / \ | ? *` Als de nieuwe naam een van deze tekens bevat, kan deze niet worden opgeslagen.
+
+## 4. **Zip-bestand uploaden**
+
+Met de actie Zip uploaden kun je de inhoud van een zipbestand in de documentstructuur uitpakken. Je kunt een zipdocument ook uploaden met de knop Uploaden, maar dan wordt het als gezipt bestand opgeslagen en zie je de inhoud van het zipbestand niet. Klik [hier](https://support.catenda.com/nl/articles/7945410-een-zip-bestandsstructuur-uploaden#h_54ace27f24) om meer te lezen over hoe je een zip naar Catenda uploadt.
+
+**Vereiste toegang:** Schrijftoegang tot de map waarin je je momenteel bevindt. Als je de optie nieuw concept maken gebruikt: schrijftoegang tot de mappen met dezelfde naam en structuurlocatie als de mappen in het zip-bestand, ten opzichte van de plaats waar je het zip-bestand uploadt, en schrijftoegang tot de documenten waaraan je mogelijk nieuwe revisies toevoegt.
+
+## 5. **Mijn zip-uploads**
+
+De actie Mijn zip-uploads toont een overzicht van je eerdere zip-uploads
 
 # Nieuwe Labels maken
 
@@ -18853,6 +19106,8 @@ Open dit menu en klik op bewerken om een gedeelde map van een van uw SharePoint 
 
 > **Opmerking:** Voor een map om in deze lijst te worden weergegeven, moet deze in SharePoint op openbaar worden ingesteld
 
+Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) plakt de bibliotheekmaker de URL van de SharePoint-site in plaats van deze uit een lijst te kiezen.
+
 ### 2.4 **Toegangscontrole**
 
 Hier kunt u bepalen wie deze bibliotheek in uw project mag openen.
@@ -18869,7 +19124,7 @@ Klik op de knop Nieuwe bibliotheek om een nieuwe bibliotheek te maken
 
 ### 4.1 **Opgeslagen filters**
 
-Klik [hier](https://support.catenda.com/nl/articles/8551755-filterresultaten-beperken) voor meer informatie over hoe u een set filters opslaat
+Klik [hier](https://support.catenda.com/nl/articles/8551755-filterresultaten-beperken) voor meer informatie over het opslaan van een set Filters
 
 ### 4.2 **Niet gekoppeld -** `link=unlinked`
 
@@ -18915,7 +19170,7 @@ Als objecten aan uw documenten zijn gekoppeld, kunt u hier het aantal gekoppelde
 
 ## 6. **Rechts informatiemenu**
 
-Als u een document in de documentlijst selecteert, is het rechtermenu mogelijk gesloten. U kunt op de informatieknop rechtonder op de [documentbanner](https://support.catenda.com/nl/articles/8461918-documentbanner-navigatie) klikken om dit menu uit te vouwen.
+Wanneer u voor het eerst een document selecteert in de documentlijst, is het rechtermenu mogelijk gesloten. U kunt op de informatieknop rechtsonder in de [documentbanner](https://support.catenda.com/nl/articles/8461918-documentbanner-navigatie) klikken om dit menu uit te vouwen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -18929,7 +19184,25 @@ Nadat u een document hebt geopend, ziet u het menu Onderwerpen. Hier kunt u uw S
 
 ## 7. **Machtigingen**
 
-Wanneer documenten worden geüpload van een SharePoint-documentbibliotheek naar Catenda, wordt de SharePoint REST-API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze rechten standaard aan spfx-oplossingen worden verleend, hoeft er geen aanvullende toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang krijgt tot de Catenda-backend. Er worden alleen gedelegeerde rechten gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren.
+Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze machtigingen standaard aan spfx-solutions zijn toegekend, hoeft er geen extra toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang heeft tot de Catenda-backend. Er worden alleen gedelegeerde machtigingen gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
+
+## 8. **Beperkte SharePoint-toegang**
+
+Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. Een Catenda-organisatie kan vragen dat de SharePoint-bibliotheken in haar projecten beperkte toegang gebruiken. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend. Zonder deze optie kan Catenda elke site lezen die de aangemelde bibliotheekmaker kan lezen. Beperkte toegang past bij een IT-afdeling die apps alleen de toegang geeft die ze nodig hebben.
+
+De optie wordt ingesteld per Catenda-organisatie, voor elk project dat die organisatie bezit, als [een organisatie-instelling](https://support.catenda.com/nl/articles/8224886-organisatieopties#restricted-sharepoint-access). Een bedrijf met meerdere Catenda-organisaties stelt deze in voor elke organisatie die projecten met SharePoint-bibliotheken bezit.
+
+### 8.1 **Een site toekennen**
+
+Voordat een site gedeeld kan worden, kent de Microsoft 365-beheerder de beperkte app **Bimsync Sharepoint Library (Restricted access)** toegang tot die site toe, met de machtiging _Sites.Selected_. Wanneer de bibliotheekmaker toegang verleent, toont Microsoft deze beperkte app met een kortere lijst machtigingen.
+
+### 8.2 **De site kiezen**
+
+Onder **Gedeelde map** in de bibliotheekinstellingen plakt de bibliotheekmaker het adres van de SharePoint-site, gekopieerd uit de browser terwijl de site geopend is. De instellingenpagina herinnert eraan dat de beheerder eerst die site moet toekennen. Zodra de site is gevonden, worden de documentbibliotheek en de map zoals gebruikelijk gekozen.
+
+### 8.3 **Bestaande bibliotheken**
+
+Een SharePoint-bibliotheek die was verbonden voordat beperkte toegang was ingesteld, wordt opnieuw verbonden. De bibliotheekmaker verleent opnieuw toegang in de bibliotheekinstellingen en plakt de site-URL. Hetzelfde geldt wanneer beperkte toegang weer wordt uitgeschakeld.
 
 # Solibri Topics-integratie
 
@@ -23374,7 +23647,7 @@ Punten in point clouds kunnen worden bekeken met kleur of intensiteit.
 
 ## 3. **Leverancier-neutrale 2D-bestandsindelingen**
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>Leverancier-ondersteunde 2D-indelingen</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">Extensies</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">Standaardtype, Governance</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">Opmerkingen</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">Archief-pdf: PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf <br/>(pdf/A 1,2,3)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>PDF-associatie</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Alleen de pdf/A-indeling is leverancier-neutraal.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF <br/>Leverancier-ondersteund</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCF-onderwerpen</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip <br/>(bcf 2.0)<br/>bcf <br/>(bcf 2.1, bcf 3.0)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>buildingSMART (nationale tak of internationaal)</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">Afbeeldingsdocumenten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360 graden afbeeldingen worden weergegeven als panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">Afbeeldingsdocumenten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (geanimeerd)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Verouderd, geen governance</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">Afbeeldingen inline in onderwerpbeschrijvingen en opmerkingen</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C<br/>JPEG-groep</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8430847-werkbalk-voor-berichtopmaak#h_65e9775fd0">Voeg koppelingen toe</a> naar openbare afbeeldingen in de opmerking van tekst in een <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_952e4743da">beschrijving</a> of <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_f76b44d3ca">opmerking</a> van een onderwerp.<br/>360 graden afbeeldingen worden weergegeven als panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">Afbeeldingen inline in onderwerpbeschrijvingen en opmerkingen</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (geanimeerd)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Verouderd, geen governance</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8430847-werkbalk-voor-berichtopmaak#h_65e9775fd0">Voeg koppelingen toe</a> naar openbare afbeeldingen in de opmerking van tekst in een <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_952e4743da">beschrijving</a> of <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_f76b44d3ca">opmerking</a> van een onderwerp.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">Afbeeldingen in onderwerpstandpunten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C<br/>JPEG-groep</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_fb43bacd99">Afbeeldingen kunnen worden gekoppeld</a> aan de opmerking van een onderwerp.<br/>360 graden afbeeldingen worden weergegeven als panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">Afbeeldingen in onderwerpstandpunten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (statische afbeelding),</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Verouderd, geen governance</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8430847-werkbalk-voor-berichtopmaak#h_65e9775fd0">Voeg koppelingen toe</a> naar openbare afbeeldingen in de opmerking van tekst in een <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_952e4743da">beschrijving</a> of <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_f76b44d3ca">opmerking</a> van een onderwerp.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">Afbeeldingen</a><br/><a class="intercom-content-link" href="#h_0306066baa">Leverancier-ondersteund</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a03f696bba">OpenOffice-documenten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>odt, ods</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">Kantoor</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">Leverancier-ondersteund</a> </h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">Rich Text-documenten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>IETF/W3C/OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">Platte tekstdocumenten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>Door komma's gescheiden waarden</b></h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>IETF</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>Leverancier-ondersteunde 2D-indelingen</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">Extensies</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">Standaardtype, Governance</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">Opmerkingen</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">Archief-pdf: PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf <br/>(pdf/A 1,2,3)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>PDF-associatie</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Alleen de pdf/A-indeling is leverancier-neutraal.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF <br/>Leverancier-ondersteund</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCF-onderwerpen</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip <br/>(bcf 2.0)<br/>bcf <br/>(bcf 2.1, bcf 3.0)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>buildingSMART (nationale tak of internationaal)</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">Afbeeldingsdocumenten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360 graden afbeeldingen worden weergegeven als panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">Afbeeldingsdocumenten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (geanimeerd)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Verouderd, geen governance</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">Afbeeldingen inline in onderwerpbeschrijvingen en opmerkingen</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C<br/>JPEG-groep</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8430847-werkbalk-voor-berichtopmaak#h_65e9775fd0">Voeg koppelingen toe</a> naar openbare afbeeldingen in de opmerking van tekst in een <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_952e4743da">beschrijving</a> of <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_f76b44d3ca">opmerking</a> van een onderwerp.<br/>360 graden afbeeldingen worden weergegeven als panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">Afbeeldingen inline in onderwerpbeschrijvingen en opmerkingen</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (geanimeerd)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Verouderd, geen governance</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8430847-werkbalk-voor-berichtopmaak#h_65e9775fd0">Voeg koppelingen toe</a> naar openbare afbeeldingen in de opmerking van tekst in een <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_952e4743da">beschrijving</a> of <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_f76b44d3ca">opmerking</a> van een onderwerp.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">Afbeeldingen in onderwerpstandpunten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C<br/>JPEG-groep</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_fb43bacd99">Afbeeldingen kunnen worden gekoppeld</a> aan de opmerking van een onderwerp.<br/>360 graden afbeeldingen worden weergegeven als panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">Afbeeldingen in onderwerpstandpunten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (statische afbeelding),</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Verouderd, geen governance</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8430847-werkbalk-voor-berichtopmaak#h_65e9775fd0">Voeg koppelingen toe</a> naar openbare afbeeldingen in de opmerking van tekst in een <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_952e4743da">beschrijving</a> of <a class="intercom-content-link" href="https://support.catenda.com/nl/articles/8053352-onderwerplichaam-de-inhoud-van-een-onderwerp#h_f76b44d3ca">opmerking</a> van een onderwerp.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">Afbeeldingen</a><br/><a class="intercom-content-link" href="#h_0306066baa">Leverancier-ondersteund</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">Kantoor</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">Leverancier-ondersteund</a> </h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">Rich Text-documenten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>IETF/W3C/OASIS</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">Platte tekstdocumenten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>W3C</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>Door komma's gescheiden waarden</b></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Open<br/>IETF</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
 
 ## 4. **Leverancier-neutrale multimediabestandsindelingen**
 
@@ -23390,7 +23663,7 @@ Er zijn veel bestandsindelingsnormen ontwikkeld door organisaties die door velen
 
 De volgende indelingen kunnen schadelijk zijn wanneer ze zojuist worden geopend door er dubbelklikken op. Deze bestandstypen kunnen niet worden geüpload met de functies voor het uploaden van afzonderlijke documenten of zip-invoer.
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>Schadelijke indelingen</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">Extensies</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">Opmerkingen</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows-uitvoerbare bestanden</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windows-installatiepakketten</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">Batchscripts</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">Opdrachtscripts</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS-uitvoerbare bestanden</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">Screensaver-uitvoerbare bestanden</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als het als programma wordt uitgevoerd.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShell-scripts</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als het wordt geopend in een scripthost.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windows-snelkoppelingen</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn wanneer u een koppeling naar een uitvoerbaar bestand maakt zonder dat het eruitziet als een uitvoerbaar bestand.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java-uitvoerbare bestanden</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als Java is geïnstalleerd.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHP-scripts</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>Schadelijke indelingen</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">Extensies</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">Opmerkingen</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows-uitvoerbare bestanden</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windows-installatiepakketten</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">Batchscripts</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">Opdrachtscripts</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS-uitvoerbare bestanden</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">Screensaver-uitvoerbare bestanden</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als het als programma wordt uitgevoerd.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShell-scripts</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als het wordt geopend in een scripthost.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windows-snelkoppelingen</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn wanneer u een koppeling naar een uitvoerbaar bestand maakt zonder dat het eruitziet als een uitvoerbaar bestand.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java-uitvoerbare bestanden</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als Java is geïnstalleerd.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHP-scripts</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_74f9709d78"><b>HTML-toepassingen</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hta</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn omdat het scripts als zelfstandige toepassing uitvoert.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_26c69585f1"><b>Gecodeerde JavaScript-bestanden</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jse</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als het in een scripthost wordt geopend.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1f3c5004a2"><b>Windows-scriptbestanden</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>wsf</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn als het in een scripthost wordt geopend.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7e26831c36"><b>Items van Configuratiescherm</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cpl</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn omdat Windows het als programma uitvoert.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d7a0d2b79"><b>Registerbestanden</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>reg</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan schadelijk zijn omdat het openen ervan het Windows-register wijzigt.</p></td></tr></tbody></table></div>
 
 # Catenda Desktop Connector Veelgestelde vragen
 
@@ -23407,6 +23680,121 @@ Veel documentbeheersystemen stellen u in staat een schaduwversie van uw bestande
 Dropbox Google Drive Microsoft 365/SharePoint
 
 Wanneer de Desktop Connector een document als dit probeert te uploaden, zal het proberen het te openen. Als u de respectieve service hebt uitgevoerd, wordt dit herkend en begint het document naar uw lokale systeem te downloaden. Zorg er daarom voor dat u voldoende ruimte op uw machine hebt, ook bij uploaden! De Desktop Connector kan bepalen of er wijzigingen in het document zijn aangebracht, zelfs als het alleen online beschikbaar is, en zal het bestand alleen downloaden voor upload naar Catenda als het is gewijzigd. Nadat de uploadtaak is voltooid, nemen alle bestanden die op uw systeem zijn gedownload ruimte in beslag. Veel van deze synchronisatieservices geven regelmatig ruimte vrij als het document enige tijd niet is gebruikt. Als u dit meteen wilt laten gebeuren, kunt u het document of de map met de rechtermuisknop aanklikken en dit terug wijzigen naar alleen online in het contextmenu.
+
+# Catenda en Microsoft Entra ID
+
+> De Catenda-apps, rollen en beveiligingsgroepen die een beheerder in Microsoft Entra ID vindt, en hoe eenmalige aanmelding en SCIM werken voor zakelijke klanten die deze instellen.
+
+Microsoft Entra ID is de nieuwe naam van Azure Active Directory (Azure AD), en veel IT-afdelingen noemen het nog steeds zo. Microsoft Entra ID bevat de instellingen die bepalen wie Catenda's Microsoft-integraties kan gebruiken. De integraties zijn het bewerken van Office-bestanden in Catenda Hub, de Catenda SharePoint-app en een Catenda-agent in Copilot. Deze instellingen zijn belangrijk voor elke organisatie waarvan de medewerkers Microsoft 365-werkaccounts gebruiken. Voor zakelijke klanten die eenmalige aanmelding met Entra ID als identity provider hebben ingesteld, is het ook de plek waar hun medewerkers zich bij Catenda aanmelden. Dit artikel beschrijft beide, voor de Microsoft 365-beheerder van de organisatie.
+
+## 1. **Gebruikers in Catenda**
+
+Catenda houdt een eigen lijst bij van de gebruikers in een organisatie, en mensen melden zich aan met hun eigen Catenda-account. Voor zakelijke klanten die eenmalige aanmelding met Entra ID als identity provider hebben ingesteld, bepaalt Entra ID wie zich kan aanmelden. Als de IT-afdeling ook SCIM heeft ingesteld, maakt en verwijdert Entra ID de accounts in Catenda ook.
+
+### 1.1 **Eenmalige aanmelding**
+
+Eenmalige aanmelding (SSO) is beschikbaar voor zakelijke klanten en geldt alleen voor de personen waarvoor het [is ingesteld](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso#setting-up-sso). SSO werkt met verschillende identity providers, en Entra ID is er een van. Met Entra ID als provider melden de medewerkers van het bedrijf zich bij Catenda aan met hun Microsoft-werkaccount, op de Microsoft-aanmeldpagina van hun bedrijf. Alleen personen in de beveiligingsgroep waaraan de IT-afdeling toegang tot Catenda heeft gegeven, kunnen zich aanmelden. Zonder SCIM maakt een persoon de eerste keer op de gebruikelijke manier een Catenda-account aan en meldt zich daarna aan via SSO. Entra ID beheert hun wachtwoord en multifactorauthenticatie.
+
+Een persoon meldt zich eenmaal per browsersessie aan. Zodra iemand zich heeft aangemeld met zijn of haar Microsoft-werkaccount, ook in een andere applicatie, opent Catenda meteen zonder opnieuw om het wachtwoord te vragen. Nadat de browser is gesloten en weer geopend, meldt de persoon zich opnieuw één keer aan.
+
+SSO is per e-maildomein ingesteld, dus mensen van andere bedrijven in dezelfde projecten melden zich aan via het SSO van hun eigen bedrijf, of met hun Catenda-wachtwoord. Lees meer over [hoe SSO en MFA samen werken](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso#sso-and-mfa).
+
+### 1.2 **Organisatiegebruikers met SCIM**
+
+SCIM wordt los van SSO ingesteld, en een organisatie met SSO hoeft het niet te gebruiken. Zonder SCIM maakt een persoon de eerste keer zelf een Catenda-account aan, zoals beschreven onder [Eenmalige aanmelding](#single-sign-on).
+
+SCIM is de standaard die identity systemen zoals Entra ID gebruiken om gebruikers in andere diensten toe te voegen, bij te werken en te verwijderen. Met de SCIM API van Catenda kan een IT-afdeling een automatisering instellen die mensen aan de Catenda-organisatie toevoegt wanneer ze in dienst komen, en verwijdert wanneer ze weggaan. In combinatie met SSO worden de gebruikers van de organisatie dan vanuit één plek beheerd.
+
+De SCIM API wordt voor ontwikkelaars beschreven op [developers.catenda.com](https://developers.catenda.com/).
+
+### 1.3 **Gebruikers toegevoegd in Catenda**
+
+Organisatie-eigenaren voegen gebruikers zelf toe in Catenda, één voor één of iedereen uit het e-maildomein van de organisatie. Organisaties zonder SSO of SCIM beheren hun gebruikers op deze manier. De stappen staan in [Pagina Gebruikers - Organisatietool](https://support.catenda.com/nl/articles/8508311-gebruikerspagina-organisatietool).
+
+## 2. **Catenda-apps in Entra ID**
+
+Catenda-apps staan in het Microsoft Entra-beheercentrum onder **Enterprise-applicaties**. Een app verschijnt daar zodra iemand in de organisatie deze heeft goedgekeurd, of zodra een beheerder deze heeft toegevoegd.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
+
+### 2.1 **Catenda Hub Office Integration**
+
+Hiermee kunnen gebruikers Word-, Excel- en PowerPoint-bestanden in de browser bewerken, binnen Catenda Hub. De bestanden blijven in Catenda Hub en worden niet opgeslagen in SharePoint of OneDrive.
+
+De instelling wordt beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+
+### 2.2 **Catenda SharePoint**
+
+Voegt de knop **Publiceren naar Catenda** toe aan SharePoint-documentbibliotheken en Catenda-webparts aan SharePoint-pagina's. De app wordt ingeschakeld in het SharePoint-beheercentrum, en Entra ID bepaalt wie deze mag gebruiken.
+
+Het kiezen van wie deze app kan gebruiken wordt beschreven in [Beperken wie de Catenda SharePoint-app kan gebruiken](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken).
+
+### 2.3 **Bimsync Sharepoint Library**
+
+Koppelt een [SharePoint-bibliotheek](https://support.catenda.com/nl/articles/5744548-sharepoint-bibliotheek) in een Catenda Hub-project aan een map in SharePoint. Met [beperkte SharePoint-toegang](https://support.catenda.com/nl/articles/5744548-sharepoint-bibliotheek#restricted-sharepoint-access) koppelt de bibliotheek in plaats daarvan via **Bimsync Sharepoint Library (Restricted access)**. Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. De app verschijnt zodra iemand toegang heeft verleend bij het toevoegen van een bibliotheek.
+
+### 2.4 **Catenda-agent in Copilot**
+
+Een agent die in Copilot Studio is gebouwd, verbindt Microsoft 365 Copilot en Teams met Catenda Hub. Entra ID bevat de beheerdersrol die de agent publiceert, en de beveiligingsgroepen die bepalen wie hem krijgt.
+
+De rollen en groepen worden beschreven in [Rollen en groepen voor een Catenda-agent in Copilot](https://support.catenda.com/nl/articles/18706831-rollen-en-groepen-voor-een-catenda-agent-in-copilot).
+
+## 3. **Mensen van andere organisaties**
+
+Catenda-projecten bevatten vaak mensen van andere bedrijven. Elke persoon meldt zich bij Microsoft aan met het werkaccount van de eigen organisatie. De goedkeuring en toewijzing voor die persoon gebeuren dus in de Entra ID van de eigen organisatie, niet in de Entra ID van het bedrijf dat hem of haar voor het project heeft uitgenodigd.
+
+Een organisatie die mensen van een ander bedrijf uitnodigt, kan het IT-team van dat bedrijf een koppeling naar dit artikel sturen.
+
+## 4. **Beheerdersrollen**
+
+Dit zijn de Microsoft-rollen die de Catenda-apps beheren:
+
+**Global Administrator** Elke stap in dit artikel.
+
+**Cloud Application Administrator** Keurt de apps Catenda Hub Office Integration en Catenda SharePoint goed en bepaalt wie ze mogen gebruiken.
+
+**SharePoint Administrator** Schakelt de Catenda SharePoint-app in het SharePoint-beheercentrum in.
+
+**KI-beheerder** Publiceert een Catenda-agent in de bedrijfsstore.
+
+**Power Platform Administrator** Geeft agentbouwers een rol in een Power Platform-omgeving.
+
+## 5. **Beveiligingsgroepen**
+
+Een beveiligingsgroep geeft een heel team in één stap toegang tot een Catenda-app of een beheerdersrol. Elke plek waar een groep met Catenda kan worden gebruikt, staat beschreven in [Entra ID-beveiligingsgroepen met Catenda gebruiken](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda).
+
+## 6. **Controleren wie toegang heeft**
+
+Open het Microsoft Entra-beheercentrum en ga naar **Enterprise-applicaties** > **Alle applicaties**, open daarna de Catenda-app. _Vereiste toegang:_ Global Administrator, Cloud Application Administrator of Global Reader
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/02-check-who-has-access.png)
+
+**Machtigingen** Onder **Beveiliging** > **Machtigingen** toont het tabblad **Beheerderstoestemming** een goedkeuring voor de hele organisatie, en het tabblad **Gebruikerstoestemming** de gebruikers die de app zelf hebben goedgekeurd.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/03-check-who-has-access.png)
+
+**Gebruikers en groepen** Onder **Beheren** > **Gebruikers en groepen** worden de gebruikers en groepen weergegeven die **Toegewezen aan** de app zijn.
+
+## 7. **Aanmelding weer inschakelen**
+
+Wanneer de aanmelding voor een Catenda-app is uitgeschakeld, kan niemand in de organisatie zich erbij aanmelden. Gebruikers zien dan de foutmelding `AADSTS7000112`. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+1. Open de Catenda-app onder **Enterprise-applicaties**.
+1. Ga naar **Beheren** > **Eigenschappen**.
+1. Stel **Ingeschakeld voor gebruikers om aan te melden?** in op **Ja**.
+1. Klik op **Opslaan**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/04-turn-sign-in-back-on.png)
+
+## 8. **De machtigingen opnieuw goedkeuren**
+
+Wanneer de goedkeuringen voor een Catenda-app zijn verwijderd, ziet de gebruiker de machtigingsprompt opnieuw. Als gebruikers apps niet zelf mogen goedkeuren, zien ze in plaats daarvan **Beheerdersgoedkeuring nodig**. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+**Catenda Hub Office Integration** Opnieuw goedgekeurd zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+**Catenda SharePoint** De SharePoint-beheerder keurt de API-toegang opnieuw goed, zoals beschreven in [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
+
+**Gebruikers en groepen** Als een app toewijzing vereist en gebruikers daaruit zijn verwijderd, worden ze opnieuw toegevoegd zoals beschreven in [Gebruikers en groepen toevoegen](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#add-users-and-groups).
 
 # Catenda SharePoint Veelgestelde vragen
 
@@ -23777,6 +24165,82 @@ U kunt filters op de volgende pagina's opslaan:
     - [Pagina Aangepaste velden](https://support.catenda.com/nl/articles/6550459-pagina-eigen-velden)
     - [Pagina Labels](https://support.catenda.com/nl/articles/4670265-pagina-labels)
     - [Pagina Leden](https://support.catenda.com/nl/articles/4670291-pagina-leden-en-teams)
+
+# Gebruik Entra ID-beveiligingsgroepen met Catenda
+
+> Hoe Microsoft Entra ID-beveiligingsgroepen op één plek bepalen wie de Microsoft-integraties van Catenda mag gebruiken en wie de beheerdersrollen heeft die deze beheren.
+
+Een beveiligingsgroep in Microsoft Entra ID bundelt personen onder één naam. Een groep wordt op twee manieren gebruikt met Catenda. Ze kan worden toegewezen aan een Catenda-app, zodat de leden die app kunnen gebruiken. Ze kan ook een beheerdersrol bevatten, zodat de leden de apps kunnen beheren. Vanaf dat moment betekent toegang geven aan een persoon: die persoon aan de groep toevoegen. Dit artikel is geschreven voor de Microsoft 365-beheerder van de organisatie.
+
+## 1. **Een beveiligingsgroep maken**
+
+_Vereiste toegang:_ Groepsbeheerder, Gebruikersbeheerder of Global Administrator
+
+Meld u aan bij het [Microsoft Entra-beheercentrum](https://entra.microsoft.com). Ga naar **Groepen** > **Alle groepen** en klik op **Nieuwe groep**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/01-a-group-for-an-app.png)
+
+Stel **Groepstype** in op **Beveiliging**. Voer een **Groepsnaam** en een **Groepsbeschrijving** in, zoals `Catenda SharePoint users`. Voeg onder **Leden** de gebruikers toe.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/02-a-group-for-an-app.png)
+
+Klik op **Maken**.
+
+Een groep kan de leden handmatig bevatten, of ze automatisch bijwerken op basis van een regel met **Lidmaatschapstype** ingesteld op **Dynamische gebruiker**. Dynamische groepen vereisen een Microsoft Entra ID P1-licentie.
+
+## 2. **Groepen voor Catenda-apps**
+
+Een groep die is toegewezen aan een Catenda-app bepaalt wie die app kan gebruiken. Het is een gewone beveiligingsgroep, gemaakt zoals beschreven in [Een beveiligingsgroep maken](#create-a-security-group).
+
+### 2.1 **Catenda SharePoint**
+
+De app **Catenda SharePoint** voegt de knop **Publiceren naar Catenda** en de Catenda-webonderdelen toe aan SharePoint. Een sitebeheerder voegt de app toe aan zijn site, waarna de knop voor iedereen op die site zichtbaar is. Om te publiceren, meldt een persoon zich aan met zijn werkaccount, en de app zoekt het Catenda-account via hetzelfde e-mailadres.
+
+Met **Toewijzing vereist** ingeschakeld kunnen alleen personen die aan de app zijn toegewezen zich aanmelden, rechtstreeks of via een groep waarvan ze lid zijn. Alle anderen zien de fout `AADSTS50105` wanneer ze op **Publiceren naar Catenda** klikken, en hun werkaccount wordt niet gedeeld met Catenda. Een beveiligingsgroep die aan de app is toegewezen, houdt dit tot één stap: personen die moeten publiceren, worden aan de groep toegevoegd. De stappen staan in [Beperken wie de Catenda SharePoint-app kan gebruiken](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#require-assignment).
+
+### 2.2 **SharePoint-bibliotheek**
+
+Een [SharePoint-bibliotheek](https://support.catenda.com/nl/articles/5744548-sharepoint-bibliotheek) toont een SharePoint-map in een Catenda Hub-project. Deze maakt verbinding via de app **Bimsync Sharepoint Library**, of **Bimsync Sharepoint Library (Restricted access)** met [beperkte SharePoint-toegang](https://support.catenda.com/nl/articles/5744548-sharepoint-bibliotheek#restricted-sharepoint-access), die beschikbaar is voor zakelijke klanten. Een groep die aan die app is toegewezen, bepaalt wie Catenda-toegang kan verlenen wanneer ze een SharePoint-bibliotheek toevoegen. De stappen zijn hetzelfde als voor [Catenda SharePoint](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#require-assignment), maar dan in de bibliotheek-app.
+
+### 2.3 **Office 365-bewerking**
+
+Een groep die is toegewezen aan de app **Catenda Hub Office Integration** bepaalt wie Word-, Excel- en PowerPoint-bestanden in Catenda Hub kan bewerken. De stappen staan in [Beperken tot specifieke gebruikers of groepen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+
+### 2.4 **Catenda-agent in Copilot**
+
+Groepen bepalen wie agents in Copilot Studio kan bouwen, wie de agent kan testen voordat deze in de bedrijfswinkel wordt gepubliceerd, en wie deze daarna kan installeren. Waar elke groep wordt gekozen, staat beschreven in [Waar de groepen worden gebruikt](https://support.catenda.com/nl/articles/18706831-rollen-en-groepen-voor-een-catenda-agent-in-copilot#where-the-groups-are-used).
+
+## 3. **Groepen voor beheerdersrollen**
+
+Een beheerdersrol, zoals SharePoint Administrator of KI Administrator, kan aan een groep worden gegeven in plaats van aan elke persoon afzonderlijk. Elk lid van de groep heeft dan de rol. _Vereiste toegang:_ Privileged Role Administrator of Global Administrator
+
+### 3.1 **Een rol aan een groep toewijzen**
+
+Een groep die een rol heeft, moet bij het maken roltoewijsbaar worden gemaakt:
+
+1. Maak de groep aan zoals beschreven in [Een beveiligingsgroep maken](#create-a-security-group).
+1. Stel voordat u op **Maken** klikt, **Microsoft Entra-rollen kunnen aan de groep worden toegewezen** in op **Ja**.
+
+Vervolgens wordt de rol aan de groep toegewezen:
+
+1. Ga naar **Rollen en beheerders** > **Microsoft Entra ID-rollen**, zoek de rol en open deze.
+1. Klik op **Toewijzingen toevoegen**, selecteer de groep en klik op **Toevoegen**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
+
+De instelling wordt gekozen wanneer de groep wordt gemaakt en blijft bij de groep. Leden van een roltoewijsbare groep worden handmatig toegevoegd. Roltoewijsbare groepen vereisen een Microsoft Entra ID P1-licentie.
+
+### 3.2 **SharePoint-beheerder**
+
+Leden van een groep die de rol **SharePoint Administrator** heeft, kunnen de Catenda SharePoint-app inschakelen en de API-toegang ervan goedkeuren. Het inschakelen van de app wordt beschreven in [De Catenda SharePoint-app inschakelen](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen).
+
+### 3.3 **Cloud-toepassingsbeheerder**
+
+Leden van een groep die de rol **Cloud Application Administrator** heeft, kunnen apps van geverifieerde uitgevers, zoals Catenda, goedkeuren en bepalen wie ze kan gebruiken. Dit geldt voor zowel de Catenda Hub Office Integration als de Catenda SharePoint-app in Entra ID. Het goedkeuren van de Office Integration wordt beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+### 3.4 **KI Administrator**
+
+Leden van een groep die de rol **KI Administrator** heeft, kunnen een Catenda-agent in de bedrijfswinkel publiceren en updates ervan goedkeuren. De rol wordt beschreven in [Publiceren naar de bedrijfswinkel](https://support.catenda.com/nl/articles/18706831-rollen-en-groepen-voor-een-catenda-agent-in-copilot#publish-to-the-company-store).
 
 # Gebruikersfeedback @ Catenda
 
@@ -24178,6 +24642,13 @@ We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten 
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365-bewerking** Voor het bewerken van Word-, Excel- en PowerPoint-bestanden in Catenda Hub zijn ook de volgende Microsoft-domeinen nodig.
+
+- `login.microsoftonline.com`<br>Aanmelden met het werkaccount van Microsoft 365.
+- `*.officeapps.live.com`<br>De editors voor Word, Excel en PowerPoint.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** Als u Catenda Hub alleen via een van onze plugins wilt gebruiken, zijn dit de enige domeinen die u door uw firewall hoeft toe te staan.
 
 - Voor authenticatie van plugins en integraties
@@ -24198,15 +24669,17 @@ We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten 
   - Tekla-plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Voor gebruik van plugins en integraties die topics gebruiken die [hier](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties) worden vermeld
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- Voor Solibri, dat topics en documenten synchroniseert<br>Andere [plug-ins en integraties die topics of documenten synchroniseren](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties) kunnen deze ook nodig hebben.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Topics via BCF en documenten via OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Documenten kiezen, waarmee Catenda Hub in de browser wordt geopend.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Topics, voor verbindingen die met het oudere adres zijn ingesteld.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documenten, voor verbindingen die met het oudere adres zijn ingesteld.
 
 ## 3. **Poortconfiguratie**
 
 ### 3.1 **Poort 80**
 
-Deze poort is optioneel, maar aanbevolen voor de beste gebruikerservaring in de browser. Protocol: TCP (alleen voor hub.catenda.com en [www.hub.catenda.com](http://www.hub.catenda.com)) Clients die een verzoek op poort 80 doen, worden omgeleid om het equivalente versleutelde verzoek op poort 443 in te dienen.
+Deze poort is optioneel, maar wordt aanbevolen voor de beste gebruikerservaring in de browser. Protocol: TCP (alleen voor hub.catenda.com en [www.hub.catenda.com](http://www.hub.catenda.com)) Clients die een verzoek op poort 80 doen, worden doorgestuurd naar de equivalente versleutelde aanvraag op poort 443.
 
 ### 3.2 **Poort 443**
 
@@ -26785,53 +27258,73 @@ Elke gebruiker maakt op verschillende wijze gebruik van het platform. Ook als ee
 
 ### 1.1 **Tekeningen in 3D**
 
-PDF-tekeningen kunnen nu in de [3D Viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) weergegeven worden, samen met de modellen. Een tekening wordt eenmaal uitgelijnd en kan daarna zo vaak nodig in 3D geopend worden.
+PDF-tekeningen kunnen nu in de [3D Viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) worden getoond, samen met de modellen op hun juiste plaats. Een tekening wordt één keer uitgelijnd en kan daarna zo vaak als nodig in 3D worden geopend.
 
 ![Een PDF-tekening onder het model in de 3D Viewer weergegeven, met de 3D-knop in de Viewer-kolom van de documenttabel](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/01-drawings-in-3d.png)
 
-**Tekening uitlijnen** Selecteer één PDF in de documenttabel op de [documentenpagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) en kies Tekening maken in het actiemenu boven aan de tabel. Geef de tekening een hoogte, plaats vervolgens markeringen A en B om de positie en rotatie in te stellen. Dit werkt op dezelfde manier als in de [verdiepingsconfiguratie](https://support.catenda.com/nl/articles/6921756-verdiepingsconfiguratorpagina). Het lijnt de tekening uit met een verdieping van de verdiepingsconfiguratie of van een IFC-model.
+**Een tekening uitlijnen** Selecteer een enkel PDF-bestand in de documententabel op de [documentenpagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) en kies Tekening maken in het actiemenu boven de tabel. Geef de tekening een hoogteligging en plaats vervolgens de markers A en B om de positie en rotatie in te stellen. Dit werkt op dezelfde manier als in de [verdiepingsconfigurator](https://support.catenda.com/nl/articles/6921756-verdiepingsconfiguratorpagina). Hiermee wordt de tekening uitgelijnd op een verdieping uit de verdiepingsconfigurator of uit een IFC-model.
 
-**Tekeningen in 3D openen** Selecteer een of meer uitgelijnde tekeningen en kies 3D in het actiemenu bovenaan de documententabel. De 3D-weergave van een enkele uitgelijnde tekening kan ook worden in- en uitgeschakeld met de 3D-knop in de [viewerkolom](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_face62c318). Als de viewerkolom niet zichtbaar is, geef deze eerst weer, zoals beschreven in [Kolommen op de documentsenpagina](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina). De tekeningen die in de 3D-viewer zijn geladen, worden op dezelfde manier weergegeven in de modelvervolgkeuzelijst bovenaan als puntenwolken en GML-bestanden. Tekeningen in 3D werken met PDF-bestanden. 📽️ **[Tutorialvideo](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
+**Tekeningen openen in 3D** Selecteer een of meer uitgelijnde tekeningen en kies 3D in het actiemenu boven de documententabel. De 3D-weergave van een enkele uitgelijnde tekening kan ook aan- en uitgezet worden met de 3D-knop in de [Viewer-kolom](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_0e624a1a13). Als de Viewer-kolom niet zichtbaar is, toon deze dan eerst, zoals beschreven in [Kolommen op de documentenpagina](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina). De tekeningen die in de 3D Viewer zijn geladen, staan bovenaan in het modelmenu, net als puntenwolken en GML-bestanden. Tekeningen in 3D werken met PDF-bestanden. 📽️ **[Video-instructie](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
 
 ### 1.2 **Toegankelijkheid**
 
-**Toetsenbord en schermlezer** Catenda Hub kan nu alleen met een toetsenbord en met een schermlezer gebruikt worden. Een "Naar inhoud" link en de F6-toets schakelen tussen de hoofdgebieden van het scherm, en een zichtbare omtrek geeft aan waar de focus is. Topics, documenten, goedkeuringen en modellen werken allemaal met toetsenbord en schermlezer, inclusief tabellen, formulieren, pop-ups, de 3D Viewer en de PDF-viewer. Knoppen die alleen een pictogram tonen, hebben nu namen die een schermlezer uitleest, in de [interfacetaal](https://support.catenda.com/nl/articles/4670248-de-voorkeurstaal-wijzigen) van de gebruiker. Fout- en succesbemeldingen worden ook uitgelezen.
+**Toetsenbord en schermlezer** Catenda Hub kan nu alleen met het toetsenbord en met een schermlezer worden gebruikt. Een link naar de hoofdinhoud en de F6-toets verplaatsen je tussen de hoofdgedeelten van het scherm, en een zichtbare omlijning toont waar de focus zich bevindt. Topics, documenten, goedkeuringen en modellen werken allemaal met toetsenbord en schermlezer, inclusief tabellen, formulieren, pop-ups, de 3D Viewer en de PDF-viewer. Knoppen die alleen een icoon tonen, hebben nu namen die een schermlezer voorleest, in de [interfacetaal](https://support.catenda.com/nl/articles/4670248-de-voorkeurstaal-wijzigen) van de gebruiker. Foutmeldingen en succesmeldingen worden ook voorgelezen.
 
-**Kleurenblindmodi** Drie kleurenblindmodi kunnen gekozen worden onder Kleurzicht op de [accountpagina](https://support.catenda.com/nl/articles/6880968-accountpagina): protanopia, deuteranopia en tritanopia. Elke modus gebruikt een kleurenpalet dat gemakkelijker uit elkaar te houden is, en Standaard behoudt de standaardkleuren.
+**Kleurenblindmodi** Er zijn drie kleurenblindmodi te kiezen onder Kleurenzicht op de [accountpagina](https://support.catenda.com/nl/articles/6880968-accountpagina): protanopie, deuteranopie en tritanopie. Elke modus gebruikt een kleurenpalet dat makkelijker te onderscheiden is, en Standaard behoudt de standaardkleuren.
 
 ![De instelling Kleurzicht met de standaard-, protanopia-, deuteranopia- en tritanopia-paletten](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/02-accessibility.png)
+
+### 1.3 **Leeg document maken**
+
+Het nieuwe itemmenu op de [documentenpagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) heeft een nieuwe actie: **Leeg document maken**. Hiermee maak je een document met een naam en bestandstype, maar zonder revisies. De naam kan vooraf worden bepaald, waarna iemand anders kan worden gevraagd de eerste revisie erin te uploaden. Lege documenten die aan een model zijn gekoppeld, worden naar nieuwe projecten gekopieerd wanneer **Modellen (zonder revisies)** is geselecteerd in een Template-project. Lees meer over [het maken van lege documenten](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_708d59beec).
+
+### 1.4 **Office 365-bewerking**
+
+Word-, Excel- en PowerPoint-bestanden in Catenda Hub kunnen nu in de browser worden bewerkt, met de Office-apps op het web. Het bestand blijft in Catenda Hub, dus het hoeft niet meer te worden gedownload, bewerkt en opnieuw geüpload. Elke gebruiker meldt zich de eerste keer dat hij bewerkt aan met zijn eigen werkaccount van Microsoft 365. Bewerken vereist een Microsoft 365-licentie die de Office-apps op het web bevat. Sommige organisaties keuren de app eerst goed in Microsoft Entra ID, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
 
 ## 2. **Bijgewerkte functies**
 
 ### 2.1 **Verbeteringen goedkeuring**
 
-**Klikbare goedkeuringsstappen** De stappen in het [stappenlinten](https://support.catenda.com/nl/articles/12495212-staplint-in-een-beoordelingsverzoek) bovenaan een goedkeuring kunnen nu aangeklikt worden. Als u op een stap klikt, ziet u de status, de beoordelingsteams en de datums. De huidige stap behoudt zijn groene omtrek, dus het blijft duidelijk waar de beoordeling werkelijk plaatsvindt.
+**Klikbare goedkeuringsstappen** De stappen in de [stapbalk](https://support.catenda.com/nl/articles/12495212-staplint-in-een-beoordelingsverzoek) bovenaan een goedkeuring kunnen nu worden aangeklikt. Als je op een stap klikt, worden de status, de reviewerteams en de datums getoond. De huidige stap behoudt zijn groene omlijning, zodat duidelijk blijft waar de review zich werkelijk bevindt.
 
-**Gesloten verouderde goedkeuringen na overschakelen** Projecten die van de verouderde goedkeuringen naar de nieuwe goedkeuringswerkstroom zijn overgestapt, kunnen hun gesloten verouderde goedkeuringen nu zien op de [goedkeuringspagina](https://support.catenda.com/nl/articles/12495047-pagina-goedkeuringen). De documentatie en het audittrail van deze goedkeuringen blijven intact na de overschakeling.
+**Gesloten verouderde goedkeuringen na overstappen** Projecten die zijn overgestapt van de verouderde goedkeuringen naar de nieuwe goedkeuringsworkflow, kunnen nu hun gesloten verouderde goedkeuringen zien op de [goedkeuringenpagina](https://support.catenda.com/nl/articles/12495047-pagina-goedkeuringen). De documentatie en het auditspoor van die goedkeuringen blijven intact na de overstap.
 
 ### 2.2 **Gedeelde versies in collecties**
 
-[Collecties](https://support.catenda.com/nl/articles/6344318-collectiespagina) ondersteunen nu gedeelde versies. Dit was lange tijd een verzoek van gebruikers, en het breidt uit waarvoor collecties gebruikt kunnen worden.
+[Collecties](https://support.catenda.com/nl/articles/6344318-collectiespagina) ondersteunen nu gedeelde revisies. Dit was een al lang bestaand verzoek van gebruikers en het verruimt waarvoor collecties kunnen worden gebruikt.
 
 ### 2.3 **Catenda AI Connect**
 
-Catenda AI Connect is bijgewerkt en de wijzigingen staan vermeld in het [Catenda AI Connect-changelog](https://support.catenda.com/nl/articles/17778717-catenda-ai-connect-wijzigingenlogboek) _(voor klanten van AI Connect)_.
+Catenda AI Connect is bijgewerkt, en de wijzigingen staan in de [Catenda AI Connect-changelog](https://support.catenda.com/nl/articles/17778717-catenda-ai-connect-wijzigingenlogboek) _(voor AI Connect-klanten)_.
 
 ### 2.4 **3D Viewer**
 
-**Prestaties** Een nieuwe versie van de 3D-viewer laadt modellen sneller en verbruikt minder geheugen, vooral tijdens het laden. Dit maakt het mogelijk om grotere projecten dan voorheen te openen. De meetinstrumenten reageren sneller en bevriezen minder op grote projecten. Modellen blijven scherp bij elk zoomniveau van de browser. De weergavekwaliteitsinstellingen in de [3D-viewerinstellingen](https://support.catenda.com/nl/articles/5784718-3d-viewer-instellingen) zijn hernoemd en werken anders. De standaard is nu Adaptieve kwaliteit.
+**Prestaties** Een nieuwe versie van de 3D Viewer laadt modellen sneller en gebruikt minder geheugen, vooral tijdens het laden. Hierdoor kunnen grotere projecten worden geopend dan voorheen. De meettools reageren sneller en bevriezen minder bij grote projecten. Modellen blijven scherp bij elk browserzoomniveau. De weergave-instellingen voor kwaliteit in de [3D Viewer-instellingen](https://support.catenda.com/nl/articles/5784718-3d-viewer-instellingen) zijn hernoemd en werken anders. De standaard is nu Adaptieve kwaliteit.
 
-**Uitlijningen** Vanuit de uitlijningentabel kan het [snijvlak](https://support.catenda.com/nl/articles/4670253-doorsnede-vlakken) nu rechtstreeks naar een punt op een [uitlijning](https://support.catenda.com/nl/articles/4670327-verschuifvlak-vervolgkeuze) worden verzonden. Het is niet meer nodig om een vlak handmatig te maken en op zijn plaats te slepen. De exacte afstand langs de uitlijning waar de dwarsdoorsnede zich bevindt, wordt ook weergegeven. Het invoeren van een afstand verplaatst de dwarsdoorsnede rechtstreeks naar die locatie.
+**Uitlijningen** Vanuit de uitlijningstabel kan het [snijvlak](https://support.catenda.com/nl/articles/4670253-doorsnede-vlakken) nu direct naar een punt op een [uitlijning](https://support.catenda.com/nl/articles/4670327-verschuifvlak-vervolgkeuze) worden gestuurd. Er is niet langer een noodzaak om een vlak te maken en met de hand op zijn plaats te slepen. De exacte afstand langs de uitlijning waar de doorsnede zich bevindt, wordt ook getoond. Als je een afstand invoert, verplaatst de doorsnede zich direct naar die afstand.
 
-**Openbare opgeslagen views** Het meetinstrument en het [snijvlak](https://support.catenda.com/nl/articles/4670253-doorsnede-vlakken) kunnen nu worden gebruikt in [openbare opgeslagen views](https://support.catenda.com/nl/articles/8471481-pagina-met-inhoud-van-opgeslagen-views).
+**Openbare opgeslagen views** De meettool en het [snijvlak](https://support.catenda.com/nl/articles/4670253-doorsnede-vlakken) kunnen nu worden gebruikt in [openbare opgeslagen views](https://support.catenda.com/nl/articles/8471481-pagina-met-inhoud-van-opgeslagen-views).
 
 ### 2.5 **Documentviewer-talen**
 
-De [documentviewer](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) volgt nu de [interfacetaal](https://support.catenda.com/nl/articles/4670248-de-voorkeurstaal-wijzigen) die is ingesteld in het gebruikersaccount, in elke ondersteunde taal.
+De [documentviewer](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) volgt nu de [interfacetaal](https://support.catenda.com/nl/articles/4670248-de-voorkeurstaal-wijzigen) die in het gebruikersaccount is ingesteld, in elke ondersteunde taal.
 
 ### 2.6 **Notificaties**
 
-De [accountmeldingenpagina](https://support.catenda.com/nl/articles/7439223-pagina-accountnotificaties), de [projectmeldingenpagina](https://support.catenda.com/nl/articles/4670295-projectnotificatiepagina) en het pop-upvenster dat opent vanuit het belpictogram in de rechterbovenhoek zijn opnieuw opgebouwd.
+De [accountnotificatiepagina](https://support.catenda.com/nl/articles/7439223-pagina-accountnotificaties), de [projectnotificatiepagina](https://support.catenda.com/nl/articles/4670295-projectnotificatiepagina) en de pop-up die opent vanuit de bel rechtsboven zijn opnieuw opgebouwd.
+
+### 2.7 **Fouten bij IFC-import**
+
+Wanneer een IFC-bestand niet kan worden geïmporteerd, toont Catenda Hub nu wat er mis mee is, en niet alleen dat het ongeldig is. Op de [modellenpagina](https://support.catenda.com/nl/articles/4670286-modellapagina) toont het zweven over de revisie met de fout het foutbericht. Het bericht vermeldt welke regel van het IFC-formaat is geschonden. Daaronder staat de regel in het IFC-bestand waar het probleem zich bevindt, en het deel van die regel dat de import niet accepteert, is onderstreept.
+
+![Het foutbericht van een ongeldige IFC-revisie op de modellenpagina, met de regel uit het IFC-bestand](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/03-ifc-error-message.png)
+
+Het bericht toont het eerste probleem dat de import vindt. Een IFC-bestand kan er meerdere bevatten, dus een gecorrigeerd bestand kan bij de volgende upload het volgende probleem tonen. De importprocedure corrigeert al veel ongeldige onderdelen van IFC-bestanden zelf. Het melden van een bestand dat nog steeds niet wordt ondersteund, blijft zinvol, omdat het de import helpt om ook dat probleem te leren corrigeren.
+
+Terwijl een revisie wordt verwerkt, toont dezelfde zweefweergave de status en hoe ver de verwerking is gevorderd. Hoe snel de verwerking start, hangt af van de belasting van het systeem. Zodra die is begonnen, hangt de duur af van hoe complex het IFC-bestand is.
+
+![De status en voortgang van een revisie die wordt verwerkt](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **On-demand functies inschakelen**
 
@@ -26843,15 +27336,15 @@ Sommige functies kunnen door de contactpersoon voor uw Catenda-licentie worden a
 
 ### 3.2 **Rapporteditor**
 
-Maak rapporttemplates voor Topics en Documenten zodat projectleden Topics of Documenten uit de tabel kunnen selecteren en de report action kunnen gebruiken om een rapport te genereren. De rapportenpagina is een on-demand-functie die kan worden aangevraagd om te worden ingeschakeld voor lopende projecten. Nieuwe projecten die zijn gemaakt op basis van een template-project waarin deze functie is ingeschakeld, hebben deze functie niet ingeschakeld. Afzonderlijke templates kunnen worden gemaakt voor Topics en Documenten. Rapporten kunnen ook worden gemaakt op basis van goedkeuringen met de [create report action](https://support.catenda.com/nl/articles/13973721-rapportactie-maken) _(voor klanten van de rapporteditor)_. Wanneer een template beschikbaar is in een project, kan de report action worden gebruikt met geselecteerde Topics en Documenten om een rapport te genereren op basis van de geselecteerde template. Catenda biedt ondersteuning bij de manier waarop verschillende waarden op de pagina kunnen worden weergegeven. Als u een op maat gemaakt rapport voor uw bedrijf wilt, kunnen wij u in contact brengen met een consultant die hierbij kan helpen. Voorbeeldrapporten voor Topics, Documenten en goedkeuringen zijn nu beschikbaar in [Kant-en-klare rapporttemplates](https://support.catenda.com/nl/articles/17778911-kant-en-klare-rapportsjablonen) _(voor klanten van de rapporteditor)_. Hoe de rapporteditor werkt, wordt beschreven in [Rapporteditor](https://support.catenda.com/nl/articles/17778656-rapporteditor) _(voor klanten van de rapporteditor)_.
+Maak rapporttemplates voor Topics en documenten, zodat projectleden Topics of documenten uit de tabel kunnen selecteren en de rapportactie kunnen gebruiken om een rapport te genereren. De rapportenpagina is een on-demand-functie die kan worden aangevraagd om in lopende projecten te worden ingeschakeld. Nieuwe projecten die zijn gemaakt op basis van een Template-project waarin deze functie is ingeschakeld, hebben deze functie niet ingeschakeld. Afzonderlijke templates kunnen worden gemaakt voor Topics en documenten. Rapporten kunnen ook worden gemaakt vanuit goedkeuringen met de [actie Rapport maken](https://support.catenda.com/nl/articles/13973721-rapportactie-maken) _(voor klanten van de rapporteditor)_. Wanneer een template beschikbaar is in een project, kan de rapportactie worden gebruikt met geselecteerde Topics en documenten om een rapport te genereren op basis van de geselecteerde template. Catenda biedt ondersteuning voor hoe verschillende waarden op de pagina kunnen worden weergegeven. Als je een op maat gemaakt rapport voor je bedrijf wilt, kunnen we je in contact brengen met een consultant die kan helpen. Voorbeeldrapporten voor Topics, documenten en goedkeuringen zijn nu beschikbaar in [Kant-en-klare rapporttemplates](https://support.catenda.com/nl/articles/17778911-kant-en-klare-rapportsjablonen) _(voor klanten van de rapporteditor)_. Hoe de rapporteditor werkt, wordt beschreven in [Rapporteditor](https://support.catenda.com/nl/articles/17778656-rapporteditor) _(voor klanten van de rapporteditor)_.
 
 ### 3.3 **Catenda voor Power BI (On Demand)**
 
-Er is nu een on-demand-versie van Catenda for Power BI beschikbaar. Deze kan op dezelfde manier worden aangevraagd als de andere on-demand-functies. Wat het doet, wordt beschreven in [Introductie tot Catenda for Power BI (On Demand)](https://support.catenda.com/nl/articles/17778865-inleiding-tot-catenda-voor-power-bi-on-demand) _(voor ingelogde klanten die Power BI On Demand verkennen)_. Het instellen ervan wordt beschreven in [Catenda for Power BI (On Demand)](https://support.catenda.com/nl/articles/17778868-catenda-voor-power-bi-on-demand) _(voor Power BI On Demand-bedrijven)_.
+Er is nu een on-demand-versie van Catenda for Power BI beschikbaar. Deze kan op dezelfde manier worden aangevraagd als de andere on-demand-functies. Waarvoor het dient, wordt beschreven in [Introductie tot Catenda for Power BI (On Demand)](https://support.catenda.com/nl/articles/17778865-inleiding-tot-catenda-voor-power-bi-on-demand) _(voor ingelogde klanten die Power BI On Demand verkennen)_. Het instellen ervan wordt beschreven in [Catenda for Power BI (On Demand)](https://support.catenda.com/nl/articles/17778868-catenda-voor-power-bi-on-demand) _(voor bedrijven met Power BI On Demand)_.
 
 ### 3.4 **Catenda Desktop Connector voor systeemafbeeldingen (On Demand)**
 
-Er is nu een on-demand-versie van de Catenda Desktop Connector for System Images beschikbaar. Deze kan op dezelfde manier worden aangevraagd als de andere on-demand-functies. Wat het doet, wordt beschreven in [Introductie tot Catenda Desktop Connector for System Images](https://support.catenda.com/nl/articles/17778688-inleiding-tot-catenda-desktop-connector-voor-systeemafbeeldingen) _(voor ingelogde klanten die het systeemimagepakket verkennen)_. Het instellen ervan wordt beschreven in [Catenda Desktop Connector for System Images (On Demand)](https://support.catenda.com/nl/articles/17778690-catenda-desktop-connector-voor-systeemafbeeldingen-op-aanvraag) _(voor personen die het systeemimagepakket hebben ontvangen)_.
+Er is nu een on-demand-versie van de Catenda Desktop Connector for System Images beschikbaar. Deze kan op dezelfde manier worden aangevraagd als de andere on-demand-functies. Waarvoor het dient, wordt beschreven in [Introductie tot Catenda Desktop Connector for System Images](https://support.catenda.com/nl/articles/17778688-inleiding-tot-catenda-desktop-connector-voor-systeemafbeeldingen) _(voor ingelogde klanten die het systeemimagepakket verkennen)_. Het instellen ervan wordt beschreven in [Catenda Desktop Connector for System Images (On Demand)](https://support.catenda.com/nl/articles/17778690-catenda-desktop-connector-voor-systeemafbeeldingen-op-aanvraag) _(voor personen die het systeemimagepakket hebben ontvangen)_.
 
 ## 4. **Co-creatieprogramma**
 
@@ -26865,7 +27358,7 @@ De contactpersoon voor uw Catenda-licentie kan vragen om deel te nemen aan het C
 
 ### 4.2 **Catenda Mobile**
 
-[Catenda Mobile](https://support.catenda.com/nl/articles/17601630-download-je-mobiele-app-catenda) is een nieuwe mobiele app voor telefoons en tablets, beschikbaar in early access voor iPhone en iPad via TestFlight en voor Android via Google Play. De app ondersteunt Topics, locaties, formulieren en Documenten, en op termijn krijgt hij alle functies van [Catenda Site](https://support.catenda.com/nl/articles/6530821-download-je-mobiele-app-catenda-site) en meer. Topics en Documenten werken in elk project waarvan de gebruiker lid is. Formulieren en locaties kunnen alleen worden gebruikt in projecten waarin ze zijn ingeschakeld, en momenteel is dat alleen het geval voor projecten van klanten in het Co-creation-programma.
+[Catenda Mobile](https://support.catenda.com/nl/articles/17601630-download-je-mobiele-app-catenda) is een nieuwe mobiele app voor telefoons en tablets, beschikbaar in vroege toegang voor iPhone en iPad via TestFlight en voor Android via Google Play. De app bevat Topics, locaties, formulieren en documenten, en na verloop van tijd krijgt hij alle functies van [Catenda Site](https://support.catenda.com/nl/articles/6530821-download-je-mobiele-app-catenda-site), en meer. Topics en documenten werken in elk project waar de gebruiker lid van is. Formulieren en locaties kunnen alleen worden gebruikt in projecten waar ze zijn ingeschakeld, en voorlopig gaat dat alleen om projecten van klanten in het Co-creatieprogramma.
 
 De app is niet definitief en kan nog aanzienlijk veranderen. Catenda Site kan er naast worden gebruikt en blijft de app waarnaar je moet gaan voor functies die nog niet in Catenda Mobile beschikbaar zijn.
 
@@ -28960,6 +29453,64 @@ Klik in het dialoogvenster Actie vereist op Opnieuw verifiëren. Nadat u zich he
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/ycbjp9sn/05-no-notifications-in-microsoft-teams-channel.png)
 
+# Problemen met Office 365-bewerking in Catenda oplossen
+
+> Wat de foutmeldingen betekenen wanneer een Word-, Excel- of PowerPoint-bestand in Catenda Hub niet bewerkt kan worden, en een tekst om naar het IT-team van de organisatie te sturen.
+
+Voor het bewerken van een Word-, Excel- of PowerPoint-bestand in Catenda Hub is een Microsoft 365-account van de gebruiker nodig. Wanneer bewerken niet lukt, staat in het bericht dat de gebruiker ziet waarom. De meeste hiervan worden opgelost door het IT-team van de organisatie, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+
+## 1. **Foutmeldingen**
+
+### 1.1 **Goedkeuring door beheerder nodig**
+
+Gebruikers in de organisatie mogen apps niet zelf goedkeuren. Een beheerder keurt de app goed zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+### 1.2 **AADSTS50105**
+
+De app is beperkt tot specifieke gebruikers en deze gebruiker hoort daar niet bij. Een beheerder voegt de gebruiker toe, of een groep waarvan de gebruiker lid is, zoals beschreven in [Beperken tot specifieke gebruikers of groepen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+
+### 1.3 **Het bestand wordt alleen-lezen geopend**
+
+De Microsoft 365-licentie van de gebruiker omvat geen bewerken in de Office-apps op het web, of de gebruiker kan het bestand in Catenda Hub alleen bekijken. De licenties die bewerken mogelijk maken, staan vermeld onder [Vereisten](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements).
+
+### 1.4 **Leeg scherm of inloglus**
+
+De browser blokkeert wat de editor nodig heeft. Sta cookies van derden toe voor `*.office.com`, `*.catenda.com` en `login.microsoftonline.com`, en schakel pop-up- en advertentieblokkers uit voor Catenda. Een firewall of proxy kan de editor ook blokkeren. De Microsoft-domeinen die de editor nodig heeft, staan vermeld bij [andere domeinen die Catenda Hub nodig heeft](https://support.catenda.com/nl/articles/13927294-netwerkadvisering#domains).
+
+### 1.5 **AADSTS7000112**
+
+Aanmelden voor de app is uitgeschakeld in de Microsoft Entra ID van de organisatie. Een beheerder schakelt het weer in zoals beschreven in [Aanmelden weer inschakelen](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id#turn-sign-in-back-on).
+
+## 2. **Tekst om naar het IT-team te sturen**
+
+Een gebruiker die niet kan bewerken, kan deze tekst kopiëren, invullen en naar het IT-team van de organisatie sturen.
+
+```
+Onderwerp: Goedkeuringsverzoek: Catenda Hub Office Integration
+
+Hallo,
+
+Ik probeer Word-, Excel- en PowerPoint-bestanden binnen Catenda Hub te bewerken, maar onze Microsoft 365-instellingen blokkeren dit. De melding die ik zie is:
+
+[ ] "Goedkeuring door beheerder nodig": de app moet voor onze organisatie worden goedgekeurd
+[ ] "AADSTS50105": mijn account moet aan de app worden toegewezen
+[ ] "AADSTS7000112": aanmelden voor de app is uitgeschakeld voor onze organisatie
+[ ] Het bestand wordt alleen-lezen geopend: mijn licentie omvat mogelijk geen bewerken in de Office-apps op het web
+
+Over de app:
+- Naam: Catenda Hub Office Integration
+- Uitgever: Catenda AS (geverifieerde uitgever van Microsoft)
+- Machtigingen: User.Read (u aanmelden en uw profiel lezen) en offline_access (toegang behouden tot gegevens waartoe u toegang heeft gegeven), beide gedelegeerd
+- Bestanden blijven in Catenda. De app heeft geen toegang tot onze e-mail, OneDrive of SharePoint.
+
+Een Global Administrator of Cloud Application Administrator kan de app voor onze organisatie goedkeuren: open een Word-, Excel- of PowerPoint-bestand om te bewerken in Catenda Hub, controleer of de uitgever Catenda AS is, selecteer "Namens uw organisatie toestemming geven" als die optie wordt getoond, en klik op Accepteren.
+
+Of in het Entra-beheercentrum: Enterprise-applicaties > Catenda Hub Office Integration > Machtigingen > Beheerderstoestemming verlenen.
+
+Bedankt,
+[Uw naam]
+```
+
 # Problemen met zip-download oplossen
 
 Wanneer een map of meer dan één item wordt gedownload in het documentgedeelte, verschijnt een dialoogvenster linksonder op het scherm. In dit dialoogvenster wordt de voortgang van de voorbereiding van het zip-bestand dat moet worden gedownload, weergegeven.
@@ -29115,6 +29666,55 @@ Dit is hoe de documentinstellingenpagina eruit kan zien wanneer u probeert een s
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/e0s024gx/01-status-workflow.png)
 
 Actieve documentstatussen moeten uniek zijn in elke lijst. Als u bijvoorbeeld een gepubliceerde status met de naam "Status 1" hebt, krijgt u een fout wanneer u probeert een andere gepubliceerde status met de naam "Status 1" te maken. Het is mogelijk om statussen met dezelfde naam van verschillende statustypen te hebben. Het is bijvoorbeeld mogelijk om tegelijk een gepubliceerde status met de naam "Status 1" en een gedeelde status met de naam "Status 1" te hebben. Ten slotte kunnen statussen met elke naam worden gearchiveerd. Als een gepubliceerde status met de naam "Status 2" werd gearchiveerd en vervolgens een ander gepubliceerde status met de naam "Status 2" werd gemaakt en gearchiveerd, zouden beide statussen worden gearchiveerd. Wanneer een status wordt hersteld terwijl er al een status met die naam bestaat, krijgt de herstelde status "(1)" erachter.
+
+# Problemen oplossen voor de Catenda SharePoint-app
+
+> Wat u moet controleren wanneer Publish to Catenda in SharePoint ontbreekt, niets doet of eindigt met AADSTS50105, en een tekst om naar het IT-team van de organisatie te sturen.
+
+**Publish to Catenda** werkt zodra aan vier voorwaarden is voldaan. De SharePoint-beheerder heeft de app ingeschakeld en de API-toegang goedgekeurd. Een sitebeheerder heeft de app aan de site toegevoegd. In Microsoft Entra ID mag de gebruiker de app gebruiken. De eerste keer koppelt elke gebruiker ook zijn of haar eigen Catenda-account.
+
+## 1. **Problemen**
+
+### 1.1 **Publish to Catenda ontbreekt**
+
+De app is nog niet aan de site toegevoegd, of wordt nog geïnstalleerd. Een sitebeheerder voegt deze toe zoals beschreven in [Adding and removing the CatendaSP app](https://support.catenda.com/nl/articles/9453368-de-catendasp-app-toevoegen-en-verwijderen). Direct nadat de app is toegevoegd, kan de installatie even duren.
+
+### 1.2 **Publish to Catenda wordt getoond maar verbindt niet**
+
+De API-toegang voor de app is niet goedgekeurd. De knop en het webonderdeel worden dan wel getoond, maar er kunnen geen gegevens met Catenda worden uitgewisseld. Een SharePoint-beheerder keurt deze goed zoals beschreven in [API access](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
+
+### 1.3 **AADSTS50105**
+
+De gebruiker ziet de knop **Publish to Catenda**, maar wanneer erop wordt geklikt, eindigt dit met de fout `AADSTS50105`. De app staat aan voor de site, maar de gebruiker is niet toegewezen aan **Catenda SharePoint** in Entra ID. Een beheerder voegt de gebruiker toe, of een groep waarvan die deel uitmaakt, zoals beschreven in [Add users and groups](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#add-users-and-groups).
+
+### 1.4 **AADSTS7000112**
+
+Aanmelden is uitgeschakeld voor de app in de Microsoft Entra ID van de organisatie. Een beheerder schakelt dit weer in zoals beschreven in [Turn sign-in back on](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id#turn-sign-in-back-on).
+
+## 2. **Tekst om naar het IT-team te sturen**
+
+Een sitebeheerder of gebruiker kan deze tekst kopiëren, invullen en naar het IT-team van de organisatie sturen.
+
+```
+Onderwerp: Verzoek: Catenda SharePoint-app
+
+Hallo,
+
+Ik wil bestanden van onze SharePoint-site naar Catenda publiceren met de Catenda SharePoint-app. Om dit te laten werken, moet het volgende in onze Microsoft 365 zijn ingesteld:
+
+[ ] De Catenda SharePoint-app is ingeschakeld in het SharePoint-beheercentrum
+[ ] API-toegang voor Catenda is goedgekeurd in het SharePoint-beheercentrum, onder Advanced > API access
+[ ] Als bij de Catenda SharePoint enterprise-toepassing in Microsoft Entra ID "Assignment required" is ingeschakeld: mijn account, of een groep waarvan ik lid ben, is eraan toegewezen
+
+De site: [site-URL]
+De melding die ik zie, indien van toepassing: [melding]
+
+Instructies voor het SharePoint-beheercentrum:
+https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen
+
+Bedankt,
+[Uw naam]
+```
 
 # Richtlijnen voor revisieverwerking
 

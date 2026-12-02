@@ -23,6 +23,7 @@ Catendaに招待された場合、または初めて登録する場合は、こ�
 - [アカウント通知ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7439223-アカウント通知ページ.md)
 - [アカウント通知設定](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8272435-アカウント通知設定.md)
 - [サインインページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7891486-サインインページ.md)
+- [シングルサインオン (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706830-v0v0kkw4.md): ユーザーが企業のアイデンティティプロバイダーを通じてCatenda Hubにサインインする方法、SSOの設定方法、およびCatenda組織のプロジェクトにおけるSSOとMFAの連携について説明します。
 - [チームの作成](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670264-チームの作成.md)
 - [チームページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7891755-チームページ.md)
 - [ナビゲーションメニュー - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7338516-ナビゲーションメニュー-catenda-site.md)
@@ -89,6 +90,7 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [Catenda Revit Plugin のアクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13168755-catenda-revit-plugin-のアクション.md)
 - [Catenda Revitプラグイン](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670334-catenda-revit-製品.md)
 - [Catenda SharePoint Application - Webpart](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/10538168-catenda-sharepoint-application-webpart.md)
+- [Catenda SharePoint アプリを使用できるユーザーを制限する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706832-mvypnmta.md): Microsoft Entra ID 管理者が Catenda SharePoint アプリを特定のユーザーとグループに制限する方法、および Publish to Catenda で発生するエラー AADSTS50105 の意味。
 - [Catenda SharePoint アプリを有効にする](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9419749-catenda-sharepoint-アプリを有効にする.md)
 - [Catenda SharePoint アプリケーション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8396496-catenda-sharepoint-アプリケーション.md)
 - [Catenda Siteのオフラインモード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7325268-catenda-siteのオフラインモード.md)
@@ -275,6 +277,7 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [新しいワークフローの作成](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12313251-新しいワークフローの作成.md)
 - [新しい承認リクエストの作成](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12495005-新しい承認リクエストの作成.md)
 - [新しい承認リクエストの作成 - レガシー](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12360159-新しい承認リクエストの作成-レガシー.md)
+- [新規アイテムのアクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18666755-ves4pqz8.md): ドキュメントページの新規アイテムアクションのメニューには、新しいドキュメント、フォルダ、Zipアップロードを作成するためのアクションがあります
 - [既存のトピックリストからのトピックリスト](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/6379614-既存のトピックリストからのトピックリスト.md)
 - [最もシンプルな命名規則](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7845360-最もシンプルな命名規則.md)
 - [最も重要なショートカットと基本的なコントロールの概要](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670267-最も重要なショートカットと基本的なコントロールの概要.md): ショートカットとキーバインド
@@ -341,7 +344,9 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [Catenda HUBのドキュメント管理](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9775623-catenda-hubのドキュメント管理.md)
 - [Catenda Hubのファイルタイプのプレビュー](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670320-catenda-hubでのファイル形式のプレビュー.md)
 - [Catenda SharePoint FAQ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9419678-catenda-sharepoint-faq.md)
+- [Catenda で Entra ID セキュリティ グループを使用する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706836-wrfd8vp6.md): Microsoft Entra ID セキュリティ グループが、Catenda の Microsoft 統合機能を誰が使用できるか、またそれらを管理する管理者ロールを誰が保持するかを、一か所で決定する方法を説明します。
 - [Catendaでの入札](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9063936-catendaでの入札.md)
+- [CatendaとMicrosoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706834-1r28rgm2.md): 管理者がMicrosoft Entra IDで見つけるCatendaアプリ、ロール、セキュリティグループと、設定を行うエンタープライズ顧客向けのシングルサインオンおよびSCIMの仕組みについて説明します。
 - [Catendaのテーブル](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11748020-catendaのテーブル.md)
 - [Catendaのモデルとは何ですか？](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670323-catendaのモデルとは何ですか.md)
 - [CDE (Common Data Environment) とは何ですか？](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/6062310-cde-common-data-environment-とは何ですか.md)
@@ -437,7 +442,9 @@ Catenda Hubの最新情報はこちら
 
 - [3D スナップショット - トラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12831346-3d-スナップショット-トラブルシューティング.md)
 - [Catenda Revit プラグイン トラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/14301534-catenda-revit-プラグイン-トラブルシューティング.md)
+- [Catenda SharePoint アプリのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706839-7b086gq7.md): Publish to Catenda が SharePoint で表示されない、何もしない、または AADSTS50105 で終了する場合に確認すべき事項と、組織の IT チームに送信するテキスト。
 - [Catenda Site - トラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11926914-catenda-site-トラブルシューティング.md)
+- [Catenda での Office 365 編集のトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706835-g8sdsdjb.md): Catenda Hub 内の Word、Excel、PowerPoint ファイルを編集できない場合のエラーメッセージの意味と、組織の IT チームに送信するテキストについて説明します。
 - [Desktop Connector - すべてのフォルダがダウンロードされていません](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13772277-desktop-connector-トラブルシューティング-すべてのフォルダーがダウンロードされていません.md)
 - [Microsoft チーム通知トラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/14685172-microsoft-チーム通知トラブルシューティング.md)
 - [Navisworksプラグインのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12597294-navisworksプラグインのトラブルシューティング.md)

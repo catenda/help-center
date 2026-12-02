@@ -68,7 +68,7 @@ Einige Elemente werden erforderlich, wenn ein anderes Element aktiviert ist, wie
 
 ### 5.1 **Modelle (keine Revisionen)**
 
-Die Modelle des Vorlagenprojekts werden ohne ihre Revisionen kopiert, daher sind sie leer und bereit, neue Revisionen zu erhalten. _Auswahl:_ Optional
+Die Modelle des Vorlagenprojekts werden ohne ihre Revisionen kopiert, sodass sie leer und bereit für neue Revisionen sind. Die Dokumente ohne Revisionen, die mit diesen Modellen verknüpft sind, werden zusammen mit ihnen kopiert. _Auswahl:_ Optional
 
 ### 5.2 **Etiketten**
 
@@ -88,7 +88,7 @@ Die Themen-Boards des Vorlagenprojekts werden mit ihren Status und Typen kopiert
 
 ### 5.6 **Ordnerstruktur**
 
-Die Namen und Struktur der Ordner des Vorlagenprojekts werden ohne ihre Dokumente kopiert. _Erforderlicher Zugriff:_ Vollzugriff auf das Vorlagenprojekt _Auswahl:_ Optional
+Die Namen und die Struktur der Ordner des Vorlagenprojekts werden ohne ihre Dokumente kopiert. [Leere Dokumente](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_9315fd3ce5), die mit keinem Modell verknüpft sind, werden ebenfalls nicht kopiert. Leere Dokumente, die mit einem Modell verknüpft sind, werden nur kopiert, wenn **Modelle (ohne Revisionen)** ausgewählt ist. _Erforderlicher Zugriff:_ Vollzugriff auf das Vorlagenprojekt _Auswahl:_ Optional
 
 ### 5.7 **Dokumentstatus-Konfiguration**
 
@@ -111,7 +111,7 @@ Wenn diese Option deaktiviert ist, erhält das neue Projekt stattdessen den Stan
 
 ### 5.9 **Benutzerdefinierte Felder, Namenskonventionen und QR-Code**
 
-Die [Ordnerkonfiguration](https://support.catenda.com/de/articles/12302595-ordnerkonfiguration-dokumenteinstellungen) des Vorlagenprojekts wird kopiert: ihre benutzerdefinierten Felder, Namenskonventionen und QR-Code-Stempelungseinstellungen. Benutzerdefinierte Felder können in Problemen angezeigt und in Namenskonventionen verwendet werden. _Auswahl:_ Optional
+Die [Ordnerkonfiguration](https://support.catenda.com/de/articles/12302595-ordnerkonfiguration-dokumenteinstellungen) des Vorlagenprojekts wird kopiert: die benutzerdefinierten Felder, Benennungskonventionen und Einstellungen für die QR-Code-Stempelung. Benutzerdefinierte Felder können in Issues angezeigt und in Benennungskonventionen verwendet werden. _Auswahl:_ Optional
 
 ### 5.10 **Themenvorlagen**
 

@@ -484,7 +484,7 @@ Einige Elemente werden erforderlich, wenn ein anderes Element aktiviert ist, wie
 
 ### 5.1 **Modelle (keine Revisionen)**
 
-Die Modelle des Vorlagenprojekts werden ohne ihre Revisionen kopiert, daher sind sie leer und bereit, neue Revisionen zu erhalten. _Auswahl:_ Optional
+Die Modelle des Vorlagenprojekts werden ohne ihre Revisionen kopiert, sodass sie leer und bereit für neue Revisionen sind. Die Dokumente ohne Revisionen, die mit diesen Modellen verknüpft sind, werden zusammen mit ihnen kopiert. _Auswahl:_ Optional
 
 ### 5.2 **Etiketten**
 
@@ -504,7 +504,7 @@ Die Themen-Boards des Vorlagenprojekts werden mit ihren Status und Typen kopiert
 
 ### 5.6 **Ordnerstruktur**
 
-Die Namen und Struktur der Ordner des Vorlagenprojekts werden ohne ihre Dokumente kopiert. _Erforderlicher Zugriff:_ Vollzugriff auf das Vorlagenprojekt _Auswahl:_ Optional
+Die Namen und die Struktur der Ordner des Vorlagenprojekts werden ohne ihre Dokumente kopiert. [Leere Dokumente](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_9315fd3ce5), die mit keinem Modell verknüpft sind, werden ebenfalls nicht kopiert. Leere Dokumente, die mit einem Modell verknüpft sind, werden nur kopiert, wenn **Modelle (ohne Revisionen)** ausgewählt ist. _Erforderlicher Zugriff:_ Vollzugriff auf das Vorlagenprojekt _Auswahl:_ Optional
 
 ### 5.7 **Dokumentstatus-Konfiguration**
 
@@ -527,7 +527,7 @@ Wenn diese Option deaktiviert ist, erhält das neue Projekt stattdessen den Stan
 
 ### 5.9 **Benutzerdefinierte Felder, Namenskonventionen und QR-Code**
 
-Die [Ordnerkonfiguration](https://support.catenda.com/de/articles/12302595-ordnerkonfiguration-dokumenteinstellungen) des Vorlagenprojekts wird kopiert: ihre benutzerdefinierten Felder, Namenskonventionen und QR-Code-Stempelungseinstellungen. Benutzerdefinierte Felder können in Problemen angezeigt und in Namenskonventionen verwendet werden. _Auswahl:_ Optional
+Die [Ordnerkonfiguration](https://support.catenda.com/de/articles/12302595-ordnerkonfiguration-dokumenteinstellungen) des Vorlagenprojekts wird kopiert: die benutzerdefinierten Felder, Benennungskonventionen und Einstellungen für die QR-Code-Stempelung. Benutzerdefinierte Felder können in Issues angezeigt und in Benennungskonventionen verwendet werden. _Auswahl:_ Optional
 
 ### 5.10 **Themenvorlagen**
 
@@ -1620,21 +1620,21 @@ Innerhalb autorisierter volumenbasierter Einrichtungen können Projekte in eine 
 
 # Organisationsoptionen
 
-Es ist möglich, die folgenden Optionen für Ihre Organisation festzulegen. Diese Optionen gelten für alle Projekte, die der Organisation gehören.
+Organisationen werden von Catenda eingerichtet, und ihre Optionen werden vom Catenda-Support geändert. Sie können die folgenden Optionen für Ihre Organisation anfordern. Diese Optionen gelten für alle Projekte, die der Organisation gehören.
 
 ## 1. **Profil**
 
-Bitte kontaktieren Sie den Support über die schwarze Chat-Schaltfläche neben Ihrem Profilbild oben rechts oder unter [support@catenda.com](mailto:support@catenda.com), wenn Sie den Namen Ihrer Organisation ändern möchten.
+Bitte wenden Sie sich an den Support über die schwarze Chat-Schaltfläche neben Ihrem Profilbild oben rechts oder unter [support@catenda.com](mailto:support@catenda.com), wenn Sie den Namen Ihrer Organisation ändern möchten.
 
 ## 2. **Plan**
 
-Bitte kontaktieren Sie [sales@catenda.com](mailto:sales@catenda.com) für Fragen zu Ihrem Plan. Ihr Plan bestimmt, wie viele Projekte Sie jederzeit in einer Organisation haben können. Ihr Plan bestimmt auch, wann neue Projekte ablaufen.
+Bitte wenden Sie sich bei Fragen zu Ihrem Tarif an [sales@catenda.com](mailto:sales@catenda.com). Ihr Tarif legt fest, wie viele Projekte Sie gleichzeitig in einer Organisation haben können. Ihr Tarif legt außerdem fest, wann neue Projekte ablaufen.
 
 ## 3. **Standards für neue Projekte**
 
 ### 3.1 Option für Dokumentdownload-Titel
 
-Die Option für den Dokumentdownload-Titel bestimmt, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei mit ihrem [Revisionsnamen](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) behalten oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Namenskonvention nützlich sein und um Dokumente mit demselben Namen zu überschreiben, anstatt jedes Mal eine andere Revisionsnummer zu erhalten.
+Die Option für den Dokument-Download-Titel legt fest, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei ihren [Revisionsnamen](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) behalten lassen oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Namenskonvention nützlich sein und um Dokumente mit demselben Namen zu überschreiben, anstatt jedes Mal mit einer anderen Revisionsnummer.
 
 Die Option ist eine der Standardeinstellungen für neue Projekte. Wenn die Organisation sie ändert, gilt die Änderung nur für später erstellte Projekte. Vorhandene Projekte behalten die Einstellung, die sie bereits haben.
 
@@ -1676,19 +1676,7 @@ Mit der Option **Revisionsdateiname** behält eine Datei, die mit einem unklar b
 
 Quarantäne-Handling für infizierte Dateien in Projekten im Besitz der Organisation. Wenn ein Dokument als infiziert befunden wird, kann es standardmäßig heruntergeladen werden. Der Benutzer erhält eine Warnung, dass dieses Dokument ein Virus enthält. Eine Option kann pro Organisation festgelegt werden, die dazu führt, dass niemand, nicht einmal Administratoren, infizierte Dokumente herunterladen kann.
 
-**Optionen:** _Bei Download warnen_ - Standard
-
-**Download blockieren**
-
-### 3.6 **Modelle als Dokumente**
-
-Wenn diese Funktion aktiviert ist, haben alle neuen Projekte, die in der Organisation erstellt werden, die Funktion [Modelle als Dokumente](https://support.catenda.com/de/articles/8064548-modelle-als-dokumente) aktiviert.
-
-> **Hinweis:** 24. November: Diese Funktion wird für alle neuen Organisationen aktiviert. Wir werden die alte Ansicht etwa ein Jahr lang unterstützen, bevor alle Projekte migriert werden.
-
-### 3.7 **Option für Dokumentupload-Entwurf**
-
-Wenn der Genehmigungsworkflow aktiviert wurde und es in den Dokumenteinstellungen Entwurfsstatus gibt, ist das Kontrollkästchen "Entwurf hochladen" standardmäßig beim Hochladen von Dokumenten aktiviert. Auf Anfrage kann dieses Kontrollkästchen standardmäßig für alle Projekte in einer Organisation deaktiviert werden.
+**Optionen:** Beim Download warnen - Standard: Download blockieren
 
 ## 4. **Mitglieder**
 
@@ -1696,7 +1684,7 @@ Benutzer können als Mitglieder oder Inhaber einer Organisation hinzugefügt wer
 
 ### 4.1 **Inhaber**
 
-Inhaber von Organisationen können einen Überblick über die Organisation im [Organisations-Tool](http://hub.catenda.com/orgs) sehen. In diesem Tool können sie: Projekte zu anderen Organisationen verschieben, die sie besitzen (Archive sind oft separate Organisationen). Neue Projekte innerhalb der Organisation erstellen, wenn Ihr Plan das erlaubt. Projekte löschen, die der Organisation gehören. Organisationsmitglieder zu Projekten hinzufügen, ohne sie einzuladen. Benutzer zu Organisationsprojekten einladen, ohne Teil des Projekts zu sein. Es wird empfohlen, dass die Anzahl dieser Organisationsinhalber gering bleibt, da Projekte nicht oft verschoben werden müssen.
+Eigentümer einer Organisation können im [Organisationswerkzeug](http://hub.catenda.com/orgs) eine Übersicht über die Organisation sehen. In diesem Werkzeug können sie: Projekte in andere Organisationen verschieben, die ihnen gehören (Archive sind oft eigene Organisationen). Neue Projekte innerhalb der Organisation erstellen, sofern Ihr Tarif das zulässt. Der Organisation gehörende Projekte löschen. Organisationsmitglieder ohne Einladung zu Projekten hinzufügen. Benutzer ohne Projektmitgliedschaft zu Organisationsprojekten einladen. Es wird empfohlen, nur wenige Eigentümer einer Organisation zu haben, da Projekte nicht häufig verschoben werden müssen.
 
 ### 4.2 **Mitglieder**
 
@@ -1706,37 +1694,43 @@ Mitglieder von Organisationen können leicht von Organisationsinhabern zu den Pr
 
 ### 5.1 **Erzwingen, dass alle Benutzer MFA benötigen**
 
-Enterprise-Kunden können die Erzwingung von MFA für Benutzer anfordern, die an ihren Projekten teilnehmen. Mit dieser Option müssen alle Benutzer MFA einrichten, um an Projekten teilzunehmen, die von Ihrer Organisation gehören.
+Unternehmenskunden können die Durchsetzung von MFA für Benutzer anfordern, die an ihren Projekten teilnehmen. Mit dieser Option müssen alle Benutzer MFA eingerichtet haben, um Projekten beizutreten, die Ihrer Organisation gehören. Ein Unternehmen mit mehreren Organisationen profitiert am besten davon, MFA für alle durchzusetzen, da ein Satz von Projekten nur so sicher ist wie sein schwächstes Glied.
 
 ### 5.2 **Interne SSO-Benutzer benötigen kein MFA**
 
-Unternehmenskunden können die Einrichtung von [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) anfordern. Dafür fällt eine Gebühr an, da unsere Entwickler einige Zeit für die Einrichtung der Konfiguration benötigen.
+Diese Option wird zusammen mit **Erzwingen, dass alle Benutzer MFA benötigen** festgelegt. Personen, die sich über [Single Sign-on (SSO)](https://support.catenda.com/de/articles/18706830-single-sign-on-sso) auf den eigenen Domänen der Organisation anmelden, überspringen dann die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren der Organisation an. Ob diese Anmeldung eine MFA erfordert, wird im eigenen Identitätsanbieter der Organisation festgelegt. Alle anderen verwenden in den Projekten der Organisation weiterhin die Catenda-MFA.
 
-_Was macht diese Regel?_ Standardmäßig werden Benutzer, die sich mit SSO anmelden, und Benutzer, die sich normal anmelden, gleich behandelt. Wenn MFA für eine Organisation erzwungen wird, müssen sowohl normale Benutzer als auch SSO-Benutzer den MFA-Code eingeben, um sich anzumelden und auf das Projekt zuzugreifen. Wenn diese Option für eine Organisation aktiviert ist, müssen SSO-Benutzer MFA nicht verwenden, um auf das Projekt zuzugreifen. Normale Benutzer müssten immer noch den MFA-Code eingeben, während SSO-Benutzer sich ohne Verwendung des Codes anmelden könnten.
+### 5.3 **Nicht-SSO-Benutzer benötigen MFA**
 
-_Was ist SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) ermöglicht es Benutzern, sich einmal anzumelden und auf Dienste zuzugreifen, ohne Authentifizierungsfaktoren erneut eingeben zu müssen. Mit dieser Option können Sie festlegen, dass Benutzer Ihrer Organisation kein MFA einrichten müssen. Benutzer aus anderen Organisationen, die Teil Ihrer Organisationsprojekte sind, benötigen weiterhin MFA, wenn die oben genannte Option aktiviert ist.
+Alle, die sich mit einem Catenda-Passwort anmelden, verwenden in den Projekten der Organisation die Catenda-MFA. Alle, die sich über SSO anmelden, überspringen die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren ihres Unternehmens an, unabhängig davon, ob sie von den eigenen Domänen der Organisation oder von einem anderen Unternehmen stammen. Diese Option eignet sich für eine Organisation, deren Projekte Personen aus anderen Unternehmen umfassen, die sich über das SSO ihres eigenen Unternehmens anmelden, etwa Berater oder Wiederverkäufer. Mit dieser Auswahl vertraut die Organisation darauf, dass jedes Unternehmen, dessen Personen sie zu ihren Projekten einlädt, MFA in seinem eigenen Identitätsanbieter korrekt eingerichtet hat. Ob diese Unternehmen MFA verlangen und wie, liegt in deren eigener Entscheidung.
 
-_SSO einrichten:_ Es ist möglich, SSO mit einem beliebigen SSO-Anbieter einzurichten, da es sich um einen standardisierten Prozess handelt. Bitte finden Sie unten einige der häufigsten SSO-Anbieter:
+Weitere Informationen dazu, [welche MFA-Option zu welcher Situation passt](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#sso-and-mfa).
 
-_Microsoft Active Directory:_ Um SSO mit Microsoft Active Directory zu konfigurieren, muss eine neue Azure Enterprise-Anwendung in der Azure AD-Umgebung konfiguriert werden. In der Regel führt der Systemadministrator der Entität diese Konfiguration durch. In der Azure AD-Umgebung müssen die folgenden Felder vom Systemadministrator mit SAML-Authentifizierung ausgefüllt werden: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) Diese XML-Datei ist zum Download verfügbar, aber normalerweise sollte nur die URL in das Feld eingefügt werden. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) Dieser Link ist auch in das Feld einzufügen und ist nicht zugänglich, wenn Sie ihn in einem Browser öffnen. Nach der Konfiguration gibt der Identitätsanbieter eine POST-Anfrage an diesen Endpunkt aus. Wenn dieser Endpunkt von einem normalen Browser (GET-Anfrage) oder über eine POST-Anfrage ohne die richtigen Daten aufgerufen wird, lädt die Seite nicht. Sign-on URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) Dies ist die Anmeldeseite, die vor der Gewährung des Zugriffs auf Catenda an den konfigurierten Identitätsanbieter weitergeleitet wird.
-
-Wenn das erledigt ist, muss Ihr Systemadministrator uns die App Federation Metadata URL und Federation Metadata XML für die neue Anwendung zurückgeben.
-
-**GSuite:** Richten Sie SSO wie in [diesem Artikel](https://support.google.com/a/answer/12032922?hl=en) ein
-
-**Testbenutzer:** Nachdem die SSO-Einrichtung konfiguriert wurde, geben Sie bitte eine Liste von Testbenutzern an, für die SSO zunächst aktiviert werden kann, um zu sehen, wie SSO für sie funktioniert. Nachdem die Testbenutzer getestet wurden, können die übrigen Benutzer aktiviert werden.
-
-**Schwarze und Whitelist:** Es ist auch möglich, eine schwarze/Whitelist zu konfigurieren: Zum Beispiel: Alle Benutzer außer: X, Y usw. sollten sich mit SSO anmelden dürfen, oder: Nur X, Y usw. sollten sich mit SSO anmelden dürfen. Diese Informationen müssen zusätzlich zur oben angegebenen XML-Datei bereitgestellt werden.
-
-### 5.3 **Öffentliche Sharing-Funktion deaktivieren**
+### 5.4 **Öffentliche Sharing-Funktion deaktivieren**
 
 Mit dieser Option können Sie die öffentliche Sharing-Funktion für alle Projekte in Ihrer Organisation deaktivieren. Wenn diese Option aktiviert ist, ist es nicht mehr möglich:
 
 - [Öffentliche URLs für Lesezeichen aktivieren](https://support.catenda.com/de/articles/6423215-offentliche-lesezeichen-kurzvideo).
-- [Öffentliche URLs für Dokumentsammlungen aktivieren](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
-- [Dokumentsammlungen per E-Mail teilen](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
+- [Öffentliche URLs für Dokumentensammlungen aktivieren](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
+- [Dokumentensammlungen per E-Mail teilen](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
 
-## 6. **Domänen**
+### 5.5 **Eingeschränkter SharePoint-Zugriff**
+
+Diese Option ermöglicht es, dass [SharePoint-Bibliotheken](https://support.catenda.com/de/articles/5744548-sharepoint-bibliothek#restricted-sharepoint-access) in den Projekten der Organisation mit eingeschränktem Zugriff verbunden werden. Sie ist für Unternehmenskunden verfügbar. Catenda liest dann nur die SharePoint-Sites, die der Microsoft-365-Administrator des Unternehmens freigegeben hat, statt aller Sites, die der Ersteller der Bibliothek lesen kann. Der Ersteller der Bibliothek fügt die URL der SharePoint-Site ein, anstatt sie aus einer Liste auszuwählen. SharePoint-Bibliotheken, die verbunden wurden, bevor die Option festgelegt wurde, müssen von ihrem Ersteller erneut verbunden werden.
+
+## 6. **Funktionen pro Projekt**
+
+Einige Funktionen werden für ein einzelnes Projekt statt für die gesamte Organisation aktiviert. Der Catenda-Support aktiviert sie.
+
+### 6.1 **Berichtsseite**
+
+Die [Berichtsseite](https://support.catenda.com/de/articles/12303098-berichterstattungsseite) ist eine On-Demand-Funktion. Sie wird auf Anfrage der Organisation, der das Projekt gehört, für beliebige Projekte aktiviert, einschließlich Bauprojekte.
+
+### 6.2 **Standortverwaltung**
+
+Die Standortverwaltung fügt einem Projekt die Seiten für Standortstrukturen und Formulare hinzu. Sie ist für Co-Creation-Partner gedacht, die bei deren Entwicklung helfen, sowie für Personen, denen Zugang gewährt wurde, um sie in einem Demoprojekt auszuprobieren.
+
+## 7. **Domänen**
 
 Sie können anfordern, dass eine Domäne zu Ihrer Organisation hinzugefügt wird. Wenn eine Domäne bei Ihrer Organisation registriert wurde, wird die Option "Aus Domäne hinzufügen" auf der Benutzerseite Ihrer Organisation im [Organisations-Tool](http://hub.catenda.com/orgs) angezeigt. Dies ermöglicht es Ihnen, Benutzer aus Ihrer Organisation zu Ihren Projekten hinzuzufügen, ohne sie über [E-Mail-Einladungen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) einladen zu müssen. Wenn Sie einen Benutzer aus Ihrer Organisation nicht finden, liegt dies höchstwahrscheinlich daran, dass diese Person noch kein Catenda-Konto erstellt hat und wir diese Person nicht in unserem System haben. Benutzer aus Ihrer Domäne, die noch keine Konten haben, müssen auf reguläre Weise [eingeladen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) werden, damit sie dem Projekt beitreten und ein Konto erstellen können. Benutzer aus Domänen, die nicht hinzugefügt wurden, müssen immer noch mit der regulären [E-Mail-Einladung](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) eingeladen werden.
 
@@ -2319,6 +2313,87 @@ Wenn Sie nicht möchten, dass die Person, an die die Einladung versendet wurde, 
 ## 5. **Organisationsmitglieder hinzufügen**
 
 Organisationseigentümer können Organisationsmitglieder, die bereits über ein Konto in Catenda verfügen, dem Projekt hinzufügen, ohne sie per E-Mail einladen zu müssen. Auf diese Weise müssen Sie nicht warten, bis sie die Einladung annehmen. Klicken Sie [hier](https://support.catenda.com/de/articles/8434846-benutzer-ohne-e-mail-einladung-hinzufugen), um mehr über die Einladung von Organisationsmitgliedern zu erfahren.
+
+# Single Sign-on (SSO)
+
+> So melden sich Personen über den identity provider ihres Unternehmens bei Catenda Hub an, wie SSO eingerichtet wird und wie SSO und MFA in den Projekten einer Catenda-Organisation zusammenwirken.
+
+Mit Single sign-on (SSO) melden sich Personen bei Catenda Hub mit ihrem Unternehmenskonto an, statt mit einem Catenda-Passwort. Der identity provider ihres Unternehmens, etwa Microsoft Entra ID oder Google Workspace, prüft, wer sie sind. SSO ist für Enterprise-Kunden verfügbar.
+
+Zwei Dinge werden in diesem Artikel leicht verwechselt. Das **Unternehmen** ist die E-Mail-Domain, mit der sich eine Person anmeldet, sowie deren identity provider. Die **Catenda-Organisation** besitzt die Projekte in Catenda Hub, und ihre Regeln gelten für alle Personen in diesen Projekten. SSO gehört zum Unternehmen, während die MFA-Regeln zur Catenda-Organisation gehören.
+
+## 1. **Anmelden mit SSO**
+
+SSO wird pro E-Mail-Domain eingerichtet, entweder für alle Personen dieser Domain oder für [einige der Personen](#test-users-and-who-uses-sso). Wenn eine solche Person ihre E-Mail-Adresse auf der [sign-in page](https://support.catenda.com/de/articles/7891486-anmeldeseite) eingibt, verschwindet das Passwortfeld. Catenda Hub zeigt **This account uses SSO. Click on continue to sign in.** an. Ein Klick auf **Continue** öffnet die eigene Anmeldeseite des Unternehmens, und nach der Anmeldung dort gelangt die Person zurück zu Catenda Hub.
+
+Eine Person meldet sich einmal pro Browsersitzung an. Hat sie sich einmal mit ihrem Unternehmenskonto angemeldet, öffnet sich Catenda Hub sofort, auch wenn sie aus einer anderen Anwendung kommt, ohne erneut nach dem Passwort zu fragen. Nachdem der Browser geschlossen und wieder geöffnet wurde, meldet sie sich erneut an.
+
+Der identity provider übermittelt Catenda Hub die E-Mail-Adresse der Person. Diese Adresse muss exakt der E-Mail-Adresse ihres Catenda-Kontos entsprechen. Ändert das Unternehmen die E-Mail-Adresse oder Domain einer Person, muss ihr Catenda-Konto entsprechend angepasst werden.
+
+### 1.1 **Personen von anderen Unternehmen**
+
+Catenda-Projekte umfassen häufig Personen von anderen Unternehmen. Jede Person meldet sich so an, wie ihr eigenes Unternehmen eingerichtet ist: über das eigene SSO, wenn es eines gibt, andernfalls mit ihrem Catenda-Passwort. Eine Einladung zu einem Projekt ändert die Anmeldemethode einer Person nicht.
+
+## 2. **Benutzerkonten**
+
+Catenda Hub führt eine eigene Liste mit Benutzerkonten, und SSO verwendet das Konto mit derselben E-Mail-Adresse.
+
+### 2.1 **Ohne SCIM**
+
+Eine Person, die noch kein Catenda-Konto hat, legt beim ersten Mal wie üblich ein Konto mit Benutzername und Passwort an. Ab der nächsten Anmeldung meldet sie sich über SSO an. Organisationsinhaber können die Benutzer des Unternehmens über die [users page](https://support.catenda.com/de/articles/8508311-benutzerseite-organisationsverwaltungstool) zu den Projekten der Organisation hinzufügen.
+
+### 2.2 **Mit SCIM**
+
+SCIM ermöglicht es dem identity provider des Unternehmens, die Catenda-Konten selbst anzulegen, zu aktualisieren und zu entfernen, und zwar über die SCIM API von Catenda. Das Konto existiert dann bereits, wenn sich eine Person zum ersten Mal anmeldet, sodass sie sofort über SSO angemeldet werden kann. Wird jemand im identity provider entfernt, verliert er auch den Zugriff auf Catenda. SCIM ist an eine Catenda-Organisation gebunden, und die von SCIM verwalteten Domains gehören zu dieser Organisation. Die SCIM API ist für Entwickler unter [developers.catenda.com](https://developers.catenda.com/) beschrieben.
+
+Weitere Informationen finden Sie unter [Anmeldung und SCIM mit Microsoft Entra ID](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id#users-in-catenda).
+
+## 3. **SSO und MFA**
+
+Eine Catenda-Organisation kann in den Projekten, die ihr gehören, multi-factor authentication (MFA) verlangen. Die Regel gilt für alle, die diese Projekte öffnen, einschließlich Personen von anderen Unternehmen. Personen, die sich über SSO anmelden, nutzen das eigene Anmeldeverfahren ihres Unternehmens. Ob diese Anmeldung MFA erfordert, entscheidet ihr Unternehmen in dessen identity provider.
+
+Die drei MFA-Optionen sind [Organisationsoptionen](https://support.catenda.com/de/articles/8224886-organisationsoptionen#project-owner-rules), die der Catenda-Support auf Anfrage der Organisation festlegt.
+
+### 3.1 **Erzwingen, dass alle Benutzer MFA benötigen**
+
+Alle, die die Projekte der Organisation öffnen, verwenden Catenda MFA. Diese Option eignet sich für Organisationen, in deren Projekten sich alle mit einem Catenda-Passwort anmelden.
+
+### 3.2 **Interne SSO-Benutzer benötigen kein MFA**
+
+Diese Option wird zusammen mit **Enforce that all users require MFA** gesetzt. Personen, die sich über SSO auf den eigenen Domains der Organisation anmelden, überspringen dann Catenda MFA und melden sich über das eigene Anmeldeverfahren der Organisation an. Ob diese Anmeldung MFA erfordert, wird im eigenen identity provider der Organisation festgelegt. Alle anderen verwenden Catenda MFA. Diese Option eignet sich für eine Organisation mit eigenem SSO, in deren Projekten niemand aus einem anderen Unternehmen über SSO angemeldet ist.
+
+### 3.3 **Nicht-SSO-Benutzer müssen MFA haben**
+
+Alle, die sich mit einem Catenda-Passwort anmelden, verwenden Catenda MFA. Alle, die sich über SSO anmelden, überspringen Catenda MFA und melden sich über das eigene Anmeldeverfahren ihres Unternehmens an, unabhängig davon, ob sie von den eigenen Domains der Organisation oder von einem anderen Unternehmen stammen. Diese Option eignet sich für Organisationen, deren Projekte Personen von anderen Unternehmen umfassen, etwa Berater oder Wiederverkäufer, die sich über das SSO ihres eigenen Unternehmens anmelden. Mit dieser Wahl vertraut die Organisation darauf, dass jedes Unternehmen, dessen Personen sie zu ihren Projekten einlädt, MFA in seinem eigenen identity provider korrekt eingerichtet hat. Ob diese Unternehmen MFA verlangen und wie, entscheiden sie selbst.
+
+> **Wichtig:** Bevor MFA verpflichtend wird, prüfen Sie, ob die Projekte der Organisation Personen umfassen, die sich über das SSO eines anderen Unternehmens anmelden. Diese Personen behalten ihren Zugriff auf die Projekte nur mit **Require non SSO users to have MFA**.
+
+## 4. **SSO einrichten**
+
+SSO wird für Enterprise-Kunden auf Anfrage eingerichtet, indem Sie den Catenda-Support kontaktieren. Es funktioniert mit jedem identity provider, der SAML unterstützt, dem Standard für SSO.
+
+### 4.1 **Microsoft Entra ID**
+
+Microsoft Entra ID ist der neue Name für Azure Active Directory (Azure AD). Der Administrator des Unternehmens erstellt in Microsoft Entra ID eine Unternehmensanwendung für Catenda mit SAML-Anmeldung und diesen Werten:
+
+- **Entity-ID:** `https://hub.catenda.com/metadata.xml`
+- **Assertion Consumer Service (ACS)-URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
+- **Sign-on-URL:** `https://hub.catenda.com/signin`
+
+Die ACS-URL akzeptiert nur die Anmeldedaten des identity provider, daher zeigt sie beim Öffnen im Browser einen Fehler an. Der Administrator sendet dann dem Catenda-Support die **App Federation Metadata URL** und das **Federation Metadata XML** der neuen Anwendung.
+
+### 4.2 **Google Workspace**
+
+SSO mit Google Workspace wird so eingerichtet, wie Google es in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en) beschreibt.
+
+### 4.3 **Testbenutzer und Nutzung von SSO**
+
+SSO wird zuerst für eine Liste von Testbenutzern aktiviert. Nachdem diese sich erfolgreich angemeldet haben, wird es für den Rest des Unternehmens aktiviert.
+
+SSO kann auch eingeschränkt werden, indem eine dieser Listen zusammen mit den Metadaten gesendet wird:
+
+- **Allow list:** Nur die Personen auf der Liste melden sich über SSO an.
+- **Block list:** Alle Personen der Domain melden sich über SSO an, außer den Personen auf der Liste.
 
 # Teamseite
 
@@ -4086,6 +4161,109 @@ Das aktuelle Geschoss wird grün hervorgehoben. Die Konfiguration des Geschosses
 
 Um das Gebäude zu speichern, klicken Sie am unteren Rand der Seite auf "Konfiguration speichern".
 
+# Aktionen für neue Elemente
+
+> Die Aktionen im Menü für neue Elemente auf der Dokumentenseite, mit denen neue Dokumente, Ordner und Zip-Uploads erstellt werden
+
+Die Aktionen für neue Elemente auf der [Dokumentenseite](https://support.catenda.com/de/articles/8204673-dokumentenseite) erstellen neue Dokumente und Ordner im geöffneten Ordner.
+
+![Die Dokumentenseite mit geöffnetem Menü für neue Elemente neben der Plus-Schaltfläche](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/01-intro.png)
+
+Die Menüpunkte der Plus-Schaltfläche und des Hamburger-Menüs befinden sich oben rechts auf der Seite und können etwa so aussehen:
+
+![Das Menü für neue Elemente mit Hochladen, Leeres Dokument erstellen, Neuer Ordner, Zip hochladen und Meine Zip-Uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
+
+Die Aktionen, die Sie hier finden, dienen alle dem Erstellen neuer Inhalte. Welche dieser Aktionen angezeigt werden, hängt von Ihrem Zugriff auf den geöffneten Ordner und von den Projekteinstellungen ab. [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b), die sich auf vorhandene Elemente auf der Seite beziehen, finden Sie nach einer Auswahl ebenfalls oben in der Liste.
+
+## 1. **Hochladen**
+
+Sowohl die Plus-Schaltfläche als auch die Aktion „Hochladen“ öffnen das Menü „Dokument hochladen“. Klicken Sie [hier](https://support.catenda.com/de/articles/4670278-ein-dokument-hochladen#h_00fa77db3e), um zu sehen, wie der Hochladen-Dialog funktioniert. Der Hochladen-Dialog sieht anders aus, wenn [gemeinsame Status](https://support.catenda.com/de/articles/12495583-status-workflow-dokumenteinstellungen#h_dd4ba77a98) im Projekt aktiviert sind. _Erforderlicher Zugriff:_ Schreibzugriff auf den aktuellen Ordner oder auf die Dokumente bzw. Ordner darin. Das Hochladen von [Entwurfs-Revisionen mit reinem Lesezugriff](https://support.catenda.com/de/articles/4670273-seite-projekteinstellungen#h_f82a1850f3) kann ebenfalls in den Projekteinstellungen gewährt werden.
+
+## 2. **Leeres Dokument erstellen**
+
+Die Aktion Leeres Dokument erstellen fügt dem geöffneten Ordner ein Dokument ohne Revisionen hinzu. Das Dokument erhält jetzt seinen Namen und seinen Dateityp, und die erste Revision kann später hochgeladen werden.
+
+Das ist nützlich, wenn der Ersteller festlegen möchte, wie ein Dokument heißt, bevor es jemand hochlädt. Anschließend kann auf das leere Dokument verwiesen und jemand anderes gebeten werden, eine Revision dafür hochzuladen. Das Dokument behält den Namen, den der Ersteller ihm gegeben hat.
+
+Dokumente ohne Revisionen sind in Catenda Hub nichts Neues. Wenn auf der [Modellseite](https://support.catenda.com/de/articles/9431936-aktionen-auf-der-seite-modelle) ein Modell erstellt wird, wird auf der Dokumentenseite ein Dokument ohne Revisionen erstellt und mit diesem Modell verknüpft. Die Aktion Leeres Dokument erstellen erzeugt ein solches Dokument ohne Modell.
+
+Der Dialog Leeres Dokument erstellen kann etwa so aussehen:
+
+![Der Dialog Leeres Dokument erstellen mit dem Speicherort, einem Feld für den Dokumentnamen und einer Liste für den Dateityp](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/03-create-empty-document.png)
+
+Der Dialog zeigt den Speicherort des Ordners, in dem das Dokument erstellt wird. Geben Sie einen **Dokumentnamen** ein und wählen Sie einen **Dateityp**. Die Schaltfläche **Erstellen** wird verfügbar, sobald beide Felder ausgefüllt sind.
+
+Der Dateityp wird an den Namen angehängt. Wie im Dialog angegeben, werden Uploads einem Dokument anhand seines vollständigen Namens zugeordnet, einschließlich des Dateityps. _Erforderlicher Zugriff:_ Schreibzugriff auf den Ordner, in dem das Dokument erstellt wird, oder auf die Dokumente-Wurzel, wenn es auf oberster Ebene erstellt wird
+
+### 2.1 **Auswahl eines Dateityps**
+
+Klicken Sie auf **Dateityp auswählen**, um die Liste der Dateitypen zu öffnen. Geben Sie im Suchfeld ein, um einen Dateityp schnell zu finden.
+
+![Die geöffnete Dateityp-Liste mit Suchfeld sowie den Gruppen Dokumente und Zeichnungen](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/04-choosing-a-file-type.png)
+
+Die Dateitypen sind wie folgt gruppiert. Ein Häkchen kennzeichnet die Dateitypen, die Catenda Hub nach dem Hochladen einer Revision in das leere Dokument anzeigen kann.
+
+| Gruppieren   | Dateityp           | Catenda-Vorschau |
+| ------------ | ------------------ | :--------------: |
+| Dokumente    | PDF (.pdf)         |         ✓        |
+|              | Word (.docx)       |         ✓        |
+|              | Excel (.xlsx)      |         ✓        |
+|              | PowerPoint (.pptx) |         ✓        |
+| Zeichnungen  | DWG (.dwg)         |         ✓        |
+|              | DXF (.dxf)         |         ✓        |
+|              | DGN (.dgn)         |         ✓        |
+| Modelle      | IFC (.ifc)         |         ✓        |
+|              | IFC zip (.ifczip)  |         ✓        |
+|              | Revit (.rvt)       |                  |
+|              | Navisworks (.nwd)  |                  |
+|              | Navisworks (.nwc)  |                  |
+|              | ArchiCAD (.pln)    |                  |
+|              | Solibri (.smc)     |                  |
+| Punktwolken  | E57 (.e57)         |         ✓        |
+|              | LAS (.las)         |         ✓        |
+| Stadtmodelle | GML (.gml)         |         ✓        |
+|              | GML zip (.gmlzip)  |         ✓        |
+| Bilder       | JPG (.jpg)         |         ✓        |
+|              | JPEG (.jpeg)       |         ✓        |
+|              | PNG (.png)         |         ✓        |
+|              | TIF (.tif)         |         ✓        |
+|              | TIFF (.tiff)       |         ✓        |
+| Andere       | ZIP (.zip)         |                  |
+
+Weitere Informationen dazu, [welche Dateitypen Catenda Hub anzeigen kann](https://support.catenda.com/de/articles/4670320-vorschau-von-dateitypen-auf-catenda-hub).
+
+Der Dateityp bestimmt, was danach mit dem leeren Dokument getan werden kann. Ein leeres Dokument mit dem Dateityp `.ifc` oder `.ifczip` kann mit der Aktion [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36) wie ein hochgeladenes IFC-Dokument mit einem neuen Modell verknüpft werden.
+
+### 2.2 **Leere Dokumente und Vorlagen**
+
+Ein Dokument ohne Revisionen, das mit einem Modell verknüpft ist, und ein Dokument, das nicht mit einem Modell verknüpft ist, sehen auf der Seite Dokumente nahezu gleich aus. Sie verhalten sich jedoch unterschiedlich, wenn ein [neues Projekt aus einem Vorlagenprojekt erstellt wird](https://support.catenda.com/de/articles/4670245-ein-neues-projekt-erstellen#select-a-project-to-use-as-template).
+
+**Mit einem Modell verknüpft** Bei der Option **Modelle (ohne Revisionen)** werden die Modelle des Vorlagenprojekts kopiert, ebenso die Dokumente ohne Revisionen, die mit ihnen verknüpft sind.
+
+**Nicht mit einem Modell verknüpft** Die Option **Ordnerstruktur** kopiert die Ordner des Vorlagenprojekts, aber keines der Dokumente darin. Ein leeres Dokument, das nicht mit einem Modell verknüpft ist, bleibt daher im Vorlagenprojekt zurück.
+
+Damit ein leeres Dokument in neue Projekte kopiert wird, geben Sie ihm den Dateityp `.ifc` oder `.ifczip` und verknüpfen Sie es mit der Aktion [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36) mit einem Modell. Wählen Sie dann **Modelle (ohne Revisionen)** aus, wenn das neue Projekt erstellt wird.
+
+## 3. **Neuer Ordner**
+
+Um einen neuen Ordner am aktuellen Speicherort zu erstellen, verwenden Sie die Schaltfläche Neuer Ordner. Der Dialog Neuer Ordner, der sich öffnet, kann etwa so aussehen:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/05-new-folder.png)
+
+Wenn Sie eine Dokumentstruktur anlegen oder viele Ordner auf einmal erstellen müssen, kann es mühsam sein, die Schaltfläche Neuer Ordner jedes Mal anzuklicken. Um viele Ordner auf einmal anzulegen, kann es hilfreich sein, die Ordner extern vorzubereiten und mit der Aktion Zip hochladen alle gemeinsam hochzuladen. _Erforderlicher Zugriff:_ Schreibzugriff auf den Ordner, in dem der neue Ordner erstellt wird, oder auf die Dokumente-Wurzel, wenn er auf oberster Ebene erstellt wird
+
+> **Hinweis:** Ordnernamen dürfen keines der folgenden Zeichen enthalten: `< > : " / \ | ? *` Wenn der neue Name eines dieser Zeichen enthält, kann er nicht gespeichert werden.
+
+## 4. **Zip hochladen**
+
+Mit der Aktion „Zip hochladen“ können Sie den Inhalt einer Zip-Datei in der Dokumentstruktur extrahieren. Es ist auch möglich, eine Zip-Datei mit der Aktion „Hochladen“ hochzuladen. In diesem Fall erhalten Sie sie jedoch nur als gezippte Datei und sehen den Inhalt der Zip-Datei nicht. Klicken Sie [hier](https://support.catenda.com/de/articles/7945410-zip-datei-dateistruktur-hochladen#h_54ace27f24), um mehr darüber zu erfahren, wie Sie eine Zip-Datei in Catenda hochladen.
+
+**Erforderlicher Zugriff:** Schreibzugriff auf den aktuellen Ordner. Wenn Sie die Option Neue Entwurfs-Revision erstellen verwenden: Schreibzugriff auf die Ordner mit demselben Namen und derselben Struktur wie die Ordner in der Zip-Datei, relativ zum Speicherort, an dem Sie die Zip-Datei hochladen. Schreibzugriff auf die Dokumente, denen Sie möglicherweise neue Revisionen hinzufügen.
+
+## 5. **Meine Zip-Uploads**
+
+Mit der Aktion Meine Zip-Uploads sehen Sie eine Übersicht Ihrer bisherigen Zip-Uploads
+
 # Aktionen im Catenda Revit Plugin
 
 > **Hinweis:** Die Installationsdatei für das Plugin finden Sie in [diesem Artikel](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen).
@@ -4321,13 +4499,9 @@ Im SharePoint Store können Sie auch nach der Catenda SharePoint-Anwendung suche
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 Der SharePoint Store-Eintrag kann etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Normale SharePoint-Benutzer**
 
@@ -4335,17 +4509,15 @@ Normale SharePoint-Benutzer können die Aktivierung der Catenda SharePoint-App a
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint-Administratoren**
 
-Als Administrator in einer SharePoint-Umgebung können Sie die App durch Klicken auf "Zur App-Website hinzufügen" aktivieren. Hier werden Sie aufgefordert, den Datenzugriff zu bestätigen.
+Als Administrator in einer SharePoint-Umgebung können Sie die App aktivieren, indem Sie auf Zur Apps-Website hinzufügen klicken. Dabei werden Sie aufgefordert, den Datenzugriff zu bestätigen. _Erforderlicher Zugriff:_ [SharePoint-Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#sharepoint-administrator) oder Globaler Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Datenzugriff bestätigen**
 
-Die App, die Sie gleich aktivieren werden, hat Zugriff auf Daten unter Verwendung der Identität der Person, die sie nutzt. Aktivieren Sie diese App nur, wenn Sie dem Entwickler oder Herausgeber vertrauen. Die App benötigt diese Berechtigung, um zu wissen, welche Dateien des Benutzers veröffentlicht werden sollen, wenn dieser sich entschließt, sie zu veröffentlichen. Der Endpunkt ist: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+Die App, die Sie aktivieren möchten, erhält Zugriff auf Daten, indem sie die Identität der Person verwendet, die sie nutzt. Aktivieren Sie diese App nur, wenn Sie dem Entwickler oder Herausgeber vertrauen. Die App benötigt diese Berechtigung, um zu wissen, welche Dateien des Benutzers sie veröffentlichen soll, wenn er sich für die Veröffentlichung entscheidet. Der Endpunkt lautet: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API-Zugriff**
 
@@ -4353,7 +4525,7 @@ Wenn der API-Zugriff zuvor nicht aktiviert wurde, muss er aktiviert werden, dami
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Um den API-Zugriff zu genehmigen, rufen Sie die Seite "API-Zugriff" in Ihrem Admin Center auf: https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+Um den API-Zugriff zu genehmigen, rufen Sie die Seite **API-Zugriff** im SharePoint-Verwaltungscenter auf. Die Adresse des Verwaltungscenters lautet die eigene SharePoint-Adresse der Organisation, wobei `-admin` nach dem Mandantennamen angefügt wird.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -4377,11 +4549,13 @@ Klicken Sie im nächsten Menü auf "Entfernen"
 
 Obwohl die Catenda-Anwendung möglicherweise aktiviert ist, können Benutzer sich nach dem Entfernen dieses Zugriffs nicht mit Catenda verbinden.
 
+Wer in der Organisation die App verwenden darf, wird in Microsoft Entra ID festgelegt, wie unter [Einschränken, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben. Eine der App zugewiesene Sicherheitsgruppe gewährt einem ganzen Team gleichzeitig Zugriff, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben.
+
 ## 3. **App-Verfügbarkeit**
 
 ### 3.1 **Diese App nur aktivieren**
 
-Diese Option aktiviert die App für die SharePoint-Umgebung, die es Websitebesitzern in Ihrer Umgebung ermöglicht, die App von der Seite "Meine Apps" hinzuzufügen. Die App tut nichts, bis sie zu einer Website hinzugefügt wird. Obwohl diese Option großartig ist, können Sie damit bessere Kontrolle darüber erhalten, von welchen Websites Benutzer Dokumente in Catenda veröffentlichen können. Dies kann jedoch verwirrend für Benutzer sein, wenn einige Websites die Veröffentlichungsoption haben, andere aber nicht. Für noch mehr Kontrolle können Sie den [Websitesammlungs-App-Katalog](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) aktivieren, der es Ihnen ermöglicht, zu wählen, welche Apps Websitebesitzer installieren können. Mit dieser Option ist die App auch nicht standardmäßig auf neuen Websites aktiviert, was bedeutet, dass es mehr Arbeit erfordert, eine neue Website zu konfigurieren, wenn sie erstellt wird.
+Mit dieser Option wird die App für die SharePoint-Umgebung aktiviert, sodass Websitebesitzer innerhalb Ihrer Umgebung die App über die Seite Meine Apps zu ihrer Website hinzufügen können. Die App tut nichts, bis sie einer Website hinzugefügt wird. Diese Option ist zwar praktisch, doch wenn Sie eine bessere Kontrolle darüber haben möchten, von welchen Websites Benutzer Dokumente in Catenda veröffentlichen können, kann es für Benutzer verwirrend sein, wenn manche Websites die Veröffentlichungsoption haben und andere nicht. Für noch mehr Kontrolle können Sie den [Websitesammlungs-App-Katalog](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) aktivieren, mit dem Sie festlegen können, welche Apps Websitebesitzer installieren dürfen. Bei dieser Option wird die App auch nicht standardmäßig auf neuen Websites aktiviert, weshalb die Konfiguration einer neu erstellten Website mehr Aufwand erfordert.
 
 ### 3.2 **Diese App aktivieren und zu allen Websites hinzufügen**
 
@@ -4393,7 +4567,7 @@ Mit dieser Option wird die App auch zu Teams hinzugefügt. Dies ermöglicht es B
 
 ## 4. **Apps verwalten**
 
-Nach der Aktivierung der App können SharePoint-Administratoren Ihre App im Bereich "Apps verwalten" sehen: https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Nach der Aktivierung der App können SharePoint-Administratoren Ihre App im Bereich Apps verwalten sehen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -4419,7 +4593,7 @@ Damit die App zu Teams hinzugefügt werden kann, muss sie zunächst zu allen Web
 
 ## 5. **Weitere Informationen**
 
-Weitere Informationen zur Funktionsweise dieser Anwendung nach der Installation finden Sie [hier](https://support.catenda.com/de/articles/8396496-catenda-sharepoint-anwendung). Weitere Informationen zur Nützlichkeit dieser Anwendung finden Sie [hier](https://support.catenda.com/de/articles/9419678-catenda-sharepoint-haufig-gestellte-fragen).
+Informationen dazu, wie diese Anwendung nach der Installation funktioniert, finden Sie [hier](https://support.catenda.com/de/articles/8396496-catenda-sharepoint-anwendung). Informationen dazu, wie diese Anwendung nützlich sein kann, finden Sie [hier](https://support.catenda.com/de/articles/9419678-catenda-sharepoint-haufig-gestellte-fragen). Alle Catenda-Einstellungen in Microsoft Entra ID finden Sie unter [Catenda und Microsoft Entra ID](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id). Lesen Sie [Problembehandlung für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app), wenn **In Catenda veröffentlichen** nicht funktioniert.
 
 # Anmerkungen mit Markups im Blick behalten
 
@@ -6177,7 +6351,7 @@ Wenn Sie keinen Schreibzugriff auf den Ordner oder das Dokument haben und versuc
 
 > **Hinweis:** Die Installationsdatei für das Plugin finden Sie in [diesem Artikel](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen).
 
-Wenn die Catenda SharePoint-Anwendung zu einer SharePoint-Website hinzugefügt wird, können Dateien von SharePoint zu Catenda veröffentlicht werden und die Catenda-Dokumentstruktur kann in SharePoint angezeigt werden. Bei entsprechender Konfiguration kann die Anwendung wie folgt aussehen: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Dieser Artikel enthält Informationen darüber, wie diese Anwendung funktioniert Weitere Informationen darüber, wie diese Anwendung nützlich sein kann, finden Sie [hier](https://support.catenda.com/de/articles/9419678-catenda-sharepoint-haufig-gestellte-fragen). Informationen zum Hinzufügen der SharePoint-Anwendung zu einer Website finden Sie [hier](https://support.catenda.com/de/articles/9453368-catendasp-app-hinzufugen-und-entfernen).
+Wenn die Catenda SharePoint-Anwendung zu einer SharePoint-Website hinzugefügt wird, können Dateien von SharePoint nach Catenda veröffentlicht werden und die Dokumentstruktur von Catenda kann in SharePoint angezeigt werden. Nach der Konfiguration kann die Anwendung wie folgt aussehen: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Dieser Artikel enthält Informationen darüber, wie diese Anwendung funktioniert Sehen Sie [hier](https://support.catenda.com/de/articles/9419678-catenda-sharepoint-haufig-gestellte-fragen) für weitere Informationen darüber, wie diese Anwendung nützlich sein kann. Sehen Sie [hier](https://support.catenda.com/de/articles/9453368-catendasp-app-hinzufugen-und-entfernen), wie Sie die SharePoint-Anwendung zu einer Website hinzufügen.
 
 ## 1. **Veröffentlichung in Catenda mit dem List-Befehl**
 
@@ -6250,6 +6424,8 @@ Durch Gewährung des App-Zugriffs auf Ihr Konto können Sie Dokumente von ShareP
 > **Hinweis:** Catenda hat keinen Zugriff auf Ihre SharePoint-Dokumente. Wenn Sie ein Dokument in Catenda veröffentlichen, empfängt es Catenda in einer Einrichtung Transaktion.
 
 Wenn Sie der App keinen Zugriff mehr auf Ihr Catenda-Konto gewähren möchten, können Sie den Zugriff jederzeit auf der [Seite „Anwendungen“](https://support.catenda.com/de/articles/6880968-kontoseite#h_fd54e5a82e) Ihres Catenda-Kontos widerrufen.
+
+Wenn **In Catenda veröffentlichen** vor der Catenda-Anmeldung mit einem Fehler wie `AADSTS50105` fehlschlägt, muss eine Einstellung in Microsoft 365 der Organisation geändert werden. Was zu prüfen ist und was das IT-Team fragen sollte, steht in [Fehlerbehebung für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app).
 
 # Catenda Tekla Plugin
 
@@ -6339,13 +6515,9 @@ Dies öffnet den Bereich "Meine Apps" Ihres SharePoint App Store, in dem Sie auf
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 Sie können auch auf den App-Namen klicken, um weitere Informationen zur App zu erhalten und die App von ihrer Store-Eintrag-Seite hinzuzufügen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Klassische Benutzeroberfläche**
 
@@ -6353,19 +6525,13 @@ Wenn Sie mit der klassischen SharePoint-Benutzeroberfläche vertraut sind, könn
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 Dies öffnet den Bereich "Ihre Apps" des Inhalts Ihrer Website. Es könnte etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 Wenn Sie auf die App auf dieser Seite klicken, wird sie zu Ihrer Website hinzugefügt. Wenn Sie auf "App-Details" klicken, werden Sie zum klassischen SharePoint Store-Eintrag weitergeleitet. Es könnte etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Wenn Sie auf dieser Seite auf "Anfordern" klicken, wird die App zu Ihrer Website hinzugefügt.
 
@@ -6375,17 +6541,17 @@ Unmittelbar nach dem Hinzufügen der Catenda SharePoint-App wird sie als ausgegr
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **Was Sie das IT-Team fragen sollten**
 
-## 3. **App entfernen**
+Durch das Hinzufügen der App zu einer Website wird die Schaltfläche **In Catenda veröffentlichen** angezeigt. Damit die Schaltfläche funktioniert, muss die IT-Abteilung der Organisation außerdem den API-Zugriff der App genehmigt und den Benutzern der Website die Nutzung der App in Microsoft Entra ID erlaubt haben. Am schnellsten geht dies über eine Sicherheitsgruppe für die Benutzer der Website, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben. Einen Text zum Senden an das IT-Team finden Sie unter [Text zum Senden an das IT-Team](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app#text-to-send-to-the-it-team).
 
-### 3.1 **Neue Benutzeroberfläche**
+## 4. **App entfernen**
+
+### 4.1 **Neue Benutzeroberfläche**
 
 In Zukunft wird es möglich sein, die App von einer Website aus über das Hamburger-Menü im Abschnitt "Inhalte der Website" zu entfernen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 Derzeit ist es nur möglich, die App in der alten Benutzeroberfläche zu entfernen.
 
@@ -6395,13 +6561,11 @@ Klicken Sie auf "Zur klassischen SharePoint-Version zurückkehren" oder suchen S
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Alte Benutzeroberfläche**
+### 4.2 **Alte Benutzeroberfläche**
 
 Um die Catenda-App zu entfernen, zeigen Sie auf das App-Element auf der Seite "Inhalte der Website". Klicken Sie auf die drei Punkte, die oben rechts in der App angezeigt werden.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 Klicken Sie im angezeigten Menü auf "Entfernen" und die App wird von der Website entfernt.
 
@@ -6935,13 +7099,23 @@ Die Dokumentenseite befindet sich als viertes Element im linken Navigationsmenü
 
 ## 1. **Neue Elementaktionen**
 
-Die neuen Elementaktionen befinden sich oben rechts auf der Seite. Siehe [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen), um zu erfahren, was die verschiedenen Aktionen bewirken.
+Die Aktionen für neue Elemente finden Sie oben rechts auf der Seite. So kann das Menü für neue Elemente aussehen:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![Das Menü für neue Elemente mit Hochladen, Leeres Dokument erstellen, Neuer Ordner, Zip hochladen und Meine Zip-Uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| Aktion                           | Funktion                                                                                                                                   |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Hochladen](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_ff4085ad15)                 | Lädt neue Dokumente oder neue Revisionen vorhandener Dokumente in den geöffneten Ordner hoch.                              |
+| [Leeres Dokument erstellen](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_708d59beec) | Erstellt ein Dokument mit Namen und Dateityp, jedoch ohne Revisionen, sodass später eine Revision hochgeladen werden kann. |
+| [Neuer Ordner](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_59ac33b1a8)              | Erstellt einen neuen Ordner im geöffneten Ordner.                                                                          |
+| [Zip hochladen](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_023d05d4ce)             | Lädt eine Zip-Datei hoch und entpackt deren Ordner und Dokumente in den geöffneten Ordner.                                 |
+| [Meine Zip-Uploads](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_3f925efa22)       | Zeigt eine Übersicht früherer Zip-Uploads an.                                                                              |
+
+Das Menü zeigt nur die Aktionen an, die der Zugriff auf den geöffneten Ordner erlaubt. Weitere Informationen dazu, [was jede Aktion bewirkt](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente).
 
 ## 2. **Such- oder Filteroptionen**
 
-Siehe [hier](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite), um zu erfahren, wie Sie am besten im Dokumentenbereich suchen oder filtern können
+Lesen Sie [hier](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite) nach, wie Sie im Bereich Dokumente am besten suchen oder filtern
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/03-search-or-filter-options.png)
 
@@ -6951,19 +7125,21 @@ Wenn Dokumentenzeilen in der Dokumententabelle ausgewählt werden, wird eine Inf
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-Im rechten Menü können Sie Informationen zu Folgendem sehen:
+Das rechte Menü enthält die folgenden Abschnitte:
 
-- Dokumentinformationen
-- Versionsinformationen
-- Zugriffskontrolle
-- Ausstehende Genehmigungen
-- Versionen
-- Historie
-- Sammlungen
-- Verknüpfte Objekte
-- Themen
+| Abschnitt                       | Inhalt                                                                                                                 |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [Dokumentinformationen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_9785682557)  | Der Dokumentname, die Etiketten und die Werte benutzerdefinierter Felder des Dokuments.                |
+| [Revisionsinformationen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_d63b860f40) | Die Revisionsnummer, der Name, der Veröffentlicher und die Größe der neuesten Revision.                |
+| [Zugangskontrolle](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_c393a69167)       | Wer welchen Zugriff auf das Dokument hat.                                                              |
+| [Offene Freigaben](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_4481c86ded)       | Die Freigabeanforderungen, zu denen das Dokument gehört, in Projekten mit aktiviertem Status-Workflow. |
+| [Revisionen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_437f95fdee)             | Alle Revisionen des Dokuments, die jeweils heruntergeladen werden können.                              |
+| [Historie](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_259aa8ef98)               | Die Historie des Dokuments.                                                                            |
+| [Sammlungen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_00699f600c)             | Die Sammlungen, zu denen das Dokument gehört.                                                          |
+| [Verknüpfte Objekte](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_32ad448036)     | Die Objekte, die mit dem Dokument verknüpft sind.                                                      |
+| [Themen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_f013aa4b8d)                 | Eine Themenkarte für jedes Thema, auf das sich das Dokument bezieht.                                   |
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite), um mehr über das rechte Menü zu erfahren.
+Die Abschnitte hängen von der Auswahl ab. Weitere Informationen finden Sie unter [das rechte Menü für Ordner und Mehrfachauswahlen](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite).
 
 ## 4. **Dokumententabelle**
 
@@ -6971,17 +7147,29 @@ Die Dokumententabelle könnte etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/05-documents-table.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um mehr darüber zu erfahren, wie Sie mit Tabellen in Catenda arbeiten. Sobald ein Dokument oder Ordner erstellt wird, wird es als Zeile in der Dokumententabelle für die Person angezeigt.
+Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um mehr darüber zu erfahren, wie Sie mit Tabellen in Catenda arbeiten. Sobald ein Dokument oder Ordner erstellt wurde, erscheint er bzw. es als Zeile in der Dokumententabelle des Benutzers.
 
 ### 4.1 **Ausgewählte Elementaktionen**
 
-Nach der Auswahl einer Elementzeile werden ausgewählte Elementaktionen oben in der Dokumententabelle angezeigt. So könnte das Menü für ausgewählte Elementaktionen aussehen:
+Nach der Auswahl einer oder mehrerer Zeilen erscheinen die Aktionen für ausgewählte Elemente oben in der Dokumententabelle. So kann das Menü für ausgewählte Elemente aussehen:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![Das Menü für ausgewählte Elemente mit Herunterladen, Verschieben, Bericht erstellen, Verknüpfen, Verknüpfung aufheben, Link kopieren, Veröffentlichen, Vorschau, Neue Revision, Zeichnung erstellen und Löschen](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen), um mehr über die ausgewählten Elementaktionen auf der Dokumentenseite zu erfahren.
+| Aktion                        | Funktion                                                                                                                         |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| [Herunterladen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_68ff63fb82)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
+| [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
+| [Bericht erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
+| [Verknüpfen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
+| [Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b) | Entfernt die Verknüpfung zwischen den ausgewählten Dokumenten und den im 3D-Viewer ausgewählten Objekten.        |
+| [Link kopieren](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_894ecbd672)        | Kopiert einen Link, der nur die ausgewählten Zeilen anzeigt.                                                     |
+| [Veröffentlichen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311)      | Veröffentlicht die neueste freigegebene Revision in Projekten, in denen freigegebene Status aktiviert sind.      |
+| [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5975cf1bba)             | Öffnet die ausgewählten Dokumente in einem Vorschaudialog.                                                       |
+| [Neue Revision](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e)        | Lädt eine neue Revision für das ausgewählte Dokument hoch.                                                       |
+| [Zeichnung erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a942c53791)  | Wandelt ein ausgewähltes PDF-Dokument in eine Zeichnung im 3D-Viewer um.                                         |
+| [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_b4e91f2bbe)              | Löscht die ausgewählten Dokumente und Ordner nach einer Bestätigung.                                             |
 
-Bei Projekten mit aktivierter Berichtsseite enthält das Menü für ausgewählte Elementaktionen eine zusätzliche Option, wenn nur **Dokumente** ausgewählt sind: **Bericht erstellen**. Weitere Informationen finden Sie unter [Aktion Bericht erstellen](https://support.catenda.com/de/articles/13973721-berichtsaktion-erstellen) _(für Kunden mit Berichtseditor)_.
+Das Menü zeigt nur die Aktionen an, die für die Auswahl und den Zugriff darauf gelten. Weitere Informationen zu [der Funktion jeder Aktion](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b).
 
 ### 4.2 **Zeileninhalt**
 
@@ -6991,7 +7179,7 @@ Beim ersten Laden der Tabelle werden bis zu 100 Zeilen angezeigt. Wenn mehr als 
 
 **Ordnerzeile** Das Öffnen des Inhalts einer Ordnerzeile ändert die Tabelle so, dass der Inhalt dieses Ordners auf der Dokumentenseite angezeigt wird.
 
-**Dokumentzeile** Das Öffnen des Inhalts einer Dokumentzeile öffnet die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten Version dieses Dokuments.
+**Dokumentzeile** Wenn Sie den Inhalt einer Dokumentzeile öffnen, wird die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten Revision dieses Dokuments geöffnet.
 
 **Bild- oder 3D-Dokumentsymbole** Das Öffnen des Inhalts eines Bild- oder 3D-Dokumentsymbols öffnet ein Popup-Vorschaudialogfeld. Im Vorschaudialogfeld können Bilder, die sich derzeit in der Tabelle befinden, durchgeblättert werden.
 
@@ -6999,7 +7187,7 @@ Beim ersten Laden der Tabelle werden bis zu 100 Zeilen angezeigt. Wenn mehr als 
 
 ### 4.3 **Zeileninhalt mit Status-Workflow -** Entwurfversionen
 
-Das Öffnen des Inhalts einer Dokumentzeile mit nur Entwurfversionen öffnet die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten Entwurfversion des Dokuments. Da nur veröffentlichte Versionen in 3D geladen werden können, gibt es bis zum Veröffentlichen einer Version keine 2D- und 3D-Schaltflächen in der Viewer-Spalte.
+Wenn Sie den Inhalt einer Dokumentzeile mit nur Entwurfsrevisionen öffnen, wird die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten Entwurfsrevision des Dokuments geöffnet. Nur veröffentlichte Revisionen können im 3D-Viewer geladen werden. Bis eine Revision veröffentlicht wird, gibt es in der Viewer-Spalte keine 2D- und 3D-Schaltflächen.
 
 Das Öffnen des Inhalts einer Dokumentzeile mit Entwurfs- und veröffentlichten Versionen öffnet die neueste veröffentlichte Version des Dokuments, auch wenn es neuere Entwurfsversionen gibt. Die 2D- und 3D-Ansichten der neuesten veröffentlichten Version werden geöffnet, auch wenn es neuere Entwurfsversionen gibt.
 
@@ -7009,7 +7197,7 @@ Das Öffnen des Inhalts einer Dokumentzeile mit Entwurfs- und veröffentlichten 
 
 Ohne Zugriff zum Anzeigen freigegebener Versionen wird die neueste veröffentlichte Version angezeigt. Auch wenn es neuere freigegebene Versionen gibt. _Erforderlicher Zugriff -_ Lesezugriff auf das Dokument
 
-**Dokumentinhalt** Das Öffnen des Inhalts einer Dokumentzeile im Arbeitsbereich-Tab öffnet die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten freigegebenen Version, auch wenn Versionen im Dokument zuvor veröffentlicht wurden.
+**Dokumentinhalt** Wenn Sie den Inhalt einer Dokumentzeile auf der Registerkarte Arbeitsbereich öffnen, wird die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten freigegebenen Revision geöffnet, selbst wenn Revisionen des Dokuments zuvor veröffentlicht wurden.
 
 **2D- und 3D-Schaltflächen für Modelldokumente** Die 2D- und 3D-Ansichten der neuesten Version, auf die ein Benutzer Zugriff hat, werden geöffnet.
 
@@ -7017,7 +7205,7 @@ Ohne Zugriff zum Anzeigen freigegebener Versionen wird die neueste veröffentlic
 
 **Zugriff** Zeilen auf der Dokumentenseite werden basierend auf dem Zugriff auf das Element angezeigt. Dokumentzeilen mit mindestens einer veröffentlichten Version werden angezeigt. _Erforderlicher Zugriff -_ Lesen
 
-**Dokumentinhalt** Das Öffnen des Inhalts einer Dokumentzeile im veröffentlichten Tab öffnet die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten veröffentlichten Version des Dokuments, auch wenn es neuere freigegebene Versionen gibt.
+**Dokumentinhalt** Wenn Sie den Inhalt einer Dokumentzeile auf der Registerkarte „Veröffentlicht“ öffnen, wird die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) der neuesten veröffentlichten Revision des Dokuments geöffnet, selbst wenn es neuere freigegebene Revisionen gibt.
 
 **2D- und 3D-Schaltflächen für Modelldokumente** Die 2D- und 3D-Ansichten der neuesten veröffentlichten Version werden geöffnet, auch wenn es neuere freigegebene Versionen gibt.
 
@@ -7025,16 +7213,30 @@ Ohne Zugriff zum Anzeigen freigegebener Versionen wird die neueste veröffentlic
 
 Einige Spalten in der Dokumententabelle sind standardmäßig aktiviert, während andere ausgeblendet und aktiviert werden müssen. Basierend auf der konfigurierten Spaltenreihenfolge werden die ersten Spalten angezeigt, während die Tabelle möglicherweise seitwärts gescrollt werden muss, um andere aktivierte Spalten anzuzeigen. Die Standardreihenfolge und Sichtbarkeitseinstellung der Spalten auf der Dokumentenseite ist wie folgt:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>Dokumententabellenspalten</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kontrollkästchen - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Klicken Sie auf das Kontrollkästchen in dieser Spalte, um ein Dokument zu Ihrer Auswahl hinzuzufügen.</p><p>Siehe <a class="intercom-content-link" href="https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board#h_e2ba9177de">Auswahloptionen</a>.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>Name </i>- <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Der Name des Dokuments oder Ordners.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Version - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Die Versionsnummer der neuesten Version, die in der Tabelle angezeigt wird.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Versionname</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Der Dateiname der neuesten Version, die in das Dokument hochgeladen wurde.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kurzname</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Der Name des verknüpften Modells auf der Modellseite und in der Versionsselektor des 3D-Viewers. Kann nur für Dokumente konfiguriert werden.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Status - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Der Status des Dokuments. Standardmäßig leer. Kann nur für Dokumente konfiguriert werden.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Größe - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Die Dateigröße des Dokuments. Leer für Ordner.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Etiketten - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Die auf das Element angewendeten Etiketten</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Erstellt</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Das Mitglied, das das Dokument erstellt hat, und wann es es erstellt hat.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veröffentlicht - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Das Mitglied, das das Dokument veröffentlicht hat, und wann es es veröffentlicht hat.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Links - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Wenn Objekte mit einem Dokument oder Ordner verknüpft sind, wird eine Schaltfläche mit der Anzahl der verknüpften Objekte angezeigt. Klicken Sie auf die Schaltfläche, um die Objekte in 3D auszuwählen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Viewer - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D-, 3D- und Zoom auf Grenzen-Schaltflächen sind für 3D-Dokumente in dieser Spalte verfügbar.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Benutzerdefinierte Feldspalten</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Eine Spalte pro benutzerdefiniertem Feld, das für den aktuellen Ordner konfiguriert ist.</p></td></tr></tbody></table></div>
+| Spalte                         | Standardmäßig angezeigt | Beschreibung                                                                                                                                                                 |
+| ------------------------------ | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kontrollkästchen               | Ja                      | Fügt das Dokument der Auswahl hinzu. Siehe [Auswahloptionen](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board#h_e2ba9177de).                                                                         |
+| Name                           | Ja                      | Der Name des Dokuments oder Ordners.                                                                                                                         |
+| Revision                       | Ja                      | Die Versionsnummer der neuesten Version, die in der Tabelle angezeigt wird.                                                                                  |
+| Versionname                    | Nein                    | Der Dateiname der neuesten Version, die in das Dokument hochgeladen wurde.                                                                                   |
+| Kurzname                       | Nein                    | Der Name des verknüpften Modells auf der Modellseite und in der Versionsselektor des 3D-Viewers. Kann nur für Dokumente konfiguriert werden. |
+| Status                         | Ja                      | Der Status des Dokuments. Standardmäßig leer. Kann nur für Dokumente konfiguriert werden.                                    |
+| Größe                          | Ja                      | Die Dateigröße des Dokuments. Bei Ordnern leer.                                                                                              |
+| Etiketten                      | Ja                      | Die Etiketten, die auf das Element angewendet wurden.                                                                                                        |
+| Erstellt                       | Nein                    | Das Mitglied, das das Dokument erstellt hat, und wann es erstellt wurde.                                                                                     |
+| Veröffentlicht                 | Ja                      | Das Mitglied, das das Dokument veröffentlicht hat, und wann es veröffentlicht wurde.                                                                         |
+| Links                          | Ja                      | Die Anzahl der mit einem Dokument oder Ordner verknüpften Objekte. Klicken Sie auf die Schaltfläche, um die Objekte in 3D auszuwählen.       |
+| Viewer                         | Ja                      | Schaltflächen 2D, 3D und Auf Umfang zoomen für 3D-Dokumente.                                                                                                 |
+| Benutzerdefinierte Feldspalten | Nein                    | Eine Spalte pro benutzerdefiniertem Feld, das für den aktuellen Ordner konfiguriert ist.                                                                     |
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite), um mehr über die verschiedenen Spalten in der Dokumententabelle zu erfahren.
+Weitere Informationen zu [den Spalten in der Dokumenttabelle](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite).
 
 ## 5. **Unterseiten**
 
 Die folgenden Seiten können als Unterseiten der Dokumentenseite angezeigt werden:
 
 - [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite)
-- [Genehmigungen](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy)
+- [Freigaben](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy)
 - [Einstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen)
 
 # Dokumentenseite - Catenda Mobile
@@ -8196,6 +8398,57 @@ Dies kann zwei Gründe haben.
 1. Der Name der Revisionsdatei stimmt nicht mit dem erwarteten Dokumentergebnis gemäß der [Namenskonvention](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen) überein.
 
 Um mehr über [Namenskonventionen](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen) zu erfahren, lesen Sie diese Artikel: [Mittlere Namenskonvention](https://support.catenda.com/de/articles/7936943-mittlere-namenskonvention) [Erweiterte Namenskonvention](https://support.catenda.com/de/articles/7936947-erweiterte-namenskonvention)
+
+# Einschränken, wer die Catenda SharePoint App verwenden kann
+
+> Wie ein Microsoft Entra ID-Administrator die Catenda SharePoint App auf bestimmte Benutzer und Gruppen beschränkt und was der Fehler AADSTS50105 bei Publish to Catenda bedeutet.
+
+Die Catenda SharePoint App fügt die Schaltfläche **Publish to Catenda** zu SharePoint-Dokumentbibliotheken und Catenda-Webparts zu SharePoint-Seiten hinzu. Die Aktivierung erfolgt im SharePoint Admin Center, wie in [Aktivieren der Catenda SharePoint App](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app) beschrieben. Dieser Artikel behandelt die Seite von Microsoft Entra ID: wer die App nach der Aktivierung verwenden kann.
+
+## 1. **Anzeige und Verwendung der App**
+
+SharePoint entscheidet, wo die App angezeigt wird. Sobald die App aktiviert ist, kann jeder Website-Besitzer sie zu seiner Website hinzufügen, und die Schaltfläche **Publish to Catenda** wird dann in den Dokumentbibliotheken dieser Website angezeigt. SharePoint bietet keine Einstellung, mit der eingeschränkt werden kann, welche Website-Besitzer eine aktivierte App hinzufügen können.
+
+Entra ID legt fest, wer sie verwenden kann. Wenn **Zuweisung erforderlich** aktiviert ist, können sich über die App nur die Benutzer und Gruppen anmelden, denen die App zugewiesen ist. Alle anderen werden bei der Anmeldung mit dem Fehler `AADSTS50105` abgewiesen, auch wenn die Schaltfläche angezeigt wird. Was bei diesem Fehler zu tun ist, wird in [Fehlerbehebung für die Catenda SharePoint App](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app) beschrieben.
+
+## 2. **Welche Konten Catenda erreichen**
+
+Zum Veröffentlichen benötigt die App das Catenda-Konto der Person. Sie meldet die Person mit ihrem Microsoft-Arbeitskonto an und sucht das Catenda-Konto mit derselben E-Mail-Adresse. Die Person gewährt der App anschließend einmalig Zugriff auf dieses Catenda-Konto und kann danach veröffentlichen.
+
+Das Arbeitskonto erreicht Catenda nur über diese Anmeldung, und Entra ID legt fest, wer sich anmelden darf. Wenn **Zuweisung erforderlich** aktiviert ist, meldet Entra ID nur die Benutzer und Gruppen an, denen die App zugewiesen ist. Für alle anderen werden keine Kontodaten an Catenda übermittelt, und nichts wird mit einem Catenda-Konto verknüpft. So bleibt die App auf die Personen beschränkt, die veröffentlichen, während Website-Besitzer die App weiterhin zu ihren Websites hinzufügen können.
+
+## 3. **Zuweisung erforderlich**
+
+_Erforderliche Berechtigung:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+1. Melden Sie sich beim [Microsoft Entra Admin Center](https://entra.microsoft.com) an.
+1. Gehen Sie zu **Unternehmensanwendungen** > **Alle Anwendungen** und öffnen Sie **Catenda SharePoint**.
+1. Gehen Sie zu **Verwalten** > **Eigenschaften**.
+1. Setzen Sie **Zuweisung erforderlich?** auf **Ja** und klicken Sie auf **Speichern**.
+
+![Zuweisung erforderlich auf „Ja“ auf der Seite „Eigenschaften“ einer Unternehmensanwendung](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/01-assignment-required.png)
+
+Der Screenshot zeigt die App **Catenda Hub Office Integration**. Die Seite **Eigenschaften** von **Catenda SharePoint** enthält dieselbe Einstellung an der gleichen Stelle.
+
+## 4. **Benutzer und Gruppen hinzufügen**
+
+_Erforderliche Berechtigung:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+Gehen Sie in **Catenda SharePoint** zu **Verwalten** > **Benutzer und Gruppen** und klicken Sie auf **Benutzer/Gruppe hinzufügen**.
+
+![Benutzer/Gruppe hinzufügen auf der Seite „Benutzer und Gruppen“ einer Unternehmensanwendung](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/02-add-user-or-group.png)
+
+Der Screenshot zeigt die App **Catenda Hub Office Integration**. Die Seite ist für **Catenda SharePoint** dieselbe.
+
+Klicken Sie unter **Benutzer und Gruppen** auf **Nichts ausgewählt**. Wählen Sie die Benutzer oder Sicherheitsgruppen aus, die die App verwenden dürfen, und klicken Sie auf **Auswählen**. Klicken Sie auf **Zuweisen**.
+
+![Auswählen von Benutzern und Gruppen auf der Seite „Zuweisung hinzufügen“](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/03-add-assignment.png)
+
+Eine Sicherheitsgruppe hält diese Liste kurz: Personen werden der Gruppe hinzugefügt, und die Gruppe wird einmal zugewiesen. Wie Sie eine Sicherheitsgruppe erstellen und welche weiteren Möglichkeiten es gibt, Gruppen mit Catenda zu verwenden, wird in [Verwenden von Microsoft Entra ID-Sicherheitsgruppen mit Catenda](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda) beschrieben.
+
+## 5. **App zu einer Website hinzufügen**
+
+Die App wird von einem Website-Besitzer zu einer SharePoint-Website hinzugefügt, wie in [Hinzufügen und Entfernen der CatendaSP-App](https://support.catenda.com/de/articles/9453368-catendasp-app-hinzufugen-und-entfernen) beschrieben. _Erforderliche Berechtigung:_ Website-Besitzer oder Websitesammlungsadministrator der SharePoint-Website
 
 # Einstellungsseite für Themenvorlagen
 
@@ -17446,6 +17699,8 @@ Klicken Sie auf das Stiftsymbol, um den Namen dieser Bibliothek zu ändern.
 
 > **Hinweis:** Damit ein Ordner in dieser Liste angezeigt wird, muss er in SharePoint als öffentlich eingestellt sein
 
+Mit [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) fügt der Bibliotheksersteller die URL der SharePoint-Website ein, anstatt sie aus einer Liste auszuwählen.
+
 ### 2.4 **Zugriffskontrolle**
 
 Hier können Sie festlegen, wer Zugriff auf diese Bibliothek in Ihrem Projekt hat.
@@ -17508,7 +17763,7 @@ Wenn Objekte mit Ihren Dokumenten verknüpft wurden, können Sie hier die Anzahl
 
 ## 6. **Recht-Informationsmenü**
 
-Wenn Sie zum ersten Mal ein Dokument in der Dokumentliste öffnen, ist das rechte Menü möglicherweise geschlossen. Sie können auf die Schaltfläche Informationen unten rechts auf dem [Dokumentbanner](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) klicken, um dieses Menü zu erweitern.
+Wenn Sie ein Dokument in der Dokumentliste zum ersten Mal auswählen, ist das rechte Menü möglicherweise geschlossen. Sie können auf die Informationsschaltfläche unten rechts im [Dokumentbanner](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) klicken, um dieses Menü zu öffnen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -17522,7 +17777,25 @@ Nach dem Öffnen eines Dokuments können Sie das Menü Themen sehen. Hier könne
 
 ## 7. **Berechtigungen**
 
-Wenn Dokumente aus einer SharePoint-Dokumentenbibliothek in Catenda hochgeladen werden, wird die SharePoint-REST-API verwendet (über die [pnpjs](https://pnp.github.io/pnpjs/)-Bibliothek). Da diese Berechtigungen für SPFx-Lösungen standardmäßig gewährt werden, muss keine zusätzliche Freigabe erteilt werden. Die folgenden Freigaben sind erforderlich, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Die oben genannten Zugriffe werden nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt des Benutzers zu genehmigen.
+Wenn Dokumente aus einer SharePoint-Dokumentbibliothek in Catenda hochgeladen werden, wird die SharePoint-REST-API verwendet (über die [pnpjs](https://pnp.github.io/pnpjs/)-Bibliothek). Da diese Berechtigungen standardmäßig für SPFx-Lösungen gewährt werden, ist keine zusätzliche Genehmigung erforderlich. Die folgenden Berechtigungen werden benötigt, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Der oben genannte Zugriff wird nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt des Benutzers zu genehmigen. Bei [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) wird stattdessen _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ anstelle von _Sites.Read.All_ verwendet.
+
+## 8. **Eingeschränkter SharePoint-Zugriff**
+
+Eingeschränkter SharePoint-Zugriff ist für Enterprise-Kunden verfügbar. Eine Catenda-Organisation kann beantragen, dass die SharePoint-Bibliotheken in ihren Projekten eingeschränkten Zugriff verwenden. Catenda liest dann nur die SharePoint-Websites, die der Microsoft-365-Administrator des Unternehmens ihr gewährt hat. Ohne diese Option kann Catenda jede Website lesen, die der angemeldete Bibliotheksersteller lesen kann. Eingeschränkter Zugriff eignet sich für eine IT-Abteilung, die Apps nur die Zugriffsrechte gibt, die sie benötigen.
+
+Die Option wird pro Catenda-Organisation für jedes Projekt dieser Organisation festgelegt, als [Organisationsoption](https://support.catenda.com/de/articles/8224886-organisationsoptionen#restricted-sharepoint-access). Ein Unternehmen mit mehreren Catenda-Organisationen legt sie für jede Organisation fest, die Projekte mit SharePoint-Bibliotheken besitzt.
+
+### 8.1 **Eine Website freigeben**
+
+Bevor eine Website freigegeben werden kann, gewährt der Microsoft-365-Administrator der eingeschränkten App **Bimsync Sharepoint Library (Restricted access)** Zugriff auf diese Website, mit der Berechtigung _Sites.Selected_. Wenn der Bibliotheksersteller den Zugriff gewährt, zeigt Microsoft diese eingeschränkte App mit einer kürzeren Berechtigungsliste an.
+
+### 8.2 **Auswahl der Website**
+
+Unter **Freigegebener Ordner** in den Bibliothekseinstellungen fügt der Bibliotheksersteller die Adresse der SharePoint-Website ein, die er im Browser bei geöffneter Website kopiert hat. Die Einstellungsseite erinnert daran, dass der Administrator diese Website zuerst freigibt. Sobald die Website gefunden wurde, werden die Dokumentbibliothek und der Ordner wie üblich ausgewählt.
+
+### 8.3 **Vorhandene Bibliotheken**
+
+Eine SharePoint-Bibliothek, die vor der Einrichtung des eingeschränkten Zugriffs verbunden war, wird erneut verbunden. Der Bibliotheksersteller gewährt den Zugriff erneut in den Bibliothekseinstellungen und fügt die Website-URL ein. Dasselbe gilt, wenn der eingeschränkte Zugriff wieder deaktiviert wird.
 
 # Solibri Topics-Integration
 
@@ -23109,6 +23382,121 @@ Die Catenda SharePoint-App enthält die folgenden Komponenten:
 
 **Befehlssatz für Listenansicht**
 
+# Catenda und Microsoft Entra ID
+
+> Die Catenda-Apps, Rollen und Sicherheitsgruppen, die ein Administrator in Microsoft Entra ID findet, sowie die Funktionsweise von Single Sign-on und SCIM für Unternehmenskunden, die diese einrichten.
+
+Microsoft Entra ID ist der neue Name von Azure Active Directory (Azure AD), den viele IT-Abteilungen noch verwenden. Microsoft Entra ID enthält die Einstellungen, die festlegen, wer die Microsoft-Integrationen von Catenda nutzen kann. Zu den Integrationen gehören das Bearbeiten von Office-Dateien in Catenda Hub, die Catenda SharePoint-App und ein Catenda-Agent in Copilot. Diese Einstellungen sind für jede Organisation wichtig, deren Mitarbeiter Microsoft 365-Arbeitskonten verwenden. Für Unternehmenskunden, die Single Sign-on mit Entra ID als Identitätsanbieter eingerichtet haben, ist dort außerdem festgelegt, wie sich ihre Mitarbeiter bei Catenda anmelden. Dieser Artikel beschreibt beides für den Microsoft 365-Administrator der Organisation.
+
+## 1. **Benutzer in Catenda**
+
+Catenda führt eine eigene Liste der Benutzer einer Organisation, und Personen melden sich mit ihrem eigenen Catenda-Konto an. Für Unternehmenskunden, die Single Sign-on mit Entra ID als Identitätsanbieter eingerichtet haben, entscheidet Entra ID, wer sich anmelden kann. Wenn die IT-Abteilung zusätzlich SCIM eingerichtet hat, erstellt und entfernt Entra ID auch die Konten in Catenda.
+
+### 1.1 **Single Sign-on**
+
+Single Sign-on (SSO) ist für Unternehmenskunden verfügbar und gilt nur für die Personen, für die es [eingerichtet](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#setting-up-sso) wurde. SSO funktioniert mit verschiedenen Identitätsanbietern, Entra ID ist einer davon. Bei Entra ID als Anbieter melden sich die Mitarbeiter des Unternehmens mit ihrem Microsoft-Arbeitskonto auf der Microsoft-Anmeldeseite ihres Unternehmens bei Catenda an. Nur Personen in der Sicherheitsgruppe, der die IT-Abteilung den Zugriff auf Catenda gewährt hat, können sich anmelden. Ohne SCIM erstellt eine Person beim ersten Mal ihr Catenda-Konto auf die übliche Weise und meldet sich danach über SSO an. Entra ID übernimmt das Passwort und die Multi-Faktor-Authentifizierung.
+
+Eine Person meldet sich einmal pro Browsersitzung an. Sobald sie sich mit ihrem Microsoft-Arbeitskonto angemeldet hat, auch in einer anderen Anwendung, öffnet sich Catenda sofort, ohne dass nach dem Passwort gefragt wird. Nachdem der Browser geschlossen und wieder geöffnet wurde, meldet sie sich erneut einmal an.
+
+SSO wird pro E-Mail-Domäne eingerichtet, daher melden sich Personen von anderen Unternehmen in denselben Projekten über das SSO ihres eigenen Unternehmens an oder mit ihrem Catenda-Passwort. Weitere Informationen dazu, [wie SSO und MFA zusammenarbeiten](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#sso-and-mfa).
+
+### 1.2 **Organisationsbenutzer mit SCIM**
+
+SCIM wird getrennt von SSO eingerichtet, und eine Organisation mit SSO muss es nicht verwenden. Ohne SCIM erstellt eine Person ihr Catenda-Konto beim ersten Mal, wie unter [Single Sign-on](#single-sign-on) beschrieben.
+
+SCIM ist der Standard, den Identitätssysteme wie Entra ID verwenden, um Benutzer in anderen Diensten hinzuzufügen, zu aktualisieren und zu entfernen. Mit der SCIM-API von Catenda kann eine IT-Abteilung eine Automatisierung einrichten, die Personen zur Catenda-Organisation hinzufügt, wenn sie eintreten, und sie entfernt, wenn sie austreten. In Kombination mit SSO werden die Benutzer der Organisation dann an einer Stelle verwaltet.
+
+Die SCIM-API wird für Entwickler unter [developers.catenda.com](https://developers.catenda.com/) beschrieben.
+
+### 1.3 **In Catenda hinzugefügte Benutzer**
+
+Organisationsinhaber fügen Benutzer direkt in Catenda hinzu, einzeln oder alle aus der E-Mail-Domäne der Organisation. Organisationen ohne SSO oder SCIM verwalten ihre Benutzer auf diese Weise. Die Schritte finden Sie unter [Seite Benutzer - Organisationswerkzeug](https://support.catenda.com/de/articles/8508311-benutzerseite-organisationsverwaltungstool).
+
+## 2. **Catenda-Apps in Entra ID**
+
+Catenda-Apps werden im Microsoft Entra Admin Center unter **Unternehmensanwendungen** aufgelistet. Eine App erscheint dort, sobald jemand in der Organisation sie genehmigt hat oder ein Administrator sie hinzugefügt hat.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
+
+### 2.1 **Catenda Hub Office-Integration**
+
+Ermöglicht Benutzern, Word-, Excel- und PowerPoint-Dateien im Browser innerhalb von Catenda Hub zu bearbeiten. Die Dateien bleiben in Catenda Hub und werden nicht in SharePoint oder OneDrive gespeichert.
+
+Die Einrichtung wird unter [Office 365-Bearbeitung in Catenda zulassen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
+
+### 2.2 **Catenda SharePoint**
+
+Fügt SharePoint-Bibliotheken mit Dokumenten die Schaltfläche **In Catenda veröffentlichen** hinzu sowie Catenda-Webparts zu SharePoint-Seiten. Die App wird im SharePoint Admin Center aktiviert, und Entra ID entscheidet, wer sie verwenden kann.
+
+Wer sie verwenden kann, wird unter [Festlegen, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben.
+
+### 2.3 **Bimsync Sharepoint-Bibliothek**
+
+Verbindet eine [SharePoint-Bibliothek](https://support.catenda.com/de/articles/5744548-sharepoint-bibliothek) in einem Catenda Hub-Projekt mit einem Ordner in SharePoint. Mit [eingeschränktem SharePoint-Zugriff](https://support.catenda.com/de/articles/5744548-sharepoint-bibliothek#restricted-sharepoint-access) wird die Bibliothek stattdessen über **Bimsync Sharepoint-Bibliothek (Eingeschränkter Zugriff)** verbunden. Eingeschränkter SharePoint-Zugriff ist für Unternehmenskunden verfügbar. Die App erscheint, sobald jemand beim Hinzufügen einer Bibliothek Zugriff gewährt hat.
+
+### 2.4 **Catenda-Agent in Copilot**
+
+Ein in Copilot Studio erstellter Agent verbindet Microsoft 365 Copilot und Teams mit Catenda Hub. Entra ID enthält die Administratorrolle, die den Agenten veröffentlicht, und die Sicherheitsgruppen, die festlegen, wer ihn erhält.
+
+Die Rollen und Gruppen werden unter [Rollen und Gruppen für einen Catenda-Agenten in Copilot](https://support.catenda.com/de/articles/18706831-rollen-und-gruppen-fur-einen-catenda-agenten-in-copilot) beschrieben.
+
+## 3. **Personen aus anderen Organisationen**
+
+Catenda-Projekte umfassen häufig Personen aus anderen Unternehmen. Jede Person meldet sich mit dem Arbeitskonto ihrer eigenen Organisation bei Microsoft an. Die Genehmigung und Zuweisung für diese Person erfolgen daher in der Entra ID ihrer eigenen Organisation, nicht in der Entra ID des Unternehmens, das sie zum Projekt eingeladen hat.
+
+Eine Organisation, die Personen aus einem anderen Unternehmen einlädt, kann dem IT-Team dieses Unternehmens einen Link zu diesem Artikel senden.
+
+## 4. **Administratorrollen**
+
+Dies sind die Microsoft-Rollen, die die Catenda-Apps verwalten:
+
+**Globaler Administrator** Jeder Schritt in diesem Artikel.
+
+**Cloud-Anwendungsadministrator** Genehmigt die Apps Catenda Hub Office-Integration und Catenda SharePoint und legt fest, wer sie verwenden kann.
+
+**SharePoint-Administrator** Aktiviert die Catenda SharePoint-App im SharePoint Admin Center.
+
+**KI-Administrator** Veröffentlicht einen Catenda-Agenten im Unternehmensspeicher.
+
+**Power Platform-Administrator** Weist Agent-Erstellern eine Rolle in einer Power Platform-Umgebung zu.
+
+## 5. **Sicherheitsgruppen**
+
+Eine Sicherheitsgruppe gewährt einem gesamten Team mit einem Schritt Zugriff auf eine Catenda-App oder eine Administratorrolle. Alle Stellen, an denen eine Gruppe mit Catenda verwendet werden kann, sind unter [Entra ID-Sicherheitsgruppen mit Catenda verwenden](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda) beschrieben.
+
+## 6. **Zugriff prüfen**
+
+Öffnen Sie das Microsoft Entra Admin Center und gehen Sie zu **Unternehmensanwendungen** > **Alle Anwendungen**, dann öffnen Sie die Catenda-App. _Erforderlicher Zugriff:_ Globaler Administrator, Cloud-Anwendungsadministrator oder Globaler Leser
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/02-check-who-has-access.png)
+
+**Berechtigungen** Unter **Sicherheit** > **Berechtigungen** zeigt der Tab **Administratorzustimmung** eine Genehmigung für die gesamte Organisation, und der Tab **Benutzerzustimmung** die Benutzer, die die App selbst genehmigt haben.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/03-check-who-has-access.png)
+
+**Benutzer und Gruppen** Unter **Verwalten** > **Benutzer und Gruppen** werden die Benutzer und Gruppen aufgelistet, die der App zugewiesen sind.
+
+## 7. **Anmeldung wieder aktivieren**
+
+Wenn die Anmeldung für eine Catenda-App deaktiviert ist, kann sich niemand in der Organisation bei ihr anmelden. Benutzer sehen dann den Fehler `AADSTS7000112`. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+1. Öffnen Sie die Catenda-App unter **Unternehmensanwendungen**.
+1. Gehen Sie zu **Verwalten** > **Eigenschaften**.
+1. Setzen Sie **Anmeldung für Benutzer aktiviert?** auf **Ja**.
+1. Klicken Sie auf **Speichern**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/04-turn-sign-in-back-on.png)
+
+## 8. **Berechtigungen erneut genehmigen**
+
+Wenn die Genehmigungen für eine Catenda-App entfernt wurden, sehen Benutzer erneut die Berechtigungsabfrage. Wenn Benutzer Apps nicht selbst genehmigen dürfen, sehen sie stattdessen **Administratorgenehmigung erforderlich**. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+**Catenda Hub Office-Integration** Wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) beschrieben erneut genehmigt.
+
+**Catenda SharePoint** Der SharePoint-Administrator genehmigt den API-Zugriff erneut, wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
+
+**Benutzer und Gruppen** Wenn eine App eine Zuweisung erfordert und Benutzer daraus entfernt wurden, werden sie wie unter [Benutzer und Gruppen hinzufügen](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#add-users-and-groups) beschrieben wieder hinzugefügt.
+
 # Dokumente strukturieren
 
 Es gibt mehrere Möglichkeiten, Ihre Ordner und Dokumente zu strukturieren und zu benennen. Je nach Art Ihres Projekts funktionieren unterschiedliche Strukturen und Namenskonventionen für Sie besser als andere. Dieser Artikel enthält einige hilfreiche Tipps bei der Entscheidung, wie Sie Ihre Datenumgebung einrichten.
@@ -23787,10 +24175,10 @@ Benutzer, die auf Catenda Hub hinter einer Firewall, einem Proxy oder einem ande
 (`*` bedeutet DNS-Wildcard und `.` ist ein Domänenebenen-Trennzeichen, behandeln Sie das Folgende nicht als Regexes).
 
 - Catenda-Domänen:
-    - `catenda.com`
-    - `*.catenda.com`
-        - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
-    - `*.*.catenda.com`
+  - `catenda.com`
+  - `*.catenda.com`
+    - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
+  - `*.*.catenda.com`
 
 Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine Probleme mit weiteren Subdomänen wie `*.*.*.catenda.com` haben, aber falls doch, könnte es einfacher sein, alles von `catenda.com` zuzulassen
 
@@ -23809,35 +24197,44 @@ Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine 
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365-Bearbeitung** Für das Bearbeiten von Word-, Excel- und PowerPoint-Dateien in Catenda Hub sind außerdem die folgenden Microsoft-Domains erforderlich.
+
+- `login.microsoftonline.com`<br>Anmeldung mit dem Microsoft 365-Arbeitskonto.
+- `*.officeapps.live.com`<br>Die Editoren für Word, Excel und PowerPoint.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** Wenn Sie beabsichtigen, Catenda Hub nur über eines unserer Plugins zu nutzen, sind dies die einzigen Domänen, die Sie durch Ihre Firewall zulassen müssen.
 
 - Für die Authentifizierung von Plugins und Integrationen
-    - `hub.catenda.com`
-    - `api.catenda.com `
-    - `bimsync.com`
-    - `api.bimsync.com`
+  - `hub.catenda.com`
+  - `api.catenda.com `
+  - `bimsync.com`
+  - `api.bimsync.com`
 - Zur Verwendung von Plugins
-    - Revit-Plugin
-        - [`https://revit.plugins.catenda.com`](https://revit.plugins.catenda.com)
-        - [`https://revit.plugins.bimsync.com`](https://revit.plugins.bimsync.com)
-    - Archicad-Plugin
-        - [`https://archicad.plugins.catenda.com`](https://archicad.plugins.catenda.com)
-        - [`https://archicad.plugins.bimsync.com`](https://archicad.plugins.bimsync.com)
-    - Navisworks-Plugin
-        - [`https://navisworks.plugins.catenda.com`](https://navisworks.plugins.catenda.com)
-        - [`https://navisworks.plugins.bimsync.com`](https://navisworks.plugins.bimsync.com)
-    - Tekla-Plugin
-        - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
-        - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Zur Verwendung von Plugins und Integrationen, die Themen verwenden, die [hier](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen) aufgelistet sind
-    - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-    - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+  - Revit-Plugin
+    - [`https://revit.plugins.catenda.com`](https://revit.plugins.catenda.com)
+    - [`https://revit.plugins.bimsync.com`](https://revit.plugins.bimsync.com)
+  - Archicad-Plugin
+    - [`https://archicad.plugins.catenda.com`](https://archicad.plugins.catenda.com)
+    - [`https://archicad.plugins.bimsync.com`](https://archicad.plugins.bimsync.com)
+  - Navisworks-Plugin
+    - [`https://navisworks.plugins.catenda.com`](https://navisworks.plugins.catenda.com)
+    - [`https://navisworks.plugins.bimsync.com`](https://navisworks.plugins.bimsync.com)
+  - Tekla-Plugin
+    - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
+    - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
+- Für Solibri, das Themen und Dokumente synchronisiert<br>Andere [Plugins und Integrationen, die Themen oder Dokumente synchronisieren](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen) können diese ebenfalls benötigen.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Themen über BCF und Dokumente über OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Auswahl von Dokumenten, wodurch Catenda Hub im Browser geöffnet wird.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Themen, für Verbindungen, die mit der älteren Adresse eingerichtet wurden.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Dokumente, für Verbindungen, die mit der älteren Adresse eingerichtet wurden.
 
 ## 3. **Portkonfiguration**
 
 ### 3.1 **Port 80**
 
-Dieser Port ist optional, wird aber für das beste Browsererlebnis empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die versuchen, eine Anfrage auf Port 80 zu stellen, werden umgeleitet, um den entsprechenden verschlüsselten Aufruf auf Port 443 zu tätigen.
+Dieser Port ist optional, wird aber für das beste Benutzererlebnis im Browser empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die eine Anfrage an Port 80 senden, werden auf die entsprechende verschlüsselte Anfrage an Port 443 umgeleitet.
 
 ### 3.2 **Port 443**
 
@@ -24745,7 +25142,7 @@ Punkte in Punktwolken können entweder mit Farbe oder Intensität angezeigt werd
 
 ## 3. **Herstellerneutrale 2D-Dateiformate**
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>Herstellergestützte 2D-Formate</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">Erweiterungen</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">Standardtyp, Verwaltung</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">Bemerkungen</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">Archiv-PDF: PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf <br/>(pdf/A 1,2,3)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>PDF-Verband</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nur das PDF/A-Format ist herstellerneutral.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF <br/>Herstellergestützt</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCF-Themen</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip <br/>(bcf 2.0)<br/>bcf <br/>(bcf 2.1, bcf 3.0)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>buildingSMART (nationale oder internationale Niederlassung)</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">Bilddokumente</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360-Grad-Bilder werden als Panorama angezeigt.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">Bilddokumente</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animiert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veraltet, keine Verwaltung</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">Bilder in Themabeschreibungen und Kommentaren inline</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C<br/>JPEG-Gruppe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8430847-toolbox-fur-beitragformatierung#h_65e9775fd0">Links hinzufügen</a> zu öffentlichen Bildern im Kommentar von Text in a <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_952e4743da">Beschreibung</a> oder <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_f76b44d3ca">Kommentar</a> eines Themas.<br/>360-Grad-Bilder werden als Panorama angezeigt.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">Bilder in Themabeschreibungen und Kommentaren inline</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animiert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veraltet, keine Verwaltung</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8430847-toolbox-fur-beitragformatierung#h_65e9775fd0">Links hinzufügen</a> zu öffentlichen Bildern im Kommentar von Text in a <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_952e4743da">Beschreibung</a> oder <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_f76b44d3ca">Kommentar</a> eines Themas.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">Bilder in Themen-Ansichtspunkten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C<br/>JPEG-Gruppe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_fb43bacd99">Bilder können angehängt werden</a> zum Kommentar eines Themas.<br/>360-Grad-Bilder werden als Panorama angezeigt.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">Bilder in Themen-Ansichtspunkten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (statisches Bild),</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veraltet, keine Verwaltung</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8430847-toolbox-fur-beitragformatierung#h_65e9775fd0">Links hinzufügen</a> zu öffentlichen Bildern im Kommentar von Text in a <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_952e4743da">Beschreibung</a> oder <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_f76b44d3ca">Kommentar</a> eines Themas.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">Bilder</a><br/><a class="intercom-content-link" href="#h_0306066baa">Herstellergestützt</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a03f696bba">OpenOffice-Dokumente</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>odt, ods</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">Büro</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">Herstellergestützt</a> </h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">Rich-Text-Dokumente</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>IETF/W3C/OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">Klartextdokumente</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>Kommagetrennte Werte</b></h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>IETF</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>Herstellergestützte 2D-Formate</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">Erweiterungen</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">Standardtyp, Verwaltung</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">Bemerkungen</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">Archiv-PDF: PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf <br/>(pdf/A 1,2,3)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>PDF-Verband</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nur das PDF/A-Format ist herstellerneutral.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF <br/>Herstellergestützt</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCF-Themen</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip <br/>(bcf 2.0)<br/>bcf <br/>(bcf 2.1, bcf 3.0)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>buildingSMART (nationale oder internationale Niederlassung)</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">Bilddokumente</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360-Grad-Bilder werden als Panorama angezeigt.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">Bilddokumente</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animiert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veraltet, keine Verwaltung</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">Bilder in Themabeschreibungen und Kommentaren inline</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C<br/>JPEG-Gruppe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8430847-toolbox-fur-beitragformatierung#h_65e9775fd0">Links hinzufügen</a> zu öffentlichen Bildern im Kommentar von Text in a <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_952e4743da">Beschreibung</a> oder <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_f76b44d3ca">Kommentar</a> eines Themas.<br/>360-Grad-Bilder werden als Panorama angezeigt.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">Bilder in Themabeschreibungen und Kommentaren inline</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animiert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veraltet, keine Verwaltung</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8430847-toolbox-fur-beitragformatierung#h_65e9775fd0">Links hinzufügen</a> zu öffentlichen Bildern im Kommentar von Text in a <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_952e4743da">Beschreibung</a> oder <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_f76b44d3ca">Kommentar</a> eines Themas.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">Bilder in Themen-Ansichtspunkten</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C<br/>JPEG-Gruppe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_fb43bacd99">Bilder können angehängt werden</a> zum Kommentar eines Themas.<br/>360-Grad-Bilder werden als Panorama angezeigt.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">Bilder in Themen-Ansichtspunkten</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (statisches Bild),</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Veraltet, keine Verwaltung</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/de/articles/8430847-toolbox-fur-beitragformatierung#h_65e9775fd0">Links hinzufügen</a> zu öffentlichen Bildern im Kommentar von Text in a <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_952e4743da">Beschreibung</a> oder <a class="intercom-content-link" href="https://support.catenda.com/de/articles/8053352-themen-text-der-inhalt-eines-themas#h_f76b44d3ca">Kommentar</a> eines Themas.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">Bilder</a><br/><a class="intercom-content-link" href="#h_0306066baa">Herstellergestützt</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">Büro</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">Herstellergestützt</a> </h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">Rich-Text-Dokumente</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>IETF/W3C/OASIS</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">Klartextdokumente</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>W3C</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>Kommagetrennte Werte</b></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Offen<br/>IETF</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
 
 ## 4. **Herstellerneutrale Multimedia-Dateiformate**
 
@@ -24761,7 +25158,7 @@ Es gibt viele Dateiformatstandards, die von Organisationen entwickelt werden und
 
 Die folgenden Formate können schädlich sein, wenn sie einfach durch Doppelklick geöffnet werden. Diese Dateitypen können nicht mit den Funktionen zum Hochladen einzelner Dokumente oder zum Importieren von ZIP-Dateien hochgeladen werden.
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>Schädliche Formate</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">Erweiterungen</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">Bemerkungen</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows-Executables</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windows-Installationspakete</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">Batch-Skripte</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">Befehlsskripte</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS-Executables</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">Screensaver-Executables</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn es als Programm ausgeführt wird.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShell-Skripte</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn es in einem Skript-Host geöffnet wird.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windows-Verknüpfungen</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn es mit einer ausführbaren Datei verknüpft wird, ohne wie eine ausführbare Datei auszusehen.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java-Dateien</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn Java installiert ist.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHP-Skripte</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>Schädliche Formate</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">Erweiterungen</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">Bemerkungen</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows-Executables</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windows-Installationspakete</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">Batch-Skripte</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">Befehlsskripte</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS-Executables</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">Screensaver-Executables</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn es als Programm ausgeführt wird.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShell-Skripte</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn es in einem Skript-Host geöffnet wird.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windows-Verknüpfungen</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn es mit einer ausführbaren Datei verknüpft wird, ohne wie eine ausführbare Datei auszusehen.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java-Dateien</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Könnte schädlich sein, wenn Java installiert ist.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHP-Skripte</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_74f9709d78"><b>HTML-Anwendungen</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hta</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kann schädlich sein, da es Skripte als eigenständige Anwendung ausführt.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_26c69585f1"><b>Kodierte JavaScript-Dateien</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jse</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kann schädlich sein, wenn es in einem Skript-Host geöffnet wird.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1f3c5004a2"><b>Windows-Skriptdateien</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>wsf</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kann schädlich sein, wenn es in einem Skript-Host geöffnet wird.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7e26831c36"><b>Systemsteuerungselemente</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cpl</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kann schädlich sein, da Windows es als Programm ausführt.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d7a0d2b79"><b>Registrierungsdateien</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>reg</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kann schädlich sein, da das Öffnen die Windows-Registrierung verändert.</p></td></tr></tbody></table></div>
 
 # Warum erhalte ich keine Benachrichtigungen?
 
@@ -26815,53 +27212,73 @@ Jeder Benutzer nutzt die Plattform unterschiedlich. Auch wenn eine neue Funktion
 
 ### 1.1 **Zeichnungen in 3D**
 
-PDF-Zeichnungen können jetzt im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) zusammen mit den Modellen angezeigt werden. Eine Zeichnung wird einmal ausgerichtet und kann dann beliebig oft in 3D geöffnet werden.
+PDF-Zeichnungen können jetzt im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) zusammen mit den Modellen an Ort und Stelle angezeigt werden. Eine Zeichnung wird einmal ausgerichtet und kann danach so oft wie nötig in 3D geöffnet werden.
 
 ![Eine PDF-Zeichnung, die unter dem Modell im 3D-Viewer angezeigt wird, mit der 3D-Schaltfläche in der Viewer-Spalte der Dokumenttabelle](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/01-drawings-in-3d.png)
 
-**Ausrichten einer Zeichnung** Wählen Sie eine einzelne PDF in der Dokumenttabelle auf der [Seite "Dokumente"](https://support.catenda.com/de/articles/8204673-dokumentenseite) aus und wählen Sie im Aktionsmenü oben in der Tabelle "Zeichnung erstellen" aus. Geben Sie der Zeichnung eine Höhenlage und platzieren Sie dann die Markierungen A und B, um ihre Position und Rotation festzulegen. Dies funktioniert genauso wie im [Geschosskonfigurator](https://support.catenda.com/de/articles/6921756-geschosskonfigurator-seite). Es richtet die Zeichnung nach einem Geschoss aus dem Geschosskonfigurator oder aus einem IFC-Modell aus.
+**Eine Zeichnung ausrichten** Wählen Sie eine einzelne PDF-Datei in der Dokumententabelle auf der [Dokumentenseite](https://support.catenda.com/de/articles/8204673-dokumentenseite) aus und wählen Sie im Aktionsmenü oberhalb der Tabelle „Zeichnung erstellen“. Legen Sie für die Zeichnung eine Höhenkote fest und setzen Sie dann die Markierungen A und B, um Position und Drehung festzulegen. Dies funktioniert genauso wie im [Geschosskonfigurator](https://support.catenda.com/de/articles/6921756-geschosskonfigurator-seite). Dabei wird die Zeichnung an einem Geschoss aus dem Geschosskonfigurator oder aus einem IFC-Modell ausgerichtet.
 
-**Zeichnungen in 3D öffnen** Wählen Sie eine oder mehrere ausgerichtete Zeichnungen aus und wählen Sie 3D im Aktionsmenü oben in der Dokumenttabelle. Die 3D-Ansicht einer einzelnen ausgerichteten Zeichnung kann auch mit der 3D-Schaltfläche in der [Viewer-Spalte](https://support.catenda.com/de/articles/8204673-dokumentenseite#h_face62c318) ein- und ausgeschaltet werden. Falls die Viewer-Spalte nicht sichtbar ist, zeigen Sie diese zuerst an, wie unter [Spalten auf der Dokumentenseite](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite) beschrieben. Die im 3D-Viewer geladenen Zeichnungen werden oben in der Modell-Dropdown-Liste aufgelistet, genauso wie Punktwolken und GML-Dateien. Zeichnungen in 3D funktionieren mit PDF-Dateien. 📽️ **[Schulungsvideo](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
+**Zeichnungen in 3D öffnen** Wählen Sie eine oder mehrere ausgerichtete Zeichnungen und wählen Sie im Aktionsmenü oberhalb der Dokumententabelle „3D“. Die 3D-Ansicht einer einzelnen ausgerichteten Zeichnung kann auch mit der Schaltfläche „3D“ in der [Viewer-Spalte](https://support.catenda.com/de/articles/8204673-dokumentenseite#h_0e624a1a13) ein- und ausgeschaltet werden. Wenn die Viewer-Spalte nicht sichtbar ist, blenden Sie sie zuerst ein, wie unter [Spalten auf der Dokumentenseite](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite) beschrieben. Die im 3D-Viewer geladenen Zeichnungen werden oben im Modell-Dropdown aufgelistet, genauso wie Punktwolken und GML-Dateien. Zeichnungen in 3D funktionieren mit PDF-Dateien. 📽️ **[Lernvideo](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
 
 ### 1.2 **Barrierefreiheit**
 
-**Tastatur und Bildschirmleser** Catenda Hub kann jetzt nur mit einer Tastatur und mit einem Bildschirmleser verwendet werden. Ein Link zum Überspringen zum Hauptinhalt und die Taste F6 bewegen sich zwischen den Hauptbereichen des Bildschirms, und ein sichtbarer Rahmen zeigt, wo der Fokus liegt. Themen, Dokumente, Freigaben und Modelle funktionieren alle über Tastatur und Bildschirmleser, einschließlich Tabellen, Formulare, Pop-ups, dem 3D-Viewer und dem PDF-Viewer. Schaltflächen, die nur ein Symbol anzeigen, haben jetzt Namen, die ein Bildschirmleser in der [Oberflächensprache](https://support.catenda.com/de/articles/4670248-anderung-der-bevorzugten-sprache) des Benutzers vorliest. Fehler- und Erfolgsmeldungen werden ebenfalls vorgelesen.
+**Tastatur und Screenreader** Catenda Hub kann jetzt allein mit der Tastatur und mit einem Screenreader verwendet werden. Ein Link „Zum Hauptinhalt springen“ und die Taste F6 wechseln zwischen den Hauptbereichen des Bildschirms, und ein sichtbarer Rahmen zeigt, wo sich der Fokus befindet. Themen, Dokumente, Genehmigungen und Modelle funktionieren mit Tastatur und Screenreader, einschließlich Tabellen, Formularen, Pop-ups, des 3D-Viewers und des PDF-Viewers. Schaltflächen, die nur ein Symbol zeigen, haben nun Namen, die ein Screenreader in der [Oberflächensprache](https://support.catenda.com/de/articles/4670248-anderung-der-bevorzugten-sprache) des Benutzers vorliest. Fehler- und Erfolgsmeldungen werden ebenfalls vorgelesen.
 
-**Farbblind-Modi** Drei Farbblind-Modi können unter "Farbsehen" auf der [Kontoseite](https://support.catenda.com/de/articles/6880968-kontoseite) ausgewählt werden: Protanopia, Deuteranopia und Tritanopia. Jeder Modus verwendet eine Farbpalette, die leichter zu unterscheiden ist, und "Standard" behält die Standardfarben bei.
+**Modi für Farbenblindheit** Drei Modi für Farbenblindheit können unter Farbsehen auf der [Kontoseite](https://support.catenda.com/de/articles/6880968-kontoseite) ausgewählt werden: Protanopie, Deuteranopie und Tritanopie. Jeder Modus verwendet eine Farbpalette, die leichter voneinander zu unterscheiden ist, und Standard behält die Standardfarben bei.
 
 ![Die Einstellung "Farbsehen" mit den Paletten "Standard", "Protanopia", "Deuteranopia" und "Tritanopia"](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/02-accessibility.png)
+
+### 1.3 **Leeres Dokument erstellen**
+
+Das neue Elementmenü auf der [Dokumentenseite](https://support.catenda.com/de/articles/8204673-dokumentenseite) hat eine neue Aktion: **Leeres Dokument erstellen**. Damit wird ein Dokument mit Name und Dateityp ohne Revisionen erstellt. Der Name kann von vornherein festgelegt werden, und anschließend kann jemand anderes gebeten werden, die erste Revision hochzuladen. Leere Dokumente, die mit einem Modell verknüpft sind, werden in neue Projekte kopiert, wenn **Modelle (ohne Revisionen)** in einem Vorlagenprojekt ausgewählt ist. Weitere Informationen finden Sie unter [Erstellen leerer Dokumente](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_708d59beec).
+
+### 1.4 **Office 365-Bearbeitung**
+
+Word-, Excel- und PowerPoint-Dateien in Catenda Hub können jetzt im Browser mit den Office-Apps im Web bearbeitet werden. Die Datei bleibt in Catenda Hub, sodass sie nicht mehr heruntergeladen, bearbeitet und erneut hochgeladen werden muss. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem eigenen Microsoft 365-Arbeitskonto an. Für die Bearbeitung ist eine Microsoft 365-Lizenz erforderlich, die die Office-Apps im Web enthält. Einige Organisationen genehmigen die App zuerst in Microsoft Entra ID, wie unter [Office 365-Bearbeitung in Catenda erlauben](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
 
 ## 2. **Aktualisierte Funktionen**
 
 ### 2.1 **Freigabeverbesserungen**
 
-**Anklickbare Freigabeschritte** Die Schritte im [Schritt-Band](https://support.catenda.com/de/articles/12495212-schrittband-in-einer-freigabeanfrage) oben bei einer Freigabe können jetzt angeklickt werden. Wenn Sie auf einen Schritt klicken, werden sein Status, seine Reviewer-Teams und seine Daten angezeigt. Der aktuelle Schritt behält seine grüne Umrandung bei, damit klar bleibt, wo die Überprüfung tatsächlich ist.
+**Anklickbare Genehmigungsschritte** Die Schritte in der [Schrittleiste](https://support.catenda.com/de/articles/12495212-schrittband-in-einer-freigabeanfrage) oben in einer Genehmigung können nun angeklickt werden. Ein Klick auf einen Schritt zeigt dessen Status, Prüfer-Teams und Daten an. Der aktuelle Schritt behält seine grüne Umrandung, sodass klar bleibt, wo sich die Prüfung tatsächlich befindet.
 
-**Geschlossene Legacy-Freigaben nach dem Umschalten** Projekte, die von den Legacy-Freigaben zum neuen Freigabe-Workflow wechseln, können ihre geschlossenen Legacy-Freigaben jetzt auf der [Seite "Freigaben"](https://support.catenda.com/de/articles/12495047-genehmigungsseite) sehen. Die Dokumentation und der Audit-Trail dieser Freigaben bleiben nach dem Umschalten intakt.
+**Abgeschlossene Altgenehmigungen nach dem Wechsel** Projekte, die von den alten Genehmigungen auf den neuen Genehmigungsworkflow umgestellt wurden, können ihre abgeschlossenen alten Genehmigungen nun auf der [Genehmigungsseite](https://support.catenda.com/de/articles/12495047-genehmigungsseite) sehen. Die Dokumentation und das Prüfprotokoll dieser Genehmigungen bleiben nach der Umstellung erhalten.
 
 ### 2.2 **Gemeinsame Revisionen in Sammlungen**
 
-[Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) unterstützen jetzt gemeinsame Revisionen. Dies war eine lange geforderte Anfrage von Benutzern und erweitert die Verwendungsmöglichkeiten von Sammlungen.
+[Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) unterstützen jetzt gemeinsame Revisionen. Dies war eine seit langem bestehende Anfrage von Benutzern und erweitert die Einsatzmöglichkeiten von Sammlungen.
 
 ### 2.3 **Catenda AI Connect**
 
-Catenda AI Connect wurde aktualisiert, die Änderungen sind im [Catenda AI Connect-Changelog](https://support.catenda.com/de/articles/17778717-changelog-fur-catenda-ai-connect) aufgeführt _(für AI Connect-Kunden)_.
+Catenda AI Connect wurde aktualisiert, die Änderungen sind im [Änderungsprotokoll von Catenda AI Connect](https://support.catenda.com/de/articles/17778717-changelog-fur-catenda-ai-connect) aufgelistet _(für AI Connect-Kunden)_.
 
 ### 2.4 **3D-Viewer**
 
-**Leistung** Eine neue Version des 3D-Viewers lädt Modelle schneller und verbraucht weniger Speicher, besonders beim Laden. Dies ermöglicht es, größere Projekte als zuvor zu öffnen. Die Messwerkzeuge reagieren schneller und frieren weniger bei großen Projekten ein. Modelle bleiben bei jeder Browser-Zoomstufe scharf. Die Anzeigequalitätseinstellungen in den [3D-Viewer-Einstellungen](https://support.catenda.com/de/articles/5784718-3d-viewer-einstellungen) wurden umbenannt und funktionieren anders. Der Standard ist jetzt Adaptive Qualität.
+**Leistung** Eine neue Version des 3D-Viewers lädt Modelle schneller und benötigt weniger Speicher, besonders beim Laden. Dadurch lassen sich größere Projekte öffnen als zuvor. Die Messwerkzeuge reagieren schneller und frieren bei großen Projekten seltener ein. Modelle bleiben bei jeder Browser-Zoomstufe scharf. Die Einstellungen zur Anzeigequalität in den [3D-Viewer-Einstellungen](https://support.catenda.com/de/articles/5784718-3d-viewer-einstellungen) wurden umbenannt und funktionieren anders. Der Standard ist jetzt Adaptive Qualität.
 
-**Ausrichtungen** Aus der Ausrichtungstabelle kann die [Schnittebene](https://support.catenda.com/de/articles/4670253-schnittebenen) nun direkt zu einem Punkt auf einer [Ausrichtung](https://support.catenda.com/de/articles/4670327-schiebeflachen-dropdown) gesendet werden. Es ist nicht mehr notwendig, eine Ebene zu erstellen und sie manuell an Ort und Stelle zu ziehen. Der genaue Abstand entlang der Ausrichtung, an dem der Querschnitt sitzt, wird ebenfalls angezeigt. Das Eingeben eines Abstands bewegt den Querschnitt direkt dorthin.
+**Ausrichtungen** Über die Ausrichtungstabelle kann die [Schnittebene](https://support.catenda.com/de/articles/4670253-schnittebenen) nun direkt an einen Punkt auf einer [Ausrichtung](https://support.catenda.com/de/articles/4670327-schiebeflachen-dropdown) gesendet werden. Es ist nicht mehr nötig, eine Ebene zu erstellen und von Hand an die richtige Stelle zu ziehen. Der genaue Abstand entlang der Ausrichtung, an dem der Querschnitt liegt, wird ebenfalls angezeigt. Durch Eingabe eines Abstands wird der Querschnitt direkt dorthin verschoben.
 
 **Öffentliche Lesezeichen** Das Messwerkzeug und die [Schnittebene](https://support.catenda.com/de/articles/4670253-schnittebenen) können nun in [öffentlichen Lesezeichen](https://support.catenda.com/de/articles/8471481-lesezeichen-inhaltsseite) verwendet werden.
 
 ### 2.5 **Dokumentenviewer-Sprachen**
 
-Der [Dokumentenviewer](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) folgt nun der [Oberflächensprache](https://support.catenda.com/de/articles/4670248-anderung-der-bevorzugten-sprache), die im Benutzerkonto eingestellt ist, in jeder unterstützten Sprache.
+Der [Dokumentenbetrachter](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) folgt nun der im Benutzerkonto eingestellten [Oberflächensprache](https://support.catenda.com/de/articles/4670248-anderung-der-bevorzugten-sprache) in allen unterstützten Sprachen.
 
 ### 2.6 **Benachrichtigungen**
 
-Die [Seite mit Benachrichtigungen](https://support.catenda.com/de/articles/7439223-seite-kontobenachrichtigungen), die [Projektbenachrichtigungsseite](https://support.catenda.com/de/articles/4670295-projektbenachrichtigungsseite) und das Popup-Fenster, das sich aus der Glocke in der oberen rechten Ecke öffnet, wurden neu aufgebaut.
+Die [Benachrichtigungsseite des Kontos](https://support.catenda.com/de/articles/7439223-seite-kontobenachrichtigungen), die [Benachrichtigungsseite des Projekts](https://support.catenda.com/de/articles/4670295-projektbenachrichtigungsseite) und das Pop-up, das sich über die Glocke in der oberen rechten Ecke öffnet, wurden neu aufgebaut.
+
+### 2.7 **IFC-Importfehler**
+
+Wenn eine IFC-Datei nicht importiert werden kann, zeigt Catenda Hub nun an, was damit nicht stimmt, und nicht nur, dass sie ungültig ist. Wenn der Mauszeiger auf der Revision mit dem Fehler auf der [Modellseite](https://support.catenda.com/de/articles/4670286-modellseite) verweilt, wird die Fehlermeldung angezeigt. Die Meldung gibt an, welche Regel des IFC-Formats verletzt wird. Darunter steht die Zeile in der IFC-Datei, in der das Problem liegt, und der Teil dieser Zeile, den der Import nicht akzeptiert, ist unterstrichen.
+
+![Die Fehlermeldung einer ungültigen IFC-Revision auf der Modellseite mit der Zeile aus der IFC-Datei](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/03-ifc-error-message.png)
+
+Die Meldung zeigt das erste Problem, das der Import findet. Eine IFC-Datei kann mehrere davon enthalten, daher kann eine korrigierte Datei beim nächsten Hochladen das nächste Problem anzeigen. Der Importprozess korrigiert bereits viele ungültige Teile von IFC-Dateien selbstständig. Das Melden einer Datei, die weiterhin fehlschlägt, lohnt sich trotzdem, denn so lernt der Import, auch dieses Problem zu korrigieren.
+
+Während eine Revision verarbeitet wird, zeigt derselbe Mauszeiger ihren Status und wie weit die Verarbeitung fortgeschritten ist. Wann die Verarbeitung beginnt, hängt von der Systemauslastung ab. Sobald sie begonnen hat, hängt die Dauer davon ab, wie komplex die IFC-Datei ist.
+
+![Der Status und Fortschritt einer Revision, die gerade verarbeitet wird](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **On-Demand-Funktionen aktivieren**
 
@@ -26873,15 +27290,15 @@ Einige Funktionen können von der Kontaktperson für Ihre Catenda-Lizenz für be
 
 ### 3.2 **Berichts-Editor**
 
-Erstellen Sie Berichtsvorlagen für Themen und Dokumente, damit Projektmitglieder Themen oder Dokumente aus der Tabelle auswählen und mit der Aktion zum Erstellen eines Berichts einen Bericht generieren können. Die Berichtsseite ist eine On-Demand-Funktion, die für laufende Projekte aktiviert werden kann. Neue Projekte, die auf Basis eines Vorlagenprojekts erstellt werden, in dem diese Funktion aktiviert ist, haben diese Funktion nicht aktiviert. Für Themen und Dokumente können separate Vorlagen erstellt werden. Berichte können auch aus Freigaben mit der Aktion [Bericht erstellen](https://support.catenda.com/de/articles/13973721-berichtsaktion-erstellen) _(für Kunden des Report-Editors)_ erstellt werden. Ist eine Vorlage im Projekt verfügbar, kann die Berichtsaktion mit ausgewählten Themen und Dokumenten verwendet werden, um einen Bericht auf Basis der ausgewählten Vorlage zu erstellen. Catenda bietet Unterstützung dafür, wie verschiedene Werte auf der Seite angezeigt werden können. Wenn Sie einen individuellen, auf Ihr Unternehmen zugeschnittenen Bericht wünschen, können wir Sie mit einem Berater in Verbindung bringen, der dabei helfen kann. Beispielberichte für Themen, Dokumente und Freigaben sind nun in [Fertige Berichtsvorlagen](https://support.catenda.com/de/articles/17778911-vorgefertigte-berichtsvorlagen) _(für Kunden des Report-Editors)_ verfügbar. Wie der Report-Editor funktioniert, wird in [Report-Editor](https://support.catenda.com/de/articles/17778656-berichts-editor) _(für Kunden des Report-Editors)_ beschrieben.
+Erstellen Sie Berichtsvorlagen für Themen und Dokumente, damit Projektmitglieder Themen oder Dokumente aus der Tabelle auswählen und die Aktion „Bericht“ verwenden können, um einen Bericht zu erstellen. Die Berichtsseite ist eine On-Demand-Funktion, die für laufende Projekte aktiviert werden kann. Neue Projekte, die auf Basis eines Vorlagenprojekts erstellt werden, in dem diese Funktion aktiviert ist, haben diese Funktion nicht aktiviert. Für Themen und Dokumente können separate Vorlagen erstellt werden. Berichte können auch aus Genehmigungen mit der Aktion [Bericht erstellen](https://support.catenda.com/de/articles/13973721-berichtsaktion-erstellen) _(für Kunden des Berichtseditors)_ erstellt werden. Wenn in einem Projekt eine Vorlage verfügbar ist, kann die Berichtsaktion mit ausgewählten Themen und Dokumenten verwendet werden, um einen Bericht auf Basis der ausgewählten Vorlage zu erstellen. Catenda unterstützt bei der Darstellung unterschiedlicher Werte auf der Seite. Wenn Sie einen auf Ihr Unternehmen zugeschnittenen Bericht wünschen, können wir Sie mit einem Berater in Verbindung setzen, der Sie dabei unterstützen kann. Beispielberichte für Themen, Dokumente und Genehmigungen sind nun unter [Fertige Berichtsvorlagen](https://support.catenda.com/de/articles/17778911-vorgefertigte-berichtsvorlagen) _(für Kunden des Berichtseditors)_ verfügbar. Wie der Berichtseditor funktioniert, ist unter [Berichtseditor](https://support.catenda.com/de/articles/17778656-berichts-editor) _(für Kunden des Berichtseditors)_ beschrieben.
 
 ### 3.3 **Catenda für Power BI (On Demand)**
 
-Eine On-Demand-Version von Catenda for Power BI ist jetzt verfügbar. Sie kann auf die gleiche Weise wie die anderen On-Demand-Funktionen angefordert werden. Was sie leistet, wird in [Einführung in Catenda for Power BI (On Demand)](https://support.catenda.com/de/articles/17778865-einfuhrung-in-catenda-fur-power-bi-on-demand) _(für angemeldete Kunden, die Power BI On Demand erkunden)_ beschrieben. Die Einrichtung wird in [Catenda for Power BI (On Demand)](https://support.catenda.com/de/articles/17778868-catenda-fur-power-bi-on-demand) _(für Power BI On Demand-Unternehmen)_ beschrieben.
+Eine On-Demand-Version von Catenda for Power BI ist nun verfügbar. Sie kann auf die gleiche Weise wie die anderen On-Demand-Funktionen angefordert werden. Wofür sie gedacht ist, ist unter [Einführung in Catenda for Power BI (On Demand)](https://support.catenda.com/de/articles/17778865-einfuhrung-in-catenda-fur-power-bi-on-demand) _(für angemeldete Kunden, die Power BI On Demand erkunden)_ beschrieben. Die Einrichtung ist unter [Catenda for Power BI (On Demand)](https://support.catenda.com/de/articles/17778868-catenda-fur-power-bi-on-demand) _(für Power BI On Demand-Unternehmen)_ beschrieben.
 
 ### 3.4 **Catenda Desktop Connector für Systembilder (On Demand)**
 
-Eine On-Demand-Version des Catenda Desktop Connector for System Images ist jetzt verfügbar. Sie kann auf die gleiche Weise wie die anderen On-Demand-Funktionen angefordert werden. Was sie leistet, wird in [Einführung in Catenda Desktop Connector for System Images](https://support.catenda.com/de/articles/17778688-einfuhrung-in-catenda-desktop-connector-fur-systemabbilder) _(für angemeldete Kunden, die das System-Image-Paket erkunden)_ beschrieben. Die Einrichtung wird in [Catenda Desktop Connector for System Images (On Demand)](https://support.catenda.com/de/articles/17778690-catenda-desktop-connector-fur-systemabbilder-on-demand) _(für Personen, denen das System-Image-Paket bereitgestellt wurde)_ beschrieben.
+Eine On-Demand-Version des Catenda Desktop Connector for System Images ist nun verfügbar. Sie kann auf die gleiche Weise wie die anderen On-Demand-Funktionen angefordert werden. Wofür sie gedacht ist, ist unter [Einführung in den Catenda Desktop Connector for System Images](https://support.catenda.com/de/articles/17778688-einfuhrung-in-catenda-desktop-connector-fur-systemabbilder) _(für angemeldete Kunden, die das Systemabbild-Paket erkunden)_ beschrieben. Die Einrichtung ist unter [Catenda Desktop Connector for System Images (On Demand)](https://support.catenda.com/de/articles/17778690-catenda-desktop-connector-fur-systemabbilder-on-demand) _(für Personen, denen das Systemabbild-Paket bereitgestellt wurde)_ beschrieben.
 
 ## 4. **Co-Creation-Programm**
 
@@ -26895,7 +27312,7 @@ Die Kontaktperson für Ihre Catenda-Lizenz kann darum bitten, dem Co-Creation-Pr
 
 ### 4.2 **Catenda Mobile**
 
-[Catenda Mobile](https://support.catenda.com/de/articles/17601630-deine-mobile-catenda-app-herunterladen) ist eine neue mobile App für Smartphones und Tablets, die in einer frühen Zugangsphase für iPhone und iPad über TestFlight sowie für Android über Google Play verfügbar ist. Sie deckt Themen, Standorte, Formulare und Dokumente ab und wird mit der Zeit alle Funktionen von [Catenda Site](https://support.catenda.com/de/articles/6530821-laden-sie-ihre-mobile-app-catenda-site-herunter) sowie weitere bieten. Themen und Dokumente funktionieren in jedem Projekt, dessen Mitglied der Benutzer ist. Formulare und Standorte können nur in Projekten verwendet werden, in denen sie aktiviert wurden, und derzeit sind das nur die Projekte von Kunden des Co-creation-Programms.
+[Catenda Mobile](https://support.catenda.com/de/articles/17601630-deine-mobile-catenda-app-herunterladen) ist eine neue mobile App für Telefone und Tablets, verfügbar in der Early-Access-Phase für iPhone und iPad über TestFlight sowie für Android über Google Play. Sie umfasst Themen, Standorte, Formulare und Dokumente und wird mit der Zeit alle Funktionen von [Catenda Site](https://support.catenda.com/de/articles/6530821-laden-sie-ihre-mobile-app-catenda-site-herunter) und mehr erhalten. Themen und Dokumente funktionieren in jedem Projekt, dessen Mitglied der Benutzer ist. Formulare und Standorte können nur in Projekten verwendet werden, in denen sie aktiviert wurden, und derzeit betrifft das nur die Projekte von Kunden im Co-Creation-Programm.
 
 Die App ist nicht endgültig und kann sich noch erheblich ändern. Catenda Site kann weiterhin parallel dazu verwendet werden und bleibt die App, die verwendet werden kann, wenn eine Funktion benötigt wird, die noch nicht in Catenda Mobile vorhanden ist.
 
@@ -28889,6 +29306,113 @@ Desktop-Connector `Status: Umleitung, klicken Sie hier, um heruntergeladene Date
 Protokolldatei `Zugriff auf den Pfad '<Pfad>' verweigert`
 
 Klicken Sie auf "Heruntergeladene Dateien anzeigen", um den Speicherort der heruntergeladenen Dateien zu öffnen.
+
+# Fehlerbehebung für die Catenda SharePoint-App
+
+> Was zu prüfen ist, wenn „Publish to Catenda“ in SharePoint fehlt, nichts bewirkt oder mit AADSTS50105 endet, sowie ein Text für das IT-Team der Organisation.
+
+**Publish to Catenda** funktioniert, sobald vier Voraussetzungen erfüllt sind. Der SharePoint-Administrator hat die App aktiviert und ihren API-Zugriff genehmigt. Ein Websiteinhaber hat die App zur Website hinzugefügt. In Microsoft Entra ID ist der Benutzer zur Nutzung der App berechtigt. Beim ersten Mal verbindet außerdem jeder Benutzer sein eigenes Catenda-Konto.
+
+## 1. **Probleme**
+
+### 1.1 **Publish to Catenda fehlt**
+
+Die App ist noch nicht zur Website hinzugefügt oder wird gerade installiert. Ein Websiteinhaber fügt sie wie unter [Hinzufügen und Entfernen der CatendaSP-App](https://support.catenda.com/de/articles/9453368-catendasp-app-hinzufugen-und-entfernen) beschrieben hinzu. Direkt nach dem Hinzufügen kann die Installation der App einige Zeit dauern.
+
+### 1.2 **Publish to Catenda wird angezeigt, verbindet sich aber nicht**
+
+Der API-Zugriff für die App wurde nicht genehmigt. Die Schaltfläche und das Webpart werden dann angezeigt, aber es können keine Daten mit Catenda ausgetauscht werden. Ein SharePoint-Administrator genehmigt den Zugriff wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
+
+### 1.3 **AADSTS50105**
+
+Der Benutzer sieht die Schaltfläche **Publish to Catenda**, aber beim Klicken tritt der Fehler `AADSTS50105` auf. Die App ist für die Website aktiviert, der Benutzer ist in Entra ID jedoch nicht der Enterprise-Anwendung **Catenda SharePoint** zugewiesen. Ein Administrator weist den Benutzer oder eine Gruppe, in der er Mitglied ist, wie unter [Benutzer und Gruppen hinzufügen](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#add-users-and-groups) beschrieben zu.
+
+### 1.4 **AADSTS7000112**
+
+Die Anmeldung ist für die App in Microsoft Entra ID der Organisation deaktiviert. Ein Administrator aktiviert sie wie unter [Anmeldung wieder aktivieren](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id#turn-sign-in-back-on) beschrieben wieder.
+
+## 2. **Text für das IT-Team**
+
+Ein Websiteinhaber oder Benutzer kann diesen Text kopieren, ausfüllen und an das IT-Team seiner Organisation senden.
+
+```
+Betreff: Anfrage: Catenda SharePoint-App
+
+Hallo,
+
+ich möchte Dateien von unserer SharePoint-Website mit der Catenda SharePoint-App nach Catenda veröffentlichen. Damit das funktioniert, muss Folgendes in unserem Microsoft 365 eingerichtet sein:
+
+[ ] Die Catenda SharePoint-App ist im SharePoint-Verwaltungscenter aktiviert
+[ ] Der API-Zugriff für Catenda ist im SharePoint-Verwaltungscenter unter Erweitert > API-Zugriff genehmigt
+[ ] Falls bei der Enterprise-Anwendung Catenda SharePoint in Microsoft Entra ID „Assignment required“ aktiviert ist: Mein Konto oder eine Gruppe, in der ich Mitglied bin, ist ihr zugewiesen
+
+Die Website: [Website-URL]
+Die Meldung, die ich sehe, falls vorhanden: [Meldung]
+
+Anleitung für das SharePoint-Verwaltungscenter:
+https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app
+
+Vielen Dank,
+[Ihr Name]
+```
+
+# Fehlerbehebung für Office 365-Bearbeitung in Catenda
+
+> Was die Fehlermeldungen bedeuten, wenn eine Word-, Excel- oder PowerPoint-Datei in Catenda Hub nicht bearbeitet werden kann, und ein Text zum Senden an das IT-Team der Organisation.
+
+Zum Bearbeiten einer Word-, Excel- oder PowerPoint-Datei in Catenda Hub wird das Microsoft 365-Konto des Benutzers benötigt. Wenn die Bearbeitung nicht funktioniert, zeigt die Meldung, die der Benutzer sieht, den Grund an. Die meisten davon werden vom IT-Team der Organisation behoben, wie in [Office 365-Bearbeitung in Catenda zulassen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
+
+## 1. **Fehlermeldungen**
+
+### 1.1 **Administratorfreigabe erforderlich**
+
+Benutzer in der Organisation dürfen Apps nicht selbst genehmigen. Ein Administrator genehmigt die App wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) beschrieben.
+
+### 1.2 **AADSTS50105**
+
+Die App ist auf bestimmte Benutzer beschränkt, und dieser Benutzer gehört nicht dazu. Ein Administrator fügt den Benutzer oder eine Gruppe, der er angehört, hinzu, wie unter [Auf bestimmte Benutzer oder Gruppen beschränken](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups) beschrieben.
+
+### 1.3 **Die Datei wird schreibgeschützt geöffnet**
+
+Die Microsoft 365-Lizenz des Benutzers enthält keine Bearbeitung in den Office-Apps im Web, oder der Benutzer kann die Datei in Catenda Hub nur anzeigen. Die Lizenzen, mit denen bearbeitet werden kann, sind unter [Voraussetzungen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements) aufgeführt.
+
+### 1.4 **Leerer Bildschirm oder Anmeldeschleife**
+
+Der Browser blockiert, was der Editor benötigt. Erlauben Sie Drittanbieter-Cookies für `*.office.com`, `*.catenda.com` und `login.microsoftonline.com` und deaktivieren Sie Pop-up- und Werbeblocker für Catenda. Eine Firewall oder ein Proxy kann den Editor ebenfalls blockieren. Die Microsoft-Domains, die der Editor benötigt, sind bei [anderen Domains, die Catenda Hub benötigt](https://support.catenda.com/de/articles/13927294-netzwerkempfehlung#domains) aufgeführt.
+
+### 1.5 **AADSTS7000112**
+
+Die Anmeldung für die App ist in der Microsoft Entra ID der Organisation deaktiviert. Ein Administrator aktiviert sie wieder, wie unter [Anmeldung wieder aktivieren](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id#turn-sign-in-back-on) beschrieben.
+
+## 2. **Text zum Senden an das IT-Team**
+
+Ein Benutzer, der nicht bearbeiten kann, kann diesen Text kopieren, ausfüllen und an das IT-Team seiner Organisation senden.
+
+```
+Betreff: Genehmigungsanfrage: Catenda Hub Office Integration
+
+Hallo,
+
+Ich versuche, Word-, Excel- und PowerPoint-Dateien in Catenda Hub zu bearbeiten, aber unsere Microsoft 365-Einstellungen blockieren dies. Die Meldung, die ich sehe, lautet:
+
+[ ] "Administratorfreigabe erforderlich": Die App muss für unsere Organisation freigegeben werden
+[ ] "AADSTS50105": Mein Konto muss der App zugewiesen werden
+[ ] "AADSTS7000112": Die Anmeldung bei der App ist für unsere Organisation deaktiviert
+[ ] Die Datei wird schreibgeschützt geöffnet: Meine Lizenz enthält möglicherweise keine Bearbeitung in den Office-Apps im Web
+
+Zur App:
+- Name: Catenda Hub Office Integration
+- Herausgeber: Catenda AS (Microsoft verifizierter Herausgeber)
+- Berechtigungen: User.Read (Anmeldung und Lesen Ihres Profils) und offline_access (Zugriff auf Daten, für die Sie Zugriff gewährt haben, aufrechterhalten), beide delegiert
+- Dateien bleiben in Catenda. Die App greift nicht auf unsere E-Mails, OneDrive oder SharePoint zu.
+
+Ein Globaler Administrator oder Cloud-Anwendungsadministrator kann die App für unsere Organisation genehmigen: Öffnen Sie eine Word-, Excel- oder PowerPoint-Datei zur Bearbeitung in Catenda Hub, prüfen Sie, ob der Herausgeber Catenda AS ist, wählen Sie "Im Namen Ihrer Organisation zustimmen", falls angezeigt, und klicken Sie auf Akzeptieren.
+
+Oder im Microsoft Entra Admin Center: Unternehmensanwendungen > Catenda Hub Office Integration > Berechtigungen > Administratorzustimmung erteilen.
+
+Vielen Dank,
+[Ihr Name]
+```
 
 # Fehlerbehebung im Upload-Dokument-Dialog
 

@@ -52,6 +52,7 @@ Configureer de instellingen van uw project of account
 - [Projectpagina - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/17601629-projectpagina-catenda-mobile.md): Een project in Catenda Mobile zoeken en openen, en tussen de pagina's van de app navigeren.
 - [Projectpagina - Organisatietool](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8505058-projectpagina-organisatietool.md)
 - [Rechtermenu op de pagina Leden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11768610-rechtermenu-op-de-pagina-leden.md)
+- [Single sign-on (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706830-v0v0kkw4.md): Hoe mensen inloggen bij Catenda Hub via de identity provider van hun bedrijf, hoe SSO wordt ingesteld en hoe SSO en MFA samenwerken in de projecten van een Catenda-organisatie.
 - [Teampagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7891755-teampagina.md)
 - [Wie kan leden uitnodigen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670272-wie-kan-leden-uitnodigen.md)
 
@@ -85,6 +86,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [BCF-workflow gebruiken met Naviate voor Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670337-bcf-workflow-gebruiken-met-naviate-voor-revit.md)
 - [BCF-workflow met NTI Tools voor Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670336-bcf-workflow-met-nti-tools-voor-revit.md)
 - [BCF-workflow met opmaaktool in Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670335-bcf-workflow-met-opmaaktool-in-archicad.md)
+- [Beperk wie de Catenda SharePoint-app kan gebruiken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706832-mvypnmta.md): Hoe een Microsoft Entra ID-beheerder de Catenda SharePoint-app beperkt tot specifieke gebruikers en groepen, en wat de fout AADSTS50105 bij Publiceren naar Catenda betekent.
 - [Bestandsbeoordeling in een beoordelingsaanvraag](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12507002-bestandsbeoordeling-in-een-beoordelingsaanvraag.md)
 - [Bestandsbeoordeling in een beoordelingsverzoek - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12507422-bestandsbeoordeling-in-een-beoordelingsverzoek-legacy.md)
 - [Bewerkingen op documenten in de bibliotheek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/15647394-bewerkingen-op-documenten-in-de-bibliotheek.md)
@@ -187,6 +189,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Modelconfiguratie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8300623-modelconfiguratie.md)
 - [Modellapagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670286-pagina-modellen.md)
 - [Naamgeving middenniveau](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7936943-naamgeving-middenniveau.md)
+- [Nieuwe itemacties](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18666755-ves4pqz8.md): De acties in het menu voor nieuwe items op de documentenpagina waarmee nieuwe documenten, mappen en zip-uploads worden gemaakt
 - [Nieuwe Labels maken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8626709-nieuwe-labels-maken.md)
 - [Nieuwe statusworkflow - ISO 19650](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9874698-het-publiceren-van-revisies-iso-19650.md)
 - [Objectenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12352750-objectenpagina.md)
@@ -343,12 +346,14 @@ Hier vind u antwoorden voor vragen die veel gebruikers hebben
 - [Alles projectgegevens exporteren](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7946690-alles-projectgegevens-exporteren.md): Overzicht van exportmethoden voor projectgegevens, documenten, modellen en topics in Catenda Hub. Opties: Desktop Connector-synchronisatie, PDF/A-rapporten, controle van toegangsmachtigingen en automatische cloudback-ups naar AWS S3 of Azure Blob.
 - [Bestandstypen bekijken op Catenda Hub](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670320-welke-bestandstypen-ondersteunt-catenda.md)
 - [Catenda Desktop Connector Veelgestelde vragen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11582835-catenda-desktop-connector-veelgestelde-vragen.md)
+- [Catenda en Microsoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706834-1r28rgm2.md): De Catenda-apps, rollen en beveiligingsgroepen die een beheerder in Microsoft Entra ID vindt, en hoe eenmalige aanmelding en SCIM werken voor zakelijke klanten die deze instellen.
 - [Catenda SharePoint Veelgestelde vragen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9419678-catenda-sharepoint-veelgestelde-vragen.md)
 - [Documentbeheer in Catenda HUB](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9775623-documentbeheer-in-catenda-hub.md)
 - [Documenten structureren](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8542598-documenten-structureren.md)
 - [Een filterlink opslaan en delen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11401493-een-filterlink-opslaan-en-delen.md)
 - [Een gebruiker toegang geven tot één map](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8009637-een-gebruiker-toegang-geven-tot-één-map.md)
 - [Filterresultaten beperken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8551755-filterresultaten-beperken.md)
+- [Gebruik Entra ID-beveiligingsgroepen met Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706836-wrfd8vp6.md): Hoe Microsoft Entra ID-beveiligingsgroepen op één plek bepalen wie de Microsoft-integraties van Catenda mag gebruiken en wie de beheerdersrollen heeft die deze beheren.
 - [Gebruikersfeedback @ Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/5925449-gebruikersfeedback-catenda.md): Catenda's toezegging om waarde aan onze gebruikers te leveren
 - [Hardwareaanbeveling](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/6921941-hardwareaanbeveling.md): Vind aanbevolen hardwarespecificaties en optimalisatietips voor de beste ervaring met Catenda Hub.
 - [Hardwareaanbevelingen - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/17596478-hardwareaanbevelingen-catenda-site.md): Apparaataanbevelingen en tips voor het bekijken van 3D-modellen in de Catenda Site mobiele app op telefoons en tablets.
@@ -450,9 +455,11 @@ Problemen met inloggen, prestatieproblemen, ondersteuning etc.
 - [Probleemoplossing Navisworks-plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12597294-probleemoplossing-navisworks-plugin.md)
 - [Probleemoplossing voor aangepaste veldinhoud](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13750419-probleemoplossing-voor-aangepaste-veldinhoud.md)
 - [Problemen met Microsoft Teams-meldingen oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/14685172-problemen-met-microsoft-teams-meldingen-oplossen.md)
+- [Problemen met Office 365-bewerking in Catenda oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706835-g8sdsdjb.md): Wat de foutmeldingen betekenen wanneer een Word-, Excel- of PowerPoint-bestand in Catenda Hub niet bewerkt kan worden, en een tekst om naar het IT-team van de organisatie te sturen.
 - [Problemen met zip-download oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13399638-problemen-met-zip-download-oplossen.md)
 - [Problemen met zip-upload oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11017391-problemen-met-zip-upload-oplossen.md)
 - [Problemen oplossen met documentinstellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12521958-problemen-oplossen-met-documentinstellingen.md)
+- [Problemen oplossen voor de Catenda SharePoint-app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706839-7b086gq7.md): Wat u moet controleren wanneer Publish to Catenda in SharePoint ontbreekt, niets doet of eindigt met AADSTS50105, en een tekst om naar het IT-team van de organisatie te sturen.
 - [Richtlijnen voor revisieverwerking](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/15886850-richtlijnen-voor-revisieverwerking.md): Los uploadfouten en fouten bij het stapelen van revisies op in mappen met naamgevingsconventies. Verhelp problemen door een onjuist ingeschakelde documentidentificatie en herken toegestane aangepaste veldwaarden in het voorbeeld
 - [Solibri BCF Live Connector probleemoplossing](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/14301642-solibri-bcf-live-connector-probleemoplossing.md)
 - [Solibri-documenten integratieprobleemoplossing](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11431097-solibri-documenten-integratieprobleemoplossing.md)

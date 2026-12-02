@@ -6,13 +6,23 @@ Dokumenter-siden finner du som det fjerde elementet i navigeringsmenyen til vens
 
 ## 1. **Nye elementhandlinger**
 
-De nye elementhandlingene finner du øverst til høyre på siden. Se [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) for å finne ut hva de ulike handlingene gjør.
+Handlinger for nye elementer finner du øverst til høyre på siden. Slik kan menyen for handlinger for nye elementer se ut:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![Menyen for nye elementer med Last opp, Opprett tomt dokument, Ny mappe, Last opp zip og Mine zip-opplastinger](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| Handling                       | Hva den gjør                                                                                                                     |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| [Last opp](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_ff4085ad15)                | Laster opp nye dokumenter, eller nye revisjoner av eksisterende dokumenter, til mappen som er åpen.              |
+| [Opprett tomt dokument](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_708d59beec)   | Oppretter et dokument med navn og filtype, men uten revisjoner, slik at en revisjon kan lastes opp i det senere. |
+| [Ny mappe](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_59ac33b1a8)                | Oppretter en ny mappe i mappen som er åpen.                                                                      |
+| [Last opp zip](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_023d05d4ce)            | Laster opp en zip-fil og pakker ut mappene og dokumentene i mappen som er åpen.                                  |
+| [Mine zip-opplastinger](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_3f925efa22) | Viser en oversikt over tidligere zip-opplastinger.                                                               |
+
+Menyen viser bare handlingene som tilgangen til den åpne mappen tillater. Les mer om [hva hver handling gjør](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer).
 
 ## 2. **Søk- eller filteralternativer**
 
-Se [her](https://support.catenda.com/nb/articles/4670283-filtrering-pa-dokumentsiden) for å finne ut hvordan du best søker eller filtrerer i dokumentdelen
+Se [her](https://support.catenda.com/nb/articles/4670283-filtrering-pa-dokumentsiden) for å finne ut hvordan du best søker eller filtrerer i dokumentseksjonen
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/03-search-or-filter-options.png)
 
@@ -22,19 +32,21 @@ Hvis noen dokumentrader er valgt i dokumenttabellen, vil en infoknapp vises til 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-I høyre meny kan du se informasjon om:
+Høyre meny har følgende seksjoner:
 
-- Dokumentinformasjon
-- Revisjonerinformasjon
-- Tilgangskontroll
-- Åpne gjennomganger
-- Revisjoner
-- Historikk
-- Samlinger
-- Lenket objekter
-- Saker
+| Seksjon                       | Hva den viser                                                                                         |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [Dokumentinformasjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_9785682557)  | Dokumentnavnet, merkelappene og verdiene for egendefinerte felt for dokumentet.       |
+| [Revisjonsinformasjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_d63b860f40) | Revisjonsnummeret, navnet, publisereren og størrelsen på den siste revisjonen.        |
+| [Tilgangsstyring](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_c393a69167)      | Hvem som har hvilken tilgang til dokumentet.                                          |
+| [Åpne gjennomganger](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_4481c86ded)   | Gjennomgangene dokumentet er en del av, på prosjekter med statusarbeidsflyt aktivert. |
+| [Revisjoner](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_437f95fdee)           | Alle revisjoner i dokumentet, som hver av dem kan lastes ned.                         |
+| [Historikk](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_259aa8ef98)            | Historikken til dokumentet.                                                           |
+| [Samlinger](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_00699f600c)            | Samlingene dokumentet er en del av.                                                   |
+| [Koblede objekter](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_32ad448036)     | Objektene som er koblet til dokumentet.                                               |
+| [Saker](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_f013aa4b8d)                | Et sakskort for hver sak dokumentet er knyttet til.                                   |
 
-Klikk [her](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden) for å lese mer om høyre meny.
+Seksjonene avhenger av hva som er valgt. Les mer om [høyre meny for mapper og flere valg](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden).
 
 ## 4. **Dokumenttabell**
 
@@ -42,63 +54,89 @@ Dokumenttabellen kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/05-documents-table.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller i Catenda. Så snart et dokument eller en mappe er opprettet, vises det som en rad i dokumenttabellen for personen.
+Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller i Catenda. Så snart et dokument eller en mappe er opprettet, vises den som en rad i dokumenttabellen for personen.
 
 ### 4.1 **Valgte elementhandlinger**
 
-Etter at du velger en elementrad, vises valgte elementhandlinger mot toppen av dokumenttabellen. Slik kan menyen for valgte elementhandlinger se ut:
+Etter at en eller flere rader er valgt, vises handlingene for valgte elementer øverst i dokumenttabellen. Slik kan menyen for handlinger for valgte elementer se ut:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![Menyen for handlinger for valgte elementer med Last ned, Flytt, Opprett rapport, Koble, Fjern kobling, Kopier lenke, Publiser, Forhåndsvis, Ny revisjon, Opprett tegning og Slett](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) for å lese mer om valgte elementhandlinger på dokumenter-siden.
+| Handling                 | Hva den gjør                                                                                                |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| [Last ned](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_68ff63fb82)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
+| [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
+| [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
+| [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |
+| [Fjern kobling](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)   | Fjerner koblingen mellom de valgte dokumentene og objektene som er valgt i 3D-viseren.      |
+| [Kopier lenke](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_894ecbd672)    | Kopierer en lenke som bare viser de valgte radene.                                          |
+| [Publiser](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311)        | Publiserer den siste delte revisjonen i prosjekter med delte statuser aktivert.             |
+| [Forhåndsvis](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5975cf1bba)     | Åpner de valgte dokumentene i en forhåndsvisningsdialog.                                    |
+| [Ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e)     | Laster opp en ny revisjon til det valgte dokumentet.                                        |
+| [Opprett tegning](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a942c53791) | Gjør et valgt PDF-dokument om til en tegning i 3D-viseren.                                  |
+| [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_b4e91f2bbe)           | Sletter de valgte dokumentene og mappene etter bekreftelse.                                 |
 
-I prosjekter med rapportsiden aktivert har menyen for handlinger på valgte elementer ett alternativ til når bare dokumenter er valgt: **Opprett rapport**. Les mer om dette i [Handlingen Opprett rapport](https://support.catenda.com/nb/articles/13973721-opprett-rapporthandling) _(for kunder med rapporteditor)_.
+Menyen viser bare handlingene som gjelder for det som er valgt, og for tilgangen til det. Les mer om [hva hver handling gjør](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b).
 
 ### 4.2 **Radinnhold**
 
 Når tabellen først lastes inn, vises opptil 100 rader. Hvis det er flere enn 100 rader i tabellen, kan du bla ned til bunnen for å laste inn de neste 100 radene.
 
-**Tilgang** Rader på dokumenter-siden vises basert på tilgangen til elementet. _Tilgang påkrevd -_ Les
+_Tilgang_ Rader på dokumenter-siden vises basert på tilgangen til elementet. _Tilgang påkrevd -_ Les
 
-**Mapperah** Når du åpner innholdet i en mapperah, endres tabellen til å vise innholdet i den mappen på dokumenter-siden.
+_Mapperah_ Når du åpner innholdet i en mapperah, endres tabellen til å vise innholdet i den mappen på dokumenter-siden.
 
-**Dokumentrad** Når du åpner innholdet i en dokumentrad, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste revisjonen av det dokumentet.
+_Dokumentrad_ Når du åpner innholdet i en dokumentrad, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste revisjonen av dokumentet.
 
-**Bilde- eller 3D-dokumentikoner** Når du åpner innholdet i et bilde- eller 3D-dokumentikon, åpnes en popup-forhåndsvisningsdialog. I forhåndsvisningsdialogen kan du bla gjennom bilder som for tiden er i tabellen.
+_Bilde- eller 3D-dokumentikoner_ Når du åpner innholdet i et bilde- eller 3D-dokumentikon, åpnes en popup-forhåndsvisningsdialog. I forhåndsvisningsdialogen kan du bla gjennom bilder som for tiden er i tabellen.
 
-**2D- og 3D-knapper** For 2D åpnes 3D-panelet og den første etasjen av den nyeste revisjonen av dokumentet lastes inn i 2D-viseren. For 3D åpnes 3D-panelet og den nyeste revisjonen av dokumentet lastes inn i 3D.
+_2D- og 3D-knapper_ For 2D åpnes 3D-panelet og den første etasjen av den nyeste revisjonen av dokumentet lastes inn i 2D-viseren. For 3D åpnes 3D-panelet og den nyeste revisjonen av dokumentet lastes inn i 3D.
 
 ### 4.3 **Radinnhold med statusarbeidsflyt -** Utkastrevisjoner
 
-Når du åpner innholdet i en dokumentrad med bare utkastrevisjoner, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste utkastrevisjonen av dokumentet. Bare publiserte revisjoner kan lastes inn i 3D, så inntil en revisjon publiseres, vil det ikke være 2D- og 3D-knapper i visningskolonnen.
+Når du åpner innholdet i en dokumentrad med bare kladdrevisjoner, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste kladdrevisjonen av dokumentet. Bare publiserte revisjoner kan lastes i 3D, så før en revisjon er publisert vises ikke 2D- og 3D-knappene i visningskolonnen.
 
 Når du åpner innholdet i en dokumentrad med utkast- og publiserte revisjoner, åpnes den nyeste publiserte revisjonen av dokumentet, selv om det finnes nyere utkastrevisjoner. 2D- og 3D-visningene av den nyeste publiserte revisjonen åpnes selv om det finnes nyere utkastrevisjoner.
 
 ### 4.4 **Radinnhold med statusarbeidsflyt - Arbeidsflate-fane**
 
-**Tilgang** Rader på dokumenter-siden vises basert på tilgangen til elementet. Med tilgang til å vise delte revisjoner, vises den nyeste revisjonen. _Tilgang påkrevd_ - Tilgang til å vise delte revisjoner i dokumentet
+_Tilgang_ Rader på dokumenter-siden vises basert på tilgangen til elementet. Med tilgang til å vise delte revisjoner, vises den nyeste revisjonen. _Tilgang påkrevd_ - Tilgang til å vise delte revisjoner i dokumentet
 
 Uten tilgang til å vise delte revisjoner, vises den nyeste publiserte revisjonen. Selv om det finnes nyere delte revisjoner. _Tilgang påkrevd -_ Lesetilgang til dokumentet
 
-**Dokumentinnhold** Når du åpner innholdet i en dokumentrad i arbeidsflate-fanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste delte revisjonen, selv om revisjoner i dokumentet tidligere ble publisert.
+_Dokumentinnhold_ Når du åpner innholdet i en dokumentrad på arbeidsområdefanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste delte revisjonen, selv om revisjoner i dokumentet tidligere var publisert.
 
-**2D- og 3D-knapper for modellokumenter** 2D- og 3D-visningene av den nyeste revisjonen som en bruker har tilgang til, åpnes.
+_2D- og 3D-knapper for modellokumenter_ 2D- og 3D-visningene av den nyeste revisjonen som en bruker har tilgang til, åpnes.
 
 ### 4.5 **Radinnhold med statusarbeidsflyt -** Publisert-fane
 
-**Tilgang** Rader på dokumenter-siden vises basert på tilgangen til elementet. Dokumentrader med minst én publisert revisjon vises. _Tilgang påkrevd -_ Les
+_Tilgang_ Rader på dokumenter-siden vises basert på tilgangen til elementet. Dokumentrader med minst én publisert revisjon vises. _Tilgang påkrevd -_ Les
 
-**Dokumentinnhold** Når du åpner innholdet i en dokumentrad i den publiserte fanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste publiserte revisjonen av dokumentet, selv om det finnes nyere delte revisjoner.
+_Dokumentinnhold_ Når du åpner innholdet i en dokumentrad på publisert-fanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste publiserte revisjonen av dokumentet, selv om det finnes nyere delte revisjoner.
 
-**2D- og 3D-knapper for modellokumenter** 2D- og 3D-visningene av den nyeste publiserte revisjonen åpnes selv om det finnes nyere delte revisjoner.
+_2D- og 3D-knapper for modellokumenter_ 2D- og 3D-visningene av den nyeste publiserte revisjonen åpnes selv om det finnes nyere delte revisjoner.
 
 ### 4.6 **Kolonner**
 
 Noen kolonner i dokumenttabellen er aktivert som standard, mens andre kan skjules og må aktiveres. Basert på den konfigurerte kolonneordenen vises de første kolonnene, mens tabellen kanskje må rulles til siden for å vise andre aktiverte kolonner. Standardrekkefølgen og synlighetsinnstillingen for kolonnene på dokumenter-siden er som følger:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>Dokumenttabellkolonner</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Avkryssingsboks - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Klikk på avkryssingsboksen i denne kolonnen for å legge til et dokument i utvalget ditt.</p><p>Se <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/6941099-tabellvisning-i-et-emn#h_e2ba9177de">utvalgsalternativer</a>.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>Navn </i>- <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Navnet på dokumentet eller mappen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisjon - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisjonsnummeret på den nyeste revisjonen som vises i tabellen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisjonsnavn</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Filnavnet på den nyeste revisjonen som ble lastet opp til dokumentet.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kort navn</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Navnet på den lenket modellen på modellsiden og i revisjonsvelgeren i 3D-viseren. Kan bare konfigureres på dokumenter.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Status - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Dokumentets status. Tom som standard. Kan bare konfigureres på dokumenter.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Størrelse - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Filstørrelsen på dokumentet. Tom for mapper.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Merkelapper - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Merkelapene som er brukt på elementet</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Opprettet</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Medlemmet som opprettet dokumentet og når det ble opprettet. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Publisert - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Medlemmet som publiserte dokumentet og når det ble publisert. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Lenker - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hvis objekter er lenket til et dokument eller en mappe, vises en knapp med antallet lenket objekter. Klikk på knappen for å velge objektene i 3D.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Viser - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D-, 3D- og zoom til ekstent-knapper er tilgjengelige for 3D-dokumenter i denne kolonnen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Egendefinerte feltkolonner</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>En kolonne per egendefinert felt som er konfigurert for den gjeldende mappen.</p></td></tr></tbody></table></div>
+| Kolonne                    | Vises som standard | Beskrivelse                                                                                                                                            |
+| -------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Avhukingsboks              | Ja                 | Legger dokumentet til i utvalget. Se [utvalgsalternativer](https://support.catenda.com/nb/articles/6941099-tabellvisning-i-et-emn#h_e2ba9177de).                                                     |
+| Navn                       | Ja                 | Navnet på dokumentet eller mappen.                                                                                                     |
+| Revisjon                   | Ja                 | Revisjonsnummeret på den nyeste revisjonen som vises i tabellen.                                                                       |
+| Revisjonsnavn              | Nei                | Filnavnet på den nyeste revisjonen som ble lastet opp til dokumentet.                                                                  |
+| Kort navn                  | Nei                | Navnet på den lenket modellen på modellsiden og i revisjonsvelgeren i 3D-viseren. Kan bare konfigureres på dokumenter. |
+| Status                     | Ja                 | Dokumentets status. Tom som standard. Kan bare konfigureres på dokumenter.                             |
+| Størrelse                  | Ja                 | Filstørrelsen til dokumentet. Tom for mapper.                                                                          |
+| Merkelapper                | Ja                 | Merkelappene som er brukt på elementet.                                                                                                |
+| Opprettet                  | Nei                | Medlemmet som opprettet dokumentet, og når medlemmet opprettet det.                                                                    |
+| Publisert                  | Ja                 | Medlemmet som publiserte dokumentet, og når medlemmet publiserte det.                                                                  |
+| Lenker                     | Ja                 | Antall objekter som er koblet til et dokument eller en mappe. Klikk på knappen for å velge objektene i 3D.             |
+| Viser                      | Ja                 | 2D-, 3D- og zoom til utstrekning-knapper for 3D-dokumenter.                                                                            |
+| Egendefinerte feltkolonner | Nei                | En kolonne per egendefinert felt som er konfigurert for den gjeldende mappen.                                                          |
 
-Klikk [her](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden) for å lese mer om de ulike kolonnene i dokumenttabellen.
+Les mer om [kolonnene i dokumenttabellen](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden).
 
 ## 5. **Undersider**
 

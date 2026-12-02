@@ -41,6 +41,13 @@ We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten 
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365-bewerking** Voor het bewerken van Word-, Excel- en PowerPoint-bestanden in Catenda Hub zijn ook de volgende Microsoft-domeinen nodig.
+
+- `login.microsoftonline.com`<br>Aanmelden met het werkaccount van Microsoft 365.
+- `*.officeapps.live.com`<br>De editors voor Word, Excel en PowerPoint.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** Als u Catenda Hub alleen via een van onze plugins wilt gebruiken, zijn dit de enige domeinen die u door uw firewall hoeft toe te staan.
 
 - Voor authenticatie van plugins en integraties
@@ -61,15 +68,17 @@ We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten 
   - Tekla-plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Voor gebruik van plugins en integraties die topics gebruiken die [hier](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties) worden vermeld
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- Voor Solibri, dat topics en documenten synchroniseert<br>Andere [plug-ins en integraties die topics of documenten synchroniseren](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties) kunnen deze ook nodig hebben.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Topics via BCF en documenten via OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Documenten kiezen, waarmee Catenda Hub in de browser wordt geopend.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Topics, voor verbindingen die met het oudere adres zijn ingesteld.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documenten, voor verbindingen die met het oudere adres zijn ingesteld.
 
 ## 3. **Poortconfiguratie**
 
 ### 3.1 **Poort 80**
 
-Deze poort is optioneel, maar aanbevolen voor de beste gebruikerservaring in de browser. Protocol: TCP (alleen voor hub.catenda.com en [www.hub.catenda.com](http://www.hub.catenda.com)) Clients die een verzoek op poort 80 doen, worden omgeleid om het equivalente versleutelde verzoek op poort 443 in te dienen.
+Deze poort is optioneel, maar wordt aanbevolen voor de beste gebruikerservaring in de browser. Protocol: TCP (alleen voor hub.catenda.com en [www.hub.catenda.com](http://www.hub.catenda.com)) Clients die een verzoek op poort 80 doen, worden doorgestuurd naar de equivalente versleutelde aanvraag op poort 443.
 
 ### 3.2 **Poort 443**
 

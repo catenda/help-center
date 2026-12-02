@@ -70,6 +70,7 @@ Les fonctionnalités de base de Catenda Hub. Si vous cherchez de l'aide pour une
 - [Actions du configurateur d'étages](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/12291366-actions-du-configurateur-d-étages.md)
 - [Actions du tableau des sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670284-actions-du-tableau-des-sujets.md)
 - [Actions du tableau Documents](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670288-actions-du-tableau-documents.md)
+- [Actions sur les nouveaux éléments](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18666755-ves4pqz8.md): Les actions du menu des nouveaux éléments de la page Documents qui créent de nouveaux documents, dossiers et importations ZIP
 - [Activation de l'application Catenda SharePoint](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9419749-activation-de-l-application-catenda-sharepoint.md)
 - [Affichage en liste dans une liste de sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets.md)
 - [Affichage Tableau dans un topic board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/6941099-affichage-tableau-dans-un-topic-board.md)
@@ -153,6 +154,7 @@ Les fonctionnalités de base de Catenda Hub. Si vous cherchez de l'aide pour une
 - [Intégration des Topics Solibri](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670340-intégration-des-topics-solibri.md)
 - [Liaison de documents aux objets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670297-liaison-de-documents-aux-objets.md)
 - [Lier un document à un Sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670250-lier-un-document-à-un-sujets.md)
+- [Limiter les utilisateurs pouvant utiliser l'application Catenda SharePoint](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706832-mvypnmta.md): Comment un administrateur Microsoft Entra ID limite l'application Catenda SharePoint à des utilisateurs et groupes spécifiques, et ce que signifie l'erreur AADSTS50105 sur Publier dans Catenda.
 - [Liste de sujets à partir d'une liste de sujets existante](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/6379614-liste-de-sujets-à-partir-d-une-liste-de-sujets-existante.md)
 - [Listes de vérification dans les problèmes](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5036461-traitement-des-sujets-a-travers-l-outil-check-list.md): Un moyen facile de suivre la progression sur le site.
 - [Manuel d'exportation IFC pour Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670338-manuel-d-export-ifc-archicad.md)
@@ -331,6 +333,7 @@ Problèmes de connexion, problèmes de performances, support, etc.
 
 - [Aperçu des types de fichiers sur Catenda Hub](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670320-quels-formats-sont-compatibles-avec-catenda.md)
 - [Appels d'offres dans Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9063936-appels-d-offres-dans-catenda.md)
+- [Catenda et Microsoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706834-1r28rgm2.md): Les applications, rôles et groupes de sécurité Catenda qu'un administrateur trouve dans Microsoft Entra ID, et le fonctionnement de la connexion unique et de SCIM pour les clients entreprises qui les configurent.
 - [Comment afficher les espaces dans Catenda Hub?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670315-comment-afficher-les-espaces-dans-catenda-hub.md)
 - [Comment puis-je exporter des IFC ?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670326-comment-puis-je-exporter-des-ifc.md)
 - [Comment puis-je inviter un membre?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670319-comment-puis-je-inviter-un-membre.md)
@@ -376,6 +379,7 @@ Problèmes de connexion, problèmes de performances, support, etc.
 - [Tableaux sur Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/11748020-tableaux-sur-catenda.md)
 - [Un membre standard peut-il inviter de nouveaux membres à un projet ?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670321-un-membre-standard-peut-il-inviter-de-nouveaux-membres-à-un-projet.md)
 - [User Voice @ Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5925449-user-voice-catenda.md): L'engagement de Catenda à livrer de la valeur à nos utilisateurs
+- [Utiliser les groupes de sécurité Entra ID avec Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706836-wrfd8vp6.md): Comment les groupes de sécurité Microsoft Entra ID déterminent, en un seul endroit, qui peut utiliser les intégrations Microsoft de Catenda et qui détient les rôles d'administrateur qui les gèrent.
 - [À propos de Catenda Data Export](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/17779020-y5mhccmn.md): Catenda Data Export copie les données des projets Catenda Hub vers le stockage cloud propre d'une organisation, automatiquement.
 
 ## Nouvelles mises à jour 🎉
@@ -436,6 +440,7 @@ Trouvez les dernières mises à jour de Catenda Hub
 - [Connexion et mots de passe](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/10798891-connexion-et-mots-de-passe.md)
 - [Desktop Connector - tous les dossiers n'ont pas été téléchargés](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13772277-dépannage-du-connecteur-de-bureau-tous-les-dossiers-n-ont-pas-été-téléchargés.md)
 - [Dépannage de l'aperçu des documents](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13962654-dépannage-de-l-aperçu-des-documents.md)
+- [Dépannage de l'application Catenda SharePoint](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706839-7b086gq7.md): Ce qu'il faut vérifier lorsque « Publish to Catenda » est absent dans SharePoint, ne fait rien ou aboutit à AADSTS50105, ainsi qu'un texte à envoyer à l'équipe informatique de l'organisation.
 - [Dépannage de l'examen du fichier d'approbation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/15286207-dépannage-de-l-examen-du-fichier-d-approbation.md)
 - [Dépannage de l'intégration des documents Solibri](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/11431097-dépannage-de-l-intégration-des-documents-solibri.md)
 - [Dépannage de la boîte de dialogue de téléchargement de documents](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/11070748-dépannage-de-la-boîte-de-dialogue-de-téléchargement-de-documents.md)
@@ -450,6 +455,7 @@ Trouvez les dernières mises à jour de Catenda Hub
 - [Dépannage du plugin Navisworks](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/12597294-dépannage-du-plugin-navisworks.md)
 - [Dépannage du téléchargement de fichiers ZIP](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/11017391-dépannage-du-téléchargement-de-fichiers-zip.md)
 - [Dépannage du téléchargement zip](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13399638-dépannage-du-téléchargement-zip.md)
+- [Dépanner la modification Office 365 dans Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706835-g8sdsdjb.md): Ce que signifient les messages d'erreur lorsqu'un fichier Word, Excel ou PowerPoint dans Catenda Hub ne peut pas être modifié, et un texte à envoyer à l'équipe informatique de l'organisation.
 - [Pages sans accès](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9172624-pages-sans-accès.md)
 - [Pourquoi ne reçois-je pas d'e-mails ?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8417802-pourquoi-ne-reçois-je-pas-d-e-mails.md)
 - [Support du système-navigateur pour l'écran d'accueil](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/10774300-support-du-système-navigateur-pour-l-écran-d-accueil.md)

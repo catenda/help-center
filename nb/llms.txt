@@ -53,6 +53,7 @@ Konfigurer innstillinger for ditt prosjekt eller din konto
 - [Prosjektsside - Organisasjonsverktøy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8505058-prosjektsside-organisasjonsverktøy.md)
 - [Påloggingsside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7891486-påloggingsside.md)
 - [Siden for kontovarsler](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7439223-siden-for-kontovarsler.md)
+- [Single sign-on (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706830-v0v0kkw4.md): Hvordan personer logger på Catenda Hub via identitetsleverandøren til sitt selskap, hvordan SSO settes opp, og hvordan SSO og MFA fungerer sammen i en Catenda-organisasjons prosjekter.
 - [Teamside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7891755-teamside.md)
 
 ## Produktfunksjoner
@@ -79,6 +80,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [BCF-arbeidsflyt ved bruk av merknadsverktøy i Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670335-bcf-arbeidsflyt-ved-bruk-av-merknadsverktøy-i-archicad.md)
 - [BCF-arbeidsflyt ved bruk av Naviate for Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670337-bcf-arbeidsflyt-ved-bruk-av-naviate-for-revit.md)
 - [BCF-arbeidsflyt ved bruk av NTI Tools for Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670336-bcf-arbeidsflyt-ved-bruk-av-nti-tools-for-revit.md)
+- [Begrens hvem som kan bruke Catenda SharePoint-appen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706832-mvypnmta.md): Hvordan en administrator i Microsoft Entra ID begrenser Catenda SharePoint-appen til bestemte brukere og grupper, og hva feilen AADSTS50105 på Publish to Catenda betyr.
 - [Biblioteksside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8065645-biblioteksside.md)
 - [Bokmerke-side](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670281-bokmerke-side.md)
 - [Bokmerkeside for innhold](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8471481-bokmerkeside-for-innhold.md)
@@ -138,6 +140,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Gjennomgangsside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12495047-gjennomgangsside.md)
 - [Gjennomgangsside - Eldre versjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8349340-gjennomgangsside-eldre-versjon.md)
 - [Gjenopprette / Gjenopprette dokumenter eller mapper](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670249-gjenopprette-gjenopprette-dokumenter-eller-mapper.md)
+- [Handlinger for nye elementer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18666755-ves4pqz8.md): Handlingene i menyen for nye elementer på Dokumenter-siden som oppretter nye dokumenter, mapper og zip-opplastinger
 - [Handlinger i Catenda Revit-pluginen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13168755-handlinger-i-catenda-revit-pluginen.md)
 - [Handlinger i dokumenttabellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670288-handlinger-i-dokumenttabellen.md)
 - [Handlinger i saksrelatert tabell](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670284-handlinger-i-saksrelatert-tabell.md)
@@ -341,8 +344,10 @@ Her finner du svar på spørsmål som mange brukere har
 - [Anbefaling av programvare](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13927149-anbefaling-av-programvare.md)
 - [Anbudsinnhenting i Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9063936-anbudsinnhenting-i-catenda.md)
 - [Begrenser filterresultater](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8551755-begrenser-filterresultater.md)
+- [Bruk Entra ID-sikkerhetsgrupper med Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706836-wrfd8vp6.md): Hvordan Microsoft Entra ID-sikkerhetsgrupper samlet på ett sted avgjør hvem som kan bruke Catendas Microsoft-integrasjoner, og hvem som har administratorrollene som styrer dem.
 - [Brukerøst @ Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/5925449-brukerøst-catenda.md): Catendas forpliktelse til å levere verdi til våre brukere
 - [Catenda Desktop Connector – Ofte stilte spørsmål](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11582835-catenda-desktop-connector-ofte-stilte-spørsmål.md)
+- [Catenda og Microsoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706834-1r28rgm2.md): Catenda-appene, rollene og sikkerhetsgruppene en administrator finner i Microsoft Entra ID, og hvordan enkel pålogging (SSO) og SCIM fungerer for bedriftskunder som setter dem opp.
 - [Catenda SharePoint Vanlige spørsmål](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9419678-catenda-sharepoint-vanlige-spørsmål.md)
 - [Dokumentstyring i Catenda HUB](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9775623-dokumentstyring-i-catenda-hub.md)
 - [Egendefinert medlemsinformasjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11769670-egendefinert-medlemsinformasjon.md)
@@ -440,6 +445,8 @@ Påloggingsproblemer, ytelsesproblemer, support osv.
 - [3D-øyeblikksbilder - Feilsøking](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12831346-3d-øyeblikksbilder-feilsøking.md)
 - [Catenda Site - Feilsøking](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11926914-catenda-site-feilsøking.md)
 - [Desktop Connector - ikke alle mapper lastet ned](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13772277-desktop-connector-feilsøking-ikke-alle-mapper-har-blitt-lastet-ned.md)
+- [Feilsøk Catenda SharePoint-appen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706839-7b086gq7.md): Hva du bør sjekke når Publish to Catenda i SharePoint mangler, ikke gjør noe eller ender med AADSTS50105, samt en tekst du kan sende til organisasjonens IT-team.
+- [Feilsøk Office 365-redigering i Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706835-g8sdsdjb.md): Hva feilmeldingene betyr når en Word-, Excel- eller PowerPoint-fil i Catenda Hub ikke kan redigeres, og en tekst som kan sendes til organisasjonens IT-team.
 - [Feilsøking av Desktop Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11019637-feilsøking-av-desktop-connector.md)
 - [Feilsøking av innhold i egendefinert felt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13750419-feilsøking-av-innhold-i-egendefinert-felt.md)
 - [Feilsøking av zip-nedlasting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13399638-feilsøking-av-zip-nedlasting.md)

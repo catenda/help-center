@@ -1,20 +1,20 @@
 # Organisationsoptionen
 
-Es ist möglich, die folgenden Optionen für Ihre Organisation festzulegen. Diese Optionen gelten für alle Projekte, die der Organisation gehören.
+Organisationen werden von Catenda eingerichtet, und ihre Optionen werden vom Catenda-Support geändert. Sie können die folgenden Optionen für Ihre Organisation anfordern. Diese Optionen gelten für alle Projekte, die der Organisation gehören.
 
 ## 1. **Profil**
 
-Bitte kontaktieren Sie den Support über die schwarze Chat-Schaltfläche neben Ihrem Profilbild oben rechts oder unter [support@catenda.com](mailto:support@catenda.com), wenn Sie den Namen Ihrer Organisation ändern möchten.
+Bitte wenden Sie sich an den Support über die schwarze Chat-Schaltfläche neben Ihrem Profilbild oben rechts oder unter [support@catenda.com](mailto:support@catenda.com), wenn Sie den Namen Ihrer Organisation ändern möchten.
 
 ## 2. **Plan**
 
-Bitte kontaktieren Sie [sales@catenda.com](mailto:sales@catenda.com) für Fragen zu Ihrem Plan. Ihr Plan bestimmt, wie viele Projekte Sie jederzeit in einer Organisation haben können. Ihr Plan bestimmt auch, wann neue Projekte ablaufen.
+Bitte wenden Sie sich bei Fragen zu Ihrem Tarif an [sales@catenda.com](mailto:sales@catenda.com). Ihr Tarif legt fest, wie viele Projekte Sie gleichzeitig in einer Organisation haben können. Ihr Tarif legt außerdem fest, wann neue Projekte ablaufen.
 
 ## 3. **Standards für neue Projekte**
 
 ### 3.1 Option für Dokumentdownload-Titel
 
-Die Option für den Dokumentdownload-Titel bestimmt, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei mit ihrem [Revisionsnamen](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) behalten oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Namenskonvention nützlich sein und um Dokumente mit demselben Namen zu überschreiben, anstatt jedes Mal eine andere Revisionsnummer zu erhalten.
+Die Option für den Dokument-Download-Titel legt fest, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei ihren [Revisionsnamen](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) behalten lassen oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Namenskonvention nützlich sein und um Dokumente mit demselben Namen zu überschreiben, anstatt jedes Mal mit einer anderen Revisionsnummer.
 
 Die Option ist eine der Standardeinstellungen für neue Projekte. Wenn die Organisation sie ändert, gilt die Änderung nur für später erstellte Projekte. Vorhandene Projekte behalten die Einstellung, die sie bereits haben.
 
@@ -56,19 +56,7 @@ Mit der Option **Revisionsdateiname** behält eine Datei, die mit einem unklar b
 
 Quarantäne-Handling für infizierte Dateien in Projekten im Besitz der Organisation. Wenn ein Dokument als infiziert befunden wird, kann es standardmäßig heruntergeladen werden. Der Benutzer erhält eine Warnung, dass dieses Dokument ein Virus enthält. Eine Option kann pro Organisation festgelegt werden, die dazu führt, dass niemand, nicht einmal Administratoren, infizierte Dokumente herunterladen kann.
 
-**Optionen:** _Bei Download warnen_ - Standard
-
-**Download blockieren**
-
-### 3.6 **Modelle als Dokumente**
-
-Wenn diese Funktion aktiviert ist, haben alle neuen Projekte, die in der Organisation erstellt werden, die Funktion [Modelle als Dokumente](https://support.catenda.com/de/articles/8064548-modelle-als-dokumente) aktiviert.
-
-> **Hinweis:** 24. November: Diese Funktion wird für alle neuen Organisationen aktiviert. Wir werden die alte Ansicht etwa ein Jahr lang unterstützen, bevor alle Projekte migriert werden.
-
-### 3.7 **Option für Dokumentupload-Entwurf**
-
-Wenn der Genehmigungsworkflow aktiviert wurde und es in den Dokumenteinstellungen Entwurfsstatus gibt, ist das Kontrollkästchen "Entwurf hochladen" standardmäßig beim Hochladen von Dokumenten aktiviert. Auf Anfrage kann dieses Kontrollkästchen standardmäßig für alle Projekte in einer Organisation deaktiviert werden.
+**Optionen:** Beim Download warnen - Standard: Download blockieren
 
 ## 4. **Mitglieder**
 
@@ -76,7 +64,7 @@ Benutzer können als Mitglieder oder Inhaber einer Organisation hinzugefügt wer
 
 ### 4.1 **Inhaber**
 
-Inhaber von Organisationen können einen Überblick über die Organisation im [Organisations-Tool](http://hub.catenda.com/orgs) sehen. In diesem Tool können sie: Projekte zu anderen Organisationen verschieben, die sie besitzen (Archive sind oft separate Organisationen). Neue Projekte innerhalb der Organisation erstellen, wenn Ihr Plan das erlaubt. Projekte löschen, die der Organisation gehören. Organisationsmitglieder zu Projekten hinzufügen, ohne sie einzuladen. Benutzer zu Organisationsprojekten einladen, ohne Teil des Projekts zu sein. Es wird empfohlen, dass die Anzahl dieser Organisationsinhalber gering bleibt, da Projekte nicht oft verschoben werden müssen.
+Eigentümer einer Organisation können im [Organisationswerkzeug](http://hub.catenda.com/orgs) eine Übersicht über die Organisation sehen. In diesem Werkzeug können sie: Projekte in andere Organisationen verschieben, die ihnen gehören (Archive sind oft eigene Organisationen). Neue Projekte innerhalb der Organisation erstellen, sofern Ihr Tarif das zulässt. Der Organisation gehörende Projekte löschen. Organisationsmitglieder ohne Einladung zu Projekten hinzufügen. Benutzer ohne Projektmitgliedschaft zu Organisationsprojekten einladen. Es wird empfohlen, nur wenige Eigentümer einer Organisation zu haben, da Projekte nicht häufig verschoben werden müssen.
 
 ### 4.2 **Mitglieder**
 
@@ -86,36 +74,42 @@ Mitglieder von Organisationen können leicht von Organisationsinhabern zu den Pr
 
 ### 5.1 **Erzwingen, dass alle Benutzer MFA benötigen**
 
-Enterprise-Kunden können die Erzwingung von MFA für Benutzer anfordern, die an ihren Projekten teilnehmen. Mit dieser Option müssen alle Benutzer MFA einrichten, um an Projekten teilzunehmen, die von Ihrer Organisation gehören.
+Unternehmenskunden können die Durchsetzung von MFA für Benutzer anfordern, die an ihren Projekten teilnehmen. Mit dieser Option müssen alle Benutzer MFA eingerichtet haben, um Projekten beizutreten, die Ihrer Organisation gehören. Ein Unternehmen mit mehreren Organisationen profitiert am besten davon, MFA für alle durchzusetzen, da ein Satz von Projekten nur so sicher ist wie sein schwächstes Glied.
 
 ### 5.2 **Interne SSO-Benutzer benötigen kein MFA**
 
-Unternehmenskunden können die Einrichtung von [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) anfordern. Dafür fällt eine Gebühr an, da unsere Entwickler einige Zeit für die Einrichtung der Konfiguration benötigen.
+Diese Option wird zusammen mit **Erzwingen, dass alle Benutzer MFA benötigen** festgelegt. Personen, die sich über [Single Sign-on (SSO)](https://support.catenda.com/de/articles/18706830-single-sign-on-sso) auf den eigenen Domänen der Organisation anmelden, überspringen dann die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren der Organisation an. Ob diese Anmeldung eine MFA erfordert, wird im eigenen Identitätsanbieter der Organisation festgelegt. Alle anderen verwenden in den Projekten der Organisation weiterhin die Catenda-MFA.
 
-_Was macht diese Regel?_ Standardmäßig werden Benutzer, die sich mit SSO anmelden, und Benutzer, die sich normal anmelden, gleich behandelt. Wenn MFA für eine Organisation erzwungen wird, müssen sowohl normale Benutzer als auch SSO-Benutzer den MFA-Code eingeben, um sich anzumelden und auf das Projekt zuzugreifen. Wenn diese Option für eine Organisation aktiviert ist, müssen SSO-Benutzer MFA nicht verwenden, um auf das Projekt zuzugreifen. Normale Benutzer müssten immer noch den MFA-Code eingeben, während SSO-Benutzer sich ohne Verwendung des Codes anmelden könnten.
+### 5.3 **Nicht-SSO-Benutzer benötigen MFA**
 
-_Was ist SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) ermöglicht es Benutzern, sich einmal anzumelden und auf Dienste zuzugreifen, ohne Authentifizierungsfaktoren erneut eingeben zu müssen. Mit dieser Option können Sie festlegen, dass Benutzer Ihrer Organisation kein MFA einrichten müssen. Benutzer aus anderen Organisationen, die Teil Ihrer Organisationsprojekte sind, benötigen weiterhin MFA, wenn die oben genannte Option aktiviert ist.
+Alle, die sich mit einem Catenda-Passwort anmelden, verwenden in den Projekten der Organisation die Catenda-MFA. Alle, die sich über SSO anmelden, überspringen die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren ihres Unternehmens an, unabhängig davon, ob sie von den eigenen Domänen der Organisation oder von einem anderen Unternehmen stammen. Diese Option eignet sich für eine Organisation, deren Projekte Personen aus anderen Unternehmen umfassen, die sich über das SSO ihres eigenen Unternehmens anmelden, etwa Berater oder Wiederverkäufer. Mit dieser Auswahl vertraut die Organisation darauf, dass jedes Unternehmen, dessen Personen sie zu ihren Projekten einlädt, MFA in seinem eigenen Identitätsanbieter korrekt eingerichtet hat. Ob diese Unternehmen MFA verlangen und wie, liegt in deren eigener Entscheidung.
 
-_SSO einrichten:_ Es ist möglich, SSO mit einem beliebigen SSO-Anbieter einzurichten, da es sich um einen standardisierten Prozess handelt. Bitte finden Sie unten einige der häufigsten SSO-Anbieter:
+Weitere Informationen dazu, [welche MFA-Option zu welcher Situation passt](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#sso-and-mfa).
 
-_Microsoft Active Directory:_ Um SSO mit Microsoft Active Directory zu konfigurieren, muss eine neue Azure Enterprise-Anwendung in der Azure AD-Umgebung konfiguriert werden. In der Regel führt der Systemadministrator der Entität diese Konfiguration durch. In der Azure AD-Umgebung müssen die folgenden Felder vom Systemadministrator mit SAML-Authentifizierung ausgefüllt werden: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) Diese XML-Datei ist zum Download verfügbar, aber normalerweise sollte nur die URL in das Feld eingefügt werden. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) Dieser Link ist auch in das Feld einzufügen und ist nicht zugänglich, wenn Sie ihn in einem Browser öffnen. Nach der Konfiguration gibt der Identitätsanbieter eine POST-Anfrage an diesen Endpunkt aus. Wenn dieser Endpunkt von einem normalen Browser (GET-Anfrage) oder über eine POST-Anfrage ohne die richtigen Daten aufgerufen wird, lädt die Seite nicht. Sign-on URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) Dies ist die Anmeldeseite, die vor der Gewährung des Zugriffs auf Catenda an den konfigurierten Identitätsanbieter weitergeleitet wird.
-
-Wenn das erledigt ist, muss Ihr Systemadministrator uns die App Federation Metadata URL und Federation Metadata XML für die neue Anwendung zurückgeben.
-
-**GSuite:** Richten Sie SSO wie in [diesem Artikel](https://support.google.com/a/answer/12032922?hl=en) ein
-
-**Testbenutzer:** Nachdem die SSO-Einrichtung konfiguriert wurde, geben Sie bitte eine Liste von Testbenutzern an, für die SSO zunächst aktiviert werden kann, um zu sehen, wie SSO für sie funktioniert. Nachdem die Testbenutzer getestet wurden, können die übrigen Benutzer aktiviert werden.
-
-**Schwarze und Whitelist:** Es ist auch möglich, eine schwarze/Whitelist zu konfigurieren: Zum Beispiel: Alle Benutzer außer: X, Y usw. sollten sich mit SSO anmelden dürfen, oder: Nur X, Y usw. sollten sich mit SSO anmelden dürfen. Diese Informationen müssen zusätzlich zur oben angegebenen XML-Datei bereitgestellt werden.
-
-### 5.3 **Öffentliche Sharing-Funktion deaktivieren**
+### 5.4 **Öffentliche Sharing-Funktion deaktivieren**
 
 Mit dieser Option können Sie die öffentliche Sharing-Funktion für alle Projekte in Ihrer Organisation deaktivieren. Wenn diese Option aktiviert ist, ist es nicht mehr möglich:
 
 - [Öffentliche URLs für Lesezeichen aktivieren](https://support.catenda.com/de/articles/6423215-offentliche-lesezeichen-kurzvideo).
-- [Öffentliche URLs für Dokumentsammlungen aktivieren](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
-- [Dokumentsammlungen per E-Mail teilen](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
+- [Öffentliche URLs für Dokumentensammlungen aktivieren](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
+- [Dokumentensammlungen per E-Mail teilen](https://support.catenda.com/de/articles/6344318-sammlungsseite#h_c1e1a2a402).
 
-## 6. **Domänen**
+### 5.5 **Eingeschränkter SharePoint-Zugriff**
+
+Diese Option ermöglicht es, dass [SharePoint-Bibliotheken](https://support.catenda.com/de/articles/5744548-sharepoint-bibliothek#restricted-sharepoint-access) in den Projekten der Organisation mit eingeschränktem Zugriff verbunden werden. Sie ist für Unternehmenskunden verfügbar. Catenda liest dann nur die SharePoint-Sites, die der Microsoft-365-Administrator des Unternehmens freigegeben hat, statt aller Sites, die der Ersteller der Bibliothek lesen kann. Der Ersteller der Bibliothek fügt die URL der SharePoint-Site ein, anstatt sie aus einer Liste auszuwählen. SharePoint-Bibliotheken, die verbunden wurden, bevor die Option festgelegt wurde, müssen von ihrem Ersteller erneut verbunden werden.
+
+## 6. **Funktionen pro Projekt**
+
+Einige Funktionen werden für ein einzelnes Projekt statt für die gesamte Organisation aktiviert. Der Catenda-Support aktiviert sie.
+
+### 6.1 **Berichtsseite**
+
+Die [Berichtsseite](https://support.catenda.com/de/articles/12303098-berichterstattungsseite) ist eine On-Demand-Funktion. Sie wird auf Anfrage der Organisation, der das Projekt gehört, für beliebige Projekte aktiviert, einschließlich Bauprojekte.
+
+### 6.2 **Standortverwaltung**
+
+Die Standortverwaltung fügt einem Projekt die Seiten für Standortstrukturen und Formulare hinzu. Sie ist für Co-Creation-Partner gedacht, die bei deren Entwicklung helfen, sowie für Personen, denen Zugang gewährt wurde, um sie in einem Demoprojekt auszuprobieren.
+
+## 7. **Domänen**
 
 Sie können anfordern, dass eine Domäne zu Ihrer Organisation hinzugefügt wird. Wenn eine Domäne bei Ihrer Organisation registriert wurde, wird die Option "Aus Domäne hinzufügen" auf der Benutzerseite Ihrer Organisation im [Organisations-Tool](http://hub.catenda.com/orgs) angezeigt. Dies ermöglicht es Ihnen, Benutzer aus Ihrer Organisation zu Ihren Projekten hinzuzufügen, ohne sie über [E-Mail-Einladungen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) einladen zu müssen. Wenn Sie einen Benutzer aus Ihrer Organisation nicht finden, liegt dies höchstwahrscheinlich daran, dass diese Person noch kein Catenda-Konto erstellt hat und wir diese Person nicht in unserem System haben. Benutzer aus Ihrer Domäne, die noch keine Konten haben, müssen auf reguläre Weise [eingeladen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) werden, damit sie dem Projekt beitreten und ein Konto erstellen können. Benutzer aus Domänen, die nicht hinzugefügt wurden, müssen immer noch mit der regulären [E-Mail-Einladung](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) eingeladen werden.

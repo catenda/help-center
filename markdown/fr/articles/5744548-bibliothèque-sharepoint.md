@@ -38,6 +38,8 @@ Ouvrez ce menu et cliquez sur modifier pour choisir un dossier partagé à parti
 
 > **Remarque :** Pour qu'un dossier apparaisse dans cette liste, il doit être défini comme public dans SharePoint
 
+Avec [accès SharePoint restreint](#restricted-sharepoint-access), le créateur de la bibliothèque colle l'URL du site SharePoint au lieu de le choisir dans une liste.
+
 ### 2.4 **Contrôle d'accès**
 
 Ici, vous pouvez déterminer qui est autorisé à accéder à cette bibliothèque dans votre projet.
@@ -54,7 +56,7 @@ Cliquez sur le bouton Nouvelle bibliothèque pour créer une nouvelle bibliothè
 
 ### 4.1 **Filtres sauvegardés**
 
-Cliquez [ici](https://support.catenda.com/fr/articles/8551755-limitation-des-resultats-de-filtrage) pour en savoir plus sur la façon de sauvegarder un ensemble de Filtres
+Cliquez [ici](https://support.catenda.com/fr/articles/8551755-limitation-des-resultats-de-filtrage) pour en savoir plus sur l'enregistrement d'un ensemble de filtres
 
 ### 4.2 **Non lié -** `link=unlinked`
 
@@ -100,7 +102,7 @@ Si des objets ont été liés à vos Documents, vous pourrez voir le nombre d'ob
 
 ## 6. **Menu d'informations à droite**
 
-Lorsque vous ouvrez d'abord un Document dans la liste des Documents, son menu droit peut être fermé. Vous pouvez cliquer sur le bouton d'information en bas à droite de la [bannière de Document](https://support.catenda.com/fr/articles/8461918-banniere-de-documents-navigation) pour développer ce menu.
+Lorsque vous ouvrez pour la première fois un document dans la liste des documents, son menu de droite peut être fermé. Vous pouvez cliquer sur le bouton d'information en bas à droite de la [bannière du document](https://support.catenda.com/fr/articles/8461918-banniere-de-documents-navigation) pour développer ce menu.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -114,4 +116,22 @@ Après avoir ouvert un Document, vous pourrez voir le menu des Sujets. Ici, vous
 
 ## 7. **Autorisations**
 
-Lorsque des documents sont importés d'une bibliothèque de documents SharePoint vers Catenda, l'API REST de SharePoint est utilisée (via la bibliothèque [pnpjs](https://pnp.github.io/pnpjs/)). Étant donné que ces autorisations sont accordées par défaut aux solutions SPFx, aucune autorisation supplémentaire n'est nécessaire. Les autorisations suivantes seront nécessaires pour que l'application accède au backend de Catenda. Seules des autorisations déléguées sont utilisées, avec les étendues suivantes : _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ L'accès ci-dessus est uniquement utilisé pour approuver le partage de documents avec le projet Catenda de l'utilisateur.
+Lorsque des documents sont importés d'une bibliothèque de documents SharePoint vers Catenda, l'API REST de SharePoint est utilisée (via la bibliothèque [pnpjs](https://pnp.github.io/pnpjs/)). Ces autorisations étant accordées par défaut aux solutions spfx, aucune autorisation supplémentaire n'est nécessaire. Les autorisations suivantes sont nécessaires pour que l'application accède au backend de Catenda. Seules les autorisations déléguées sont utilisées, avec les périmètres suivants : _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Ces accès ne servent qu'à approuver le partage de documents vers le projet Catenda de l'utilisateur. Avec [accès SharePoint restreint](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ est utilisé à la place de _Sites.Read.All_.
+
+## 8. **Accès SharePoint restreint**
+
+L'accès SharePoint restreint est disponible pour les clients entreprises. Une organisation Catenda peut demander que les bibliothèques SharePoint de ses projets utilisent un accès restreint. Catenda ne lit alors que les sites SharePoint que l'administrateur Microsoft 365 de l'entreprise lui a accordés. Sans cette option, Catenda peut lire tous les sites que le créateur connecté de la bibliothèque peut lire. L'accès restreint convient à un service informatique qui n'accorde aux applications que les accès dont elles ont besoin.
+
+Cette option est définie par organisation Catenda, pour chaque projet que cette organisation possède, en tant que [option d'organisation](https://support.catenda.com/fr/articles/8224886-options-d-organisation#restricted-sharepoint-access). Une entreprise disposant de plusieurs organisations Catenda la définit pour chaque organisation qui possède des projets avec des bibliothèques SharePoint.
+
+### 8.1 **Attribution d'un site**
+
+Avant qu'un site puisse être partagé, l'administrateur Microsoft 365 accorde à l'application restreinte **Bimsync Sharepoint Library (Restricted access)** l'accès à ce site, avec l'autorisation _Sites.Selected_. Lorsque le créateur de la bibliothèque accorde l'accès, Microsoft affiche cette application restreinte, avec une liste d'autorisations plus courte.
+
+### 8.2 **Choix du site**
+
+Sous **Dossier partagé** dans les paramètres de la bibliothèque, le créateur de la bibliothèque colle l'adresse du site SharePoint, copiée depuis le navigateur avec le site ouvert. La page des paramètres rappelle que l'administrateur doit d'abord accorder l'accès à ce site. Une fois le site trouvé, la bibliothèque de documents et le dossier sont choisis comme d'habitude.
+
+### 8.3 **Bibliothèques existantes**
+
+Une bibliothèque SharePoint connectée avant la définition de l'accès restreint doit être reconnectée. Le créateur de la bibliothèque accorde à nouveau l'accès dans les paramètres de la bibliothèque et colle l'URL du site. Il en va de même lorsque l'accès restreint est de nouveau désactivé.

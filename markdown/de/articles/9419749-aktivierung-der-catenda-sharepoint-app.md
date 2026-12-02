@@ -16,13 +16,9 @@ Im SharePoint Store können Sie auch nach der Catenda SharePoint-Anwendung suche
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 Der SharePoint Store-Eintrag kann etwa so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Normale SharePoint-Benutzer**
 
@@ -30,17 +26,15 @@ Normale SharePoint-Benutzer können die Aktivierung der Catenda SharePoint-App a
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint-Administratoren**
 
-Als Administrator in einer SharePoint-Umgebung können Sie die App durch Klicken auf "Zur App-Website hinzufügen" aktivieren. Hier werden Sie aufgefordert, den Datenzugriff zu bestätigen.
+Als Administrator in einer SharePoint-Umgebung können Sie die App aktivieren, indem Sie auf Zur Apps-Website hinzufügen klicken. Dabei werden Sie aufgefordert, den Datenzugriff zu bestätigen. _Erforderlicher Zugriff:_ [SharePoint-Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#sharepoint-administrator) oder Globaler Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Datenzugriff bestätigen**
 
-Die App, die Sie gleich aktivieren werden, hat Zugriff auf Daten unter Verwendung der Identität der Person, die sie nutzt. Aktivieren Sie diese App nur, wenn Sie dem Entwickler oder Herausgeber vertrauen. Die App benötigt diese Berechtigung, um zu wissen, welche Dateien des Benutzers veröffentlicht werden sollen, wenn dieser sich entschließt, sie zu veröffentlichen. Der Endpunkt ist: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+Die App, die Sie aktivieren möchten, erhält Zugriff auf Daten, indem sie die Identität der Person verwendet, die sie nutzt. Aktivieren Sie diese App nur, wenn Sie dem Entwickler oder Herausgeber vertrauen. Die App benötigt diese Berechtigung, um zu wissen, welche Dateien des Benutzers sie veröffentlichen soll, wenn er sich für die Veröffentlichung entscheidet. Der Endpunkt lautet: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API-Zugriff**
 
@@ -48,7 +42,7 @@ Wenn der API-Zugriff zuvor nicht aktiviert wurde, muss er aktiviert werden, dami
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Um den API-Zugriff zu genehmigen, rufen Sie die Seite "API-Zugriff" in Ihrem Admin Center auf: https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+Um den API-Zugriff zu genehmigen, rufen Sie die Seite **API-Zugriff** im SharePoint-Verwaltungscenter auf. Die Adresse des Verwaltungscenters lautet die eigene SharePoint-Adresse der Organisation, wobei `-admin` nach dem Mandantennamen angefügt wird.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -72,11 +66,13 @@ Klicken Sie im nächsten Menü auf "Entfernen"
 
 Obwohl die Catenda-Anwendung möglicherweise aktiviert ist, können Benutzer sich nach dem Entfernen dieses Zugriffs nicht mit Catenda verbinden.
 
+Wer in der Organisation die App verwenden darf, wird in Microsoft Entra ID festgelegt, wie unter [Einschränken, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben. Eine der App zugewiesene Sicherheitsgruppe gewährt einem ganzen Team gleichzeitig Zugriff, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben.
+
 ## 3. **App-Verfügbarkeit**
 
 ### 3.1 **Diese App nur aktivieren**
 
-Diese Option aktiviert die App für die SharePoint-Umgebung, die es Websitebesitzern in Ihrer Umgebung ermöglicht, die App von der Seite "Meine Apps" hinzuzufügen. Die App tut nichts, bis sie zu einer Website hinzugefügt wird. Obwohl diese Option großartig ist, können Sie damit bessere Kontrolle darüber erhalten, von welchen Websites Benutzer Dokumente in Catenda veröffentlichen können. Dies kann jedoch verwirrend für Benutzer sein, wenn einige Websites die Veröffentlichungsoption haben, andere aber nicht. Für noch mehr Kontrolle können Sie den [Websitesammlungs-App-Katalog](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) aktivieren, der es Ihnen ermöglicht, zu wählen, welche Apps Websitebesitzer installieren können. Mit dieser Option ist die App auch nicht standardmäßig auf neuen Websites aktiviert, was bedeutet, dass es mehr Arbeit erfordert, eine neue Website zu konfigurieren, wenn sie erstellt wird.
+Mit dieser Option wird die App für die SharePoint-Umgebung aktiviert, sodass Websitebesitzer innerhalb Ihrer Umgebung die App über die Seite Meine Apps zu ihrer Website hinzufügen können. Die App tut nichts, bis sie einer Website hinzugefügt wird. Diese Option ist zwar praktisch, doch wenn Sie eine bessere Kontrolle darüber haben möchten, von welchen Websites Benutzer Dokumente in Catenda veröffentlichen können, kann es für Benutzer verwirrend sein, wenn manche Websites die Veröffentlichungsoption haben und andere nicht. Für noch mehr Kontrolle können Sie den [Websitesammlungs-App-Katalog](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) aktivieren, mit dem Sie festlegen können, welche Apps Websitebesitzer installieren dürfen. Bei dieser Option wird die App auch nicht standardmäßig auf neuen Websites aktiviert, weshalb die Konfiguration einer neu erstellten Website mehr Aufwand erfordert.
 
 ### 3.2 **Diese App aktivieren und zu allen Websites hinzufügen**
 
@@ -88,7 +84,7 @@ Mit dieser Option wird die App auch zu Teams hinzugefügt. Dies ermöglicht es B
 
 ## 4. **Apps verwalten**
 
-Nach der Aktivierung der App können SharePoint-Administratoren Ihre App im Bereich "Apps verwalten" sehen: https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Nach der Aktivierung der App können SharePoint-Administratoren Ihre App im Bereich Apps verwalten sehen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -114,4 +110,4 @@ Damit die App zu Teams hinzugefügt werden kann, muss sie zunächst zu allen Web
 
 ## 5. **Weitere Informationen**
 
-Weitere Informationen zur Funktionsweise dieser Anwendung nach der Installation finden Sie [hier](https://support.catenda.com/de/articles/8396496-catenda-sharepoint-anwendung). Weitere Informationen zur Nützlichkeit dieser Anwendung finden Sie [hier](https://support.catenda.com/de/articles/9419678-catenda-sharepoint-haufig-gestellte-fragen).
+Informationen dazu, wie diese Anwendung nach der Installation funktioniert, finden Sie [hier](https://support.catenda.com/de/articles/8396496-catenda-sharepoint-anwendung). Informationen dazu, wie diese Anwendung nützlich sein kann, finden Sie [hier](https://support.catenda.com/de/articles/9419678-catenda-sharepoint-haufig-gestellte-fragen). Alle Catenda-Einstellungen in Microsoft Entra ID finden Sie unter [Catenda und Microsoft Entra ID](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id). Lesen Sie [Problembehandlung für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app), wenn **In Catenda veröffentlichen** nicht funktioniert.

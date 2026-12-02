@@ -1,20 +1,20 @@
 # Organisasjonsalternativer
 
-Det er mulig å be om at følgende alternativer blir satt for organisasjonen din. Disse alternativene vil gjelde for alle prosjekter som eies av organisasjonen.
+Organisasjoner settes opp av Catenda, og alternativene deres endres av Catenda support. Det er mulig å be om at følgende alternativer settes for organisasjonen din. Disse alternativene gjelder for alle prosjekter som eies av organisasjonen.
 
 ## 1. **Profil**
 
-Kontakt støtten gjennom den sorte chatknappen ved siden av profilbildet ditt øverst til høyre, eller på [support@catenda.com](mailto:support@catenda.com) hvis du ønsker å endre navnet på organisasjonen din.
+Kontakt support via den svarte chatknappen ved siden av profilbildet ditt øverst til høyre, eller på [support@catenda.com](mailto:support@catenda.com) hvis du ønsker å endre navnet på organisasjonen din.
 
 ## 2. **Plan**
 
-Kontakt [sales@catenda.com](mailto:sales@catenda.com) for spørsmål om planen din. Planen din avgjør hvor mange prosjekter du kan ha på ethvert tidspunkt i en organisasjon. Planen din avgjør også når nye prosjekter utløper.
+Kontakt [sales@catenda.com](mailto:sales@catenda.com) for spørsmål om abonnementet ditt. Planen din bestemmer hvor mange prosjekter du kan ha til enhver tid i en organisasjon. Planen din bestemmer også når nye prosjekter utløper.
 
 ## 3. **Standarder for nye prosjekter**
 
 ### 3.1 Alternativ for dokumentnedlastingstittel
 
-Alternativet for nedlastingsnavn på dokument bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt [revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654), eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig i kombinasjon med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for med et annet revisjonsnummer hver gang.
+Alternativet for tittel ved nedlasting av dokument bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt [revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654), eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig sammen med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for at et nytt revisjonsnummer brukes hver gang.
 
 Alternativet er ett av standardalternativene for nye prosjekter. Når organisasjonen endrer det, gjelder endringen bare for prosjekter som opprettes etterpå. Eksisterende prosjekter beholder innstillingen de allerede har.
 
@@ -56,19 +56,7 @@ Med alternativet **Revisjonsnavn** beholder en fil som ble lastet opp med et ukl
 
 Karantenebehandling for infiserte filer i eide prosjekter. Hvis et dokument blir funnet infisert, kan det som standard lastes ned. Brukeren vil få en advarsel om at dette dokumentet inneholder et virus. Et alternativ kan settes per organisasjon som gjør at ingen, ikke engang administratorer, vil være i stand til å laste ned infiserte dokumenter.
 
-_Alternativer:_ _Advar ved nedlasting_ - standard
-
-_Blokker nedlasting_
-
-### 3.6 **Modeller som dokumenter**
-
-Hvis denne funksjonen er aktivert, vil alle nye prosjekter som opprettes i organisasjonen ha [Modeller som dokumenter](https://support.catenda.com/nb/articles/8064548-modeller-som-dokumenter)-funksjonen aktivert.
-
-> **Merknad:** 24. november: Denne funksjonen vil bli aktivert for alle nye organisasjoner. Vi vil støtte den gamle visningen i ca. ett år før alle prosjekter blir migrert.
-
-### 3.7 **Alternativ for dokumentopplastingsutkast**
-
-Hvis godkjenningsflyt har blitt aktivert og det er utkaststatuser i dokumentinnstillinger, er avmerking for opplasting som utkast merket som standard ved dokumentopplasting. På forespørsel kan denne avmerkingen settes til å være uavmerket som standard for alle prosjekter i en organisasjon.
+_Alternativer:_ Varsle ved nedlasting - standard Blokker nedlasting
 
 ## 4. **Medlemmer**
 
@@ -76,7 +64,7 @@ Brukere kan legges til som medlemmer eller eiere av en organisasjon.
 
 ### 4.1 **Eiere**
 
-Eiere av organisasjoner kan se en oversikt over organisasjonen i [organisasjonsverktøyet](http://hub.catenda.com/orgs). I dette verktøyet vil de kunne: Flytte prosjekter til andre organisasjoner de eier (Arkiver er ofte separate organisasjoner) Opprette nye prosjekter innenfor organisasjonen hvis planen din tillater det. Slette prosjekter eid av organisasjonen. Legge til organisasjonsmedlemmer i prosjekter uten å invitere dem. Invitere brukere til organisasjonsprosjekter uten å måtte være del av prosjektet. Det anbefales at organisasjonseiere holdes få siden prosjekter ikke trenger å flyttes ofte.
+Eiere av organisasjoner kan se en oversikt over organisasjonen i [organisasjonsverktøyet](http://hub.catenda.com/orgs). I dette verktøyet kan de: Flytte prosjekter til andre organisasjoner de eier (arkiver er ofte egne organisasjoner). Opprette nye prosjekter i organisasjonen hvis planen din tillater det. Slette prosjekter som eies av organisasjonen. Legge til organisasjonens medlemmer i prosjekter uten å invitere dem. Invitere brukere til organisasjonens prosjekter uten å måtte være med i prosjektet. Det anbefales at antallet eiere i organisasjonen holdes lavt, ettersom prosjekter ikke trenger å flyttes ofte.
 
 ### 4.2 **Medlemmer**
 
@@ -86,36 +74,42 @@ Medlemmer av organisasjoner kan enkelt legges til organisasjonenes prosjekter av
 
 ### 5.1 **Krev at alle brukere bruker MFA**
 
-Bedriftskunder kan be om håndhevelse av MFA for brukere som deltar i prosjektene deres. Med dette alternativet er alle brukere pålagt å ha MFA satt opp for å bli med i prosjekter som eies av organisasjonen din.
+Bedriftskunder kan be om håndheving av MFA for brukere som deltar i prosjektene deres. Med dette alternativet må alle brukere ha MFA satt opp for å bli med i prosjekter som eies av organisasjonen din. Et selskap med flere organisasjoner er best tjent med å håndheve MFA i alle, fordi et sett med prosjekter bare er like sikkert som det svakeste leddet.
 
 ### 5.2 **Interne SSO-brukere trenger ikke MFA**
 
-Bedriftskunder kan be om å sette opp [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on). Det er et gebyr knyttet til dette, ettersom det tar våre utviklere en stund å sette opp konfigurasjonen.
+Dette alternativet settes sammen med **Krev at alle brukere har MFA**. Personer som logger inn via [single sign-on (SSO)](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso) på organisasjonens egne domener hopper da over Catenda MFA og logger inn med organisasjonens egen innloggingsprosedyre. Om innloggingen krever MFA, settes i organisasjonens egen identitetsleverandør. Alle andre bruker fortsatt Catenda MFA i organisasjonens prosjekter.
 
-_Hva gjør denne regelen?_ Som standard behandles brukere som logger inn med SSO og brukere som logger inn normalt på samme måte. Hvis MFA håndheves for en organisasjon, må både vanlige brukere og SSO-brukere derfor skrive inn MFA-koden for å logge inn og få tilgang til prosjektet. Hvis dette alternativet er merket av for en organisasjon, trenger SSO-brukere ikke å bruke MFA for å få tilgang til prosjektet. Vanlige brukere måtte fortsatt skrive inn MFA-koden mens SSO-brukere kunne logge inn uten å måtte bruke koden.
+### 5.3 **Krev MFA for ikke-SSO-brukere**
 
-_Hva er SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) gjør det mulig for brukeren å logge inn én gang og få tilgang til tjenester uten å måtte oppgi autentiseringsfaktorer på nytt. Med dette alternativet kan du gjøre det slik at brukere i organisasjonen din ikke må sette opp MFA. Brukere fra andre organisasjoner som er del av organisasjonens prosjekter må fortsatt ha MFA aktivert dersom alternativet ovenfor er aktivert.
+Alle som logger inn med et Catenda-passord bruker Catenda MFA i organisasjonens prosjekter. Alle som logger inn via SSO hopper over Catenda MFA og logger inn med sitt eget selskaps innloggingsprosedyre, enten de er fra organisasjonens egne domener eller fra et annet selskap. Dette alternativet passer for en organisasjon der prosjektene inkluderer personer fra andre selskaper som logger inn via sitt eget selskaps SSO, for eksempel konsulenter eller videreselgere. Ved å velge det stoler organisasjonen på at hvert selskap hvis personer den inviterer til sine prosjekter har MFA satt opp korrekt i sin egen identitetsleverandør. Om disse selskapene krever MFA, og hvordan, er deres egen avgjørelse.
 
-_Oppsett av SSO:_ Det er mulig å sette opp SSO med hvilken som helst SSO-leverandør da det er en standardisert prosess, vennligst finn noen av de vanligste SSO-leverandørene nedenfor:
+Les mer om [hvilket MFA-alternativ som passer til hvilken situasjon](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso#sso-and-mfa).
 
-_Microsoft Active Directory:_ For å konfigurere SSO med Microsoft Active Directory må et nytt Azure Enterprise-program konfigureres i Azure AD-miljøet. Vanligvis er det systemadministratoren for enheten som utfører denne konfigurasjonen. I Azure AD-miljøet må følgende felt fylles ut med SAML-autentisering av systemadministratoren: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) Denne XML-filen er tilgjengelig for nedlasting, men vanligvis bør bare URL-en være limt inn i feltet. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) Denne lenken skal også legges inn i feltet og er ikke tilgjengelig ved å åpne den i en nettleser. Når den er konfigurert, vil identitetsleverandøren utstede en POST-forespørsel til dette endepunktet. Hvis dette endepunktet kalles fra en normal nettleser (GET-forespørsel) eller via en POST-forespørsel uten korrekte data, lastes siden ikke. Innloggings-URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) Dette er påloggingssiden som vil omdirigere til den konfigurerte identitetsleverandøren før tilgang til Catenda gis.
-
-Når det er gjort, må systemadministratoren din komme tilbake til oss med App Federation Metadata URL og Federation Metadata XML for det nye programmet.
-
-**GSuite:** Sett opp SSO som i [denne artikkelen](https://support.google.com/a/answer/12032922?hl=en)
-
-**Testbrukere:** Når SSO-oppsettet er konfigurert, vennligst oppgi en liste over testbrukere som SSO kan aktiveres for først slik at du kan se hvordan SSO vil fungere for dem. Når testbrukerne har blitt testet, kan de resterende brukerne aktiveres.
-
-**Blacklist og Whitelist:** Det er også mulig å konfigurere en blacklist/whitelist: For eksempel: Alle brukere unntatt: X, Y og osv. skal være tillatt å logge inn med SSO, eller, Bare X, Y og osv. skal være tillatt å logge inn med SSO Denne informasjonen må leveres i tillegg til XML-filen som spesifisert ovenfor.
-
-### 5.3 **Deaktiver offentlig delingsfunksjon**
+### 5.4 **Deaktiver offentlig delingsfunksjon**
 
 Dette alternativet lar deg deaktivere den offentlige delingsfunksjonen for alle prosjekter i organisasjonen din. Hvis dette alternativet er aktivert, vil det ikke lenger være mulig å:
 
-- [Aktivere offentlige URL-er for bokmerker](https://support.catenda.com/nb/articles/6423215-offentlige-bokmerker-kort-video).
-- [Aktivere offentlige URL-er for dokumentsamlinger](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
-- [Dele dokumentsamlinger via e-post](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
+- [Aktiver offentlige URL-er for bokmerker](https://support.catenda.com/nb/articles/6423215-offentlige-bokmerker-kort-video).
+- [Aktiver offentlige URL-er for dokumentsamlinger](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
+- [Del dokumentsamlinger via e-post](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
 
-## 6. **Domener**
+### 5.5 **Begrenset SharePoint-tilgang**
+
+Dette alternativet lar [SharePoint-biblioteker](https://support.catenda.com/nb/articles/5744548-sharepoint-bibliotek#restricted-sharepoint-access) i organisasjonens prosjekter koble seg til med begrenset tilgang. Det er tilgjengelig for bedriftskunder. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til, i stedet for alle nettsteder biblioteksopprettesen kan lese. Biblioteksoppretteren limer inn URL-en til SharePoint-nettstedet i stedet for å velge det fra en liste. SharePoint-biblioteker som ble koblet til før alternativet ble satt, må kobles til på nytt av biblioteksoppretteren.
+
+## 6. **Funksjoner per prosjekt**
+
+Noen funksjoner aktiveres for ett enkelt prosjekt i stedet for for hele organisasjonen. Catenda support aktiverer dem.
+
+### 6.1 **Rapportside**
+
+[Rapportsiden](https://support.catenda.com/nb/articles/12303098-rapportsside) er en funksjon på forespørsel. Den aktiveres når organisasjonen som eier prosjektet ber om det, for alle prosjekter, også byggeprosjekter.
+
+### 6.2 **Stedsadministrasjon**
+
+Stedsadministrasjon legger til sider for stedsstrukturer og skjemaer i et prosjekt. Den er beregnet på samskapingspartnere, som hjelper til med å utvikle den, og på personer som har fått tilgang til å prøve den i et demoprosjekt.
+
+## 7. **Domener**
 
 Du kan be om at et domene legges til organisasjonen din. Hvis et domene har blitt registrert med organisasjonen din, vil alternativet "legg til fra domene" vises på brukersiden i organisasjonen din i [organisasjonsverktøyet](http://hub.catenda.com/orgs). Dette lar deg legge til brukere fra organisasjonen din til prosjektene dine uten å måtte invitere dem gjennom [e-postinvitasjoner](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem). Hvis du ikke finner en bruker fra organisasjonen din, er det mest sannsynlig fordi de ikke har opprettet en Catenda-konto ennå og vi har dem ikke i systemet vårt. Brukere fra domenet ditt som ikke har kontoer ennå, må [inviteres](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem) på vanlig måte slik at de kan bli med i prosjektet og lage en konto. Brukere fra domener som ikke har blitt lagt til, må fortsatt inviteres med den vanlige [e-postinvitasjonen](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem).

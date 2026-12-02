@@ -16,13 +16,9 @@ I SharePoint Store vil du også kunne søke i Catenda SharePoint-programmet:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 SharePoint Store-oppføringen kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Vanlige SharePoint-brukere**
 
@@ -30,17 +26,15 @@ Vanlige SharePoint-brukere vil kunne be om at Catenda SharePoint-appen aktiveres
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-_https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx_
-
 ## 2. **SharePoint-administratorer**
 
-Som administrator i et SharePoint-miljø vil du kunne aktivere appen ved å klikke på Legg til apper på området. Her blir du bedt om å bekrefte datatilgang.
+Som administrator i et SharePoint-miljø kan du aktivere appen ved å klikke på Legg til i Apps-nettstedet. Her blir du bedt om å bekrefte datatilgang. _Nødvendig tilgang:_ [SharePoint-administrator](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#sharepoint-administrator) eller Global administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Bekreft datatilgang**
 
-Appen du er i ferd med å aktivere vil ha tilgang til data ved å bruke identiteten til personen som bruker den. Aktiver denne appen bare hvis du stoler på utvikleren eller utgiver. Appen trenger denne tillatelsen for å vite hvilke av brukerens filer som skal publiseres når de velger å publisere dem. Sluttpunktet er: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+Appen du er i ferd med å aktivere får tilgang til data ved å bruke identiteten til personen som bruker den. Aktiver bare denne appen hvis du stoler på utvikleren eller utgiveren. Appen trenger denne tillatelsen for å vite hvilke av brukerens filer som skal publiseres når de velger å publisere dem. Endepunktet er: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API-tilgang**
 
@@ -48,7 +42,7 @@ Hvis API-tilgang ikke hadde blitt aktivert tidligere, må den aktiveres for at p
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Hvis du vil godkjenne API-tilgang, går du til siden for API-tilgang i administrasjonssenteret ditt https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+For å viderefør API-tilgang, gå til siden **API-tilgang** i SharePoint-administrasjonssenteret. Adressen til administrasjonssenteret er organisasjonens egen SharePoint-adresse med `-admin` lagt til etter leietakernavnet.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -72,11 +66,13 @@ Klikk på Fjern i neste meny
 
 Selv om Catenda-programmet kan være aktivert, vil brukere ikke kunne koble til Catenda etter at denne tilgangen har blitt fjernet.
 
+Hvem i organisasjonen som kan bruke appen angis i Microsoft Entra ID, som beskrevet i [Begrens hvem som kan bruke Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen). En sikkerhetsgruppe som er tildelt til appen gir et helt team tilgang samtidig, som beskrevet i [grupper for Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#catenda-sharepoint).
+
 ## 3. **Apptilgjengelighet**
 
 ### 3.1 **Aktiver bare denne appen**
 
-Dette alternativet aktiverer appen for SharePoint-miljøet, som gjør at områdeeiere i miljøet ditt kan legge til appen på sin fra siden Mine apper. Appen gjør ingenting før den legges til på et område. Selv om dette alternativet er bra, kan det være forvirrende for brukere hvis du vil ha bedre kontroll over hvilke områder brukere kan publisere dokumenter til Catenda fra, siden noen områder har publiseringsalternativet mens andre ikke har det. For enda mer kontroll kan du aktivere [områdesamlingappkatalogen](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog), som lar deg velge hvilke apper områdeeier kan installere. Med dette alternativet vil appen heller ikke være aktivert som standard på nye områder, noe som betyr at det er mer arbeid å konfigurere et nytt område når det opprettes.
+Dette alternativet aktiverer appen for SharePoint-miljøet, slik at nettstedeiere i miljøet kan legge den til på sine nettsteder fra siden Mine apper. Appen gjør ingenting før den er lagt til på et nettsted. Selv om dette alternativet er nyttig, kan det skape forvirring for brukerne hvis noen nettsteder har muligheten til å publisere, mens andre ikke har det. For enda mer kontroll kan du aktivere [nettstedssamlingens app-katalog](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog), som lar deg velge hvilke apper nettstedeiere kan installere. Med dette alternativet vil appen heller ikke være aktivert som standard på nye nettsteder, noe som betyr at det er mer arbeid å konfigurere et nytt nettsted når det opprettes.
 
 ### 3.2 **Aktiver denne appen og legg den til på alle områder**
 
@@ -88,7 +84,7 @@ Med dette alternativet vil appen også legges til i Teams. Dette gjør det mulig
 
 ## 4. **Administrer apper**
 
-Etter at appen er aktivert, vil SharePoint-administratorer kunne se appen din i området Administrer apper. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Etter at appen er aktivert, vil SharePoint-administratorer kunne se appen i området Administrer apper.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -114,4 +110,4 @@ For at appen skal legges til i Teams, må den først legges til på alle område
 
 ## 5. **Videre lesning**
 
-Se [her](https://support.catenda.com/nb/articles/8396496-catenda-sharepoint-applikasjon) for informasjon om hvordan dette programmet fungerer etter at det er installert. Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan dette programmet kan være nyttig.
+Se [her](https://support.catenda.com/nb/articles/8396496-catenda-sharepoint-applikasjon) for informasjon om hvordan denne applikasjonen fungerer etter at den er installert. Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan denne applikasjonen kan være nyttig. Se [Catenda og Microsoft Entra ID](https://support.catenda.com/nb/articles/18706834-catenda-og-microsoft-entra-id) for alle Catenda-innstillinger i Microsoft Entra ID. Se [Feilsøk Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen) når **Publiser til Catenda** ikke fungerer.

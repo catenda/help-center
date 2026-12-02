@@ -16,13 +16,9 @@ Dette vil ta deg til området Mine apper i SharePoint-appbutikken din der du kan
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 Du kan også klikke på appnavnet for å få mer informasjon om appen og legge til appen fra siden med lagringoppføringen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Klassisk opplevelse**
 
@@ -30,19 +26,13 @@ For de som er mer kjent med den klassiske SharePoint-opplevelsen, vil du kunne l
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 Dette vil ta deg til området Dine apper i områdeinnholdet ditt som kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 Hvis du klikker på appen på denne siden, blir den lagt til på områddet ditt. Hvis du klikker på Appdetaljer, blir du tatt til den klassiske SharePoint Store-oppføringen som kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Hvis du klikker på "Be om det" på denne siden, blir appen lagt til på områddet ditt.
 
@@ -52,17 +42,17 @@ Rett etter at du har lagt til Catenda Sharepoint-appen, vil den vises som et ned
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **Hva du bør spørre IT-teamet om**
 
-## 3. **Fjerne appen**
+Når du legger til appen på et nettsted, vises knappen **Publiser til Catenda**. For at knappen skal fungere, må IT-teamet i organisasjonen også ha viderført API-tilgangen til appen og tillatt nettstedets brukere å bruke appen i Microsoft Entra ID. Den raskeste måten er en sikkerhetsgruppe for nettstedets brukere, som beskrevet i [grupper for Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#catenda-sharepoint). En tekst som kan sendes til dem finnes i [Tekst til å sende til IT-teamet](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen#text-to-send-to-the-it-team).
 
-### 3.1 **Ny opplevelse**
+## 4. **Fjerne appen**
+
+### 4.1 **Ny opplevelse**
 
 I fremtiden vil det være mulig å fjerne appen fra et område fra hamburgermenyen på siden områdeinnholdet på siden din.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 For øyeblikket er det bare mulig å fjerne appen i den gamle opplevelsen.
 
@@ -72,13 +62,11 @@ Klikk på "Tilbake til klassisk SharePoint" eller finn den eldre opplevelsen mot
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Gammel opplevelse**
+### 4.2 **Gammel opplevelse**
 
 For å fjerne Catenda-appen, holder du musen over appelementet på siden Områdeinnhold. Klikk på de tre prikkene som vises øverst til høyre for appen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 I menyen som dukker opp, klikker du på fjern og appen fjernes fra områddet.
 

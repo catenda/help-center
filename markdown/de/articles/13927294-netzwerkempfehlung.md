@@ -19,10 +19,10 @@ Benutzer, die auf Catenda Hub hinter einer Firewall, einem Proxy oder einem ande
 (`*` bedeutet DNS-Wildcard und `.` ist ein Domänenebenen-Trennzeichen, behandeln Sie das Folgende nicht als Regexes).
 
 - Catenda-Domänen:
-    - `catenda.com`
-    - `*.catenda.com`
-        - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
-    - `*.*.catenda.com`
+  - `catenda.com`
+  - `*.catenda.com`
+    - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
+  - `*.*.catenda.com`
 
 Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine Probleme mit weiteren Subdomänen wie `*.*.*.catenda.com` haben, aber falls doch, könnte es einfacher sein, alles von `catenda.com` zuzulassen
 
@@ -41,35 +41,44 @@ Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine 
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365-Bearbeitung** Für das Bearbeiten von Word-, Excel- und PowerPoint-Dateien in Catenda Hub sind außerdem die folgenden Microsoft-Domains erforderlich.
+
+- `login.microsoftonline.com`<br>Anmeldung mit dem Microsoft 365-Arbeitskonto.
+- `*.officeapps.live.com`<br>Die Editoren für Word, Excel und PowerPoint.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** Wenn Sie beabsichtigen, Catenda Hub nur über eines unserer Plugins zu nutzen, sind dies die einzigen Domänen, die Sie durch Ihre Firewall zulassen müssen.
 
 - Für die Authentifizierung von Plugins und Integrationen
-    - `hub.catenda.com`
-    - `api.catenda.com `
-    - `bimsync.com`
-    - `api.bimsync.com`
+  - `hub.catenda.com`
+  - `api.catenda.com `
+  - `bimsync.com`
+  - `api.bimsync.com`
 - Zur Verwendung von Plugins
-    - Revit-Plugin
-        - [`https://revit.plugins.catenda.com`](https://revit.plugins.catenda.com)
-        - [`https://revit.plugins.bimsync.com`](https://revit.plugins.bimsync.com)
-    - Archicad-Plugin
-        - [`https://archicad.plugins.catenda.com`](https://archicad.plugins.catenda.com)
-        - [`https://archicad.plugins.bimsync.com`](https://archicad.plugins.bimsync.com)
-    - Navisworks-Plugin
-        - [`https://navisworks.plugins.catenda.com`](https://navisworks.plugins.catenda.com)
-        - [`https://navisworks.plugins.bimsync.com`](https://navisworks.plugins.bimsync.com)
-    - Tekla-Plugin
-        - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
-        - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Zur Verwendung von Plugins und Integrationen, die Themen verwenden, die [hier](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen) aufgelistet sind
-    - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-    - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+  - Revit-Plugin
+    - [`https://revit.plugins.catenda.com`](https://revit.plugins.catenda.com)
+    - [`https://revit.plugins.bimsync.com`](https://revit.plugins.bimsync.com)
+  - Archicad-Plugin
+    - [`https://archicad.plugins.catenda.com`](https://archicad.plugins.catenda.com)
+    - [`https://archicad.plugins.bimsync.com`](https://archicad.plugins.bimsync.com)
+  - Navisworks-Plugin
+    - [`https://navisworks.plugins.catenda.com`](https://navisworks.plugins.catenda.com)
+    - [`https://navisworks.plugins.bimsync.com`](https://navisworks.plugins.bimsync.com)
+  - Tekla-Plugin
+    - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
+    - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
+- Für Solibri, das Themen und Dokumente synchronisiert<br>Andere [Plugins und Integrationen, die Themen oder Dokumente synchronisieren](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen) können diese ebenfalls benötigen.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Themen über BCF und Dokumente über OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Auswahl von Dokumenten, wodurch Catenda Hub im Browser geöffnet wird.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Themen, für Verbindungen, die mit der älteren Adresse eingerichtet wurden.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Dokumente, für Verbindungen, die mit der älteren Adresse eingerichtet wurden.
 
 ## 3. **Portkonfiguration**
 
 ### 3.1 **Port 80**
 
-Dieser Port ist optional, wird aber für das beste Browsererlebnis empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die versuchen, eine Anfrage auf Port 80 zu stellen, werden umgeleitet, um den entsprechenden verschlüsselten Aufruf auf Port 443 zu tätigen.
+Dieser Port ist optional, wird aber für das beste Benutzererlebnis im Browser empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die eine Anfrage an Port 80 senden, werden auf die entsprechende verschlüsselte Anfrage an Port 443 umgeleitet.
 
 ### 3.2 **Port 443**
 

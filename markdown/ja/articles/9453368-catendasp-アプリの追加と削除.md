@@ -16,13 +16,9 @@ Catenda SharePoint アプリケーションは、SharePoint 管理者がテナ�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 アプリ名をクリックしてアプリに関する詳細情報を取得し、ストア エントリ ページからアプリを追加することもできます：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **クラシック エクスペリエンス**
 
@@ -30,19 +26,13 @@ https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/ap
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 これにより、サイト コンテンツの [アプリ] エリアに移動します。以下のような表示になります：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 このページでアプリをクリックするとサイトに追加されます。[アプリの詳細] をクリックすると、クラシック SharePoint ストア エントリに移動します。以下のような表示になります：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 このページの [要求] をクリックするとアプリがサイトに追加されます。
 
@@ -52,17 +42,17 @@ Catenda SharePoint アプリを追加した直後、サイト コンテンツ内
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **IT チームに確認する内容**
 
-## 3. **アプリの削除**
+アプリをサイトに追加すると、**Catenda に公開** ボタンが表示されます。このボタンを機能させるには、組織の IT チームがアプリの API アクセスを承認し、サイトのユーザーが Microsoft Entra ID でアプリを使用できるように許可している必要があります。最も手早い方法は、サイトのユーザー向けのセキュリティ グループを使用することです。詳細は[Catenda SharePoint アプリのグループ](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#catenda-sharepoint)を参照してください。IT チームに送るテキストは[IT チームに送るテキスト](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング#text-to-send-to-the-it-team)にあります。
 
-### 3.1 **新しいエクスペリエンス**
+## 4. **アプリの削除**
+
+### 4.1 **新しいエクスペリエンス**
 
 将来的には、ページのサイト コンテンツ セクションのハンバーガー メニューからサイトのアプリを削除することが可能になります。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 現在は、旧エクスペリエンスでのみアプリの削除が可能です。
 
@@ -72,13 +62,11 @@ https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.asp
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **旧エクスペリエンス**
+### 4.2 **旧エクスペリエンス**
 
 Catenda アプリを削除するには、[サイト コンテンツ] ページのアプリ アイテムの上にマウスを置きます。アプリの右上に表示される 3 つのドットをクリックします。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 表示されるメニューで [削除] をクリックするとアプリがサイトから削除されます。
 

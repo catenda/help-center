@@ -1569,7 +1569,7 @@ Noen elementer blir påkrevd når et annet element er merket av, som notatet ove
 
 ### 5.1 **Modeller (uten revisjoner)**
 
-Modellene fra malprosjektet kopieres uten revisjonene, så de er tomme og klare til å motta nye revisjoner. _Valg:_ Valgfritt
+Modellene i malprosjektet kopieres uten revisjonene, slik at de er tomme og klare til å motta nye revisjoner. Dokumenter uten revisjoner som er koblet til disse modellene, kopieres sammen med dem. _Valg:_ Valgfritt
 
 ### 5.2 **Merkelapper**
 
@@ -1589,7 +1589,7 @@ Sakslistene fra malprosjektet kopieres med statusene og typene, men uten saker, 
 
 ### 5.6 **Mappestruktur**
 
-Navnene og strukturen på mappene i malprosjektet kopieres uten dokumentene. _Tilgang påkrevd:_ Full tilgang til malprosjektet _Valg:_ Valgfritt
+Navnene og strukturen til mappene i malprosjektet kopieres uten dokumentene. [Tomme dokumenter](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_9315fd3ce5) som ikke er koblet til en modell, kopieres heller ikke. Tomme dokumenter som er koblet til en modell, kopieres bare når **Modeller (uten revisjoner)** er valgt. _Tilgang kreves:_ Full tilgang til malprosjektet _Valg:_ Valgfritt
 
 ### 5.7 **Dokumentstatuskonfigurasjon**
 
@@ -1612,7 +1612,7 @@ Når dette alternativet er uavmerket, får det nye prosjektet standardtilgangen 
 
 ### 5.9 **Egendefinerte felt, navnekonvensjoner og QR-kode**
 
-[Mappeinnstillingene](https://support.catenda.com/nb/articles/12302595-mappekonfigurasjon-dokumentinnstillinger) fra malprosjektet kopieres: egendefinerte felt, navnekonvensjoner og QR-kodestemplingsinnstillinger. Egendefinerte felt kan vises i problemer og brukes i navnekonvensjoner. _Valg:_ Valgfritt
+[Mappekonfigurasjonen](https://support.catenda.com/nb/articles/12302595-mappekonfigurasjon-dokumentinnstillinger) i malprosjektet kopieres: egendefinerte felt, navnekonvensjoner og innstillinger for QR-kodestempling. Egendefinerte felt kan vises i saker og brukes i navnekonvensjoner. _Valg:_ Valgfritt
 
 ### 5.10 **Saksmaler**
 
@@ -1672,21 +1672,21 @@ Når teamet er opprettet, åpnes [team-innholdssiden](https://support.catenda.co
 
 # Organisasjonsalternativer
 
-Det er mulig å be om at følgende alternativer blir satt for organisasjonen din. Disse alternativene vil gjelde for alle prosjekter som eies av organisasjonen.
+Organisasjoner settes opp av Catenda, og alternativene deres endres av Catenda support. Det er mulig å be om at følgende alternativer settes for organisasjonen din. Disse alternativene gjelder for alle prosjekter som eies av organisasjonen.
 
 ## 1. **Profil**
 
-Kontakt støtten gjennom den sorte chatknappen ved siden av profilbildet ditt øverst til høyre, eller på [support@catenda.com](mailto:support@catenda.com) hvis du ønsker å endre navnet på organisasjonen din.
+Kontakt support via den svarte chatknappen ved siden av profilbildet ditt øverst til høyre, eller på [support@catenda.com](mailto:support@catenda.com) hvis du ønsker å endre navnet på organisasjonen din.
 
 ## 2. **Plan**
 
-Kontakt [sales@catenda.com](mailto:sales@catenda.com) for spørsmål om planen din. Planen din avgjør hvor mange prosjekter du kan ha på ethvert tidspunkt i en organisasjon. Planen din avgjør også når nye prosjekter utløper.
+Kontakt [sales@catenda.com](mailto:sales@catenda.com) for spørsmål om abonnementet ditt. Planen din bestemmer hvor mange prosjekter du kan ha til enhver tid i en organisasjon. Planen din bestemmer også når nye prosjekter utløper.
 
 ## 3. **Standarder for nye prosjekter**
 
 ### 3.1 Alternativ for dokumentnedlastingstittel
 
-Alternativet for nedlastingsnavn på dokument bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt [revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654), eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig i kombinasjon med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for med et annet revisjonsnummer hver gang.
+Alternativet for tittel ved nedlasting av dokument bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt [revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654), eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig sammen med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for at et nytt revisjonsnummer brukes hver gang.
 
 Alternativet er ett av standardalternativene for nye prosjekter. Når organisasjonen endrer det, gjelder endringen bare for prosjekter som opprettes etterpå. Eksisterende prosjekter beholder innstillingen de allerede har.
 
@@ -1728,19 +1728,7 @@ Med alternativet **Revisjonsnavn** beholder en fil som ble lastet opp med et ukl
 
 Karantenebehandling for infiserte filer i eide prosjekter. Hvis et dokument blir funnet infisert, kan det som standard lastes ned. Brukeren vil få en advarsel om at dette dokumentet inneholder et virus. Et alternativ kan settes per organisasjon som gjør at ingen, ikke engang administratorer, vil være i stand til å laste ned infiserte dokumenter.
 
-_Alternativer:_ _Advar ved nedlasting_ - standard
-
-_Blokker nedlasting_
-
-### 3.6 **Modeller som dokumenter**
-
-Hvis denne funksjonen er aktivert, vil alle nye prosjekter som opprettes i organisasjonen ha [Modeller som dokumenter](https://support.catenda.com/nb/articles/8064548-modeller-som-dokumenter)-funksjonen aktivert.
-
-> **Merknad:** 24. november: Denne funksjonen vil bli aktivert for alle nye organisasjoner. Vi vil støtte den gamle visningen i ca. ett år før alle prosjekter blir migrert.
-
-### 3.7 **Alternativ for dokumentopplastingsutkast**
-
-Hvis godkjenningsflyt har blitt aktivert og det er utkaststatuser i dokumentinnstillinger, er avmerking for opplasting som utkast merket som standard ved dokumentopplasting. På forespørsel kan denne avmerkingen settes til å være uavmerket som standard for alle prosjekter i en organisasjon.
+_Alternativer:_ Varsle ved nedlasting - standard Blokker nedlasting
 
 ## 4. **Medlemmer**
 
@@ -1748,7 +1736,7 @@ Brukere kan legges til som medlemmer eller eiere av en organisasjon.
 
 ### 4.1 **Eiere**
 
-Eiere av organisasjoner kan se en oversikt over organisasjonen i [organisasjonsverktøyet](http://hub.catenda.com/orgs). I dette verktøyet vil de kunne: Flytte prosjekter til andre organisasjoner de eier (Arkiver er ofte separate organisasjoner) Opprette nye prosjekter innenfor organisasjonen hvis planen din tillater det. Slette prosjekter eid av organisasjonen. Legge til organisasjonsmedlemmer i prosjekter uten å invitere dem. Invitere brukere til organisasjonsprosjekter uten å måtte være del av prosjektet. Det anbefales at organisasjonseiere holdes få siden prosjekter ikke trenger å flyttes ofte.
+Eiere av organisasjoner kan se en oversikt over organisasjonen i [organisasjonsverktøyet](http://hub.catenda.com/orgs). I dette verktøyet kan de: Flytte prosjekter til andre organisasjoner de eier (arkiver er ofte egne organisasjoner). Opprette nye prosjekter i organisasjonen hvis planen din tillater det. Slette prosjekter som eies av organisasjonen. Legge til organisasjonens medlemmer i prosjekter uten å invitere dem. Invitere brukere til organisasjonens prosjekter uten å måtte være med i prosjektet. Det anbefales at antallet eiere i organisasjonen holdes lavt, ettersom prosjekter ikke trenger å flyttes ofte.
 
 ### 4.2 **Medlemmer**
 
@@ -1758,37 +1746,43 @@ Medlemmer av organisasjoner kan enkelt legges til organisasjonenes prosjekter av
 
 ### 5.1 **Krev at alle brukere bruker MFA**
 
-Bedriftskunder kan be om håndhevelse av MFA for brukere som deltar i prosjektene deres. Med dette alternativet er alle brukere pålagt å ha MFA satt opp for å bli med i prosjekter som eies av organisasjonen din.
+Bedriftskunder kan be om håndheving av MFA for brukere som deltar i prosjektene deres. Med dette alternativet må alle brukere ha MFA satt opp for å bli med i prosjekter som eies av organisasjonen din. Et selskap med flere organisasjoner er best tjent med å håndheve MFA i alle, fordi et sett med prosjekter bare er like sikkert som det svakeste leddet.
 
 ### 5.2 **Interne SSO-brukere trenger ikke MFA**
 
-Bedriftskunder kan be om å sette opp [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on). Det er et gebyr knyttet til dette, ettersom det tar våre utviklere en stund å sette opp konfigurasjonen.
+Dette alternativet settes sammen med **Krev at alle brukere har MFA**. Personer som logger inn via [single sign-on (SSO)](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso) på organisasjonens egne domener hopper da over Catenda MFA og logger inn med organisasjonens egen innloggingsprosedyre. Om innloggingen krever MFA, settes i organisasjonens egen identitetsleverandør. Alle andre bruker fortsatt Catenda MFA i organisasjonens prosjekter.
 
-_Hva gjør denne regelen?_ Som standard behandles brukere som logger inn med SSO og brukere som logger inn normalt på samme måte. Hvis MFA håndheves for en organisasjon, må både vanlige brukere og SSO-brukere derfor skrive inn MFA-koden for å logge inn og få tilgang til prosjektet. Hvis dette alternativet er merket av for en organisasjon, trenger SSO-brukere ikke å bruke MFA for å få tilgang til prosjektet. Vanlige brukere måtte fortsatt skrive inn MFA-koden mens SSO-brukere kunne logge inn uten å måtte bruke koden.
+### 5.3 **Krev MFA for ikke-SSO-brukere**
 
-_Hva er SSO?_ [Single Sign-On](https://en.wikipedia.org/wiki/Single_sign-on) gjør det mulig for brukeren å logge inn én gang og få tilgang til tjenester uten å måtte oppgi autentiseringsfaktorer på nytt. Med dette alternativet kan du gjøre det slik at brukere i organisasjonen din ikke må sette opp MFA. Brukere fra andre organisasjoner som er del av organisasjonens prosjekter må fortsatt ha MFA aktivert dersom alternativet ovenfor er aktivert.
+Alle som logger inn med et Catenda-passord bruker Catenda MFA i organisasjonens prosjekter. Alle som logger inn via SSO hopper over Catenda MFA og logger inn med sitt eget selskaps innloggingsprosedyre, enten de er fra organisasjonens egne domener eller fra et annet selskap. Dette alternativet passer for en organisasjon der prosjektene inkluderer personer fra andre selskaper som logger inn via sitt eget selskaps SSO, for eksempel konsulenter eller videreselgere. Ved å velge det stoler organisasjonen på at hvert selskap hvis personer den inviterer til sine prosjekter har MFA satt opp korrekt i sin egen identitetsleverandør. Om disse selskapene krever MFA, og hvordan, er deres egen avgjørelse.
 
-_Oppsett av SSO:_ Det er mulig å sette opp SSO med hvilken som helst SSO-leverandør da det er en standardisert prosess, vennligst finn noen av de vanligste SSO-leverandørene nedenfor:
+Les mer om [hvilket MFA-alternativ som passer til hvilken situasjon](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso#sso-and-mfa).
 
-_Microsoft Active Directory:_ For å konfigurere SSO med Microsoft Active Directory må et nytt Azure Enterprise-program konfigureres i Azure AD-miljøet. Vanligvis er det systemadministratoren for enheten som utfører denne konfigurasjonen. I Azure AD-miljøet må følgende felt fylles ut med SAML-autentisering av systemadministratoren: Entity ID: [https://hub.catenda.com/metadata.xml](https://hub.catenda.com/metadata.xml) Denne XML-filen er tilgjengelig for nedlasting, men vanligvis bør bare URL-en være limt inn i feltet. Assertion Consumer Service (ACS) URL: [https://hub.catenda.com/sso/saml/v2/attribute](https://hub.catenda.com/sso/saml/v2/attribute) Denne lenken skal også legges inn i feltet og er ikke tilgjengelig ved å åpne den i en nettleser. Når den er konfigurert, vil identitetsleverandøren utstede en POST-forespørsel til dette endepunktet. Hvis dette endepunktet kalles fra en normal nettleser (GET-forespørsel) eller via en POST-forespørsel uten korrekte data, lastes siden ikke. Innloggings-URL [https://hub.catenda.com/signin](https://hub.catenda.com/signin) Dette er påloggingssiden som vil omdirigere til den konfigurerte identitetsleverandøren før tilgang til Catenda gis.
-
-Når det er gjort, må systemadministratoren din komme tilbake til oss med App Federation Metadata URL og Federation Metadata XML for det nye programmet.
-
-**GSuite:** Sett opp SSO som i [denne artikkelen](https://support.google.com/a/answer/12032922?hl=en)
-
-**Testbrukere:** Når SSO-oppsettet er konfigurert, vennligst oppgi en liste over testbrukere som SSO kan aktiveres for først slik at du kan se hvordan SSO vil fungere for dem. Når testbrukerne har blitt testet, kan de resterende brukerne aktiveres.
-
-**Blacklist og Whitelist:** Det er også mulig å konfigurere en blacklist/whitelist: For eksempel: Alle brukere unntatt: X, Y og osv. skal være tillatt å logge inn med SSO, eller, Bare X, Y og osv. skal være tillatt å logge inn med SSO Denne informasjonen må leveres i tillegg til XML-filen som spesifisert ovenfor.
-
-### 5.3 **Deaktiver offentlig delingsfunksjon**
+### 5.4 **Deaktiver offentlig delingsfunksjon**
 
 Dette alternativet lar deg deaktivere den offentlige delingsfunksjonen for alle prosjekter i organisasjonen din. Hvis dette alternativet er aktivert, vil det ikke lenger være mulig å:
 
-- [Aktivere offentlige URL-er for bokmerker](https://support.catenda.com/nb/articles/6423215-offentlige-bokmerker-kort-video).
-- [Aktivere offentlige URL-er for dokumentsamlinger](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
-- [Dele dokumentsamlinger via e-post](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
+- [Aktiver offentlige URL-er for bokmerker](https://support.catenda.com/nb/articles/6423215-offentlige-bokmerker-kort-video).
+- [Aktiver offentlige URL-er for dokumentsamlinger](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
+- [Del dokumentsamlinger via e-post](https://support.catenda.com/nb/articles/6344318-samlingside#h_c1e1a2a402).
 
-## 6. **Domener**
+### 5.5 **Begrenset SharePoint-tilgang**
+
+Dette alternativet lar [SharePoint-biblioteker](https://support.catenda.com/nb/articles/5744548-sharepoint-bibliotek#restricted-sharepoint-access) i organisasjonens prosjekter koble seg til med begrenset tilgang. Det er tilgjengelig for bedriftskunder. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til, i stedet for alle nettsteder biblioteksopprettesen kan lese. Biblioteksoppretteren limer inn URL-en til SharePoint-nettstedet i stedet for å velge det fra en liste. SharePoint-biblioteker som ble koblet til før alternativet ble satt, må kobles til på nytt av biblioteksoppretteren.
+
+## 6. **Funksjoner per prosjekt**
+
+Noen funksjoner aktiveres for ett enkelt prosjekt i stedet for for hele organisasjonen. Catenda support aktiverer dem.
+
+### 6.1 **Rapportside**
+
+[Rapportsiden](https://support.catenda.com/nb/articles/12303098-rapportsside) er en funksjon på forespørsel. Den aktiveres når organisasjonen som eier prosjektet ber om det, for alle prosjekter, også byggeprosjekter.
+
+### 6.2 **Stedsadministrasjon**
+
+Stedsadministrasjon legger til sider for stedsstrukturer og skjemaer i et prosjekt. Den er beregnet på samskapingspartnere, som hjelper til med å utvikle den, og på personer som har fått tilgang til å prøve den i et demoprosjekt.
+
+## 7. **Domener**
 
 Du kan be om at et domene legges til organisasjonen din. Hvis et domene har blitt registrert med organisasjonen din, vil alternativet "legg til fra domene" vises på brukersiden i organisasjonen din i [organisasjonsverktøyet](http://hub.catenda.com/orgs). Dette lar deg legge til brukere fra organisasjonen din til prosjektene dine uten å måtte invitere dem gjennom [e-postinvitasjoner](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem). Hvis du ikke finner en bruker fra organisasjonen din, er det mest sannsynlig fordi de ikke har opprettet en Catenda-konto ennå og vi har dem ikke i systemet vårt. Brukere fra domenet ditt som ikke har kontoer ennå, må [inviteres](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem) på vanlig måte slik at de kan bli med i prosjektet og lage en konto. Brukere fra domener som ikke har blitt lagt til, må fortsatt inviteres med den vanlige [e-postinvitasjonen](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem).
 
@@ -2372,6 +2366,87 @@ Hvis du har aktivert e-postvarsel, vil disse varslene også bli sendt til deg en
 ## 3. **Varselinnstillinger**
 
 Du finner [innstillinger for varsel](https://support.catenda.com/nb/articles/8272435-innstillinger-for-varsler) som en underside til siden for varsel.
+
+# Single sign-on (SSO)
+
+> Hvordan personer logger på Catenda Hub via identitetsleverandøren til sitt selskap, hvordan SSO settes opp, og hvordan SSO og MFA fungerer sammen i en Catenda-organisasjons prosjekter.
+
+Med single sign-on (SSO) logger personer på Catenda Hub med sin selskapskonto i stedet for et Catenda-passord. Selskapets identitetsleverandør, som Microsoft Entra ID eller Google Workspace, bekrefter hvem de er. SSO er tilgjengelig for bedriftskunder.
+
+To ting blir lett blandet sammen i denne artikkelen. **Selskapet** er e-postdomenet en person logger på med, og dets identitetsleverandør. **Catenda-organisasjonen** er den som eier prosjekter i Catenda Hub, og reglene gjelder for alle i disse prosjektene. SSO hører til selskapet, mens MFA-reglene hører til Catenda-organisasjonen.
+
+## 1. **Logge på med SSO**
+
+SSO settes opp per e-postdomene, for alle på det eller for [noen av personene på det](#test-users-and-who-uses-sso). Når en slik person skriver inn e-postadressen sin på [innloggingssiden](https://support.catenda.com/nb/articles/7891486-paloggingsside), forsvinner passordfeltet. Catenda Hub viser **Denne kontoen bruker SSO. Klikk på Fortsett for å logge på.** **Fortsett** åpner selskapets egen innloggingsside, og etter innlogging der er personen tilbake i Catenda Hub.
+
+En person logger på én gang per nettleserøkt. Når de har logget på med selskapskontoen sin, selv i et annet program, åpnes Catenda Hub med en gang uten at de må oppgi passordet igjen. Etter at nettleseren er lukket og åpnet igjen, må de logge på én gang til.
+
+Identitetsleverandøren sender e-postadressen til personen til Catenda Hub. Denne adressen må være helt lik e-postadressen til Catenda-kontoen. Når selskapet endrer en persons e-postadresse eller domene, må Catenda-kontoen endres tilsvarende.
+
+### 1.1 **Personer fra andre selskaper**
+
+Catenda-prosjekter inkluderer ofte personer fra andre selskaper. Hver person logger på slik deres eget selskap er satt opp: via sitt eget selskaps SSO når de har det, og med Catenda-passordet sitt ellers. En invitasjon til et prosjekt endrer ikke hvordan en person logger på.
+
+## 2. **Brukerkontoer**
+
+Catenda Hub har sin egen liste over brukerkontoer, og SSO bruker kontoen som har samme e-postadresse.
+
+### 2.1 **Uten SCIM**
+
+En person som ikke har en Catenda-konto ennå, oppretter en på vanlig måte første gang, med brukernavn og passord. Fra neste innlogging logger de på via SSO. Organisasjonseiere kan legge til selskapets brukere i organisasjonens prosjekter fra [brukersiden](https://support.catenda.com/nb/articles/8508311-brukersiden-organisasjonsverktoy).
+
+### 2.2 **Med SCIM**
+
+SCIM lar selskapets identitetsleverandør opprette, oppdatere og fjerne Catenda-kontoene selv, via Catendas SCIM-API. Kontoen finnes da allerede første gang en person logger på, slik at de går rett via SSO. Når noen slutter i selskapet, fjerner en fjerning i identitetsleverandøren også tilgangen deres til Catenda. SCIM er knyttet til en Catenda-organisasjon, og domenene den administrerer tilhører den organisasjonen. SCIM-API-et er beskrevet for utviklere på [developers.catenda.com](https://developers.catenda.com/).
+
+Les mer om [innlogging og SCIM med Microsoft Entra ID](https://support.catenda.com/nb/articles/18706834-catenda-og-microsoft-entra-id#users-in-catenda).
+
+## 3. **SSO og MFA**
+
+En Catenda-organisasjon kan kreve multifaktorautentisering (MFA) i prosjektene den eier. Regelen gjelder alle som åpner disse prosjektene, inkludert personer fra andre selskaper. Personer som logger på via SSO bruker sitt eget selskaps egne innloggingsprosedyre. Om denne innloggingen krever MFA, bestemmes av selskapet deres, i identitetsleverandøren deres.
+
+De tre MFA-alternativene er [organisasjonsalternativer](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#project-owner-rules) som Catenda support setter etter forespørsel fra organisasjonen.
+
+### 3.1 **Håndhev at alle brukere må ha MFA**
+
+Alle som åpner organisasjonens prosjekter bruker Catenda MFA. Dette alternativet passer for en organisasjon der alle i prosjektene logger på med et Catenda-passord.
+
+### 3.2 **Interne SSO-brukere trenger ikke MFA**
+
+Dette alternativet settes sammen med **Håndhev at alle brukere må ha MFA**. Personer som logger på via SSO på organisasjonens egne domener hopper da over Catenda MFA og logger på med organisasjonens egen innloggingsprosedyre. Om denne innloggingen krever MFA, settes i organisasjonens egen identitetsleverandør. Alle andre bruker Catenda MFA. Dette alternativet passer for en organisasjon med egen SSO, der ingen fra et annet selskap logger på via SSO i prosjektene.
+
+### 3.3 **Krev MFA for brukere som ikke bruker SSO**
+
+Alle som logger på med et Catenda-passord bruker Catenda MFA. Alle som logger på via SSO hopper over Catenda MFA og logger på med sitt eget selskaps innloggingsprosedyre, enten de er fra organisasjonens egne domener eller fra et annet selskap. Dette alternativet passer for en organisasjon der prosjektene inkluderer personer fra andre selskaper, for eksempel konsulenter eller forhandlere, som logger på via sitt eget selskaps SSO. Ved å velge det stoler organisasjonen på at hvert selskap den inviterer personer fra til prosjektene, har MFA riktig satt opp i sin egen identitetsleverandør. Om disse selskapene krever MFA, og hvordan, er deres egen beslutning.
+
+> **Viktig:** Før MFA kreves, kontroller om organisasjonens prosjekter inkluderer personer som logger på via et annet selskaps SSO. Disse personene beholder tilgangen sin til prosjektene med **Krev MFA for brukere som ikke bruker SSO**.
+
+## 4. **Sette opp SSO**
+
+SSO settes opp for bedriftskunder etter forespørsel, ved å kontakte Catenda support. Det fungerer med alle identitetsleverandører som støtter SAML, standarden for SSO.
+
+### 4.1 **Microsoft Entra ID**
+
+Microsoft Entra ID er det nye navnet på Azure Active Directory (Azure AD). Selskapets administrator oppretter en bedriftsapplikasjon for Catenda i Microsoft Entra ID, med SAML-innlogging og disse verdiene:
+
+- **Entity ID:** `https://hub.catenda.com/metadata.xml`
+- **Assertion Consumer Service (ACS) URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
+- **Innlogging-URL:** `https://hub.catenda.com/signin`
+
+ACS-URL-en godtar bare innloggingsdata fra identitetsleverandøren, så den viser en feil når den åpnes i en nettleser. Administratoren sender deretter Catenda support **App Federation Metadata URL** og **Federation Metadata XML** for den nye applikasjonen.
+
+### 4.2 **Google Workspace**
+
+SSO med Google Workspace settes opp slik Google beskriver i [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+
+### 4.3 **Testbrukere og hvem som bruker SSO**
+
+SSO slås først på for en liste med testbrukere. Når de har logget på vellykket, slås det på for resten av selskapet.
+
+SSO kan også begrenses, med en av disse listene sendt sammen med metadataene:
+
+- **Tillatelsesliste:** bare personene på listen logger på med SSO.
+- **Blokkeringsliste:** alle på domenet logger på med SSO, unntatt personene på listen.
 
 # Teamside
 
@@ -3887,13 +3962,9 @@ I SharePoint Store vil du også kunne søke i Catenda SharePoint-programmet:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 SharePoint Store-oppføringen kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Vanlige SharePoint-brukere**
 
@@ -3901,17 +3972,15 @@ Vanlige SharePoint-brukere vil kunne be om at Catenda SharePoint-appen aktiveres
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-_https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx_
-
 ## 2. **SharePoint-administratorer**
 
-Som administrator i et SharePoint-miljø vil du kunne aktivere appen ved å klikke på Legg til apper på området. Her blir du bedt om å bekrefte datatilgang.
+Som administrator i et SharePoint-miljø kan du aktivere appen ved å klikke på Legg til i Apps-nettstedet. Her blir du bedt om å bekrefte datatilgang. _Nødvendig tilgang:_ [SharePoint-administrator](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#sharepoint-administrator) eller Global administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Bekreft datatilgang**
 
-Appen du er i ferd med å aktivere vil ha tilgang til data ved å bruke identiteten til personen som bruker den. Aktiver denne appen bare hvis du stoler på utvikleren eller utgiver. Appen trenger denne tillatelsen for å vite hvilke av brukerens filer som skal publiseres når de velger å publisere dem. Sluttpunktet er: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+Appen du er i ferd med å aktivere får tilgang til data ved å bruke identiteten til personen som bruker den. Aktiver bare denne appen hvis du stoler på utvikleren eller utgiveren. Appen trenger denne tillatelsen for å vite hvilke av brukerens filer som skal publiseres når de velger å publisere dem. Endepunktet er: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API-tilgang**
 
@@ -3919,7 +3988,7 @@ Hvis API-tilgang ikke hadde blitt aktivert tidligere, må den aktiveres for at p
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Hvis du vil godkjenne API-tilgang, går du til siden for API-tilgang i administrasjonssenteret ditt https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+For å viderefør API-tilgang, gå til siden **API-tilgang** i SharePoint-administrasjonssenteret. Adressen til administrasjonssenteret er organisasjonens egen SharePoint-adresse med `-admin` lagt til etter leietakernavnet.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -3943,11 +4012,13 @@ Klikk på Fjern i neste meny
 
 Selv om Catenda-programmet kan være aktivert, vil brukere ikke kunne koble til Catenda etter at denne tilgangen har blitt fjernet.
 
+Hvem i organisasjonen som kan bruke appen angis i Microsoft Entra ID, som beskrevet i [Begrens hvem som kan bruke Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen). En sikkerhetsgruppe som er tildelt til appen gir et helt team tilgang samtidig, som beskrevet i [grupper for Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#catenda-sharepoint).
+
 ## 3. **Apptilgjengelighet**
 
 ### 3.1 **Aktiver bare denne appen**
 
-Dette alternativet aktiverer appen for SharePoint-miljøet, som gjør at områdeeiere i miljøet ditt kan legge til appen på sin fra siden Mine apper. Appen gjør ingenting før den legges til på et område. Selv om dette alternativet er bra, kan det være forvirrende for brukere hvis du vil ha bedre kontroll over hvilke områder brukere kan publisere dokumenter til Catenda fra, siden noen områder har publiseringsalternativet mens andre ikke har det. For enda mer kontroll kan du aktivere [områdesamlingappkatalogen](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog), som lar deg velge hvilke apper områdeeier kan installere. Med dette alternativet vil appen heller ikke være aktivert som standard på nye områder, noe som betyr at det er mer arbeid å konfigurere et nytt område når det opprettes.
+Dette alternativet aktiverer appen for SharePoint-miljøet, slik at nettstedeiere i miljøet kan legge den til på sine nettsteder fra siden Mine apper. Appen gjør ingenting før den er lagt til på et nettsted. Selv om dette alternativet er nyttig, kan det skape forvirring for brukerne hvis noen nettsteder har muligheten til å publisere, mens andre ikke har det. For enda mer kontroll kan du aktivere [nettstedssamlingens app-katalog](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog), som lar deg velge hvilke apper nettstedeiere kan installere. Med dette alternativet vil appen heller ikke være aktivert som standard på nye nettsteder, noe som betyr at det er mer arbeid å konfigurere et nytt nettsted når det opprettes.
 
 ### 3.2 **Aktiver denne appen og legg den til på alle områder**
 
@@ -3959,7 +4030,7 @@ Med dette alternativet vil appen også legges til i Teams. Dette gjør det mulig
 
 ## 4. **Administrer apper**
 
-Etter at appen er aktivert, vil SharePoint-administratorer kunne se appen din i området Administrer apper. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Etter at appen er aktivert, vil SharePoint-administratorer kunne se appen i området Administrer apper.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -3985,7 +4056,7 @@ For at appen skal legges til i Teams, må den først legges til på alle område
 
 ## 5. **Videre lesning**
 
-Se [her](https://support.catenda.com/nb/articles/8396496-catenda-sharepoint-applikasjon) for informasjon om hvordan dette programmet fungerer etter at det er installert. Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan dette programmet kan være nyttig.
+Se [her](https://support.catenda.com/nb/articles/8396496-catenda-sharepoint-applikasjon) for informasjon om hvordan denne applikasjonen fungerer etter at den er installert. Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan denne applikasjonen kan være nyttig. Se [Catenda og Microsoft Entra ID](https://support.catenda.com/nb/articles/18706834-catenda-og-microsoft-entra-id) for alle Catenda-innstillinger i Microsoft Entra ID. Se [Feilsøk Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen) når **Publiser til Catenda** ikke fungerer.
 
 # Arbeidsflyt Catenda Hub - Solibri
 
@@ -4278,6 +4349,57 @@ Nå er det lagt til en sak i listen. Du kan se de relaterte elementene og klikke
 BCF-en som er laget i Revit, er lagt til Bimsync. Denne arbeidsflyten fungerer begge veier.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2bk19fa9/06-intro.png)
+
+# Begrens hvem som kan bruke Catenda SharePoint-appen
+
+> Hvordan en administrator i Microsoft Entra ID begrenser Catenda SharePoint-appen til bestemte brukere og grupper, og hva feilen AADSTS50105 på Publish to Catenda betyr.
+
+Catenda SharePoint-appen legger til knappen **Publish to Catenda** i SharePoint-biblioteker, og Catenda-webdeler på SharePoint-sider. Den slås på i SharePoint-admin-senteret, som beskrevet i [Aktivere Catenda SharePoint-appen](https://support.catenda.com/nb/articles/9419749-aktivering-av-catenda-sharepoint-appen). Denne artikkelen dekker Microsoft Entra ID-delen: hvem som kan bruke appen når den er slått på.
+
+## 1. **Vise og bruke appen**
+
+SharePoint bestemmer hvor appen vises. Når appen er slått på, kan alle nettstedseiere legge den til på sitt nettsted, og knappen **Publish to Catenda** vises da i nettstedets SharePoint-biblioteker. SharePoint har ingen innstilling som begrenser hvilke nettstedseiere som kan legge til en app som er slått på.
+
+Entra ID bestemmer hvem som kan bruke appen. Når **Assignment required** er på, kan bare brukere og grupper som er tildelt appen logge inn gjennom den. Alle andre stoppes ved pålogging med feilen `AADSTS50105`, selv der knappen vises. Hva du gjør med denne feilen, er beskrevet i [Feilsøk Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen).
+
+## 2. **Hvilke kontoer som når Catenda**
+
+For å publisere trenger appen personens Catenda-konto. Den logger inn personen med sin Microsoft-jobbkonto og finner Catenda-kontoen med samme e-postadresse. Personen gir deretter appen tilgang til denne Catenda-kontoen én gang, og kan publisere fra da av.
+
+Jobbkontoen når bare Catenda gjennom denne innloggingen, og Entra ID bestemmer hvem som kan logge inn. Med **Assignment required** på, logger Entra ID bare inn brukere og grupper som er tildelt appen. For alle andre deles ingen kontodetaljer med Catenda, og ingenting kobles til en Catenda-konto. Dette begrenser appen til de som publiserer, samtidig som nettstedseiere fortsatt kan legge den til på sine nettsteder.
+
+## 3. **Krev tildeling**
+
+_Nødvendig tilgang:_ Global Administrator eller Cloud Application Administrator
+
+1. Logg inn på [Microsoft Entra admin center](https://entra.microsoft.com).
+1. Gå til **Enterprise applications** > **All applications** og åpne **Catenda SharePoint**.
+1. Gå til **Manage** > **Properties**.
+1. Sett **Assignment required?** til **Yes** og klikk **Save**.
+
+![Assignment required satt til Yes på egenskapssiden for en enterprise-applikasjon](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/01-assignment-required.png)
+
+Skjermbildet viser appen **Catenda Hub Office Integration**. Egenskapssiden for **Catenda SharePoint** har samme innstilling på samme sted.
+
+## 4. **Legg til brukere og grupper**
+
+_Nødvendig tilgang:_ Global Administrator eller Cloud Application Administrator
+
+I **Catenda SharePoint** går du til **Manage** > **Users and groups** og klikker **Add user/group**.
+
+![Add user/group på siden Users and groups for en enterprise-applikasjon](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/02-add-user-or-group.png)
+
+Skjermbildet viser appen **Catenda Hub Office Integration**, og siden er den samme for **Catenda SharePoint**.
+
+Under **Users and groups** klikker du **None Selected**. Velg brukerne eller sikkerhetsgruppene som kan bruke appen, og klikk **Select**. Klikk **Assign**.
+
+![Velge brukere og grupper på siden Add Assignment](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/03-add-assignment.png)
+
+En sikkerhetsgruppe holder denne listen kort: personer legges til i gruppen, og gruppen tildeles én gang. Hvordan du oppretter en sikkerhetsgruppe, og andre måter å bruke grupper med Catenda på, er beskrevet i [Bruk Entra ID-sikkerhetsgrupper med Catenda](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda).
+
+## 5. **Legg til appen på et nettsted**
+
+Appen legges til et SharePoint-nettsted av en nettstedseier, som beskrevet i [Legge til og fjerne CatendaSP-appen](https://support.catenda.com/nb/articles/9453368-legge-til-og-fjerne-catendasp-appen). _Nødvendig tilgang:_ Nettstedseier eller site collection administrator på SharePoint-nettstedet
 
 # Biblioteksside
 
@@ -5762,7 +5884,7 @@ Hvis IFCGUID-parameteren er til stede, blir valgte elementer i Revit lagt til sa
 
 > **Merk:** Installasjonsfilen for programtillegget finnes i [denne artikkelen](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner).
 
-Hvis Catenda SharePoint Application legges til på et SharePoint-nettsted, kan filer publiseres fra SharePoint til Catenda og Catenda-dokumentstrukturen kan vises i SharePoint. Når den er konfigurert, kan applikasjonen se slik ut: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Denne artikkelen inneholder informasjon om hvordan denne applikasjonen fungerer Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan denne applikasjonen kan være nyttig. Se [her](https://support.catenda.com/nb/articles/9453368-legge-til-og-fjerne-catendasp-appen) for hvordan du legger til SharePoint-applikasjonen på et nettsted.
+Hvis Catenda SharePoint-applikasjonen legges til på et SharePoint-nettsted, kan filer publiseres fra SharePoint til Catenda, og Catenda-dokumentstrukturen kan vises i SharePoint. Når den er konfigurert, kan applikasjonen se slik ut: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/> Denne artikkelen inneholder informasjon om hvordan denne applikasjonen fungerer Se [her](https://support.catenda.com/nb/articles/9419678-catenda-sharepoint-vanlige-sporsmal) for mer informasjon om hvordan denne applikasjonen kan være nyttig. Se [her](https://support.catenda.com/nb/articles/9453368-legge-til-og-fjerne-catendasp-appen) for hvordan du legger til SharePoint-applikasjonen på et nettsted.
 
 ## 1. **Publisering til Catenda med listkommandoen**
 
@@ -5835,6 +5957,8 @@ Ved å tillate appen tilgang til kontoen din kan du publisere dokumenter fra Sha
 > **Merknad:** Catenda vil ikke ha tilgang til SharePoint-dokumentene dine. Hvis du publiserer et dokument til Catenda, mottar Catenda det i en enveistransaksjon.
 
 Hvis du ikke lenger ønsker å gi appen tilgang til Catenda-kontoen din, kan du alltid tilbakekalle tilgangen på [applikasjonssiden](https://support.catenda.com/nb/articles/6880968-kontosida#h_fd54e5a82e) i Catenda-kontoen din.
+
+Hvis **Publish to Catenda** feiler før Catenda-innlogging, for eksempel med `AADSTS50105`, må en innstilling i organisasjonens Microsoft 365 endres. Hva du bør sjekke, og hva du bør spørre IT-teamet om, står i [Feilsøk Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen).
 
 # Catenda SharePoint-applikasjon – Webdel
 
@@ -6356,13 +6480,23 @@ Dokumenter-siden finner du som det fjerde elementet i navigeringsmenyen til vens
 
 ## 1. **Nye elementhandlinger**
 
-De nye elementhandlingene finner du øverst til høyre på siden. Se [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) for å finne ut hva de ulike handlingene gjør.
+Handlinger for nye elementer finner du øverst til høyre på siden. Slik kan menyen for handlinger for nye elementer se ut:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+![Menyen for nye elementer med Last opp, Opprett tomt dokument, Ny mappe, Last opp zip og Mine zip-opplastinger](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/02-new-item-actions.png)
+
+| Handling                       | Hva den gjør                                                                                                                     |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| [Last opp](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_ff4085ad15)                | Laster opp nye dokumenter, eller nye revisjoner av eksisterende dokumenter, til mappen som er åpen.              |
+| [Opprett tomt dokument](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_708d59beec)   | Oppretter et dokument med navn og filtype, men uten revisjoner, slik at en revisjon kan lastes opp i det senere. |
+| [Ny mappe](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_59ac33b1a8)                | Oppretter en ny mappe i mappen som er åpen.                                                                      |
+| [Last opp zip](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_023d05d4ce)            | Laster opp en zip-fil og pakker ut mappene og dokumentene i mappen som er åpen.                                  |
+| [Mine zip-opplastinger](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_3f925efa22) | Viser en oversikt over tidligere zip-opplastinger.                                                               |
+
+Menyen viser bare handlingene som tilgangen til den åpne mappen tillater. Les mer om [hva hver handling gjør](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer).
 
 ## 2. **Søk- eller filteralternativer**
 
-Se [her](https://support.catenda.com/nb/articles/4670283-filtrering-pa-dokumentsiden) for å finne ut hvordan du best søker eller filtrerer i dokumentdelen
+Se [her](https://support.catenda.com/nb/articles/4670283-filtrering-pa-dokumentsiden) for å finne ut hvordan du best søker eller filtrerer i dokumentseksjonen
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/03-search-or-filter-options.png)
 
@@ -6372,19 +6506,21 @@ Hvis noen dokumentrader er valgt i dokumenttabellen, vil en infoknapp vises til 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/04-right-menu.png)
 
-I høyre meny kan du se informasjon om:
+Høyre meny har følgende seksjoner:
 
-- Dokumentinformasjon
-- Revisjonerinformasjon
-- Tilgangskontroll
-- Åpne gjennomganger
-- Revisjoner
-- Historikk
-- Samlinger
-- Lenket objekter
-- Saker
+| Seksjon                       | Hva den viser                                                                                         |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [Dokumentinformasjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_9785682557)  | Dokumentnavnet, merkelappene og verdiene for egendefinerte felt for dokumentet.       |
+| [Revisjonsinformasjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_d63b860f40) | Revisjonsnummeret, navnet, publisereren og størrelsen på den siste revisjonen.        |
+| [Tilgangsstyring](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_c393a69167)      | Hvem som har hvilken tilgang til dokumentet.                                          |
+| [Åpne gjennomganger](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_4481c86ded)   | Gjennomgangene dokumentet er en del av, på prosjekter med statusarbeidsflyt aktivert. |
+| [Revisjoner](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_437f95fdee)           | Alle revisjoner i dokumentet, som hver av dem kan lastes ned.                         |
+| [Historikk](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_259aa8ef98)            | Historikken til dokumentet.                                                           |
+| [Samlinger](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_00699f600c)            | Samlingene dokumentet er en del av.                                                   |
+| [Koblede objekter](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_32ad448036)     | Objektene som er koblet til dokumentet.                                               |
+| [Saker](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_f013aa4b8d)                | Et sakskort for hver sak dokumentet er knyttet til.                                   |
 
-Klikk [her](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden) for å lese mer om høyre meny.
+Seksjonene avhenger av hva som er valgt. Les mer om [høyre meny for mapper og flere valg](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden).
 
 ## 4. **Dokumenttabell**
 
@@ -6392,63 +6528,89 @@ Dokumenttabellen kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/05-documents-table.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller i Catenda. Så snart et dokument eller en mappe er opprettet, vises det som en rad i dokumenttabellen for personen.
+Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller i Catenda. Så snart et dokument eller en mappe er opprettet, vises den som en rad i dokumenttabellen for personen.
 
 ### 4.1 **Valgte elementhandlinger**
 
-Etter at du velger en elementrad, vises valgte elementhandlinger mot toppen av dokumenttabellen. Slik kan menyen for valgte elementhandlinger se ut:
+Etter at en eller flere rader er valgt, vises handlingene for valgte elementer øverst i dokumenttabellen. Slik kan menyen for handlinger for valgte elementer se ut:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
+![Menyen for handlinger for valgte elementer med Last ned, Flytt, Opprett rapport, Koble, Fjern kobling, Kopier lenke, Publiser, Forhåndsvis, Ny revisjon, Opprett tegning og Slett](https://raw.githubusercontent.com/catenda/help-center/main/images/nzhpbg4s/06-selected-item-actions.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) for å lese mer om valgte elementhandlinger på dokumenter-siden.
+| Handling                 | Hva den gjør                                                                                                |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| [Last ned](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_68ff63fb82)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
+| [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
+| [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
+| [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |
+| [Fjern kobling](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)   | Fjerner koblingen mellom de valgte dokumentene og objektene som er valgt i 3D-viseren.      |
+| [Kopier lenke](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_894ecbd672)    | Kopierer en lenke som bare viser de valgte radene.                                          |
+| [Publiser](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311)        | Publiserer den siste delte revisjonen i prosjekter med delte statuser aktivert.             |
+| [Forhåndsvis](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5975cf1bba)     | Åpner de valgte dokumentene i en forhåndsvisningsdialog.                                    |
+| [Ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e)     | Laster opp en ny revisjon til det valgte dokumentet.                                        |
+| [Opprett tegning](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a942c53791) | Gjør et valgt PDF-dokument om til en tegning i 3D-viseren.                                  |
+| [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_b4e91f2bbe)           | Sletter de valgte dokumentene og mappene etter bekreftelse.                                 |
 
-I prosjekter med rapportsiden aktivert har menyen for handlinger på valgte elementer ett alternativ til når bare dokumenter er valgt: **Opprett rapport**. Les mer om dette i [Handlingen Opprett rapport](https://support.catenda.com/nb/articles/13973721-opprett-rapporthandling) _(for kunder med rapporteditor)_.
+Menyen viser bare handlingene som gjelder for det som er valgt, og for tilgangen til det. Les mer om [hva hver handling gjør](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b).
 
 ### 4.2 **Radinnhold**
 
 Når tabellen først lastes inn, vises opptil 100 rader. Hvis det er flere enn 100 rader i tabellen, kan du bla ned til bunnen for å laste inn de neste 100 radene.
 
-**Tilgang** Rader på dokumenter-siden vises basert på tilgangen til elementet. _Tilgang påkrevd -_ Les
+_Tilgang_ Rader på dokumenter-siden vises basert på tilgangen til elementet. _Tilgang påkrevd -_ Les
 
-**Mapperah** Når du åpner innholdet i en mapperah, endres tabellen til å vise innholdet i den mappen på dokumenter-siden.
+_Mapperah_ Når du åpner innholdet i en mapperah, endres tabellen til å vise innholdet i den mappen på dokumenter-siden.
 
-**Dokumentrad** Når du åpner innholdet i en dokumentrad, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste revisjonen av det dokumentet.
+_Dokumentrad_ Når du åpner innholdet i en dokumentrad, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste revisjonen av dokumentet.
 
-**Bilde- eller 3D-dokumentikoner** Når du åpner innholdet i et bilde- eller 3D-dokumentikon, åpnes en popup-forhåndsvisningsdialog. I forhåndsvisningsdialogen kan du bla gjennom bilder som for tiden er i tabellen.
+_Bilde- eller 3D-dokumentikoner_ Når du åpner innholdet i et bilde- eller 3D-dokumentikon, åpnes en popup-forhåndsvisningsdialog. I forhåndsvisningsdialogen kan du bla gjennom bilder som for tiden er i tabellen.
 
-**2D- og 3D-knapper** For 2D åpnes 3D-panelet og den første etasjen av den nyeste revisjonen av dokumentet lastes inn i 2D-viseren. For 3D åpnes 3D-panelet og den nyeste revisjonen av dokumentet lastes inn i 3D.
+_2D- og 3D-knapper_ For 2D åpnes 3D-panelet og den første etasjen av den nyeste revisjonen av dokumentet lastes inn i 2D-viseren. For 3D åpnes 3D-panelet og den nyeste revisjonen av dokumentet lastes inn i 3D.
 
 ### 4.3 **Radinnhold med statusarbeidsflyt -** Utkastrevisjoner
 
-Når du åpner innholdet i en dokumentrad med bare utkastrevisjoner, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste utkastrevisjonen av dokumentet. Bare publiserte revisjoner kan lastes inn i 3D, så inntil en revisjon publiseres, vil det ikke være 2D- og 3D-knapper i visningskolonnen.
+Når du åpner innholdet i en dokumentrad med bare kladdrevisjoner, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste kladdrevisjonen av dokumentet. Bare publiserte revisjoner kan lastes i 3D, så før en revisjon er publisert vises ikke 2D- og 3D-knappene i visningskolonnen.
 
 Når du åpner innholdet i en dokumentrad med utkast- og publiserte revisjoner, åpnes den nyeste publiserte revisjonen av dokumentet, selv om det finnes nyere utkastrevisjoner. 2D- og 3D-visningene av den nyeste publiserte revisjonen åpnes selv om det finnes nyere utkastrevisjoner.
 
 ### 4.4 **Radinnhold med statusarbeidsflyt - Arbeidsflate-fane**
 
-**Tilgang** Rader på dokumenter-siden vises basert på tilgangen til elementet. Med tilgang til å vise delte revisjoner, vises den nyeste revisjonen. _Tilgang påkrevd_ - Tilgang til å vise delte revisjoner i dokumentet
+_Tilgang_ Rader på dokumenter-siden vises basert på tilgangen til elementet. Med tilgang til å vise delte revisjoner, vises den nyeste revisjonen. _Tilgang påkrevd_ - Tilgang til å vise delte revisjoner i dokumentet
 
 Uten tilgang til å vise delte revisjoner, vises den nyeste publiserte revisjonen. Selv om det finnes nyere delte revisjoner. _Tilgang påkrevd -_ Lesetilgang til dokumentet
 
-**Dokumentinnhold** Når du åpner innholdet i en dokumentrad i arbeidsflate-fanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste delte revisjonen, selv om revisjoner i dokumentet tidligere ble publisert.
+_Dokumentinnhold_ Når du åpner innholdet i en dokumentrad på arbeidsområdefanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste delte revisjonen, selv om revisjoner i dokumentet tidligere var publisert.
 
-**2D- og 3D-knapper for modellokumenter** 2D- og 3D-visningene av den nyeste revisjonen som en bruker har tilgang til, åpnes.
+_2D- og 3D-knapper for modellokumenter_ 2D- og 3D-visningene av den nyeste revisjonen som en bruker har tilgang til, åpnes.
 
 ### 4.5 **Radinnhold med statusarbeidsflyt -** Publisert-fane
 
-**Tilgang** Rader på dokumenter-siden vises basert på tilgangen til elementet. Dokumentrader med minst én publisert revisjon vises. _Tilgang påkrevd -_ Les
+_Tilgang_ Rader på dokumenter-siden vises basert på tilgangen til elementet. Dokumentrader med minst én publisert revisjon vises. _Tilgang påkrevd -_ Les
 
-**Dokumentinnhold** Når du åpner innholdet i en dokumentrad i den publiserte fanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den nyeste publiserte revisjonen av dokumentet, selv om det finnes nyere delte revisjoner.
+_Dokumentinnhold_ Når du åpner innholdet i en dokumentrad på publisert-fanen, åpnes [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av den siste publiserte revisjonen av dokumentet, selv om det finnes nyere delte revisjoner.
 
-**2D- og 3D-knapper for modellokumenter** 2D- og 3D-visningene av den nyeste publiserte revisjonen åpnes selv om det finnes nyere delte revisjoner.
+_2D- og 3D-knapper for modellokumenter_ 2D- og 3D-visningene av den nyeste publiserte revisjonen åpnes selv om det finnes nyere delte revisjoner.
 
 ### 4.6 **Kolonner**
 
 Noen kolonner i dokumenttabellen er aktivert som standard, mens andre kan skjules og må aktiveres. Basert på den konfigurerte kolonneordenen vises de første kolonnene, mens tabellen kanskje må rulles til siden for å vise andre aktiverte kolonner. Standardrekkefølgen og synlighetsinnstillingen for kolonnene på dokumenter-siden er som følger:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_face62c318"><b>Dokumenttabellkolonner</b></h3></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Avkryssingsboks - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Klikk på avkryssingsboksen i denne kolonnen for å legge til et dokument i utvalget ditt.</p><p>Se <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/6941099-tabellvisning-i-et-emn#h_e2ba9177de">utvalgsalternativer</a>.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p><i>Navn </i>- <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Navnet på dokumentet eller mappen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisjon - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisjonsnummeret på den nyeste revisjonen som vises i tabellen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Revisjonsnavn</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Filnavnet på den nyeste revisjonen som ble lastet opp til dokumentet.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kort navn</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Navnet på den lenket modellen på modellsiden og i revisjonsvelgeren i 3D-viseren. Kan bare konfigureres på dokumenter.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Status - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Dokumentets status. Tom som standard. Kan bare konfigureres på dokumenter.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Størrelse - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Filstørrelsen på dokumentet. Tom for mapper.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Merkelapper - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Merkelapene som er brukt på elementet</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Opprettet</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Medlemmet som opprettet dokumentet og når det ble opprettet. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Publisert - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Medlemmet som publiserte dokumentet og når det ble publisert. </p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Lenker - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hvis objekter er lenket til et dokument eller en mappe, vises en knapp med antallet lenket objekter. Klikk på knappen for å velge objektene i 3D.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Viser - <i>Standard</i></p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>2D-, 3D- og zoom til ekstent-knapper er tilgjengelige for 3D-dokumenter i denne kolonnen.</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Egendefinerte feltkolonner</p></td></tr><tr><td style="border-top: 1px solid #c6c9c0; padding: 8px;"><p>En kolonne per egendefinert felt som er konfigurert for den gjeldende mappen.</p></td></tr></tbody></table></div>
+| Kolonne                    | Vises som standard | Beskrivelse                                                                                                                                            |
+| -------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Avhukingsboks              | Ja                 | Legger dokumentet til i utvalget. Se [utvalgsalternativer](https://support.catenda.com/nb/articles/6941099-tabellvisning-i-et-emn#h_e2ba9177de).                                                     |
+| Navn                       | Ja                 | Navnet på dokumentet eller mappen.                                                                                                     |
+| Revisjon                   | Ja                 | Revisjonsnummeret på den nyeste revisjonen som vises i tabellen.                                                                       |
+| Revisjonsnavn              | Nei                | Filnavnet på den nyeste revisjonen som ble lastet opp til dokumentet.                                                                  |
+| Kort navn                  | Nei                | Navnet på den lenket modellen på modellsiden og i revisjonsvelgeren i 3D-viseren. Kan bare konfigureres på dokumenter. |
+| Status                     | Ja                 | Dokumentets status. Tom som standard. Kan bare konfigureres på dokumenter.                             |
+| Størrelse                  | Ja                 | Filstørrelsen til dokumentet. Tom for mapper.                                                                          |
+| Merkelapper                | Ja                 | Merkelappene som er brukt på elementet.                                                                                                |
+| Opprettet                  | Nei                | Medlemmet som opprettet dokumentet, og når medlemmet opprettet det.                                                                    |
+| Publisert                  | Ja                 | Medlemmet som publiserte dokumentet, og når medlemmet publiserte det.                                                                  |
+| Lenker                     | Ja                 | Antall objekter som er koblet til et dokument eller en mappe. Klikk på knappen for å velge objektene i 3D.             |
+| Viser                      | Ja                 | 2D-, 3D- og zoom til utstrekning-knapper for 3D-dokumenter.                                                                            |
+| Egendefinerte feltkolonner | Nei                | En kolonne per egendefinert felt som er konfigurert for den gjeldende mappen.                                                          |
 
-Klikk [her](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden) for å lese mer om de ulike kolonnene i dokumenttabellen.
+Les mer om [kolonnene i dokumenttabellen](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden).
 
 ## 5. **Undersider**
 
@@ -8881,6 +9043,109 @@ Dette forutsetter at du er i "Dokumenter"-visningen. Du kommer dit ved å klikke
 3\. Velg ved hjelp av avmerkingsboksene hvilke filer/mapper du vil gjenopprette
 
 4\. Klikk på "Gjenopprette"-knappen
+
+# Handlinger for nye elementer
+
+> Handlingene i menyen for nye elementer på Dokumenter-siden som oppretter nye dokumenter, mapper og zip-opplastinger
+
+Handlingene for nye elementer på [Dokumenter-siden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) oppretter nye dokumenter og mapper i mappen som er åpen.
+
+![Dokumenter-siden med menyen for nye elementer åpen ved siden av plussknappen](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/01-intro.png)
+
+Plussknappen og hamburgermenyelementene kan finnes mot øvre høyre hjørne av siden og kan se omtrent slik ut:
+
+![Menyen for nye elementer med Last opp, Opprett tomt dokument, Ny mappe, Last opp zip og Mine zip-opplastinger](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
+
+Handlingene du finner her handler alle om å opprette ny informasjon. Hvilke av disse handlingene som vises, avhenger av tilgangen din til den åpne mappen og innstillingene for prosjektet. [Handlinger for valgte elementer](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b) som gjelder eksisterende elementer på siden, finnes også øverst i listen etter at du har gjort et valg.
+
+## 1. **Last opp**
+
+Både plussknappen og handlingen Last opp åpner menyen «last opp et dokument». Klikk [her](https://support.catenda.com/nb/articles/4670278-laster-opp-et-dokument#h_00fa77db3e) for å se hvordan opplastingsdialogen fungerer. Opplastingsdialogen ser annerledes ut når [delte statuser](https://support.catenda.com/nb/articles/12495583-statusarbeidsflyt-dokumentinnstillinger#h_dd4ba77a98) er aktivert i prosjektet. _Nødvendig tilgang:_ Skrivetilgang til mappen du er i, eller til dokumentet(ene) eller mappen(e) i mappen du er i. Tilgang til [opplasting av utkast til revisjoner med skrivebeskyttet tilgang](https://support.catenda.com/nb/articles/4670273-prosjektinnstillinger#h_f82a1850f3) kan også gis i prosjektinnstillingene.
+
+## 2. **Opprett tomt dokument**
+
+Handlingen Opprett tomt dokument legger til et dokument uten revisjoner i den åpne mappen. Dokumentet får navn og filtype nå, og den første revisjonen kan lastes opp senere.
+
+Dette er nyttig når den som oppretter dokumentet vil bestemme hva det skal hete før noen laster det opp. Andre kan deretter settes til å laste opp en revisjon til det tomme dokumentet. Dokumentet beholder navnet skaperen ga det.
+
+Dokumenter uten revisjoner er ikke noe nytt i Catenda Hub. Når en modell opprettes på [modellsiden](https://support.catenda.com/nb/articles/9431936-modellsideoversiktshandlinger), opprettes et dokument uten revisjoner på dokumentsiden og kobles til den modellen. Handlingen Opprett tomt dokument lager et slikt dokument uten modell.
+
+Dialogen for å opprette tomt dokument kan se omtrent slik ut:
+
+![Dialogen Opprett tomt dokument med plasseringen, et felt for Dokumentnavn og en liste over filtyper](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/03-create-empty-document.png)
+
+Dialogen viser plasseringen til mappen dokumentet opprettes i. Skriv inn et **Dokumentnavn** og velg en **Filtype**. Knappen **Opprett** blir tilgjengelig når begge er fylt ut.
+
+Filtypen legges til navnet. Som dialogen sier, matches opplastinger mot et dokument ved hjelp av hele navnet, inkludert filtypen. _Nødvendig tilgang:_ Skrivetilgang til mappen dokumentet opprettes i, eller til dokumentroten når det opprettes på øverste nivå
+
+### 2.1 **Velge en filtype**
+
+Klikk **Velg filtype** for å åpne listen over filtyper. Skriv i søkefeltet for raskt å finne en filtype.
+
+![Den åpnede listen over filtyper med et søkefelt og gruppene Dokumenter og Tegninger](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/04-choosing-a-file-type.png)
+
+Filtypene er gruppert som følger. En hake markerer filtypene som Catenda Hub kan forhåndsvise når en revisjon er lastet opp til det tomme dokumentet.
+
+| Gruppe     | Filtype            | Catenda-forhåndsvisning |
+| ---------- | ------------------ | :---------------------: |
+| Dokumenter | PDF (.pdf)         |            ✓            |
+|            | Word (.docx)       |            ✓            |
+|            | Excel (.xlsx)      |            ✓            |
+|            | PowerPoint (.pptx) |            ✓            |
+| Tegninger  | DWG (.dwg)         |            ✓            |
+|            | DXF (.dxf)         |            ✓            |
+|            | DGN (.dgn)         |            ✓            |
+| Modeller   | IFC (.ifc)         |            ✓            |
+|            | IFC zip (.ifczip)  |            ✓            |
+|            | Revit (.rvt)       |                         |
+|            | Navisworks (.nwd)  |                         |
+|            | Navisworks (.nwc)  |                         |
+|            | ArchiCAD (.pln)    |                         |
+|            | Solibri (.smc)     |                         |
+| Punktskyer | E57 (.e57)         |            ✓            |
+|            | LAS (.las)         |            ✓            |
+| Bymodeller | GML (.gml)         |            ✓            |
+|            | GML zip (.gmlzip)  |            ✓            |
+| Bilder     | JPG (.jpg)         |            ✓            |
+|            | JPEG (.jpeg)       |            ✓            |
+|            | PNG (.png)         |            ✓            |
+|            | TIF (.tif)         |            ✓            |
+|            | TIFF (.tiff)       |            ✓            |
+| Annet      | ZIP (.zip)         |                         |
+
+Les mer om [hvilke filtyper Catenda Hub kan forhåndsvise](https://support.catenda.com/nb/articles/4670320-forhandsvisning-av-filtyper-pa-catenda-hub).
+
+Filtypen avgjør hva som kan gjøres med det tomme dokumentet etterpå. Et tomt dokument med filtypen `.ifc` eller `.ifczip` kan kobles til en ny modell med handlingen [Opprett modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_71ef193b36), akkurat som et opplastet IFC-dokument.
+
+### 2.2 **Tomme dokumenter og maler**
+
+Et dokument uten revisjoner som er koblet til en modell og et dokument som ikke er koblet til en modell, ser nesten likt ut på Dokumenter-siden. De oppfører seg forskjellig når et [nytt prosjekt opprettes fra et malprosjekt](https://support.catenda.com/nb/articles/4670245-opprette-et-nytt-prosjekt#select-a-project-to-use-as-template).
+
+_Koblet til en modell_ Med alternativet **Modeller (uten revisjoner)** kopieres modellene i malprosjektet, og dokumentene uten revisjoner som er koblet til dem, kopieres også.
+
+_Ikke koblet til en modell_ Alternativet **Mappestruktur** kopierer mappene i malprosjektet, men ingen av dokumentene i dem. Et tomt dokument som ikke er koblet til en modell, blir derfor værende i malprosjektet.
+
+For at et tomt dokument skal kopieres inn i nye prosjekter, gi det filtypen `.ifc` eller `.ifczip` og koble det til en modell med handlingen [Opprett modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_71ef193b36). Velg deretter **Modeller (uten revisjoner)** når det nye prosjektet opprettes.
+
+## 3. **Ny mappe**
+
+For å lage en ny mappe på stedet i dokumentstrukturen du er på, kan du bruke knappen for handlingen Ny mappe. Dialogen for ny mappe som åpnes, kan se omtrent slik ut:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/05-new-folder.png)
+
+Når du oppretter en dokumentstruktur eller må lage mange mapper om gangen, kan det være tungvint å klikke på knappen Ny mappe mange ganger. For å lage mange mapper samtidig kan det hjelpe å forberede mappene eksternt og laste dem opp alle på en gang med handlingen Last opp zip. _Nødvendig tilgang:_ Skrivetilgang til mappen den nye mappen opprettes i, eller til dokumentroten når den opprettes på øverste nivå
+
+> **Merk:** Mappenavn kan ikke inneholde noen av følgende tegn: `< > : " / \ | ? *` Hvis det nye navnet inneholder ett av disse tegnene, kan det ikke lagres.
+
+## 4. **Last opp zip**
+
+Handlingen Last opp zip lar deg pakke ut innholdet i en zip-fil i dokumentstrukturen. Det er også mulig å laste opp et zip-dokument med knappen Last opp, men da får du det bare som en zippet fil, og du ser ikke innholdet i zip-filen. Klikk [her](https://support.catenda.com/nb/articles/7945410-last-opp-en-zip-filstruktur#h_54ace27f24) for å lese mer om hvordan du laster opp en zip til Catenda.
+
+_Nødvendig tilgang:_ Skrivetilgang til mappen du er i nå. Hvis du bruker alternativet opprett nytt utkast: Skrivetilgang til mapper med samme navn og struktur som mapper i zip-filen, i forhold til hvor du laster opp zip-filen. Skrivetilgang til dokumentene du eventuelt legger til revisjoner på.
+
+## 5. **Mine zip-opplastinger**
+
+Handlingen Mine zip-opplastinger lar deg se en oversikt over dine tidligere zip-opplastinger
 
 # Handlinger i Catenda Revit-pluginen
 
@@ -12362,13 +12627,9 @@ Dette vil ta deg til området Mine apper i SharePoint-appbutikken din der du kan
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/02-new-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/myApps?entry=SettingAddAnApp&sorting=1**
-
 Du kan også klikke på appnavnet for å få mer informasjon om appen og legge til appen fra siden med lagringoppføringen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/03-new-experience.png)
-
-https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/appStore.aspx/appDetail/WA200005981
 
 ### 1.2 **Klassisk opplevelse**
 
@@ -12376,19 +12637,13 @@ For de som er mer kjent med den klassiske SharePoint-opplevelsen, vil du kunne l
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/04-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
-
 Dette vil ta deg til området Dine apper i områdeinnholdet ditt som kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/05-classic-experience.png)
 
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/addanapp.aspx?Source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2F\<Sitename>%2F%5Flayouts%2F15%2Fviewlsts.aspx**
-
 Hvis du klikker på appen på denne siden, blir den lagt til på områddet ditt. Hvis du klikker på Appdetaljer, blir du tatt til den klassiske SharePoint Store-oppføringen som kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/06-classic-experience.png)
-
-_https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/storefront.aspx?source=https%3A%2F%2F\<Tenant>%2Esharepoint%2Ecom%2Fsites%2FSharepointTest2%2F%5Flayouts%2F15%2Fviewlsts%2Easpx&sname=Sharepoint%20Test%202#vw=AppDetailsView,app=e39e0641%2D5c83%2D4639%2Dad87%2Dbe9ccf43ab75,clg=1,bm=,cm=_
 
 Hvis du klikker på "Be om det" på denne siden, blir appen lagt til på områddet ditt.
 
@@ -12398,17 +12653,17 @@ Rett etter at du har lagt til Catenda Sharepoint-appen, vil den vises som et ned
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/07-installing-the-app.png)
 
-https://_\<Tenant>_.sharepoint.com/sites/\<_Sitename_>/\_layouts/15/viewlsts.aspx?view=14
+## 3. **Hva du bør spørre IT-teamet om**
 
-## 3. **Fjerne appen**
+Når du legger til appen på et nettsted, vises knappen **Publiser til Catenda**. For at knappen skal fungere, må IT-teamet i organisasjonen også ha viderført API-tilgangen til appen og tillatt nettstedets brukere å bruke appen i Microsoft Entra ID. Den raskeste måten er en sikkerhetsgruppe for nettstedets brukere, som beskrevet i [grupper for Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#catenda-sharepoint). En tekst som kan sendes til dem finnes i [Tekst til å sende til IT-teamet](https://support.catenda.com/nb/articles/18706839-feilsok-catenda-sharepoint-appen#text-to-send-to-the-it-team).
 
-### 3.1 **Ny opplevelse**
+## 4. **Fjerne appen**
+
+### 4.1 **Ny opplevelse**
 
 I fremtiden vil det være mulig å fjerne appen fra et område fra hamburgermenyen på siden områdeinnholdet på siden din.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/08-new-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx?view=14**
 
 For øyeblikket er det bare mulig å fjerne appen i den gamle opplevelsen.
 
@@ -12418,13 +12673,11 @@ Klikk på "Tilbake til klassisk SharePoint" eller finn den eldre opplevelsen mot
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/10-new-experience.png)
 
-### 3.2 **Gammel opplevelse**
+### 4.2 **Gammel opplevelse**
 
 For å fjerne Catenda-appen, holder du musen over appelementet på siden Områdeinnhold. Klikk på de tre prikkene som vises øverst til høyre for appen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/vw41y5jc/11-old-experience.png)
-
-**https://\<Tenant>.sharepoint.com/sites/\<Sitename>/\_layouts/15/viewlsts.aspx**
 
 I menyen som dukker opp, klikker du på fjern og appen fjernes fra områddet.
 
@@ -18497,6 +18750,8 @@ Klikk på blyantsymbolet for å endre navn på dette biblioteket.
 
 > **Merknad:** For at en mappe skal vises i denne listen, må den være satt til offentlig i SharePoint
 
+Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) limer den som oppretter biblioteket inn nettadressen til SharePoint-nettstedet i stedet for å velge det fra en liste.
+
 ### 2.4 **Tilgangskontroll**
 
 Her kan du bestemme hvem som har tillatelse til å få tilgang til dette biblioteket i prosjektet ditt.
@@ -18559,7 +18814,7 @@ Hvis noen objekter har blitt koblet til dokumentene dine, vil du kunne se antall
 
 ## 6. **Høyre informasjonsmeny**
 
-Når du først åpner og velger et dokument i dokumentlisten, kan høyre meny være lukket. Du kan klikke på informasjonsknappen nederst til høyre på [dokumentbanneret](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon) for å utvide denne menyen.
+Når du først åpner og velger et dokument i dokumentlisten, kan høyremenyen være lukket. Du kan klikke på informasjonsknappen nederst til høyre i [dokumentbanneret](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon) for å utvide denne menyen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/05-right-information-menu.png)
 
@@ -18573,7 +18828,25 @@ Etter at du åpner et dokument, vil du kunne se saksmenyalternativet. Her vil du
 
 ## 7. **Tillatelser**
 
-Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til SPFx-løsninger OOTB, trenger ingen ekstra tillatelse å gis. Følgende tillatelser vil være nødvendige for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun for å viderefør deling av dokumenter til brukerens Catenda-prosjekt.
+Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til spfx-solutions OOTB, må det ikke gjøres noen ekstra tillegg. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
+
+## 8. **Begrenset SharePoint-tilgang**
+
+Begrenset SharePoint-tilgang er tilgjengelig for bedriftskunder. En Catenda-organisasjon kan be om at SharePoint-bibliotekene i prosjektene sine bruker begrenset tilgang. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til. Uten dette kan Catenda lese alle nettsteder som den innloggede personen som oppretter biblioteket kan lese. Begrenset tilgang passer for en IT-avdeling som gir apper kun den tilgangen de trenger.
+
+Innstillingen angis per Catenda-organisasjon, for alle prosjekter som organisasjonen eier, som [et organisasjonsvalg](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#restricted-sharepoint-access). Et selskap med flere Catenda-organisasjoner angir den for hver organisasjon som eier prosjekter med SharePoint-bibliotek.
+
+### 8.1 **Gi tilgang til et nettsted**
+
+Før et nettsted kan deles, gir Microsoft 365-administratoren den begrensede appen **Bimsync Sharepoint Library (Restricted access)** tilgang til nettstedet, med _Sites.Selected_-tillatelsen. Når den som oppretter biblioteket gir tilgang, viser Microsoft denne begrensede appen med en kortere liste over tillatelser.
+
+### 8.2 **Velge nettstedet**
+
+Under **Shared folder** i bibliotekinnstillingene limer den som oppretter biblioteket inn adressen til SharePoint-nettstedet, kopiert fra nettleseren mens nettstedet er åpent. Innstillingssiden minner dem om at administratoren må gi tilgang til nettstedet først. Når nettstedet er funnet, velges dokumentbiblioteket og mappen som vanlig.
+
+### 8.3 **Eksisterende biblioteker**
+
+Et SharePoint-bibliotek som ble koblet til før begrenset tilgang ble aktivert, må kobles til på nytt. Den som oppretter biblioteket gir tilgang igjen i bibliotekinnstillingene og limer inn nettstedsadressen. Det samme gjelder når begrenset tilgang slås av igjen.
 
 # Side for utkast til gjennomgangsforespørsel
 
@@ -23253,6 +23526,82 @@ Du vil kunne lagre filtre på følgende sider:
     - [Etikettside](https://support.catenda.com/nb/articles/4670265-merkelappersiden)
     - [Medlemmerside](https://support.catenda.com/nb/articles/4670291-medlemmer-og-teams-side)
 
+# Bruk Entra ID-sikkerhetsgrupper med Catenda
+
+> Hvordan Microsoft Entra ID-sikkerhetsgrupper samlet på ett sted avgjør hvem som kan bruke Catendas Microsoft-integrasjoner, og hvem som har administratorrollene som styrer dem.
+
+En sikkerhetsgruppe i Microsoft Entra ID samler personer under ett navn. En gruppe brukes på to måter med Catenda. Den kan være tildelt til en Catenda-app, slik at medlemmene kan bruke appen. Den kan også ha en administratorrolle, slik at medlemmene kan administrere appene. Fra da av betyr det å gi en person tilgang at man legger vedkommende til i gruppen. Denne artikkelen er skrevet for organisasjonens Microsoft 365-administrator.
+
+## 1. **Opprett en sikkerhetsgruppe**
+
+_Nødvendig tilgang:_ Groups Administrator, User Administrator eller Global Administrator
+
+Logg på [Microsoft Entra admin center](https://entra.microsoft.com). Gå til **Grupper** > **Alle grupper**, og klikk på **Ny gruppe**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/01-a-group-for-an-app.png)
+
+Sett **Gruppetype** til **Sikkerhet**. Skriv inn et **Gruppenavn** og en **Gruppebeskrivelse**, for eksempel `Catenda SharePoint-brukere`. Legg til brukerne under **Medlemmer**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/02-a-group-for-an-app.png)
+
+Klikk **Opprett**.
+
+En gruppe kan ha medlemmene lagt til manuelt, eller oppdateres automatisk etter en regel med **Medlemskapstype** satt til **Dynamisk bruker**. Dynamiske grupper krever en Microsoft Entra ID P1-lisens.
+
+## 2. **Grupper for Catenda-apper**
+
+En gruppe som er tildelt til en Catenda-app, avgjør hvem som kan bruke appen. Det er en vanlig sikkerhetsgruppe, opprettet som beskrevet i [Opprett en sikkerhetsgruppe](#create-a-security-group).
+
+### 2.1 **Catenda SharePoint**
+
+Appen **Catenda SharePoint** legger til knappen **Publiser til Catenda** og Catenda-webdelene i SharePoint. En nettstedseier legger den til på nettstedet, og knappen vises deretter for alle på nettstedet. For å publisere logger en person inn med sin jobbkonto, og appen finner vedkommendes Catenda-konto via samme e-postadresse.
+
+Med **Assignment required** aktivert kan bare personer som er tildelt appen, logge på, direkte eller gjennom en gruppe de er med i. Alle andre ser feilmeldingen `AADSTS50105` når de klikker på **Publiser til Catenda**, og jobbkontoen deres deles ikke med Catenda. En sikkerhetsgruppe som er tildelt til appen, begrenser dette til ett trinn: personer som skal publisere, legges til i gruppen. Stegene er beskrevet i [Begrens hvem som kan bruke Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen#require-assignment).
+
+### 2.2 **SharePoint-bibliotek**
+
+Et [SharePoint-bibliotek](https://support.catenda.com/nb/articles/5744548-sharepoint-bibliotek) viser en SharePoint-mappe i et Catenda Hub-prosjekt. Det kobles til gjennom appen **Bimsync Sharepoint Library**, eller **Bimsync Sharepoint Library (Restricted access)** med [begrenset SharePoint-tilgang](https://support.catenda.com/nb/articles/5744548-sharepoint-bibliotek#restricted-sharepoint-access), som er tilgjengelig for bedriftskunder. En gruppe som er tildelt til den appen, avgjør hvem som kan gi Catenda tilgang når de legger til et SharePoint-bibliotek. Stegene er de samme som for [Catenda SharePoint](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen#require-assignment), men i bibliotekappen i stedet.
+
+### 2.3 **Redigering i Office 365**
+
+En gruppe som er tildelt til appen **Catenda Hub Office Integration**, avgjør hvem som kan redigere Word-, Excel- og PowerPoint-filer i Catenda Hub. Stegene er beskrevet i [Begrens til bestemte brukere eller grupper](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+
+### 2.4 **Catenda-agent i Copilot**
+
+Grupper avgjør hvem som kan bygge agenter i Copilot Studio, hvem som kan teste agenten før den er i bedriftens butikk, og hvem som kan installere den når den er der. Hvor hver gruppe velges, er beskrevet i [Hvor gruppene brukes](https://support.catenda.com/nb/articles/18706831-roller-og-grupper-for-en-catenda-agent-i-copilot#where-the-groups-are-used).
+
+## 3. **Grupper for administratorroller**
+
+En administratorrolle, som SharePoint Administrator eller KI Administrator, kan gis til en gruppe i stedet for til hver person. Alle medlemmene i gruppen har da rollen. _Nødvendig tilgang:_ Privileged Role Administrator eller Global Administrator
+
+### 3.1 **Tildel en rolle til en gruppe**
+
+En gruppe som har en rolle, gjøres rolletildelbar når den opprettes:
+
+1. Opprett gruppen som beskrevet i [Opprett en sikkerhetsgruppe](#create-a-security-group).
+1. Før du klikker **Opprett**, setter du **Microsoft Entra-roller kan tildeles til gruppen** til **Ja**.
+
+Deretter tildeles rollen til gruppen:
+
+1. Gå til **Roller og administratorer** > **Microsoft Entra ID-roller**, søk etter rollen og åpne den.
+1. Klikk **Legg til tildelinger**, velg gruppen og klikk **Legg til**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
+
+Innstillingen velges når gruppen opprettes, og gjelder for gruppen resten av livet. Medlemmer av en rolletildelbar gruppe legges til manuelt. Rolletildelbare grupper krever en Microsoft Entra ID P1-lisens.
+
+### 3.2 **SharePoint-administrator**
+
+Medlemmer av en gruppe som har rollen **SharePoint Administrator**, kan aktivere Catenda SharePoint-appen og gi viderføring til API-tilgangen. Aktivering av appen er beskrevet i [Aktivere Catenda SharePoint-appen](https://support.catenda.com/nb/articles/9419749-aktivering-av-catenda-sharepoint-appen).
+
+### 3.3 **Cloud-applikasjonsadministrator**
+
+Medlemmer av en gruppe som har rollen **Cloud Application Administrator**, kan gi viderføring til apper fra verifiserte utgivere, som Catenda, og velge hvem som kan bruke dem. Dette dekker både Catenda Hub Office Integration og Catenda SharePoint-appen i Entra ID. Viderføring av Office Integration er beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+### 3.4 **KI Administrator**
+
+Medlemmer av en gruppe som har rollen **KI Administrator**, kan publisere en Catenda-agent til bedriftens butikk og gi viderføring til oppdateringene. Rollen er beskrevet i [Publiser til bedriftens butikk](https://support.catenda.com/nb/articles/18706831-roller-og-grupper-for-en-catenda-agent-i-copilot#publish-to-the-company-store).
+
 # Brukerøst @ Catenda
 
 > Catendas forpliktelse til å levere verdi til våre brukere
@@ -23330,6 +23679,121 @@ Mange dokumentstyringssystemer lar deg vise en skyggeversjon av filene dine på 
 Dropbox Google Drive Microsoft 365/SharePoint
 
 Når Desktop Connector forsøker å laste opp et dokument som dette, vil den forsøke å få tilgang til det. Hvis du har den respektive tjenesten kjørende, vil dette bli gjenkjent og nedlastingen av dokumentet til det lokale systemet ditt vil starte. Sørg derfor for at du har nok plass på maskinen din, også når du laster opp! Desktop Connector kan oppdage om det har vært endringer i dokumentet, selv om det kun er tilgjengelig på nettet, og vil bare laste ned filen for opplasting til Catenda hvis den har blitt endret. Etter at opplastingsoppgaven er utført, vil alle filene som er lastet ned på systemet ditt ta opp plass. Mange av disse synkroniseringstjenestene vil regelmessig frigjøre plass hvis dokumentet ikke har blitt brukt på en stund. Hvis du vil at dette skal skje med en gang, kan dokumentet eller mappen høyreklikkes og endres tilbake til kun tilgjengelig på nettet i hurtigmenyen.
+
+# Catenda og Microsoft Entra ID
+
+> Catenda-appene, rollene og sikkerhetsgruppene en administrator finner i Microsoft Entra ID, og hvordan enkel pålogging (SSO) og SCIM fungerer for bedriftskunder som setter dem opp.
+
+Microsoft Entra ID er det nye navnet på Azure Active Directory (Azure AD), og mange IT-avdelinger kaller det fortsatt det. Microsoft Entra ID inneholder innstillingene som avgjør hvem som kan bruke Catendas Microsoft-integrasjoner. Integrasjonene er redigering av Office-filer i Catenda Hub, Catenda SharePoint-appen og en Catenda-agent i Copilot. Disse innstillingene er viktige for alle organisasjoner der personer bruker Microsoft 365-jobbkontoer. For bedriftskunder som har satt opp enkel pålogging med Entra ID som identitetsleverandør, er det også her personene deres logger på Catenda. Denne artikkelen beskriver begge deler, for organisasjonens Microsoft 365-administrator.
+
+## 1. **Brukere i Catenda**
+
+Catenda fører sin egen liste over brukerne i en organisasjon, og personer logger på med sin egen Catenda-konto. For bedriftskunder som har satt opp enkel pålogging med Entra ID som identitetsleverandør, avgjør Entra ID hvem som kan logge på. Der IT-avdelingen også har satt opp SCIM, oppretter og fjerner Entra ID også kontoene i Catenda.
+
+### 1.1 **Enkel pålogging**
+
+Enkel pålogging (SSO) er tilgjengelig for bedriftskunder, og gjelder bare for personene det er [satt opp for](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso#setting-up-sso). SSO fungerer med ulike identitetsleverandører, og Entra ID er én av dem. Med Entra ID som leverandør logger bedriftens personer på Catenda med sin Microsoft-jobbkonto, på bedriftens egen Microsoft-påloggingsside. Bare personer i sikkerhetsgruppen som IT-avdelingen har gitt tilgang til Catenda, kan logge på. Uten SCIM oppretter en person sin Catenda-konto på vanlig måte første gang, og logger deretter på via SSO. Entra ID håndterer passordet og multifaktorautentisering.
+
+En person logger på én gang per nettlesersesjon. Når de har logget på med sin Microsoft-jobbkonto, også i en annen applikasjon, åpnes Catenda med én gang uten at de må oppgi passordet på nytt. Etter at nettleseren er lukket og åpnet igjen, logger de på én gang til.
+
+SSO settes opp per e-postdomene, så personer fra andre selskaper i samme prosjekter logger på via sitt eget selskaps SSO, eller med sitt Catenda-passord. Les mer om [hvordan SSO og MFA fungerer sammen](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso#sso-and-mfa).
+
+### 1.2 **Organisasjonsbrukere med SCIM**
+
+SCIM settes opp separat fra SSO, og en organisasjon med SSO trenger ikke bruke det. Uten SCIM oppretter en person sin Catenda-konto første gang, som beskrevet under [Enkel pålogging](#single-sign-on).
+
+SCIM er standarden som identitetssystemer som Entra ID bruker for å legge til, oppdatere og fjerne brukere i andre tjenester. Med Catendas SCIM-API kan en IT-avdeling sette opp en automatisering som legger til personer i Catenda-organisasjonen når de begynner, og fjerner dem når de slutter. Sammen med SSO administreres organisasjonens brukere da fra ett sted.
+
+SCIM-API-et er beskrevet for utviklere på [developers.catenda.com](https://developers.catenda.com/).
+
+### 1.3 **Brukere lagt til i Catenda**
+
+Organisasjonseiere legger til brukere i Catenda selv, én om gangen eller alle fra organisasjonens e-postdomene. Organisasjoner uten SSO eller SCIM administrerer brukerne sine på denne måten. Trinnene finnes i [Brukersiden - Organisasjonsverktøyet](https://support.catenda.com/nb/articles/8508311-brukersiden-organisasjonsverktoy).
+
+## 2. **Catenda-apper i Entra ID**
+
+Catenda-apper vises i Microsoft Entra admin center under **Enterprise applications**. En app vises der når noen i organisasjonen har videreført den, eller når en administrator har lagt den til.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/01-catenda-apps-in-entra-id.png)
+
+### 2.1 **Catenda Hub Office Integration**
+
+Lar brukere redigere Word-, Excel- og PowerPoint-filer i nettleseren, inne i Catenda Hub. Filene blir værende i Catenda Hub og lagres ikke i SharePoint eller OneDrive.
+
+Oppsettet er beskrevet i [Tillat Office 365-redigering i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+
+### 2.2 **Catenda SharePoint**
+
+Legger til knappen **Publiser til Catenda** i SharePoint-dokumentbiblioteker, og Catenda-webdeler på SharePoint-sider. Appen slås på i SharePoint-admin center, og Entra ID avgjør hvem som kan bruke den.
+
+Hvem som kan bruke den, er beskrevet i [Begrens hvem som kan bruke Catenda SharePoint-appen](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen).
+
+### 2.3 **Bimsync Sharepoint Library**
+
+Kobler et [SharePoint-bibliotek](https://support.catenda.com/nb/articles/5744548-sharepoint-bibliotek) i et Catenda Hub-prosjekt til en mappe i SharePoint. Med [begrenset SharePoint-tilgang](https://support.catenda.com/nb/articles/5744548-sharepoint-bibliotek#restricted-sharepoint-access) kobles biblioteket i stedet via **Bimsync Sharepoint Library (Restricted access)**. Begrenset SharePoint-tilgang er tilgjengelig for bedriftskunder. Appen vises når noen har gitt tilgang ved å legge til et bibliotek.
+
+### 2.4 **Catenda-agent i Copilot**
+
+En agent bygget i Copilot Studio kobler Microsoft 365 Copilot og Teams til Catenda Hub. Entra ID inneholder administratorrollen som publiserer agenten, og sikkerhetsgruppene som avgjør hvem som får den.
+
+Rollene og gruppene er beskrevet i [Roller og grupper for en Catenda-agent i Copilot](https://support.catenda.com/nb/articles/18706831-roller-og-grupper-for-en-catenda-agent-i-copilot).
+
+## 3. **Personer fra andre organisasjoner**
+
+Catenda-prosjekter inkluderer ofte personer fra andre selskaper. Hver person logger på Microsoft med jobbkontoen til sin egen organisasjon. Dermed skjer gjennomgangen og tildelingen for den personen i deres egen organisasjons Entra ID, ikke i Entra ID til selskapet som inviterte dem til prosjektet.
+
+En organisasjon som inviterer personer fra et annet selskap, kan sende dette selskapets IT-team en lenke til denne artikkelen.
+
+## 4. **Administratorroller**
+
+Dette er Microsoft-rollene som administrerer Catenda-appene:
+
+_Global Administrator_ Alle trinnene i denne artikkelen.
+
+_Cloud Application Administrator_ Viderefører Catenda Hub Office Integration- og Catenda SharePoint-appene, og velger hvem som kan bruke dem.
+
+_SharePoint Administrator_ Slår på Catenda SharePoint-appen i SharePoint-admin center.
+
+_KI-administrator_ Publiserer en Catenda-agent til bedriftens butikk.
+
+_Power Platform Administrator_ Gir agentbyggere en rolle i et Power Platform-miljø.
+
+## 5. **Sikkerhetsgrupper**
+
+En sikkerhetsgruppe gir et helt team tilgang til en Catenda-app, eller en administratorrolle, i ett trinn. Alle steder en gruppe kan brukes med Catenda, er beskrevet i [Bruk Entra ID-sikkerhetsgrupper med Catenda](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda).
+
+## 6. **Kontroller hvem som har tilgang**
+
+Åpne Microsoft Entra admin center og gå til **Enterprise applications** > **All applications**, og åpne deretter Catenda-appen. _Nødvendig tilgang:_ Global Administrator, Cloud Application Administrator eller Global Reader
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/02-check-who-has-access.png)
+
+_Permissions_ Under **Security** > **Permissions** viser fanen **Admin consent** en gjennomgang for hele organisasjonen, og fanen **User consent** viser brukerne som selv har videreført appen.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/03-check-who-has-access.png)
+
+_Users and groups_ Under **Manage** > **Users and groups** vises brukerne og gruppene som er tildelt til appen.
+
+## 7. **Slå på pålogging igjen**
+
+Når pålogging er slått av for en Catenda-app, kan ingen i organisasjonen logge på den. Brukere ser da feilen `AADSTS7000112`. _Nødvendig tilgang:_ Global Administrator eller Cloud Application Administrator
+
+1. Åpne Catenda-appen under **Enterprise applications**.
+1. Gå til **Manage** > **Properties**.
+1. Sett **Enabled for users to sign-in?** til **Yes**.
+1. Klikk **Save**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/1r28rgm2/04-turn-sign-in-back-on.png)
+
+## 8. **Viderefør tillatelsene igjen**
+
+Når gjennomgangene for en Catenda-app er fjernet, ser brukerne tillatelsesforespørselen igjen. Der brukere ikke har lov til å videreføre apper selv, ser de i stedet **Need admin approval**. _Nødvendig tilgang:_ Global Administrator eller Cloud Application Administrator
+
+_Catenda Hub Office Integration_ Videreført igjen som beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+_Catenda SharePoint_ SharePoint-administratoren viderefører API-tilgangen igjen, som beskrevet i [API-tilgang](https://support.catenda.com/nb/articles/9419749-aktivering-av-catenda-sharepoint-appen#api-access).
+
+_Users and groups_ Der en app krever tildeling, og brukere er fjernet fra den, legges de til igjen som beskrevet i [Legg til brukere og grupper](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen#add-users-and-groups).
 
 # Catenda SharePoint Vanlige spørsmål
 
@@ -23647,7 +24111,7 @@ Punkter i punktskyer kan forhåndsvises enten med farge eller intensitet.
 
 ## 3. **Leverandørnøytrale 2D-filformater**
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>Leverandør-støttet 2D-formater</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">Utvidelser</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">Standardtype, styring</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">Kommentarer</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">Arkiv-pdf: PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf <br/>(pdf/A 1,2,3)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>PDF Association</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Bare pdf/A-formatet er leverandørnøytralt.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF <br/>Leverandør-støttet</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCF-saker</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip <br/>(bcf 2.0)<br/>bcf <br/>(bcf 2.1, bcf 3.0)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>buildingSMART (nasjonalt kapittel eller internasjonalt)</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">Billedokumenter</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360-graders bilder vises som panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">Billedokumenter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Arv, ingen styring</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">Bilder innebygd i saksbeskrivelser og kommentarer</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til offentlige bilder i kommentaren til tekst i en <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelse</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentar</a> til en sak.<br/>360-graders bilder vises som panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">Bilder innebygd i saksbeskrivelser og kommentarer</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Arv, ingen styring</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til offentlige bilder i kommentaren til tekst i en <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelse</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentar</a> til en sak.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">Bilder i saksutsiktspunkter</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_fb43bacd99">Bilder kan vedlegges</a> til kommentaren til en sak.<br/>360-graders bilder vises som panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">Bilder i saksutsiktspunkter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (statisk bilde),</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Arv, ingen styring</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til offentlige bilder i kommentaren til tekst i en <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelse</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentar</a> til en sak.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">Bilder</a><br/><a class="intercom-content-link" href="#h_0306066baa">Leverandør-støttet</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a03f696bba">Open Office-dokumenter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>odt, ods</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">Kontor</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">Leverandør-støttet</a> </h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">Rik tekstdokumenter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>IETF/W3C/OASIS</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">Vanlige tekstdokumenter</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>Kommaseparert verdi</b></h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>IETF</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 192px; padding: 8px;"><h3 id="h_f088d12b78"><b>Leverandør-støttet 2D-formater</b></h3></td><td style="background-color: #e3e7fa80; width: 151px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d9756f3b7">Utvidelser</h3></td><td style="background-color: #e3e7fa80; width: 135px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bdc9af8cde">Standardtype, styring</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4e534e9b6">Kommentarer</h3></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bb0f2e623a">Arkiv-pdf: PDF/A</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>.pdf <br/>(pdf/A 1,2,3)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>PDF Association</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Bare pdf/A-formatet er leverandørnøytralt.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e4f099375e"><a class="intercom-content-link" href="#h_f99f16e4e8">PDF <br/>Leverandør-støttet</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1e81a5f6b7">BCF-saker</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bcfzip <br/>(bcf 2.0)<br/>bcf <br/>(bcf 2.1, bcf 3.0)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>buildingSMART (nasjonalt kapittel eller internasjonalt)</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_58cd989eb2">Billedokumenter</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>360-graders bilder vises som panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9a835ffd63">Billedokumenter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Arv, ingen styring</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_628ab890c5">Bilder innebygd i saksbeskrivelser og kommentarer</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til offentlige bilder i kommentaren til tekst i en <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelse</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentar</a> til en sak.<br/>360-graders bilder vises som panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_f2c508aca1">Bilder innebygd i saksbeskrivelser og kommentarer</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (animert)</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Arv, ingen styring</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til offentlige bilder i kommentaren til tekst i en <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelse</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentar</a> til en sak.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e0eb6be055">Bilder i saksutsiktspunkter</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>png, jpg, jpeg</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C<br/>JPEG Group</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_fb43bacd99">Bilder kan vedlegges</a> til kommentaren til en sak.<br/>360-graders bilder vises som panorama.</p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b7edcd751b">Bilder i saksutsiktspunkter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>gif (statisk bilde),</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Arv, ingen styring</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til offentlige bilder i kommentaren til tekst i en <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelse</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentar</a> til en sak.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d4cf4ca53b"><a class="intercom-content-link" href="#h_0306066baa">Bilder</a><br/><a class="intercom-content-link" href="#h_0306066baa">Leverandør-støttet</a></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9ac9be8d9f"><a class="intercom-content-link" href="#h_9bb0a3063c">Kontor</a><br/><a class="intercom-content-link" href="#h_9bb0a3063c">Leverandør-støttet</a> </h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d51369e720">Rik tekstdokumenter</h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>xml</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>IETF/W3C/OASIS</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_dda4050762">Vanlige tekstdokumenter</h3></td><td style="width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>txt</p></td><td style="width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>W3C</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 192px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d3d9cecaed"><b>Kommaseparert verdi</b></h3></td><td style="background-color: #e8e8e880; width: 151px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>csv</p></td><td style="background-color: #e8e8e880; width: 135px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>IETF</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
 
 ## 4. **Leverandørnøytrale multimediafilformater**
 
@@ -23657,13 +24121,13 @@ Punkter i punktskyer kan forhåndsvises enten med farge eller intensitet.
 
 Det finnes mange filformatstandarder utviklet av organisasjoner som brukes av mange. Det er viktig for oss at det er enkelt å bruke Catenda. Vi gjør derfor vårt beste for å støtte så mange av de vanligste filtypene som brukes.
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 148px; padding: 8px;"><h3 id="h_9d1dae63fd"><b>Leverandør-støttede formater</b></h3></td><td style="background-color: #e3e7fa80; width: 115px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_96ef4bad49">Utvidelser</h3></td><td style="background-color: #e3e7fa80; width: 126px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_3819a0781c">Standardtype, styring</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1c4db2987d">Kommentarer</h3></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_353b8d88e6"><a class="intercom-content-link" href="#h_bb0f2e623a">PDF <br/>Leverandørnøytral</a></h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h2 id="h_f99f16e4e8">PDF-dokumenter<i> </i></h2></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>pdf <br/>(1.x til 2.0)<br/>xfdf</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>IETF/Adobe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>PDF-kommentarer vil være synlige når du laster opp en PDF. Bare forsiden av en PDF-portfolio vises.</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d0a7e72a6b">PDF-dokumenter </h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>fdf</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Adobe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e9cbbf1a4d"><a class="intercom-content-link" href="#h_2297b41909">Bilder</a><br/><a class="intercom-content-link" href="#h_2297b41909">Leverandørnøytral</a></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_92afc0e808">Billedokumenter</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bmp, wmf, emf</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Microsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_858be27ccd">Billedokumenter</h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>tif, tiff</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Adobe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b2b5a34fd2">Bilder innebygd i saksbeskrivelser og kommentarer</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bmp</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Microsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til bilder i sak <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelser</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentarer</a>.<br/>360-graders bilder vises som panorama.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b9ef0d3ee7"><a class="intercom-content-link" href="#h_6b6ffc75b9">Multimedia</a><br/><a class="intercom-content-link" href="#h_6b6ffc75b9">Leverandørnøytral</a></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_c95f29d638">Multimediefiler fra Moving Picture Expert Group</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>mp4</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>MPEG Group</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Video, lyd og annet multimediemateriale</p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_be30009917">Nettvidefilm</h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>webm</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>Google</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Video, lyd og annet multimediemateriale</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_c34b264447"><a class="intercom-content-link" href="#h_2d552c8eb6">Bygningsindustri - Leverandørnøytral</a></h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_6ede7be0f8">Autodesk-dokumenter</h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>dwg, dxf, dwf</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Autodesk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>vektorgrafikkfiler vises med CAD-formater</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d7857a1066">Bentley-dokumenter</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>dgn</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Bentley</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>vektorgrafikkfiler vises med CAD-formater</p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9e01ed9f53"><a class="intercom-content-link" href="#h_85b77d18aa">Kontordokumenter</a><br/><a class="intercom-content-link" href="#h_85b77d18aa">Leverandørnøytral</a></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_537a80bfe8">Microsoft-dokumenter</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>doc, xls, ppt, pub</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Microsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1218a400a9">Microsoft Office Open XML<b> </b></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>docx, pptx, xlsx, xlsm</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>Microsoft</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hvis det er makroer i xlsm, kan innholdet ikke forhåndsvises.</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2026341a73"><b>Rapportmaler</b></h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>mrt</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Stimulsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Selv om malene er lagret ved hjelp av åpen teknologi som XML og JSON, er det spesifikke skjemaet, komponentdefinisjoner og skriptlogikk unik for Stimulsoft-økosystemet.</p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 148px; padding: 8px;"><h3 id="h_9d1dae63fd"><b>Leverandør-støttede formater</b></h3></td><td style="background-color: #e3e7fa80; width: 115px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_96ef4bad49">Utvidelser</h3></td><td style="background-color: #e3e7fa80; width: 126px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_3819a0781c">Standardtype, styring</h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1c4db2987d">Kommentarer</h3></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_353b8d88e6"><a class="intercom-content-link" href="#h_bb0f2e623a">PDF <br/>Leverandørnøytral</a></h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h2 id="h_f99f16e4e8">PDF-dokumenter<i> </i></h2></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>pdf <br/>(1.x til 2.0)<br/>xfdf</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>IETF/Adobe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>PDF-kommentarer vil være synlige når du laster opp en PDF. Bare forsiden av en PDF-portfolio vises.</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d0a7e72a6b">PDF-dokumenter </h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>fdf</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Adobe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_e9cbbf1a4d"><a class="intercom-content-link" href="#h_2297b41909">Bilder</a><br/><a class="intercom-content-link" href="#h_2297b41909">Leverandørnøytral</a></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_92afc0e808">Billedokumenter</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bmp, wmf, emf</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Microsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_858be27ccd">Bildedokumenter</h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>tif, tiff</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Adobe</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b2b5a34fd2">Bilder innebygd i saksbeskrivelser og kommentarer</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bmp</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Microsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p><a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8430847-verktoy-for-formatering-av-innlegg#h_65e9775fd0">Legg til lenker</a> til bilder i sak <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_952e4743da">beskrivelser</a> eller <a class="intercom-content-link" href="https://support.catenda.com/nb/articles/8053352-saksinnhold-innholdet-i-en-sak#h_f76b44d3ca">kommentarer</a>.<br/>360-graders bilder vises som panorama.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_b9ef0d3ee7"><a class="intercom-content-link" href="#h_6b6ffc75b9">Multimedia</a><br/><a class="intercom-content-link" href="#h_6b6ffc75b9">Leverandørnøytral</a></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_c95f29d638">Multimediefiler fra Moving Picture Expert Group</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>mp4</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>MPEG Group</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Video, lyd og annet multimediemateriale</p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_be30009917">Nettvidefilm</h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>webm</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>Google</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Video, lyd og annet multimediemateriale</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_c34b264447"><a class="intercom-content-link" href="#h_2d552c8eb6">Bygningsindustri - Leverandørnøytral</a></h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_6ede7be0f8">Autodesk-dokumenter</h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>dwg, dxf, dwf</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Autodesk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>vektorgrafikkfiler vises med CAD-formater</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_d7857a1066">Bentley-dokumenter</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>dgn</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Bentley</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>vektorgrafikkfiler vises med CAD-formater</p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_9e01ed9f53"><a class="intercom-content-link" href="#h_85b77d18aa">Kontordokumenter</a><br/><a class="intercom-content-link" href="#h_85b77d18aa">Leverandørnøytral</a></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_537a80bfe8">Microsoft-dokumenter</h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>doc, xls, ppt, pub</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Microsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1218a400a9">Microsoft Office Open XML<b> </b></h3></td><td style="background-color: #e8e8e880; width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>docx, pptx, xlsx, xlsm</p></td><td style="background-color: #e8e8e880; width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Åpen<br/>Microsoft</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hvis det er makroer i xlsm, kan innholdet ikke forhåndsvises.</p></td></tr><tr><td style="width: 148px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2026341a73"><b>Rapportmaler</b></h3></td><td style="width: 115px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>mrt</p></td><td style="width: 126px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Proprietær<br/>Stimulsoft</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Selv om malene er lagret ved hjelp av åpen teknologi som XML og JSON, er det spesifikke skjemaet, komponentdefinisjoner og skriptlogikk unik for Stimulsoft-økosystemet.</p></td></tr></tbody></table></div>
 
 ## 6. **Skadelige filformater**
 
 Følgende formater kan være skadelige når de åpnes ved bare å dobbeltklikke. Disse filtypene kan ikke lastes opp med enkeltdokument-opplasting eller zip-importfunksjoner.
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>Skadelige formater</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">Utvidelser</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">Kommentarer</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows kjørbare filer</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windows installerpakker</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">Batch-skript</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">Kommandoskript</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS kjørbare filer</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">Skjermsparer kjørbare filer</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis kjørt som program.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShell-skript</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis åpnet i en skriptverk.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windows-snarveier</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig når du lenker til en kjørbar fil uten å se ut som en kjørbar fil.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java kjørbare filer</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis Java er installert.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHP-skript</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr></tbody></table></div>
+<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; width: 258px; padding: 8px;"><h1 id="h_a12d12c72d"><b>Skadelige formater</b></h1></td><td style="background-color: #e3e7fa80; width: 142px; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_4b07086761">Utvidelser</h1></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h1 id="h_5ce7154479">Kommentarer</h1></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_bd332a1f35">Windows kjørbare filer</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>exe</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_fad7bbd1ca">Windows installerpakker</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>msi</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_967ead787b">Batch-skript</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>bat</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2d743a6fe1">Kommandoskript</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cmd</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_72ee4fd225">DOS kjørbare filer</h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>com</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_63c0a1e86b">Skjermsparer kjørbare filer</h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>scr</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis kjørt som program.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7143353393"><b>PowerShell-skript</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ps1</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis åpnet i en skriptverk.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_a9a3166afc"><b>Windows-snarveier</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lnk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig når du lenker til en kjørbar fil uten å se ut som en kjørbar fil.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_61c6aaa719"><b>Java kjørbare filer</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jar</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis Java er installert.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_59547abe10"><b>PHP-skript</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>php</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p></p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_74f9709d78"><b>HTML-applikasjoner</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hta</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig fordi den kjører skript som en frittstående applikasjon.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_26c69585f1"><b>Kodede JavaScript-filer</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>jse</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis den åpnes i en skriptvert.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1f3c5004a2"><b>Windows-skriptfiler</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>wsf</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig hvis den åpnes i en skriptvert.</p></td></tr><tr><td style="background-color: #e8e8e880; width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_7e26831c36"><b>Elementer i kontrollpanel</b></h3></td><td style="background-color: #e8e8e880; width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>cpl</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig fordi Windows kjører den som et program.</p></td></tr><tr><td style="width: 258px; border-top: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_1d7a0d2b79"><b>Registerfiler</b></h3></td><td style="width: 142px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>reg</p></td><td style="border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kan være skadelig fordi åpning endrer Windows-registeret.</p></td></tr></tbody></table></div>
 
 # Gi en bruker tilgang til en enkelt mappe
 
@@ -24044,6 +24508,13 @@ Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problem
 - `*.sentry.io`
 - `*.cloudfront.net`
 
+**Office 365-redigering** Redigering av Word-, Excel- og PowerPoint-filer i Catenda Hub krever også følgende Microsoft-domener.
+
+- `login.microsoftonline.com`<br>Pålogging med Microsoft 365-jobbkonto.
+- `*.officeapps.live.com`<br>Redigeringsprogrammene for Word, Excel og PowerPoint.
+- `*.office.com`
+- `*.office.net`
+
 **Plugins** Hvis du bare har til hensikt å bruke Catenda Hub gjennom ett av våre plugins, er disse de eneste domenene du trenger å tillate gjennom brannmuren din.
 
 - For autentisering av plugins og integrasjoner
@@ -24064,15 +24535,17 @@ Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problem
   - Tekla-plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- For bruk av plugins og integrasjoner som bruker saker som er oppført [her](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner)
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)
+- For Solibri, som synkroniserer saker og dokumenter<br>Andre [plugins og integrasjoner som synkroniserer saker eller dokumenter](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner) kan også trenge disse.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Saker via BCF, og dokumenter via OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Velge dokumenter, som åpner Catenda Hub i nettleseren.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Saker, for tilkoblinger satt opp med den eldre adressen.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Dokumenter, for tilkoblinger satt opp med den eldre adressen.
 
 ## 3. **Portkonfigurasjon**
 
 ### 3.1 **Port 80**
 
-Denne porten er valgfri, men anbefalt for best brukeropplevelse i nettleseren. Protokoll: TCP (kun for hub.catenda.com og [www.hub.catenda.com](http://www.hub.catenda.com)) Klienter som forsøker å foreta en forespørsel på 80, blir omdirigert til å gjøre den tilsvarende krypterte anropet på port 443.
+Denne porten er valgfri, men anbefales for best mulig brukeropplevelse i nettleseren. Protokoll: TCP (kun for hub.catenda.com og [www.hub.catenda.com](http://www.hub.catenda.com)) Klienter som forsøker å sende en forespørsel på port 80, blir omdirigert til å gjøre det tilsvarende krypterte kallet på port 443.
 
 ### 3.2 **Port 443**
 
@@ -27106,53 +27579,73 @@ Hver bruker bruker plattformen ulikt. Selv om en ny funksjon blir lansert eller 
 
 ### 1.1 **Tegninger i 3D**
 
-PDF-tegninger kan nå vises i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser), på samme sted som modellene. En tegning justeres én gang, og etter det kan den åpnes i 3D så ofte som nødvendig.
+PDF-tegninger kan nå vises i [3D-visningen](https://support.catenda.com/nb/articles/8227211-3d-viser), på plass sammen med modellene. En tegning justeres én gang, og deretter kan den åpnes i 3D så ofte som nødvendig.
 
 ![En PDF-tegning vist under modellen i 3D-viseren, med 3D-knappen i viserkolonnen i dokumenttabellen](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/01-drawings-in-3d.png)
 
-_Justering av en tegning_ Velg en enkelt PDF i dokumenttabellen på [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) og velg Opprett tegning fra handlingsmenyen øverst i tabellen. Gi tegningen en elevasjon, og plasser deretter markørene A og B for å angi posisjonen og rotasjonen. Dette fungerer på samme måte som i [etasjekonfiguratoren](https://support.catenda.com/nb/articles/6921756-storey-configurator-side). Den justerer tegningen med en etasje fra etasjekonfiguratoren eller fra en IFC-modell.
+_Justere en tegning_ Velg én PDF i dokumenttabellen på [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) og velg Opprett tegning i handlingsmenyen øverst i tabellen. Gi tegningen en høyde, og plasser deretter markørene A og B for å angi posisjon og rotasjon. Dette fungerer på samme måte som i [etasjekonfiguratoren](https://support.catenda.com/nb/articles/6921756-storey-configurator-side). Den justerer tegningen mot en etasje fra etasjekonfiguratoren eller fra en IFC-modell.
 
-_Åpning av tegninger i 3D_ Velg en eller flere justerte tegninger og velg 3D i handlingsmenyen øverst i dokumenttabellen. 3D-visningen av en enkelt justert tegning kan også slås på og av med 3D-knappen i [viserkolonnen](https://support.catenda.com/nb/articles/8204673-dokumenter-side#h_face62c318). Hvis viserkolonnen ikke er synlig, viser du den først som beskrevet i [Kolonner på dokumentsiden](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden). Tegningene som er lastet inn i 3D-visningen er oppført i modellrullemenyen øverst, på samme måte som punktskyer og GML-filer. Tegninger i 3D fungerer med PDF-filer. 📽️ **[Opplæringsvideo](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
+_Åpne tegninger i 3D_ Velg én eller flere justerte tegninger og velg 3D i handlingsmenyen øverst i dokumenttabellen. 3D-visningen for en enkelt justert tegning kan også slås av og på med 3D-knappen i [visningskolonnen](https://support.catenda.com/nb/articles/8204673-dokumenter-side#h_0e624a1a13). Hvis visningskolonnen ikke er synlig, vis den først, som beskrevet i [Kolonner på dokumentsiden](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden). Tegningene som er lastet inn i 3D-visningen, står oppført i modellrullegardinen øverst, på samme måte som punktskyer og GML-filer. Tegninger i 3D fungerer med PDF-filer. 📽️ **[Opplæringsvideo](https://eu.guidde.com/playbooks/devAaKxijzjkFmKW8xcgLq?mode=videoAndDoc)**
 
 ### 1.2 **Tilgjengelighet**
 
-_Tastatur og skjermleser_ Catenda Hub kan nå brukes med bare tastatur og med skjermleser. En lenke for å hoppe til hovedinnhold og F6-tasten beveger seg mellom hovedområdene på skjermen, og en synlig grense viser hvor fokus er. Saker, dokumenter, gjennomganger og modeller fungerer alle med tastatur og skjermleser, inkludert tabeller, skjemaer, dialogbokser, 3D-viseren og PDF-viseren. Knapper som bare viser et ikon har nå navn som en skjermleser leser opp, på brukerens [grensesnittkspråk](https://support.catenda.com/nb/articles/4670248-endre-foretrukket-sprak). Feil- og suksessmelding blir også lest opp.
+_Tastatur og skjermleser_ Catenda Hub kan nå brukes med kun tastatur og med en skjermleser. En lenke til hovedinnhold og F6-tasten flytter mellom hovedområdene på skjermen, og en synlig kontur viser hvor fokus er. Saker, dokumenter, gjennomganger og modeller fungerer alle med tastatur og skjermleser, inkludert tabeller, skjemaer, popup-vinduer, 3D-visningen og PDF-visningen. Knapper som bare viser et ikon, har nå navn som skjermleseren leser opp, på brukerens [grensesnittspråk](https://support.catenda.com/nb/articles/4670248-endre-foretrukket-sprak). Feil- og suksessmeldinger leses også opp.
 
-_Modus for fargeblind_ Tre fargeblinde modi kan velges under Fargefølelse på [kontosiden](https://support.catenda.com/nb/articles/6880968-kontosida): protanopi, deuteranopi og tritanopi. Hver modus bruker en fargepalett som er lettere å skille, og Standard beholder standardfargene.
+_Fargeblindmodus_ Tre fargeblindmodus kan velges under Fargesyn på [kontosiden](https://support.catenda.com/nb/articles/6880968-kontosida): protanopi, deuteranopi og tritanopi. Hver modus bruker et fargepalett som er lettere å skille fra hverandre, og Standard beholder standardfargene.
 
 ![Innstillingen for fargefølelse med Standard, Protanopi, Deuteranopi og Tritanopi-paletter](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/02-accessibility.png)
+
+### 1.3 **Opprett tomt dokument**
+
+Det nye elementmenyen på [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) har en ny handling: **Opprett tomt dokument**. Den oppretter et dokument med et navn og en filtype, men uten revisjoner. Navnet kan bestemmes på forhånd, og noen andre kan deretter bes om å laste opp den første revisjonen. Tomme dokumenter koblet til en modell kopieres til nye prosjekter når **Modeller (uten revisjoner)** er valgt i et malprosjekt. Les mer om [oppretting av tomme dokumenter](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_708d59beec).
+
+### 1.4 **Redigering i Office 365**
+
+Word-, Excel- og PowerPoint-filer i Catenda Hub kan nå redigeres i nettleseren, med Office-appene på nettet. Filen blir værende i Catenda Hub, så den må ikke lenger lastes ned, redigeres og lastes opp igjen. Hver bruker logger inn med sin egen Microsoft 365-jobbkonto første gang de redigerer. Redigering krever en Microsoft 365-lisens som inkluderer Office-appene på nettet. Noen organisasjoner godkjenner appen i Microsoft Entra ID først, som beskrevet i [Tillat redigering i Office 365 i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
 
 ## 2. **Oppdaterte funksjoner**
 
 ### 2.1 **Forbedringer av gjennomganger**
 
-_Klikbare gjennomgangstrinn_ Trinnene i [trinnbåndet](https://support.catenda.com/nb/articles/12495212-stegband-i-en-gjennomgangsforesporsel) øverst i en gjennomgang kan nå klikkes. Hvis du klikker på et trinn, vises dets status, vurderingsteam og datoer. Det gjeldende trinnet beholder sin grønne grense, så det er tydelig hvor vurderingen faktisk er.
+_Klikkbare gjennomgangssteg_ Stegene i [stegfeltet](https://support.catenda.com/nb/articles/12495212-stegband-i-en-gjennomgangsforesporsel) øverst i en gjennomgang kan nå klikkes. Når du klikker på et steg, vises statusen, vurderingsteamene og datoene. Det gjeldende steget beholder sin grønne kontur, slik at det er tydelig hvor gjennomgangen faktisk er.
 
-_Lukkede eldre gjennomganger etter bytte_ Prosjekter som byttet fra eldre gjennomganger til den nye gjennomgangsarbeidsflyten kan nå se sine lukkede eldre gjennomganger på [gjennomgangssiden](https://support.catenda.com/nb/articles/12495047-gjennomgangsside). Dokumentasjonen og revisjonssporet for disse gjennomgangene forblir intakt etter byttet.
+_Lukkede eldre gjennomganger etter bytte_ Prosjekter som har byttet fra de eldre gjennomgangene til den nye arbeidsflyten for gjennomganger, kan nå se sine lukkede eldre gjennomganger på [gjennomgangssiden](https://support.catenda.com/nb/articles/12495047-gjennomgangsside). Dokumentasjonen og revisjonssporet for disse gjennomgangene forblir intakte etter byttet.
 
 ### 2.2 **Delte revisjoner i samlinger**
 
-[Samlinger](https://support.catenda.com/nb/articles/6344318-samlingside) støtter nå delte revisjoner. Dette var en langvarig forespørsel fra brukere, og det utvider hva samlinger kan brukes til.
+[Samlinger](https://support.catenda.com/nb/articles/6344318-samlingside) støtter nå delte revisjoner. Dette var et langvarig ønske fra brukerne, og det utvider hva samlinger kan brukes til.
 
 ### 2.3 **Catenda AI Connect**
 
-Catenda AI Connect er oppdatert, og endringene er listet i [Catenda AI Connect-endringslogg](https://support.catenda.com/nb/articles/17778717-catenda-ai-connect-endringslogg) _(for AI Connect-kunder)_.
+Catenda AI Connect er oppdatert, og endringene er listet i [endringsloggen for Catenda AI Connect](https://support.catenda.com/nb/articles/17778717-catenda-ai-connect-endringslogg) _(for kunder av AI Connect)_.
 
 ### 2.4 **3D-viser**
 
-_Ytelse_ En ny versjon av 3D-viseren laster modeller raskere og bruker mindre minne, spesielt under lasting. Dette gjør det mulig å åpne større prosjekter enn før. Målingsverktøyene responderer raskere og fryser mindre på store prosjekter. Modeller forblir skarpe på hvilket som helst nettleserzoomnivå. Visekvalitetsinnstillingene i [3D-viserinnstillinger](https://support.catenda.com/nb/articles/5784718-3d-viser-innstillinger) har blitt omdøpt og fungerer annerledes. Standarden er nå Adaptiv kvalitet.
+_Ytelse_ En ny versjon av 3D-visningen laster modeller raskere og bruker mindre minne, særlig under innlasting. Dette gjør det mulig å åpne større prosjekter enn før. Målingsverktøyene reagerer raskere og fryser mindre i store prosjekter. Modeller forblir skarpe ved alle zoomnivåer i nettleseren. Visningskvalitetsinnstillingene i [innstillingene for 3D-visningen](https://support.catenda.com/nb/articles/5784718-3d-viser-innstillinger) har fått nye navn og fungerer annerledes. Standard er nå Adaptiv kvalitet.
 
-_Justeringer_ Fra justeringstabellen kan [klippingsplanet](https://support.catenda.com/nb/articles/4670253-klippeplaner) nå sendes direkte til et punkt på en [justering](https://support.catenda.com/nb/articles/4670327-rulleplan-rullegardin). Det er ikke lenger behov for å opprette et plan og dra det på plass for hånd. Den nøyaktige avstanden langs justeringen hvor tverrsnittet sitter vises også. Å skrive inn en avstand flytter tverrsnittet direkte til det.
+_Justeringer_ Fra justeringstabellen kan [snittplanet](https://support.catenda.com/nb/articles/4670253-klippeplaner) nå sendes direkte til et punkt på en [justering](https://support.catenda.com/nb/articles/4670327-rulleplan-rullegardin). Det er ikke lenger nødvendig å opprette et plan og dra det på plass for hånd. Den nøyaktige avstanden langs justeringen der tverrsnittet ligger, vises også. Når du angir en avstand, flyttes tverrsnittet direkte dit.
 
-_Offentlige bokmerker_ Målingsverktøyet og [klippingsplanet](https://support.catenda.com/nb/articles/4670253-klippeplaner) kan nå brukes i [offentlige bokmerker](https://support.catenda.com/nb/articles/8471481-bokmerkeside-for-innhold).
+_Offentlige bokmerker_ Målingsverktøyet og [snittplanet](https://support.catenda.com/nb/articles/4670253-klippeplaner) kan nå brukes i [offentlige bokmerker](https://support.catenda.com/nb/articles/8471481-bokmerkeside-for-innhold).
 
 ### 2.5 **Dokumentviserspråk**
 
-[Dokumentviseren](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) følger nå [grensesnittksspråket](https://support.catenda.com/nb/articles/4670248-endre-foretrukket-sprak) angitt i brukerkontoen, på alle støttede språk.
+[Dokumentvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) følger nå [grensesnittspråket](https://support.catenda.com/nb/articles/4670248-endre-foretrukket-sprak) som er angitt i brukerkontoen, på alle støttede språk.
 
 ### 2.6 **Varslinger**
 
-[Kontovarselssiden](https://support.catenda.com/nb/articles/7439223-siden-for-kontovarsler), [prosjektvarselssiden](https://support.catenda.com/nb/articles/4670295-prosjektvarselside) og popup-vinduet som åpnes fra klokken øverst til høyre, har blitt bygget på nytt.
+[Kontoens varselside](https://support.catenda.com/nb/articles/7439223-siden-for-kontovarsler), [prosjektets varselside](https://support.catenda.com/nb/articles/4670295-prosjektvarselside) og popup-vinduet som åpnes fra klokken øverst til høyre, er bygget om.
+
+### 2.7 **Feil ved import av IFC**
+
+Når en IFC-fil ikke kan importeres, viser Catenda Hub nå hva som er feil med den, ikke bare at den er ugyldig. På [modellsiden](https://support.catenda.com/nb/articles/4670286-modellside) viser en peker over revisjonen med feilen feilmeldingen. Meldingen sier hvilken regel i IFC-formatet som er brutt. Under den vises linjen i IFC-filen der problemet ligger, og delen av linjen som importen ikke godtar, er understreket.
+
+![Feilmeldingen for en ugyldig IFC-revisjon på modellsiden, med linjen fra IFC-filen](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/03-ifc-error-message.png)
+
+Meldingen viser det første problemet importen finner. En IFC-fil kan inneholde flere, så en korrigert fil kan vise neste problem ved neste opplasting. Importprosessen retter allerede selv mange ugyldige deler av IFC-filer. Det er fortsatt verdifullt å rapportere en fil som fortsatt ikke støttes, fordi det hjelper importen å lære å rette også det problemet.
+
+Mens en revisjon behandles, viser samme peker statusen og hvor langt behandlingen har kommet. Hvor raskt behandlingen starter, avhenger av belastningen på systemet. Når den har startet, avhenger hvor lang tid den tar, av hvor kompleks IFC-filen er.
+
+![Statusen og fremdriften til en revisjon som behandles](https://raw.githubusercontent.com/catenda/help-center/main/images/0j3jpvac/04-revision-processing.png)
 
 ## 3. **Aktivering av funksjoner på etterspørsel**
 
@@ -27164,15 +27657,15 @@ Noen funksjoner kan forespørres aktivert for eksisterende prosjekter av kontakt
 
 ### 3.2 **Rapporteditor**
 
-Opprett rapportmaler for saker og dokumenter, slik at prosjektmedlemmer kan velge saker eller dokumenter fra tabellen og bruke rapporthandlingen for å generere en rapport. Rapportsiden er en funksjon på forespørsel som kan bes om å bli aktivert for pågående prosjekter. Nye prosjekter som opprettes basert på et malprosjekt der denne funksjonen er aktivert, har ikke denne funksjonen aktivert. Egne maler kan opprettes for saker og dokumenter. Rapporter kan også opprettes fra gjennomganger med [opprett rapport-handlingen](https://support.catenda.com/nb/articles/13973721-opprett-rapporthandling) _(for kunder med rapporteditor)_. Når en mal er tilgjengelig i et prosjekt, kan rapporthandlingen brukes med valgte saker og dokumenter for å generere en rapport basert på den valgte malen. Catenda tilbyr støtte for hvordan ulike verdier kan vises på siden. Hvis du ønsker en egendefinert rapport tilpasset firmaet ditt, kan vi sette deg i kontakt med en konsulent som kan hjelpe til med det. Eksempelrapporter for saker, dokumenter og gjennomganger er nå tilgjengelige i [Ferdige rapportmaler](https://support.catenda.com/nb/articles/17778911-ferdige-rapportmaler) _(for kunder med rapporteditor)_. Hvordan rapporteditoren fungerer, er beskrevet i [Rapporteditor](https://support.catenda.com/nb/articles/17778656-rapportredigerer) _(for kunder med rapporteditor)_.
+Opprett rapportmaler for saker og dokumenter, slik at prosjektmedlemmer kan velge saker eller dokumenter fra tabellen og bruke rapporthandlingen for å generere en rapport. Rapportsiden er en funksjon på forespørsel som kan be om å bli aktivert for pågående prosjekter. Nye prosjekter som opprettes basert på et malprosjekt der denne funksjonen er aktivert, har ikke denne funksjonen aktivert. Egne maler kan opprettes for saker og dokumenter. Rapporter kan også opprettes fra gjennomganger med [handlingen Opprett rapport](https://support.catenda.com/nb/articles/13973721-opprett-rapporthandling) _(for kunder med rapporteditor)_. Når en mal er tilgjengelig i et prosjekt, kan rapporthandlingen brukes med valgte saker og dokumenter for å generere en rapport basert på den valgte malen. Støtte for hvordan ulike verdier kan vises på siden, tilbys av Catenda. Hvis du ønsker en egendefinert rapport tilpasset firmaet ditt, kan vi sette deg i kontakt med en konsulent som kan hjelpe med det. Eksempelrapporter for saker, dokumenter og gjennomganger er nå tilgjengelige i [Ferdige rapportmaler](https://support.catenda.com/nb/articles/17778911-ferdige-rapportmaler) _(for kunder med rapporteditor)_. Hvordan rapporteditoren fungerer, er beskrevet i [Rapporteditor](https://support.catenda.com/nb/articles/17778656-rapportredigerer) _(for kunder med rapporteditor)_.
 
 ### 3.3 **Catenda for Power BI (på etterspørsel)**
 
-En versjon på forespørsel av Catenda for Power BI er nå tilgjengelig. Den kan bes om på samme måte som de andre funksjonene på forespørsel. Hva den er til for, er beskrevet i [Introduksjon til Catenda for Power BI (On Demand)](https://support.catenda.com/nb/articles/17778865-introduksjon-til-catenda-for-power-bi-on-demand) _(for innloggede kunder som utforsker Power BI On Demand)_. Oppsett er beskrevet i [Catenda for Power BI (On Demand)](https://support.catenda.com/nb/articles/17778868-catenda-for-power-bi-on-demand) _(for selskaper med Power BI On Demand)_.
+En på forespørsel-versjon av Catenda for Power BI er nå tilgjengelig. Den kan bes om på samme måte som de andre funksjonene på forespørsel. Hva den er til for, er beskrevet i [Introduksjon til Catenda for Power BI (På forespørsel)](https://support.catenda.com/nb/articles/17778865-introduksjon-til-catenda-for-power-bi-on-demand) _(for innloggede kunder som utforsker Power BI På forespørsel)_. Oppsett er beskrevet i [Catenda for Power BI (På forespørsel)](https://support.catenda.com/nb/articles/17778868-catenda-for-power-bi-on-demand) _(for selskaper med Power BI På forespørsel)_.
 
 ### 3.4 **Catenda Desktop Connector for systembilder (på etterspørsel)**
 
-En versjon på forespørsel av Catenda Desktop Connector for System Images er nå tilgjengelig. Den kan bes om på samme måte som de andre funksjonene på forespørsel. Hva den er til for, er beskrevet i [Introduksjon til Catenda Desktop Connector for System Images](https://support.catenda.com/nb/articles/17778688-introduksjon-til-catenda-desktop-connector-for-systemavbilder) _(for innloggede kunder som utforsker systembildepakken)_. Oppsett er beskrevet i [Catenda Desktop Connector for System Images (On Demand)](https://support.catenda.com/nb/articles/17778690-catenda-desktop-connector-for-system-images-on-demand) _(for personer som har fått systembildepakken)_.
+En på forespørsel-versjon av Catenda Desktop Connector for systembilder er nå tilgjengelig. Den kan bes om på samme måte som de andre funksjonene på forespørsel. Hva den er til for, er beskrevet i [Introduksjon til Catenda Desktop Connector for systembilder](https://support.catenda.com/nb/articles/17778688-introduksjon-til-catenda-desktop-connector-for-systemavbilder) _(for innloggede kunder som utforsker systembildepakken)_. Oppsett er beskrevet i [Catenda Desktop Connector for systembilder (På forespørsel)](https://support.catenda.com/nb/articles/17778690-catenda-desktop-connector-for-system-images-on-demand) _(for personer som har fått systembildepakken)_.
 
 ## 4. **Co-creation-program**
 
@@ -27186,7 +27679,7 @@ Kontaktpersonen for Catenda-lisensen din kan be om å bli medlem av Co-creation-
 
 ### 4.2 **Catenda Mobile**
 
-[Catenda Mobile](https://support.catenda.com/nb/articles/17601630-last-ned-mobilappen-catenda) er en ny mobilapp for telefoner og nettbrett, tilgjengelig i tidlig tilgang for iPhone og iPad via TestFlight og for Android på Google Play. Den dekker saker, lokasjoner, skjemaer og dokumenter, og over tid vil den få alle funksjonene i [Catenda Site](https://support.catenda.com/nb/articles/6530821-last-ned-mobil-appen-catenda-site), og mer. Saker og dokumenter fungerer i alle prosjekter brukeren er medlem av. Skjemaer og lokasjoner kan bare brukes i prosjekter der de er slått på, og foreløpig gjelder det bare prosjektene til kunder i co-creation-programmet.
+[Catenda Mobile](https://support.catenda.com/nb/articles/17601630-last-ned-mobilappen-catenda) er en ny mobilapp for telefoner og nettbrett, tilgjengelig i tidlig tilgang for iPhone og iPad via TestFlight og for Android på Google Play. Den dekker saker, lokasjoner, skjema og dokumenter, og over tid vil den få alle funksjonene i [Catenda Site](https://support.catenda.com/nb/articles/6530821-last-ned-mobil-appen-catenda-site), og mer. Saker og dokumenter fungerer i alle prosjekter brukeren er medlem av. Skjema og lokasjoner kan bare brukes i prosjekter der de er slått på, og foreløpig er det bare prosjektene til kunder i samskapingsprogrammet.
 
 Appen er ikke endelig og kan fortsatt endres betydelig. Catenda Site kan fremdeles brukes ved siden av den, og forblir appen som skal brukes der en funksjon trengs som ikke er i Catenda Mobile ennå.
 
@@ -28066,6 +28559,113 @@ Opprett mappen på nytt manuelt Hvis mappen forblir "fast" selv etter en omstart
 _Koble til maskinvaren eller nettverket på nytt_ Gå til "Denne PC-en" og sikre at nettverksstasjonene dine (som `Z:`) er aktive. Kontroller at eksterne USB-enheter eller harddisker er riktig tilkoblet. Hvis de har en rød X, dobbeltklikker du dem for å koble til igjen. Hvis nettverksstasjonen ikke er aktiv og du vet hvilket nettverk stasjonen er på, kobler du til nettverket igjen enten ved å koble i en kabel, knytte til via Wi-Fi, eller når du bruker et VPN, sjekker du at VPN-en er aktiv. Hvis stasjonen ikke lenger er tilgjengelig, velger du en annen målmappe i Desktop Connector som er tilgjengelig enten på den lokale datamaskinen eller på nettverket.
 
 _Slett/gi nytt navn og opprett på nytt_ Hvis en lokal mappe eller snarvei forblir "fast" (du ser den, men kan ikke åpne den) selv etter en omstart: Gi den problematiske mappen eller snarveifilene nytt navn (f.eks. gi nytt navn til `ProjectData` til `ProjectData_OLD`) eller slett den. Opprett en helt ny mappe med det opprinnelige navnet (`ProjectData`). Start overføringen på nytt. Desktop Connector vil oppdage den nye, sunne mappen og gjenoppta normal drift uten suffiks `_restricted`.
+
+# Feilsøk Catenda SharePoint-appen
+
+> Hva du bør sjekke når Publish to Catenda i SharePoint mangler, ikke gjør noe eller ender med AADSTS50105, samt en tekst du kan sende til organisasjonens IT-team.
+
+**Publish to Catenda** fungerer når fire ting er på plass. SharePoint-administratoren har slått på appen og viderført API-tilgangen. En nettstedseier har lagt til appen på nettstedet. I Microsoft Entra ID har brukeren tillatelse til å bruke appen. Første gang må hver bruker også koble til sin egen Catenda-konto.
+
+## 1. **Problemer**
+
+### 1.1 **Publish to Catenda mangler**
+
+Appen er ikke lagt til på nettstedet ennå, eller den er fortsatt under installasjon. En nettstedseier legger den til som beskrevet i [Legge til og fjerne CatendaSP-appen](https://support.catenda.com/nb/articles/9453368-legge-til-og-fjerne-catendasp-appen). Like etter at den er lagt til, kan det ta litt tid før appen er installert.
+
+### 1.2 **Publish to Catenda vises, men kobler ikke til**
+
+API-tilgangen for appen er ikke viderført. Knappen og webdelen vises da, men ingen data kan utveksles med Catenda. En SharePoint-administrator viderefører den som beskrevet i [API-tilgang](https://support.catenda.com/nb/articles/9419749-aktivering-av-catenda-sharepoint-appen#api-access).
+
+### 1.3 **AADSTS50105**
+
+Brukeren ser knappen **Publish to Catenda**, men ved klikk oppstår feilen `AADSTS50105`. Appen er slått på for nettstedet, men brukeren er ikke tildelt til **Catenda SharePoint** i Entra ID. En administrator legger til brukeren, eller en gruppe brukeren er med i, som beskrevet i [Legge til brukere og grupper](https://support.catenda.com/nb/articles/18706832-begrens-hvem-som-kan-bruke-catenda-sharepoint-appen#add-users-and-groups).
+
+### 1.4 **AADSTS7000112**
+
+Pålogging er slått av for appen i organisasjonens Microsoft Entra ID. En administrator slår den på igjen som beskrevet i [Slå på pålogging igjen](https://support.catenda.com/nb/articles/18706834-catenda-og-microsoft-entra-id#turn-sign-in-back-on).
+
+## 2. **Tekst til IT-teamet**
+
+En nettstedseier eller bruker kan kopiere denne teksten, fylle den ut og sende den til organisasjonens IT-team.
+
+```
+Emne: Forespørsel: Catenda SharePoint-appen
+
+Hei,
+
+Jeg vil publisere filer fra vårt SharePoint-nettsted til Catenda med Catenda SharePoint-appen. For at det skal fungere, må følgende settes opp i vår Microsoft 365:
+
+[ ] Catenda SharePoint-appen er slått på i SharePoint-administrasjonssenteret
+[ ] API-tilgang for Catenda er viderført i SharePoint-administrasjonssenteret, under Advanced > API access
+[ ] Hvis Catenda SharePoint-bedriftsapplikasjonen i Microsoft Entra ID har "Assignment required" slått på: min konto, eller en gruppe jeg er i, er tildelt til den
+
+Nettstedet: [nettstedets URL]
+Meldingen jeg ser, hvis noen: [melding]
+
+Instruksjoner for SharePoint-administrasjonssenteret:
+https://support.catenda.com/nb/articles/9419749-aktivering-av-catenda-sharepoint-appen
+
+Takk,
+[Ditt navn]
+```
+
+# Feilsøk Office 365-redigering i Catenda
+
+> Hva feilmeldingene betyr når en Word-, Excel- eller PowerPoint-fil i Catenda Hub ikke kan redigeres, og en tekst som kan sendes til organisasjonens IT-team.
+
+Redigering av en Word-, Excel- eller PowerPoint-fil i Catenda Hub krever brukerens Microsoft 365-konto. Når redigering ikke fungerer, forteller meldingen brukeren hvorfor. De fleste av disse løses av organisasjonens IT-team, som beskrevet i [Tillat Office 365-redigering i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+
+## 1. **Feilmeldinger**
+
+### 1.1 **Krever administratorgjennomgang**
+
+Brukere i organisasjonen kan ikke selv viderefør appen. En administrator viderefører appen som beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+### 1.2 **AADSTS50105**
+
+Appen er begrenset til bestemte brukere, og denne brukeren er ikke en av dem. En administrator legger til brukeren, eller en gruppe de er med i, som beskrevet i [Begrens til bestemte brukere eller grupper](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+
+### 1.3 **Filen åpnes skrivebeskyttet**
+
+Brukerens Microsoft 365-lisens inkluderer ikke redigering i Office-appene på nettet, eller brukeren kan bare se filen i Catenda Hub. Lisensene som kan redigere, er oppført under [Krav](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements).
+
+### 1.4 **Tom skjerm eller innloggingsløkke**
+
+Nettleseren blokkerer det editoren trenger. Tillat tredjepartskapsler for `*.office.com`, `*.catenda.com` og `login.microsoftonline.com`, og slå av popup- og annonseblokkerere for Catenda. En brannmur eller proxy kan også blokkere editoren. Microsoft-domenene editoren trenger, er oppført under [andre domener Catenda Hub trenger](https://support.catenda.com/nb/articles/13927294-nettverksanbefaling#domains).
+
+### 1.5 **AADSTS7000112**
+
+Innlogging er slått av for appen i organisasjonens Microsoft Entra ID. En administrator slår den på igjen som beskrevet i [Slå innlogging på igjen](https://support.catenda.com/nb/articles/18706834-catenda-og-microsoft-entra-id#turn-sign-in-back-on).
+
+## 2. **Tekst som skal sendes til IT-teamet**
+
+En bruker som ikke kan redigere, kan kopiere denne teksten, fylle den ut og sende den til organisasjonens IT-team.
+
+```
+Emne: Forespørsel om gjennomgang: Catenda Hub Office Integration
+
+Hei,
+
+Jeg prøver å redigere Word-, Excel- og PowerPoint-filer i Catenda Hub, men våre innstillinger for Microsoft 365 blokkerer det. Meldingen jeg ser er:
+
+[ ] "Krever administratorgjennomgang": appen må gjennomgås for vår organisasjon
+[ ] "AADSTS50105": kontoen min må tildeles appen
+[ ] "AADSTS7000112": innlogging til appen er slått av for vår organisasjon
+[ ] Filen åpnes skrivebeskyttet: lisensen min inkluderer kanskje ikke redigering i Office-appene på nettet
+
+Om appen:
+- Navn: Catenda Hub Office Integration
+- Utgiver: Catenda AS (Microsoft-verifisert utgiver)
+- Tillatelser: User.Read (logg deg inn og les profilen din) og offline_access (opprettholde tilgang til data du har gitt den tilgang til), begge delegerte
+- Filer blir værende i Catenda. Appen får ikke tilgang til e-posten, OneDrive eller SharePoint våre.
+
+En Global Administrator eller Cloud Application Administrator kan viderefør appen for vår organisasjon: åpne en Word-, Excel- eller PowerPoint-fil for redigering i Catenda Hub, kontroller at utgiveren er Catenda AS, velg "Samtykke på vegne av organisasjonen din" hvis det vises, og klikk Godta.
+
+Eller i Entra admin center: Enterprise applications > Catenda Hub Office Integration > Permissions > Grant admin consent.
+
+Takk,
+[Ditt navn]
+```
 
 # Feilsøking av Desktop Connector
 

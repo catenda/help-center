@@ -68,7 +68,7 @@ Certains éléments deviennent obligatoires lorsqu'un autre élément est coché
 
 ### 5.1 **Modèles (aucune révision)**
 
-Les modèles du projet modèle sont copiés sans leurs révisions, ils sont donc vides et prêts à recevoir de nouvelles révisions. _Sélection :_ Optionnel
+Les modèles du projet modèle sont copiés sans leurs révisions, ils sont donc vides et prêts à recevoir de nouvelles révisions. Les documents sans révision liés à ces modèles sont copiés avec eux. _Sélection :_ Facultatif
 
 ### 5.2 **Étiquettes**
 
@@ -88,7 +88,7 @@ Les listes de sujets du projet modèle sont copiées avec leurs statuts et types
 
 ### 5.6 **Structure de dossiers**
 
-Les noms et la structure des dossiers du projet modèle sont copiés sans leurs Documents. _Accès requis :_ Accès complet au projet modèle _Sélection :_ Optionnel
+Les noms et la structure des dossiers du projet modèle sont copiés sans leurs documents. [Les documents vides](https://support.catenda.com/fr/articles/18666755-actions-sur-les-nouveaux-elements#h_9315fd3ce5) qui ne sont pas liés à un modèle ne sont pas copiés non plus. Les documents vides liés à un modèle ne sont copiés que si **Modèles (sans révisions)** est sélectionné. _Accès requis :_ Accès complet au projet modèle _Sélection :_ Facultatif
 
 ### 5.7 **Configuration du statut du document**
 
@@ -111,7 +111,7 @@ Lorsque cette option est décochée, le nouveau projet obtient l'accès par déf
 
 ### 5.9 **Champs personnalisés, conventions de nommage et code QR**
 
-La [configuration du dossier](https://support.catenda.com/fr/articles/12302595-configuration-des-dossiers-parametres-des-documents) du projet modèle est copiée : ses champs personnalisés, conventions de nommage et paramètres d'estampillage de code QR. Les champs personnalisés peuvent être affichés dans les problèmes et utilisés dans les conventions de nommage. _Sélection :_ Optionnel
+La [configuration du dossier](https://support.catenda.com/fr/articles/12302595-configuration-des-dossiers-parametres-des-documents) du projet modèle est copiée : ses champs personnalisés, ses conventions de nommage et ses paramètres de tamponnage du code QR. Les champs personnalisés peuvent être affichés dans les sujets et utilisés dans les conventions de nommage. _Sélection :_ Facultatif
 
 ### 5.10 **Gabarits de sujet**
 

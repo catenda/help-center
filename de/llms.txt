@@ -50,6 +50,7 @@ Konfigurieren Sie die Einstellungen Ihres Projekts oder Kontos
 - [Seite "Kontobenachrichtigungen"](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7439223-seite-kontobenachrichtigungen.md)
 - [Seite "Projekte" - Organisationstool](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8505058-seite-projekte-organisationstool.md)
 - [Seite „Mitglieder einladen“](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670263-seite-mitglieder-einladen.md)
+- [Single Sign-on (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706830-v0v0kkw4.md): So melden sich Personen über den identity provider ihres Unternehmens bei Catenda Hub an, wie SSO eingerichtet wird und wie SSO und MFA in den Projekten einer Catenda-Organisation zusammenwirken.
 - [Teamseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7891755-teamseite.md)
 - [Wer kann Mitglieder einladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670272-wer-kann-mitglieder-einladen.md)
 - [Änderung der bevorzugten Sprache](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670248-änderung-der-bevorzugten-sprache.md)
@@ -75,6 +76,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Aktionen auf der Seite "Modelle"](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9431936-aktionen-auf-der-seite-modelle.md)
 - [Aktionen auf der Seite "Modellinhalte"](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9674157-aktionen-auf-der-seite-modellinhalte.md)
 - [Aktionen des Geschosskonfi gurators](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12291366-aktionen-des-geschosskonfi-gurators.md)
+- [Aktionen für neue Elemente](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18666755-ves4pqz8.md): Die Aktionen im Menü für neue Elemente auf der Dokumentenseite, mit denen neue Dokumente, Ordner und Zip-Uploads erstellt werden
 - [Aktionen im Catenda Revit Plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13168755-aktionen-im-catenda-revit-plugin.md)
 - [Aktionen in der Thementabelle](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670284-aktionen-in-der-thementabelle.md)
 - [Aktivierung der Catenda SharePoint-App](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9419749-aktivierung-der-catenda-sharepoint-app.md)
@@ -128,6 +130,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Ein Themenkommentar bearbeiten](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6175852-ein-themenkommentar-bearbeiten.md): So bearbeiten Sie einen Kommentar in einem Thema
 - [Eine Ordnerstruktur herunterladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670258-eine-ordnerstruktur-herunterladen.md)
 - [Einfachste Namenskonvention](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7845360-einfachste-namenskonvention.md)
+- [Einschränken, wer die Catenda SharePoint App verwenden kann](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706832-mvypnmta.md): Wie ein Microsoft Entra ID-Administrator die Catenda SharePoint App auf bestimmte Benutzer und Gruppen beschränkt und was der Fehler AADSTS50105 bei Publish to Catenda bedeutet.
 - [Einstellungsseite für Themenvorlagen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14076010-einstellungsseite-für-themenvorlagen.md): Verwalten Sie Ihre Einstellungen für Themenvorlagen
 - [Einstellungsseite für Topic Board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670277-einstellungsseite-für-topic-board.md)
 - [Erscheinungsbild des 2D-Viewers](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13615984-erscheinungsbild-des-2d-viewers.md)
@@ -339,6 +342,7 @@ FAQ zu Catenda
 - [Benutzerdefinierte Mitgliedsinformationen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11769670-benutzerdefinierte-mitgliedsinformationen.md)
 - [Catenda Desktop Connector FAQ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11582835-catenda-desktop-connector-faq.md)
 - [Catenda SharePoint – Häufig gestellte Fragen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9419678-catenda-sharepoint-häufig-gestellte-fragen.md)
+- [Catenda und Microsoft Entra ID](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706834-1r28rgm2.md): Die Catenda-Apps, Rollen und Sicherheitsgruppen, die ein Administrator in Microsoft Entra ID findet, sowie die Funktionsweise von Single Sign-on und SCIM für Unternehmenskunden, die diese einrichten.
 - [Dokumente strukturieren](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8542598-dokumente-strukturieren.md)
 - [Dokumentenverwaltung in Catenda HUB](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9775623-dokumentenverwaltung-in-catenda-hub.md)
 - [Einen Benutzer Zugriff auf einen einzelnen Ordner gewähren](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8009637-einen-benutzer-zugriff-auf-einen-einzelnen-ordner-gewähren.md)
@@ -450,6 +454,8 @@ Anmeldeprobleme, Leistungsprobleme, Support usw.
 - [Fehlerbehebung beim Zip-Upload](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11017391-fehlerbehebung-beim-zip-upload.md)
 - [Fehlerbehebung für das Navisworks-Plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12597294-fehlerbehebung-für-das-navisworks-plugin.md)
 - [Fehlerbehebung für Desktop Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11019637-fehlerbehebung-für-desktop-connector.md)
+- [Fehlerbehebung für die Catenda SharePoint-App](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706839-7b086gq7.md): Was zu prüfen ist, wenn „Publish to Catenda“ in SharePoint fehlt, nichts bewirkt oder mit AADSTS50105 endet, sowie ein Text für das IT-Team der Organisation.
+- [Fehlerbehebung für Office 365-Bearbeitung in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706835-g8sdsdjb.md): Was die Fehlermeldungen bedeuten, wenn eine Word-, Excel- oder PowerPoint-Datei in Catenda Hub nicht bearbeitet werden kann, und ein Text zum Senden an das IT-Team der Organisation.
 - [Fehlerbehebung im Upload-Dokument-Dialog](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11070748-fehlerbehebung-im-upload-dokument-dialog.md)
 - [Microsoft Teams Benachrichtigungen – Fehlerbehebung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14685172-microsoft-teams-benachrichtigungen-fehlerbehebung.md)
 - [Seiten ohne Zugang](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9172624-seiten-ohne-zugang.md)

@@ -2,7 +2,7 @@
 
 > **注:** プラグインのインストールファイルは[こちらの記事](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)に掲載されています。
 
-Catenda SharePoint アプリケーションが SharePoint サイトに追加されると、SharePoint から Catenda にファイルを公開でき、Catenda ドキュメント構造を SharePoint で表示できます。設定すると、アプリケーションは次のようになります: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/><img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>この記事には、このアプリケーションがどのように機能するかについての情報が含まれていますこのアプリケーションが有用な方法の詳細については、[こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq)を参照してください。SharePoint アプリケーションをサイトに追加する方法については、[こちら](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除)を参照してください。
+Catenda SharePoint アプリケーションを SharePoint サイトに追加すると、SharePoint から Catenda にファイルを公開でき、SharePoint 内で Catenda のドキュメント構造を表示できます。設定後、アプリケーションは次のように表示されます: <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-628ad1424b68.png" width="300"/> <-> <img alt="" src="https://raw.githubusercontent.com/catenda/help-center/main/images/0z59v4sc/inline-910393724d2c.png" width="300"/>この記事では、このアプリケーションの動作に関する情報を説明します。このアプリケーションがどのように役立つかについての詳細は、[こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq)をご覧ください。SharePoint アプリケーションをサイトに追加する方法については、[こちら](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除)をご覧ください。
 
 ## 1. **リストコマンドを使用したCatendaへの公開**
 
@@ -75,3 +75,5 @@ _アクセス必須:_ アプリケーションをインストールするとき�
 > **注:** CatendaはSharePointドキュメントにアクセスできません。ドキュメントをCatendaに公開する場合、Catendaはそれを一方通行のトランザクションで受け取ります。
 
 このアプリによる Catenda アカウントへのアクセスが不要になった場合は、Catenda アカウントの[アプリケーションページ](https://support.catenda.com/ja/articles/6880968-アカウントページ#h_fd54e5a82e)でいつでもアクセスを取り消すことができます。
+
+Catenda へのサインイン前に **Publish to Catenda** で `AADSTS50105` などのエラーが発生した場合、組織の Microsoft 365 の設定を変更する必要があります。確認すべき事項と IT チームへの問い合わせ内容は、[Troubleshoot the Catenda SharePoint app](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング)に記載されています。

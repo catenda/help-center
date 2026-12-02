@@ -16,13 +16,9 @@ Dans la boutique SharePoint, vous pouvez également rechercher l'application Cat
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 L'entrée de la boutique SharePoint peut ressembler à ceci :
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **Utilisateurs SharePoint ordinaires**
 
@@ -30,17 +26,15 @@ Les utilisateurs SharePoint ordinaires pourront demander l'activation de l'appli
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **Administrateurs SharePoint**
 
-En tant qu'administrateur dans un environnement SharePoint, vous pourrez activer l'application en cliquant sur Ajouter à la application site. Vous serez invité à confirmer l'accès aux données.
+En tant qu'administrateur d'un environnement SharePoint, vous pourrez activer l'application en cliquant sur Ajouter au site d'applications. Vous serez alors invité à confirmer l'accès aux données. _Accès requis :_ [Administrateur SharePoint](https://support.catenda.com/fr/articles/18706836-utiliser-les-groupes-de-securite-entra-id-avec-catenda#sharepoint-administrator) ou Administrateur général
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **Confirmer l'accès aux données**
 
-L'application que vous êtes sur le point d'activer aura accès aux données en utilisant l'identité de la personne qui l'utilise. Activez cette application uniquement si vous faites confiance au développeur ou à l'éditeur. L'application a besoin de cette autorisation pour savoir quels fichiers d'utilisateurs publier lorsqu'ils choisissent de les publier. Le point de terminaison est : [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+L'application que vous êtes sur le point d'activer accédera aux données en utilisant l'identité de la personne qui l'utilise. Activez cette application uniquement si vous faites confiance au développeur ou à l'éditeur. L'application a besoin de cette autorisation pour savoir quels fichiers de l'utilisateur publier lorsqu'il choisit de les publier. Le point de terminaison est : [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **Accès à l'API**
 
@@ -48,7 +42,7 @@ Si l'accès à l'API n'a pas été activé précédemment, il doit être activé
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-Pour approuver l'accès à l'API, accédez à la page Accès à l'API dans votre centre d'administration https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+Pour approuver l'accès à l'API, accédez à la page **Accès à l'API** dans le centre d'administration SharePoint. L'adresse du centre d'administration est l'adresse SharePoint propre à votre organisation, avec `-admin` ajouté après le nom du locataire.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -72,11 +66,13 @@ Dans le menu suivant, cliquez sur Supprimer
 
 Bien que l'application Catenda puisse être activée, les utilisateurs ne pourront pas se connecter à Catenda après la suppression de cet accès.
 
+Les personnes de l'organisation autorisées à utiliser l'application sont définies dans Microsoft Entra ID, comme décrit dans [Limiter qui peut utiliser l'application SharePoint Catenda](https://support.catenda.com/fr/articles/18706832-limiter-les-utilisateurs-pouvant-utiliser-l-application-catenda-sharepoint). Un groupe de sécurité assigné à l'application donne à toute une équipe l'accès en une seule fois, comme décrit dans [groupes pour l'application SharePoint Catenda](https://support.catenda.com/fr/articles/18706836-utiliser-les-groupes-de-securite-entra-id-avec-catenda#catenda-sharepoint).
+
 ## 3. **Disponibilité de l'application**
 
 ### 3.1 **Activer uniquement cette application**
 
-Cette option active l'application pour l'environnement SharePoint, ce qui permet aux propriétaires de sites de votre environnement d'ajouter l'application à partir de la page Mes applications. L'application ne fait rien jusqu'à ce qu'elle soit ajoutée à un site. Bien que cette option soit excellente, si vous souhaitez avoir un meilleur contrôle sur les sites à partir desquels les utilisateurs peuvent publier des Documents dans Catenda, cela peut prêter à confusion pour les utilisateurs si certains sites ont l'option de publication tandis que d'autres ne l'ont pas. Pour encore plus de contrôle, vous pouvez activer le [catalogue d'applications au niveau du regroupement de sites](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog), qui vous permet de choisir les applications que le propriétaire du site peut installer. Avec cette option, l'application ne sera pas activée par défaut sur les nouveaux sites, ce qui signifie qu'il y a plus de travail pour configurer un nouveau site lors de sa création.
+Cette option active l'application pour l'environnement SharePoint, ce qui permet aux propriétaires de sites de votre environnement d'ajouter l'application à leurs sites depuis la page Mes applications. L'application ne fait rien tant qu'elle n'est pas ajoutée à un site. Si cette option est très pratique, si vous souhaitez mieux contrôler les sites à partir desquels les utilisateurs peuvent publier des Documents vers Catenda, elle peut prêter à confusion si certains sites ont la possibilité de publier alors que d'autres ne l'ont pas. Pour un contrôle encore plus poussé, vous pouvez activer le [catalogue d'applications de collection de sites](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog), qui permet de choisir les applications que les propriétaires de sites peuvent installer. Avec cette option, l'application n'est pas non plus activée par défaut sur les nouveaux sites, ce qui signifie qu'il faut davantage de travail pour configurer un nouveau site lors de sa création.
 
 ### 3.2 **Activer cette application et l'ajouter à tous les sites**
 
@@ -88,7 +84,7 @@ Avec cette option, l'application sera également ajoutée aux Équipes. Cela per
 
 ## 4. **Gérer les applications**
 
-Après avoir activé l'application, les administrateurs SharePoint pourront voir votre application dans la zone Gérer les applications. https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+Après avoir activé l'application, les administrateurs SharePoint pourront voir votre application dans la zone Gérer les applications.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -114,4 +110,4 @@ Pour que l'application soit ajoutée aux Équipes, elle doit d'abord être ajout
 
 ## 5. **Lectures complémentaires**
 
-Consultez [ici](https://support.catenda.com/fr/articles/8396496-application-catenda-sharepoint) pour obtenir des informations sur le fonctionnement de cette application après son installation Consultez [ici](https://support.catenda.com/fr/articles/9419678-faq-catenda-sharepoint) pour plus d'informations sur la manière dont cette application peut être utile.
+Consultez [ici](https://support.catenda.com/fr/articles/8396496-application-catenda-sharepoint) pour des informations sur le fonctionnement de cette application après son installation. Consultez [ici](https://support.catenda.com/fr/articles/9419678-faq-catenda-sharepoint) pour plus d'informations sur les utilisations possibles de cette application. Consultez [Catenda et Microsoft Entra ID](https://support.catenda.com/fr/articles/18706834-catenda-et-microsoft-entra-id) pour tous les paramètres Catenda dans Microsoft Entra ID. Consultez [Dépannage de l'application SharePoint Catenda](https://support.catenda.com/fr/articles/18706839-depannage-de-l-application-catenda-sharepoint) si **Publier sur Catenda** ne fonctionne pas.

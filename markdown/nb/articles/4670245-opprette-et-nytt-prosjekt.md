@@ -68,7 +68,7 @@ Noen elementer blir påkrevd når et annet element er merket av, som notatet ove
 
 ### 5.1 **Modeller (uten revisjoner)**
 
-Modellene fra malprosjektet kopieres uten revisjonene, så de er tomme og klare til å motta nye revisjoner. _Valg:_ Valgfritt
+Modellene i malprosjektet kopieres uten revisjonene, slik at de er tomme og klare til å motta nye revisjoner. Dokumenter uten revisjoner som er koblet til disse modellene, kopieres sammen med dem. _Valg:_ Valgfritt
 
 ### 5.2 **Merkelapper**
 
@@ -88,7 +88,7 @@ Sakslistene fra malprosjektet kopieres med statusene og typene, men uten saker, 
 
 ### 5.6 **Mappestruktur**
 
-Navnene og strukturen på mappene i malprosjektet kopieres uten dokumentene. _Tilgang påkrevd:_ Full tilgang til malprosjektet _Valg:_ Valgfritt
+Navnene og strukturen til mappene i malprosjektet kopieres uten dokumentene. [Tomme dokumenter](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_9315fd3ce5) som ikke er koblet til en modell, kopieres heller ikke. Tomme dokumenter som er koblet til en modell, kopieres bare når **Modeller (uten revisjoner)** er valgt. _Tilgang kreves:_ Full tilgang til malprosjektet _Valg:_ Valgfritt
 
 ### 5.7 **Dokumentstatuskonfigurasjon**
 
@@ -111,7 +111,7 @@ Når dette alternativet er uavmerket, får det nye prosjektet standardtilgangen 
 
 ### 5.9 **Egendefinerte felt, navnekonvensjoner og QR-kode**
 
-[Mappeinnstillingene](https://support.catenda.com/nb/articles/12302595-mappekonfigurasjon-dokumentinnstillinger) fra malprosjektet kopieres: egendefinerte felt, navnekonvensjoner og QR-kodestemplingsinnstillinger. Egendefinerte felt kan vises i problemer og brukes i navnekonvensjoner. _Valg:_ Valgfritt
+[Mappekonfigurasjonen](https://support.catenda.com/nb/articles/12302595-mappekonfigurasjon-dokumentinnstillinger) i malprosjektet kopieres: egendefinerte felt, navnekonvensjoner og innstillinger for QR-kodestempling. Egendefinerte felt kan vises i saker og brukes i navnekonvensjoner. _Valg:_ Valgfritt
 
 ### 5.10 **Saksmaler**
 

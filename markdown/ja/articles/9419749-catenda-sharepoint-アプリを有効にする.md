@@ -16,13 +16,9 @@ SharePointストアでは、CatendaSharePointアプリケーションを検索�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/03-intro.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/\_layouts/15/appStore.aspx/sharePointStore?entry=ClassicAppCatalog&sorting=7&search=catenda**
-
 SharePointストアエントリの外観は以下のようなものです：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/04-intro.png)
-
-**https://\<Tenant>.sharepoint.com/\_layouts/15/appStore.aspx/appDetail/WA200005981**
 
 ## 1. **通常の SharePoint ユーザー**
 
@@ -30,17 +26,15 @@ SharePointストアエントリの外観は以下のようなものです：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/05-regular-sharepoint-users.png)
 
-**https://\<Tenant>.sharepoint.com/sites/appcatalog/SitePages/Home.aspx**
-
 ## 2. **SharePoint 管理者**
 
-SharePoint 環境の管理者として、「アプリにサイトを追加」をクリックしてアプリを有効にできます。ここでは、データ アクセスを確認するよう求められます。
+SharePoint 環境の管理者は、「Apps サイトに追加」をクリックしてアプリを有効にできます。その際、データアクセスの確認が求められます。_必要なアクセス権:_ [SharePoint 管理者](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#sharepoint-administrator) または グローバル管理者
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
 ### 2.1 **データ アクセスを確認**
 
-有効にしようとしているアプリは、そのアプリを使用する人のIDを使用することでデータにアクセスできます。開発者またはパブリッシャーを信頼する場合にのみ、このアプリを有効にしてください。このアプリは、ユーザーがファイルを公開することを選択したときに、ユーザーのどのファイルを公開するかを知るためにこの権限が必要です。エンドポイント：[https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
+このアプリを有効にすると、利用者の ID を使用してデータにアクセスします。開発元または発行元を信頼する場合にのみ、このアプリを有効にしてください。このアクセス許可は、ユーザーがファイルの発行を選択したときに、どのファイルを発行するかを判断するために必要です。エンドポイント: [https://sharepoint.plugins.catenda.com/1.0.0.0/](https://sharepoint.plugins.catenda.com/1.0.0.0/)
 
 ### 2.2 **API アクセス**
 
@@ -48,7 +42,7 @@ API アクセスが以前有効にされていない場合は、アプリケー�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/07-api-access.png)
 
-API アクセスを承認するには、管理センターの API アクセス ページに移動します https://\<Tenant>.sharepoint.com/\_layouts/15/online/AdminHome.aspx#/webApiPermissionManagement
+API アクセスを承認するには、SharePoint 管理センターの **API アクセス** ページに移動します。管理センターのアドレスは、組織独自の SharePoint アドレスのテナント名の後に `-admin` を追加したものです。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/08-api-access.png)
 
@@ -72,11 +66,13 @@ API アクセスがない場合、Catenda SharePoint アプリケーションを
 
 Catenda アプリケーションが有効になっている可能性がありますが、このアクセスが削除されると、ユーザーは Catenda に接続できなくなります。
 
+組織内で誰がこのアプリを使用できるかは、Microsoft Entra ID で設定します。詳細は [Catenda SharePoint アプリの利用者を制限する](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する) を参照してください。アプリに担当者として割り当てられたセキュリティ グループを使用すると、チーム全体に一度にアクセス権を付与できます。詳細は [Catenda SharePoint アプリのグループ](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#catenda-sharepoint) を参照してください。
+
 ## 3. **アプリの可用性**
 
 ### 3.1 **このアプリのみを有効にする**
 
-このオプションは、SharePoint 環境に対してアプリを有効にし、環境内のサイト所有者がお使いのアプリから「マイ アプリ」ページにアプリを追加できるようにします。アプリをサイトに追加するまで、アプリは何も実行しません。このオプションは優れていますが、ユーザーが Catenda にドキュメントを公開できるサイトをより細かく制御したい場合は、一部のサイトに公開オプションがあり、他のサイトにはない場合、ユーザーが混乱する可能性があります。さらに細かく制御するために、[サイト コレクション アプリ カタログ](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog)を有効にすることができます。これにより、サイト所有者がインストールできるアプリを選択できます。このオプションでは、新しいサイトではデフォルトではアプリもオンになりません。つまり、新しいサイトを作成する場合、構成により多くの作業が必要になります。
+このオプションでは、SharePoint 環境でアプリが有効になり、環境内のサイト所有者は「マイ アプリ」ページから自分のサイトにアプリを追加できます。サイトに追加されるまで、アプリは何も行いません。このオプションは、ドキュメントを Catenda に発行できるサイトを細かく管理したい場合に便利ですが、一部のサイトでは発行でき、他のサイトではできない状態になると、ユーザーが混乱する可能性があります。さらに細かく管理するには、[サイト コレクション アプリ カタログ](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog) を有効にすると、サイト所有者がインストールできるアプリを選択できます。このオプションを使用すると、新しいサイトではアプリがデフォルトで有効になりません。そのため、新しいサイトを作成するたびに設定する手間が増えます。
 
 ### 3.2 **このアプリを有効にしてすべてのサイトに追加**
 
@@ -88,7 +84,7 @@ Catenda アプリケーションが有効になっている可能性がありま
 
 ## 4. **アプリを管理**
 
-アプリを有効にすると、SharePoint 管理者は、アプリ管理エリアでアプリを確認できます。https://\<Tenant>.sharepoint.com/sites/appcatalog/AppCatalog/Forms/AllItems.aspx
+アプリを有効にすると、SharePoint 管理者は「アプリの管理」領域でアプリを確認できます。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/13-manage-apps.png)
 
@@ -114,4 +110,4 @@ Catenda アプリケーションが有効になっている可能性がありま
 
 ## 5. **参考資料**
 
-インストール後のこのアプリケーションの動作方法については、[こちら](https://support.catenda.com/ja/articles/8396496-catenda-sharepoint-アプリケーション)を参照してください。このアプリケーションがどのように役立つかについての詳細情報は、[こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq)を参照してください。
+このアプリのインストール後の動作については [こちら](https://support.catenda.com/ja/articles/8396496-catenda-sharepoint-アプリケーション) を、このアプリの活用方法については [こちら](https://support.catenda.com/ja/articles/9419678-catenda-sharepoint-faq) を参照してください。Microsoft Entra ID におけるすべての Catenda の設定については [Catenda と Microsoft Entra ID](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id) を参照してください。**Publish to Catenda** が機能しない場合は [Catenda SharePoint アプリのトラブルシューティング](https://support.catenda.com/ja/articles/18706839-catenda-sharepoint-アプリのトラブルシューティング) を参照してください。
