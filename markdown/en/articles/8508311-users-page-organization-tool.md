@@ -12,7 +12,7 @@ The users page can look something like this:
 
 ## 1. **User types**
 
-There are two types of organization users: organization owners and organization members. Read more about [what each organization role can do](https://github.com/catenda/help-center-ops/blob/article/organization-options-split/content/202-account-management/202-organizations/113-organization-roles/EN_organization-roles-46kfzsrv.md).
+There are two types of organization users: organization owners and organization members. Read more about [what each organization role can do](https://support.catenda.com/en/articles/18730930-organization-roles).
 
 ## 2. **Top buttons**
 

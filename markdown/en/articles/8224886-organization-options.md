@@ -14,7 +14,7 @@ Please contact [sales@catenda.com](mailto:sales@catenda.com) for questions regar
 
 ### 3.1 Document download title option
 
-The document download title option decides which file name a downloaded file gets. Read more about [how downloaded files are named](https://github.com/catenda/help-center-ops/blob/article/organization-options-split/content/202-account-management/202-organizations/110-document-download-title-option/EN_document-download-title-option-bz0rm16f.md).
+The document download title option decides which file name a downloaded file gets. Read more about [how downloaded files are named](https://support.catenda.com/en/articles/18730928-document-download-title-option).
 
 ### 3.2 **Downloading of infected documents**
 
@@ -24,13 +24,13 @@ Quarantine handling for infected files in owned projects. If a document is found
 
 ## 4. **Members**
 
-Users can be added as members or owners of an organization. Read more about [what each organization role can do](https://github.com/catenda/help-center-ops/blob/article/organization-options-split/content/202-account-management/202-organizations/113-organization-roles/EN_organization-roles-46kfzsrv.md).
+Users can be added as members or owners of an organization. Read more about [what each organization role can do](https://support.catenda.com/en/articles/18730930-organization-roles).
 
 ## 5. **Project owner rules**
 
 ### 5.1 **MFA options**
 
-Enterprise customers can request the enforcement of MFA for users participating in their projects. Read more about [the MFA options an organization can request](https://github.com/catenda/help-center-ops/blob/article/organization-options-split/content/202-account-management/202-organizations/112-mfa-options-for-an-organization/EN_mfa-options-for-an-organization-x2swj1kp.md).
+Enterprise customers can request the enforcement of MFA for users participating in their projects. Read more about [the MFA options an organization can request](https://support.catenda.com/en/articles/18730931-mfa-options-for-an-organization).
 
 ### 5.2 **Disable public sharing feature**
 
@@ -58,4 +58,4 @@ Site management adds the pages for location structures and forms to a project. I
 
 ## 7. **Domains**
 
-You can request that a domain is added to your organization. Read more about [what a registered domain is used for](https://github.com/catenda/help-center-ops/blob/article/organization-options-split/content/202-account-management/202-organizations/114-organization-domains/EN_organization-domains-akxkbshr.md).
+You can request that a domain is added to your organization. Read more about [what a registered domain is used for](https://support.catenda.com/en/articles/18730929-organization-domains).
