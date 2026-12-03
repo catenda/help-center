@@ -22552,6 +22552,104 @@ When opinions are given by the different teams it is your job to either approve 
 
 You have control of the schedule of the project. There are many moving elements and a delay of one of them could have implications on all the others. If you do not get these documents approved in time you risk your planning to get completely out of hand. It is not just that there will be delays but some of the things that are planned will straight up not be possible anymore if things are not delivered according to plan.
 
+# Get the Catenda SharePoint app through a security review
+
+> Industry: Public building projects. Persona: Maren, a digital advisor at a municipal building company.
+
+## 1. **The situation**
+
+Maren is a digital advisor at a municipal building company. The company is one of several owned by the municipality. Each of them has its own Microsoft 365 environment, with its own SharePoint and its own Microsoft Entra ID. The municipality's IT organization manages all of these environments, and holds each to the same security standard.
+
+### 1.1 **People involved**
+
+Sverre is a project manager at Maren's company. He owns the SharePoint site of his school project, and he administers that project in Catenda Hub together with Maren. Samira is an IT specialist at Maren's company. Olav is a security specialist at the municipality's IT organization. Linh works there too, as the SharePoint administrator of the environment of Maren's company.
+
+### 1.2 **Challenge**
+
+Sverre's team writes its documents in SharePoint and shares them with the contractors in Catenda Hub. The Catenda SharePoint app adds a **Publish to Catenda** button to the document libraries of a SharePoint site, and Catenda web parts to its pages. The app is turned on for the company's whole Microsoft 365 environment, not for one site. The company does not decide that itself: the municipality's IT organization runs a security analysis before it turns on an app in any of the environments it manages. That takes time, and it starts with a request from the company. Its first question is who gets to do what once the app is on.
+
+### 1.3 **Goal**
+
+Maren wants a request that answers that question, so the security analysis can start. The request has to show who can turn the app on, who can add it to a site and who can use it.
+
+## 2. **How Maren works with the Catenda SharePoint app**
+
+Three separate controls decide what happens with the app, and each has its own owner.
+
+### 2.1 **Sverre asks Maren**
+
+Sverre, the project manager, wants the **Publish to Catenda** button on his project's site. As the site owner he adds apps to his site himself, but the Catenda SharePoint app is not offered there yet. Maren handles what the company arranges around Catenda, so he asks her.
+
+### 2.2 **Maren maps the three controls**
+
+Maren reads how the app is [turned on for a SharePoint environment](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app) and how an administrator [limits who can use it](https://support.catenda.com/en/articles/18706832-limit-who-can-use-the-catenda-sharepoint-app). She writes down the three controls for the request.
+
+**Turning the app on** The app is turned on in the SharePoint admin center, for the company's environment. Its [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access) is approved there as well, by an Application Administrator or Global Administrator. The SharePoint Administrator role can be [held by a security group](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#sharepoint-administrator), so the IT organization decides exactly who turns apps on. _Access required:_ SharePoint Administrator or Global Administrator
+
+**Adding the app to a site** Once the app is on, a site owner adds it to their own site. The **Publish to Catenda** button then shows in that site's document libraries. Every site owner in the company's environment can do this. _Access required:_ Site owner or site collection administrator on the SharePoint site
+
+**Using the app** Microsoft Entra ID decides who can use the app. With **Assignment required** on, only the users and groups assigned to the **Catenda SharePoint** app sign in through it. This holds for the button and for the web parts, on every site the app was added to. Everyone else is stopped at sign-in with the error `AADSTS50105`, even where the button shows. For them, no account details are shared with Catenda, and nothing is connected to a Catenda account. _Access required:_ Global Administrator or Cloud Application Administrator
+
+The third control matters most to Maren. Any site owner in the company can add the app to a site, and the people on that site use it only once the IT organization has assigned them.
+
+### 2.3 **Samira makes the request**
+
+A request to the municipality's IT organization comes from the company's own IT team, so Maren takes her notes to Samira, the IT specialist. Samira turns them into a request with four parts:
+
+- Turn on the Catenda SharePoint app with **Only enable this app**, so that it reaches a site only when the site's owner adds it.
+- Approve the app's API access.
+- Set **Assignment required** on the **Catenda SharePoint** app in Microsoft Entra ID.
+- Assign one security group, which starts with a small test group from Sverre's project.
+
+The request also says how the group grows: a few people test first, then the rest of Sverre's project team is added, and other projects follow. She adds the links to the articles Maren used, and asks for the security analysis to start.
+
+### 2.4 **Olav assesses the request**
+
+Olav, the security specialist, goes through the request for the security analysis. He notes [which accounts reach Catenda](https://support.catenda.com/en/articles/18706832-limit-who-can-use-the-catenda-sharepoint-app#which-accounts-reach-catenda), and what is sent:
+
+- The app works with the identity of the person using it.
+- To publish, it signs the person in with their Microsoft work account and looks up the Catenda account with the same email address.
+- The person grants the app access to their own Catenda account once.
+- A published file goes from SharePoint to Catenda in a one-way transaction.
+
+He also sees that each control has one owner. The SharePoint administrator turns the app on, a site owner adds it to a site, and Microsoft Entra ID holds the list of people who use it. Olav, the security specialist, approves the request on the condition that **Assignment required** stays on.
+
+### 2.5 **Linh configures the app**
+
+Linh, the SharePoint administrator, turns on the app in the SharePoint admin center with **Only enable this app**. _Access required:_ SharePoint Administrator or Global Administrator
+
+The app's [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access) is approved in the same admin center. _Access required:_ Application Administrator or Global Administrator
+
+She then opens the **Catenda SharePoint** app in Microsoft Entra ID and [requires assignment](https://support.catenda.com/en/articles/18706832-limit-who-can-use-the-catenda-sharepoint-app#require-assignment): she sets **Assignment required?** to **Yes** and assigns the security group for Sverre's project. _Access required:_ Global Administrator or Cloud Application Administrator
+
+Sverre, the project manager, Maren and one document controller are the group's first members.
+
+### 2.6 **Sverre adds the app and publishes**
+
+Sverre, the project manager, [adds the app to his project's site](https://support.catenda.com/en/articles/9453368-adding-and-removing-the-catendasp-app). The **Publish to Catenda** button now shows in the site's document libraries.
+
+He selects a file, clicks **Publish to Catenda** and signs in with his work account. The first time, he grants the app access to his Catenda account. He then selects the project, the library and the folder in Catenda Hub, and [publishes the file](https://support.catenda.com/en/articles/8396496-catenda-sharepoint-application#publishing-the-file).
+
+### 2.7 **A small group tests first**
+
+For the first weeks, the three people in the security group are the only ones who publish. They publish to the folders they use every day, and check that each file arrives in Catenda Hub as a new document or a new revision.
+
+The other people on the site see the button too. For them, clicking it ends in the error `AADSTS50105`, and Sverre, the project manager, tells them the app is still being tested.
+
+### 2.8 **The group grows**
+
+After the test, Samira, the IT specialist, asks Linh, the SharePoint administrator, to [add the rest of Sverre's project team](https://support.catenda.com/en/articles/18706832-limit-who-can-use-the-catenda-sharepoint-app#add-users-and-groups) to the group. Nothing else changes: the app is already on, and it is already on the site. When another project wants the button, its people are added the same way and its site owner adds the app.
+
+## 3. **Why it works with separate controls**
+
+Each control answers one question of the security analysis, and each has one owner. The SharePoint Administrator role decides who turns the app on for the environment. Site owners decide where the button shows. The assignment in Microsoft Entra ID decides who uses the app, and whose account is connected to Catenda.
+
+The last control sits with the IT organization. So turning the app on for the company's environment gives access to exactly the people the IT organization has assigned.
+
+## 4. **The outcome**
+
+The municipality's IT organization turned the app on in the company's environment with one security group, tested it with three people and then opened it to Sverre's whole project team. Sverre's team publishes from SharePoint to Catenda Hub with the **Publish to Catenda** button. The next project that wants the button asks for its people to be added to the group, and its site owner adds the app.
+
 # Managing Approvals as Administrator
 
 This article was generated by prompting our AI support agent. The prompt provided towards the bottom can be used to generate your own, updated version of this use case as the support articles the AI is trained on change over time.
@@ -22755,6 +22853,90 @@ The project is entering a critical coordination phase, and your clash detection 
 ### 5.5 **Incentive**
 
 Your success is measured by hitting contractual milestones on time with zero manual data re-entry. You know that a decision not documented in context is a decision that didn't happen. Your goal is to provide a "clash-free" report that serves as an unalterable insurance policy for the project's history.
+
+# Office 365 editing for a company and its project partners
+
+> Industry: Public building projects. Persona: Astrid, a digital lead at a public building owner.
+
+## 1. **The situation**
+
+Astrid is the digital lead at a public building owner that runs its building projects in Catenda Hub. Colleagues turn to her with their questions about Catenda, and she speaks for them when something has to be arranged with the IT department.
+
+### 1.1 **People involved**
+
+Astrid works with Emil, the Microsoft 365 administrator in the company's IT department. Camille is an architect at a design firm that was invited to one of the company's projects.
+
+### 1.2 **Challenge**
+
+Word, Excel and PowerPoint files in Catenda Hub can be edited in the browser, with the Office apps on the web. Each user signs in with their own Microsoft 365 work account the first time they edit. When Astrid's colleagues try it, Microsoft shows them **Need admin approval**. In their organization, an administrator approves an app before people use it. Camille, the architect, sees the same message, although she signs in with the work account of her own firm.
+
+### 1.3 **Goal**
+
+Astrid wants everyone in her company to edit Office files in Catenda Hub without asking for access one by one. She also wants to tell Camille, the architect, and the other invited companies what to ask of their own IT teams.
+
+## 2. **How Astrid works with Office 365 editing**
+
+The app that opens the files for editing is called **Catenda Hub Office Integration**. Each organization decides in Microsoft Entra ID how far it allows the app, for its own people.
+
+### 2.1 **Asking the IT department**
+
+Astrid writes to Emil, the Microsoft 365 administrator. She starts from the [text a user can send to the IT team](https://support.catenda.com/en/articles/18706835-troubleshoot-office-365-editing-in-catenda#text-to-send-to-the-it-team), and asks for all users in the company instead of for herself. Her request names the app, its publisher and the permissions it requests. She also lists the three ways an organization can allow the app:
+
+- An administrator approves the app for everyone in the organization.
+- Each user approves the app themselves the first time they edit.
+- An administrator allows the app for specific users or security groups only.
+
+### 2.2 **Emil sets the app up for a test group**
+
+Emil, the Microsoft 365 administrator, first checks [what the app can access](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#what-the-app-can-access). The publisher is **Catenda AS**, with Microsoft's verified publisher check mark. The app requests two delegated permissions: `User.Read`, to sign the user in and read their profile, and `offline_access`, to keep the editing session going. It uses the Microsoft sign-in only to confirm who the user is and that they hold a license that can edit. The files stay in Catenda Hub.
+
+Because the app asks for so little, Emil decides that everyone in the company gets it in the end. First he wants to see it work with a few people.
+
+Two settings on the app make that possible. The approval settles the permissions for the whole organization, so that nobody is asked to accept them. The assignment settles who can edit. The approval comes first, because the app is listed in the Microsoft Entra admin center only once it has been approved. Emil does both in one sitting, so the app is limited to the test group from the start. _Access required:_ Global Administrator or Cloud Application Administrator
+
+Signed in to Catenda Hub with his administrator account, he opens a Word file for editing. In the **Permissions requested** dialog he selects **Consent on behalf of your organization** and clicks **Accept**, which [approves the app for the whole organization](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+
+By itself, that approval lets every licensed user in the company edit. So right away he [limits the app to a security group](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups). He sets **Assignment required?** to **Yes** on the app and assigns one security group. The group holds Astrid and the team of one project.
+
+### 2.3 **The test group edits**
+
+For two weeks, only that group edits Office files in Catenda Hub. A colleague outside the group sees the error `AADSTS50105`, and Astrid tells them the app is still being tested.
+
+The test brings out one thing to arrange: the licenses. Each user who edits holds a Microsoft 365 business license that [includes editing in the Office apps on the web](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements). With another license, a file opens read-only. Emil, the Microsoft 365 administrator, checks which licenses the company's project staff hold before the next step.
+
+### 2.4 **Emil opens the app to everyone**
+
+After the test, Emil, the Microsoft 365 administrator, sets **Assignment required?** back to **No**. The approval is already in place. From then on, everyone in the company with a license that can edit goes straight to editing. Astrid announces it to her colleagues, with what the test group learned.
+
+### 2.5 **Camille asks what to tell her IT team**
+
+Camille, the architect, still sees **Need admin approval** after the app is open to everyone in Astrid's company. She asks Astrid what her firm has to do.
+
+Astrid explains that each person signs in to Microsoft with the work account of their own organization. So the approval for Camille happens in her own firm's Microsoft Entra ID, as it does for all [people from other organizations](https://support.catenda.com/en/articles/18706834-catenda-and-microsoft-entra-id#people-from-other-organizations). Emil's approval covers Astrid's company only.
+
+Astrid then tells her how her own company set it up, and why. Its IT department approved the app for the whole organization, because the app only asks to sign the user in and read their profile, and nobody has to ask for access afterwards. It tested with one project team first, through a security group, and then opened the app to everyone. Camille's firm can do the same, or choose one of the other two ways.
+
+**Users approve it themselves** Where the firm [lets users approve apps](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#let-users-approve-it-themselves) from verified publishers, each person clicks **Accept** the first time they edit. The firm's administrator can then [see who has approved the app](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#see-who-has-approved-the-app), which shows who uses it and who needs a license that can edit.
+
+**Specific users or groups** The administrator [limits the app to specific users or a security group](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups). Only those people edit, and a new person gets access by being added to the group.
+
+Astrid sends Camille the link to [the steps for an IT team](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda), to pass on.
+
+### 2.6 **Camille's firm chooses its own setup**
+
+Camille, the architect, forwards the link and Astrid's explanation to her firm's IT team. Only some of the firm's people hold a license that includes editing in the Office apps on the web. Its IT team lets users approve the app themselves. After the first weeks, the **User consent** tab of the app shows which people have approved it. The IT team uses that list to decide who gets a license that can edit.
+
+### 2.7 **The project team edits in Catenda Hub**
+
+Camille, the architect, opens the room schedule, an Excel file, in the project in Catenda Hub and edits it in the browser. Astrid's colleagues update the meeting minutes the same way. The files stay in Catenda Hub, so they no longer have to be downloaded, edited and uploaded again.
+
+## 3. **Why it works with Microsoft Entra ID**
+
+Each organization decides for its own people, in a place its IT team already manages. A company that invites other companies to its projects leaves their accounts to them. The three ways of allowing the app let an IT team choose how much it wants to control: one approval for everyone, an approval per user, or a list of users and groups.
+
+## 4. **The outcome**
+
+Everyone in Astrid's company edits Word, Excel and PowerPoint files in Catenda Hub without asking for access. The test with one project team settled the licenses before the whole company started. Camille's firm has its own setup, chosen by its own IT team, and knows who uses the app. When a new company joins a project, Astrid sends it the same explanation and the same link.
 
 # Revision Naming Use Cases
 
@@ -23652,7 +23834,7 @@ When the approvals for a Catenda app have been removed, users see the permission
 
 **Catenda Hub Office Integration** Approved again as described in [Approve for the whole organization](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
 
-**Catenda SharePoint** The SharePoint administrator approves its API access again, as described in [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access).
+**Catenda SharePoint** An Application Administrator or Global Administrator approves its API access again, as described in [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access).
 
 **Users and groups** Where an app requires assignment and users were removed from it, they are added again as described in [Add users and groups](https://support.catenda.com/en/articles/18706832-limit-who-can-use-the-catenda-sharepoint-app#add-users-and-groups).
 
@@ -25497,7 +25679,7 @@ The setting is chosen when the group is created and stays with the group. Member
 
 ### 3.2 **SharePoint Administrator**
 
-Members of a group that holds the **SharePoint Administrator** role can turn on the Catenda SharePoint app and approve its API access. Turning on the app is described in [Enabling the Catenda SharePoint app](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app).
+Members of a group that holds the **SharePoint Administrator** role can turn on the Catenda SharePoint app. The app's [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access) is approved by an Application Administrator or Global Administrator. Turning on the app is described in [Enabling the Catenda SharePoint app](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app).
 
 ### 3.3 **Cloud Application Administrator**
 
@@ -29759,7 +29941,7 @@ Thank you,
 
 > What to check when Publish to Catenda in SharePoint is missing, does nothing or ends in AADSTS50105, and a text to send to the organization's IT team.
 
-**Publish to Catenda** works once four things are in place. The SharePoint administrator has turned on the app and approved its API access. A site owner has added the app to the site. In Microsoft Entra ID, the user is allowed to use the app. The first time, each user also connects their own Catenda account.
+**Publish to Catenda** works once four things are in place. The SharePoint administrator has turned on the app, and its API access has been approved. A site owner has added the app to the site. In Microsoft Entra ID, the user is allowed to use the app. The first time, each user also connects their own Catenda account.
 
 ## 1. **Problems**
 
@@ -29769,7 +29951,7 @@ The app is not added to the site yet, or it is still installing. A site owner ad
 
 ### 1.2 **Publish to Catenda shows but does not connect**
 
-API access for the app has not been approved. The button and the webpart then show, but no data can be exchanged with Catenda. A SharePoint administrator approves it as described in [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access).
+API access for the app has not been approved. The button and the webpart then show, but no data can be exchanged with Catenda. An Application Administrator or Global Administrator approves it as described in [API access](https://support.catenda.com/en/articles/9419749-enabling-the-catenda-sharepoint-app#api-access).
 
 ### 1.3 **AADSTS50105**
 

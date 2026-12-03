@@ -330,8 +330,12 @@ Persona: David, a BIM Coordinator for a large general contractor.
 Persona: Maria, a Project Architect at a large firm.
 - [Document Review in Approval Workflow](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12628468-document-review-in-approval-workflow.md)
 - [Final Approval Decisions Made Easy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12629484-final-approval-decisions-made-easy.md)
+- [Get the Catenda SharePoint app through a security review](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-05g5trwc-05g5trwc.md): Industry: Public building projects.
+Persona: Maren, a digital advisor at a municipal building company.
 - [Managing Approvals as Administrator](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12620829-managing-approvals-as-administrator.md)
 - [Managing Clash Coordination at Scale](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13845605-managing-clash-coordination-at-scale.md)
+- [Office 365 editing for a company and its project partners](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-j3hv27fe-j3hv27fe.md): Industry: Public building projects.
+Persona: Astrid, a digital lead at a public building owner.
 - [Revision Naming Use Cases](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/15886912-revision-naming-use-cases.md): Explore real-world revision naming examples. Learn how teams balance space and readability using version sequences, status mapping, and compact YYMMDD or clear YYYYMMDD prefixes optimized for chronological document sorting.
 - [Submit & Manage Approvals: Guide for Drafters](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12627979-submit-manage-approvals-guide-for-drafters.md)
 - [Weekly Clash Reports](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/13847707-weekly-clash-reports.md)
