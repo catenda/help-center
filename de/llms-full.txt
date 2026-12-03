@@ -13509,6 +13509,117 @@ Darüber hinaus kann die Produkttabelle je nach Anzahl der Eigenschaften und Eig
 
 Spalteneinstellungen werden zwischen Sitzungen nicht gespeichert. Spalten können nicht neu angeordnet werden, sondern nur aktiviert und deaktiviert. Es ist nicht möglich, die Tabelle durch Klicken auf die Zelle in der Kopfzeile der Spalte nach einer anderen Spalte zu sortieren. Es ist nicht möglich, die Sortierrichtung der Spalte zu ändern, nach der die Tabelle sortiert wird. Es ist nicht möglich, die Zelle in der Kopfzeile aus der Tabelle zu ziehen, um die Zeile zu deaktivieren. Zeilen müssen über die Spaltenliste deaktiviert werden.
 
+# Office 365-Bearbeitung in Catenda zulassen
+
+> Wie ein IT-Team die Catenda Hub Office Integration in Microsoft Entra ID genehmigt, damit ihre Benutzer Word-, Excel- und PowerPoint-Dateien in Catenda bearbeiten können, und wie sich dies auf einige Benutzer beschränken lässt.
+
+Catenda Hub öffnet Word-, Excel- und PowerPoint-Dateien zur Bearbeitung im Browser. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem eigenen Microsoft 365-Arbeitskonto an. Jede Organisation legt fest, wie weit dies erlaubt ist, auf einer von drei Stufen:
+
+- Ein Administrator genehmigt die Anwendung für alle in der Organisation.
+- Jeder Benutzer genehmigt die Anwendung beim ersten Bearbeiten selbst.
+- Ein Administrator erlaubt die Anwendung nur für bestimmte Benutzer oder Sicherheitsgruppen.
+
+Personen aus anderen Unternehmen, die zu einem Catenda-Projekt eingeladen wurden, bilden keine Ausnahme. Ihre eigene Organisation genehmigt die Anwendung für sie, wie unter [Personen aus anderen Organisationen](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id#people-from-other-organizations) beschrieben. Dieser Artikel richtet sich an das IT-Team dieser Organisation. Fehlermeldungen und ein Text, den ein Benutzer an das IT-Team senden kann, finden sich unter [Fehlerbehebung bei der Office 365-Bearbeitung in Catenda](https://support.catenda.com/de/articles/18706835-fehlerbehebung-fur-office-365-bearbeitung-in-catenda).
+
+## 1. **Voraussetzungen**
+
+Jeder Benutzer, der Dateien bearbeitet, benötigt eine Microsoft 365-Geschäftslizenz, die die Bearbeitung in den Office-Apps im Web umfasst, etwa Microsoft 365 Business Standard, Business Premium oder Office 365 E1, E3 oder E5. Eine kostenlose, persönliche oder nur für E-Mail vorgesehene Lizenz öffnet Dateien nur schreibgeschützt.
+
+Der Benutzer benötigt außerdem die Berechtigung, die Datei in Catenda Hub zu bearbeiten.
+
+Wenn eine Firewall oder ein Proxy den Datenverkehr der Organisation filtert, lässt sie die aufgelisteten Microsoft-Domains zusammen mit den [anderen Domains, die Catenda Hub benötigt](https://support.catenda.com/de/articles/13927294-netzwerkempfehlung#domains), durch.
+
+## 2. **Wann eine Genehmigung erforderlich ist**
+
+Wenn ein Benutzer zum ersten Mal eine Datei bearbeitet, fordert Microsoft ihn auf, die von der Anwendung angeforderten Berechtigungen zu akzeptieren. Der Herausgeber wird als **Catenda AS** angezeigt, mit dem blauen Häkchen für verifizierte Herausgeber von Microsoft.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/01-when-approval-is-needed.png)
+
+Ob der Benutzer akzeptieren kann, hängt von den Benutzereinwilligungseinstellungen der Organisation in Entra ID ab. Dürfen Benutzer Anwendungen nicht selbst genehmigen, sehen sie stattdessen **Administratorgenehmigung erforderlich**, und ein Administrator genehmigt die Anwendung für die gesamte Organisation.
+
+## 3. **Für die gesamte Organisation genehmigen**
+
+Wenn die Anwendung einmal für die Organisation genehmigt wird, sieht kein Benutzer die Berechtigungsabfrage oder die Meldung **Administratorgenehmigung erforderlich**. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+Die Rolle Cloud Application Administrator kann einer Sicherheitsgruppe zugewiesen werden, sodass ein Team die App genehmigen und festlegen kann, wer sie verwendet, wie unter [Cloud Application Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#cloud-application-administrator) beschrieben.
+
+### 3.1 **Über die Berechtigungsabfrage**
+
+Der Administrator genehmigt die Anwendung auf die gleiche Weise wie ein Benutzer, indem er eine Datei zur Bearbeitung öffnet. Wenn er mit einem Administratorkonto angemeldet ist, fordert Microsoft eine Genehmigung im Namen der gesamten Organisation an.
+
+1. Melden Sie sich mit dem Administratorkonto bei Catenda Hub an und öffnen Sie eine Word-, Excel- oder PowerPoint-Datei zur Bearbeitung.
+1. Prüfen Sie im Dialogfeld **Angeforderte Berechtigungen**, ob der Herausgeber **Catenda AS** ist und ob die Berechtigung **Anmelden und Benutzerprofil lesen** lautet.
+1. Wird im Dialogfeld **Im Namen Ihrer Organisation zustimmen** angezeigt, wählen Sie diese Option aus.
+1. Klicken Sie auf **Akzeptieren**.
+
+![Das Dialogfeld „Angeforderte Berechtigungen“ für Catenda Hub Office Integration, Für Ihre Organisation überprüfen](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/02-permissions-requested.png)
+
+### 3.2 **Im Entra Admin Center**
+
+Die App wird unter **Unternehmensanwendungen** erst aufgeführt, nachdem ein Benutzer oder Administrator sie genehmigt hat. Bis dahin wird sie [über die Berechtigungsabfrage genehmigt](#from-the-permissions-prompt).
+
+Melden Sie sich beim [Microsoft Entra admin center](https://entra.microsoft.com) an. Gehen Sie zu **Unternehmensanwendungen** > **Alle Anwendungen**. Suchen Sie nach **Catenda Hub Office Integration** und öffnen Sie sie.
+
+![Catenda Hub Office Integration in Unternehmensanwendungen](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/03-find-the-app.png)
+
+Klicken Sie unter **Sicherheit** auf **Berechtigungen**. Klicken Sie auf **Administratoreinwilligung erteilen für**, gefolgt vom Namen der Organisation, und klicken Sie auf **Akzeptieren**.
+
+![Administratoreinwilligung auf der Seite „Berechtigungen“ von Catenda Hub Office Integration erteilen](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
+
+## 4. **Anzeigen, wer die App genehmigt hat**
+
+Auf der Seite **Berechtigungen** von **Catenda Hub Office Integration** sehen Sie, wer die App bisher genehmigt hat. Öffnen Sie die App unter **Unternehmensanwendungen** und klicken Sie unter **Sicherheit** auf **Berechtigungen**. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud Application Administrator
+
+### 4.1 **Administratorzustimmung**
+
+Der Tab **Administratorzustimmung** zeigt eine Genehmigung für die gesamte Organisation. Sie erscheint hier, sobald ein Administrator [die App für die Organisation genehmigt hat](#approve-for-the-whole-organization), mit **Administratorzustimmung** unter **Erteilt durch**. Um diese Genehmigung später zurückzuziehen, klicken Sie auf die drei Punkte am Ende der Zeile und dann auf **Berechtigung widerrufen**.
+
+![Der Tab Administratorzustimmung auf der Seite Berechtigungen von Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/09-admin-consent.png)
+
+### 4.2 **Benutzerzustimmung**
+
+Der Tab **Benutzerzustimmung** zeigt die Benutzer, die die App selbst genehmigt haben. **Erteilt durch** zeigt, wie viele Benutzer sie bisher genehmigt haben. Klicken Sie auf diese Zahl, um zu sehen, um welche Benutzer es sich handelt.
+
+![Die Anzahl der Benutzer unter Erteilt durch auf dem Tab Benutzerzustimmung](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/10-user-consent.png)
+
+## 5. **Benutzern erlauben, die Genehmigung selbst zu erteilen**
+
+Erlaubt die Organisation Benutzern, Anwendungen von verifizierten Herausgebern zu genehmigen, ist kein Schritt durch einen Administrator nötig. Jeder Benutzer klickt beim ersten Bearbeiten einer Datei auf **Akzeptieren**.
+
+Die Einstellung befindet sich im Entra Admin Center unter **Unternehmensanwendungen** > **Sicherheit** > **Einwilligung und Berechtigungen** > **Benutzereinwilligungseinstellungen**. _Erforderlicher Zugriff:_ Globaler Administrator oder Privilegierter Rollenadministrator
+
+![Einwilligung und Berechtigungen unter Sicherheit in Unternehmensanwendungen](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
+
+## 6. **Auf bestimmte Benutzer oder Gruppen beschränken**
+
+Standardmäßig kann jeder lizenzierte Benutzer bearbeiten, sobald die Anwendung genehmigt ist. Die Anwendung kann stattdessen auf bestimmte Benutzer oder Sicherheitsgruppen beschränkt werden. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+Öffnen Sie **Catenda Hub Office Integration** unter **Unternehmensanwendungen**. Gehen Sie zu **Verwalten** > **Eigenschaften**, setzen Sie **Zuweisung erforderlich?** auf **Ja** und klicken Sie auf **Speichern**.
+
+![Zuweisung erforderlich auf „Ja“ gesetzt auf der Seite „Eigenschaften“ von Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/06-assignment-required.png)
+
+Gehen Sie zu **Verwalten** > **Benutzer und Gruppen** und klicken Sie auf **Benutzer/Gruppe hinzufügen**.
+
+![Benutzer/Gruppe hinzufügen auf der Seite „Benutzer und Gruppen“ von Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/07-add-user-or-group.png)
+
+Klicken Sie unter **Benutzer und Gruppen** auf **Nichts ausgewählt**. Wählen Sie die Benutzer oder Sicherheitsgruppen aus, die bearbeiten dürfen, und klicken Sie auf **Auswählen**. Klicken Sie auf **Zuweisen**.
+
+![Auswahl von Benutzern und Gruppen auf der Seite „Zuweisung hinzufügen“](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/08-add-assignment.png)
+
+Ein nicht zugewiesener Benutzer sieht beim Bearbeiten den Fehler `AADSTS50105`.
+
+Eine Sicherheitsgruppe hält diese Liste kurz: Personen werden der Gruppe hinzugefügt, und die Gruppe wird einmal zugewiesen. Wie sie erstellt wird, ist in [Verwenden von Entra-ID-Sicherheitsgruppen mit Catenda](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#create-a-security-group) beschrieben.
+
+## 7. **Worauf die Anwendung zugreifen kann**
+
+Die Anwendung verwendet die Microsoft-Anmeldung nur, um festzustellen, wer der Benutzer ist und dass er eine Lizenz besitzt, die die Bearbeitung erlaubt. Sie liest weder E-Mails, Kalender, SharePoint-Websites, OneDrive-Dateien noch das Benutzerverzeichnis der Organisation.
+
+Sie fordert zwei delegierte Berechtigungen an:
+
+**User.Read** Anmelden und das Benutzerprofil lesen, um den Benutzer und seine Lizenz zu bestätigen.
+
+**offline_access** Die Bearbeitungssitzung aufrechterhalten, damit der Benutzer nicht jede Stunde erneut zur Anmeldung aufgefordert wird.
+
 # Offline-Modus in Catenda Site
 
 Egal ob Baustelle, Eisenbahntunnel oder tiefes Untergeschoss einer Parkgarage – es besteht eine gute Chance, dass Sie keine Internetverbindung haben. Während dieser Unterbrechung kann Catenda Site weiterhin zur Zusammenarbeit auf tragbaren Geräten genutzt werden. Dieser Artikel beschreibt die verschiedenen Wege, wie Catenda Site ohne Netzwerkzugriff zur Zusammenarbeit verwendet werden kann.
@@ -19640,7 +19751,7 @@ Damit das Bild ordnungsgemäß angezeigt wird, muss Catenda auf den bereitgestel
 
 > **Hinweis:** \+ Das Bild kann einer Beschreibung hinzugefügt werden \+ Das Bild kann mit Text gemischt werden, sodass Sie Text sowohl vor als auch nach dem Bild in denselben Kommentaren oder Beschreibungen haben können. \+ Bilder wie diese können mit Tabellen und Listen kombiniert werden. Sie können beispielsweise ein Häkchenbild in der Mitte eines Satzes/einer Tabelle hinzufügen, anstatt das Formatierungskontrollkästchen zu verwenden, das nur am Anfang eines Satzes funktioniert \- Sie können nicht garantieren, dass der Link zum Bild in Zukunft verfügbar bleibt.
 
-_Catenda-Bild-Dokumentenlink abrufen_ Wenn Sie mit der rechten Maustaste auf die [Download-Aktionsschaltfläche nach Auswahl eines Dokuments](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_133e2bcc57) oder mit der rechten Maustaste auf die [Download-Schaltfläche für die neueste Überarbeitung klicken, nachdem Sie ein Dokument geöffnet haben](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen), können Sie den Download-Link des Dokuments kopieren. Wenn Sie diesen Link in Ihrem Thema wie oben verwenden, können Sie Catenda-Dokumente in Themen verwenden.
+_Catenda-Bild-Dokumentenlink abrufen_ Wenn Sie mit der rechten Maustaste auf die [Download-Aktionsschaltfläche nach Auswahl eines Dokuments](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_68ff63fb82) oder mit der rechten Maustaste auf die [Download-Schaltfläche für die neueste Überarbeitung klicken, nachdem Sie ein Dokument geöffnet haben](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen), können Sie den Download-Link des Dokuments kopieren. Wenn Sie diesen Link in Ihrem Thema wie oben verwenden, können Sie Catenda-Dokumente in Themen verwenden.
 
 > **Hinweis:** \+ Wenn Sie einen Link zu einem Catenda-Bilddokument hinzufügen, können Sie Bilder hinzufügen, die nur auf Catenda angezeigt werden und nicht auf anderen Plattformen verfügbar sind, mit denen das Thema möglicherweise ausgetauscht wird. \+ Durch das Hinzufügen von Links zu einem Catenda-Bilddokument können nur Personen mit Zugriff auf das Dokument das Bild sehen. \- Wenn Sie einen Link zu einem Catenda-Bilddokument hinzufügen, ist es auf anderen Plattformen, mit denen das Thema möglicherweise synchronisiert wurde, und für Personen ohne Zugriff auf das Dokument nicht sichtbar.
 
@@ -23438,7 +23549,7 @@ Catenda-Apps werden im Microsoft Entra Admin Center unter **Unternehmensanwendun
 
 Ermöglicht Benutzern, Word-, Excel- und PowerPoint-Dateien im Browser innerhalb von Catenda Hub zu bearbeiten. Die Dateien bleiben in Catenda Hub und werden nicht in SharePoint oder OneDrive gespeichert.
 
-Die Einrichtung wird unter [Office 365-Bearbeitung in Catenda zulassen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
+Die Einrichtung wird unter [Office 365-Bearbeitung in Catenda zulassen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen) beschrieben.
 
 ### 2.2 **Catenda SharePoint**
 
@@ -23507,7 +23618,7 @@ Wenn die Anmeldung für eine Catenda-App deaktiviert ist, kann sich niemand in d
 
 Wenn die Genehmigungen für eine Catenda-App entfernt wurden, sehen Benutzer erneut die Berechtigungsabfrage. Wenn Benutzer Apps nicht selbst genehmigen dürfen, sehen sie stattdessen **Administratorgenehmigung erforderlich**. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud-Anwendungsadministrator
 
-**Catenda Hub Office-Integration** Wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) beschrieben erneut genehmigt.
+**Catenda Hub Office-Integration** Wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#approve-for-the-whole-organization) beschrieben erneut genehmigt.
 
 **Catenda SharePoint** Der SharePoint-Administrator genehmigt den API-Zugriff erneut, wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
 
@@ -25921,7 +26032,7 @@ Da neue Funktionen eingeführt und Fehler behoben werden, werden Artikel mit den
 **Kontoverwaltung**
 
 - Organisationen
-  - [Organisationskonfiguration](https://support.catenda.com/en/articles/13653794-organization-configuration)
+  - [Organisationskonfiguration](https://support.catenda.com/de/articles/8224886-organisationsoptionen)
   - [Organisationstypen](https://support.catenda.com/de/articles/13653807-organisationstypen)
   - [Organisations- und Projekteinrichtung](https://support.catenda.com/de/articles/13653804-organisation-und-projekteinrichtung)
 
@@ -27250,7 +27361,7 @@ Das neue Elementmenü auf der [Dokumentenseite](https://support.catenda.com/de/a
 
 ### 1.4 **Office 365-Bearbeitung**
 
-Word-, Excel- und PowerPoint-Dateien in Catenda Hub können jetzt im Browser mit den Office-Apps im Web bearbeitet werden. Die Datei bleibt in Catenda Hub, sodass sie nicht mehr heruntergeladen, bearbeitet und erneut hochgeladen werden muss. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem eigenen Microsoft 365-Arbeitskonto an. Für die Bearbeitung ist eine Microsoft 365-Lizenz erforderlich, die die Office-Apps im Web enthält. Einige Organisationen genehmigen die App zuerst in Microsoft Entra ID, wie unter [Office 365-Bearbeitung in Catenda erlauben](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
+Word-, Excel- und PowerPoint-Dateien in Catenda Hub können jetzt im Browser mit den Office-Apps im Web bearbeitet werden. Die Datei bleibt in Catenda Hub, sodass sie nicht mehr heruntergeladen, bearbeitet und erneut hochgeladen werden muss. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem eigenen Microsoft 365-Arbeitskonto an. Für die Bearbeitung ist eine Microsoft 365-Lizenz erforderlich, die die Office-Apps im Web enthält. Einige Organisationen genehmigen die App zuerst in Microsoft Entra ID, wie unter [Office 365-Bearbeitung in Catenda erlauben](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen) beschrieben.
 
 ## 2. **Aktualisierte Funktionen**
 
@@ -29376,21 +29487,21 @@ Vielen Dank,
 
 > Was die Fehlermeldungen bedeuten, wenn eine Word-, Excel- oder PowerPoint-Datei in Catenda Hub nicht bearbeitet werden kann, und ein Text zum Senden an das IT-Team der Organisation.
 
-Zum Bearbeiten einer Word-, Excel- oder PowerPoint-Datei in Catenda Hub wird das Microsoft 365-Konto des Benutzers benötigt. Wenn die Bearbeitung nicht funktioniert, zeigt die Meldung, die der Benutzer sieht, den Grund an. Die meisten davon werden vom IT-Team der Organisation behoben, wie in [Office 365-Bearbeitung in Catenda zulassen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
+Zum Bearbeiten einer Word-, Excel- oder PowerPoint-Datei in Catenda Hub wird das Microsoft 365-Konto des Benutzers benötigt. Wenn die Bearbeitung nicht funktioniert, zeigt die Meldung, die der Benutzer sieht, den Grund an. Die meisten davon werden vom IT-Team der Organisation behoben, wie in [Office 365-Bearbeitung in Catenda zulassen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen) beschrieben.
 
 ## 1. **Fehlermeldungen**
 
 ### 1.1 **Administratorfreigabe erforderlich**
 
-Benutzer in der Organisation dürfen Apps nicht selbst genehmigen. Ein Administrator genehmigt die App wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) beschrieben.
+Benutzer in der Organisation dürfen Apps nicht selbst genehmigen. Ein Administrator genehmigt die App wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#approve-for-the-whole-organization) beschrieben.
 
 ### 1.2 **AADSTS50105**
 
-Die App ist auf bestimmte Benutzer beschränkt, und dieser Benutzer gehört nicht dazu. Ein Administrator fügt den Benutzer oder eine Gruppe, der er angehört, hinzu, wie unter [Auf bestimmte Benutzer oder Gruppen beschränken](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups) beschrieben.
+Die App ist auf bestimmte Benutzer beschränkt, und dieser Benutzer gehört nicht dazu. Ein Administrator fügt den Benutzer oder eine Gruppe, der er angehört, hinzu, wie unter [Auf bestimmte Benutzer oder Gruppen beschränken](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#limit-to-specific-users-or-groups) beschrieben.
 
 ### 1.3 **Die Datei wird schreibgeschützt geöffnet**
 
-Die Microsoft 365-Lizenz des Benutzers enthält keine Bearbeitung in den Office-Apps im Web, oder der Benutzer kann die Datei in Catenda Hub nur anzeigen. Die Lizenzen, mit denen bearbeitet werden kann, sind unter [Voraussetzungen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements) aufgeführt.
+Die Microsoft 365-Lizenz des Benutzers enthält keine Bearbeitung in den Office-Apps im Web, oder der Benutzer kann die Datei in Catenda Hub nur anzeigen. Die Lizenzen, mit denen bearbeitet werden kann, sind unter [Voraussetzungen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#requirements) aufgeführt.
 
 ### 1.4 **Leerer Bildschirm oder Anmeldeschleife**
 

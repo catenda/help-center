@@ -5246,7 +5246,7 @@ Pour que l'image s'affiche correctement, Catenda doit avoir accès au lien fourn
 
 > **Remarque :** \+ L'image peut être ajoutée à une description \+ L'image peut être mélangée avec du texte pour que vous ayez du texte avant et après l'image dans les mêmes commentaires ou description. \+ Les images comme celles-ci peuvent être combinées avec des tableaux et des listes. Par exemple, vous pourriez ajouter une image de coche au milieu d'une phrase/tableau au lieu de la case à cocher de formatage qui ne fonctionne qu'au début d'une phrase \- Vous ne pouvez pas garantir que le lien vers l'image restera disponible à l'avenir.
 
-_Obtention d'un lien de document image Catenda_ Si vous cliquez avec le bouton droit sur le [bouton d'action de téléchargement après sélection d'un document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_133e2bcc57) ou cliquez avec le bouton droit sur le [bouton d'action de téléchargement de la dernière révision après ouverture d'un document](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document), vous pouvez copier le lien de téléchargement du document. Si vous utilisez ce lien dans votre sujet comme ci-dessus, vous pourrez utiliser des documents Catenda dans les sujets.
+_Obtention d'un lien de document image Catenda_ Si vous cliquez avec le bouton droit sur le [bouton d'action de téléchargement après sélection d'un document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_68ff63fb82) ou cliquez avec le bouton droit sur le [bouton d'action de téléchargement de la dernière révision après ouverture d'un document](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document), vous pouvez copier le lien de téléchargement du document. Si vous utilisez ce lien dans votre sujet comme ci-dessus, vous pourrez utiliser des documents Catenda dans les sujets.
 
 > **Remarque :** \+ Si vous ajoutez un lien à un document image Catenda, vous pouvez ajouter des images qui n'apparaissent que sur Catenda et ne sont pas disponibles sur d'autres plateformes avec lesquelles le sujet peut être échangé. \+ En ajoutant des liens à un document image Catenda, seules les personnes ayant accès au document verront l'image. \- Si vous ajoutez un lien à un document image Catenda, il ne sera pas visible sur d'autres plateformes avec lesquelles le sujet a pu être synchronisé et aux personnes n'ayant pas accès au document.
 
@@ -26671,7 +26671,7 @@ Les fleurs s'épanouissent et le changement est dans l'air alors que les niveaux
 **Gestion des comptes**
 
 - Organisations
-  - [Configuration de l'organisation](https://support.catenda.com/en/articles/13653794-organization-configuration)
+  - [Configuration de l'organisation](https://support.catenda.com/fr/articles/8224886-options-d-organisation)
   - [Types d'organisation](https://support.catenda.com/fr/articles/13653807-types-d-organisation)
   - [Configuration de l'organisation et du projet](https://support.catenda.com/fr/articles/13653804-organisation-et-configuration-des-projets)
 

@@ -191,6 +191,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Neue Etiketten erstellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8626709-neue-etiketten-erstellen.md)
 - [Neuer Status-Workflow - ISO 19650](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9874698-benutzerhandbuch-status-workflow-iso-19650.md)
 - [Objektseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12352750-objektseite.md)
+- [Office 365-Bearbeitung in Catenda zulassen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706833-ph4b6g8g.md): Wie ein IT-Team die Catenda Hub Office Integration in Microsoft Entra ID genehmigt, damit ihre Benutzer Word-, Excel- und PowerPoint-Dateien in Catenda bearbeiten können, und wie sich dies auf einige Benutzer beschränken lässt.
 - [Offline-Modus in Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7325268-offline-modus-in-catenda-site.md)
 - [Operationen auf Dokumentbibliothekselementen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/15647394-operationen-auf-dokumentbibliothekselementen.md)
 - [Ordnerkonfiguration – Dokumenteinstellungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12302595-ordnerkonfiguration-dokumenteinstellungen.md)

@@ -21166,7 +21166,7 @@ Om ervoor te zorgen dat de afbeelding correct wordt weergegeven, moet Catenda to
 
 > **Opmerking:** \+ De afbeelding kan aan een beschrijving worden toegevoegd \+ De afbeelding kan met tekst worden gemengd zodat u tekst zowel voor als na de afbeelding in dezelfde opmerkingen of beschrijving kunt hebben. \+ Afbeeldingen kunnen met tabellen en lijsten worden gecombineerd. U kunt bijvoorbeeld een vinkje in het midden van een zin/tabel toevoegen in plaats van het opmaakkeuzevakje, dat alleen aan het begin van een zin werkt \- U kunt niet garanderen dat de koppeling naar de afbeelding in de toekomst beschikbaar blijft.
 
-_Een Catenda-afbeeldingsdocumentkoppeling ophalen_ Als u met de rechtermuisknop op de [downloadactieknop klikt nadat u een document hebt geselecteerd](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_133e2bcc57) of met de rechtermuisknop op de [downloadactie voor de nieuwste versie klikt nadat u een document hebt geopend](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision), kunt u de downloadkoppeling van het document kopiëren. Als u deze koppeling in uw topic gebruikt zoals hierboven, kunt u Catenda-documenten in topics gebruiken.
+_Een Catenda-afbeeldingsdocumentkoppeling ophalen_ Als u met de rechtermuisknop op de [downloadactieknop klikt nadat u een document hebt geselecteerd](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_68ff63fb82) of met de rechtermuisknop op de [downloadactie voor de nieuwste versie klikt nadat u een document hebt geopend](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision), kunt u de downloadkoppeling van het document kopiëren. Als u deze koppeling in uw topic gebruikt zoals hierboven, kunt u Catenda-documenten in topics gebruiken.
 
 > **Opmerking:** \+ Als u een koppeling naar een Catenda-afbeeldingsdocument toevoegt, kunt u afbeeldingen toevoegen die alleen in Catenda worden weergegeven en niet beschikbaar zijn op andere platforms waar het topic mee kan worden uitgewisseld. \+ Door koppelingen naar een Catenda-afbeeldingsdocument toe te voegen, zien alleen mensen met toegang tot het document de afbeelding. \- Als u een koppeling naar een Catenda-afbeeldingsdocument toevoegt, is het niet zichtbaar op andere platforms waarmee het topic is gesynchroniseerd en voor mensen die geen toegang tot het document hebben.
 
@@ -26230,7 +26230,7 @@ Naarmate nieuwe functies uitrollen en bugs worden opgelost, worden artikelen bij
 **Accountbeheer**
 
 - Organisaties
-  - [Organisatieconfiguratie](https://support.catenda.com/en/articles/13653794-organization-configuration)
+  - [Organisatieconfiguratie](https://support.catenda.com/nl/articles/8224886-organisatieopties)
   - [Organisatietypen](https://support.catenda.com/nl/articles/13653807-organisatietypen)
   - [Organisatie- en projectopstelling](https://support.catenda.com/nl/articles/13653804-organisatie-en-projectinstellingen)
 

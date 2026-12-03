@@ -13,7 +13,7 @@ Naarmate nieuwe functies uitrollen en bugs worden opgelost, worden artikelen bij
 **Accountbeheer**
 
 - Organisaties
-  - [Organisatieconfiguratie](https://support.catenda.com/en/articles/13653794-organization-configuration)
+  - [Organisatieconfiguratie](https://support.catenda.com/nl/articles/8224886-organisatieopties)
   - [Organisatietypen](https://support.catenda.com/nl/articles/13653807-organisatietypen)
   - [Organisatie- en projectopstelling](https://support.catenda.com/nl/articles/13653804-organisatie-en-projectinstellingen)
 

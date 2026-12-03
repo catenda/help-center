@@ -30,7 +30,7 @@ Das neue Elementmenü auf der [Dokumentenseite](https://support.catenda.com/de/a
 
 ### 1.4 **Office 365-Bearbeitung**
 
-Word-, Excel- und PowerPoint-Dateien in Catenda Hub können jetzt im Browser mit den Office-Apps im Web bearbeitet werden. Die Datei bleibt in Catenda Hub, sodass sie nicht mehr heruntergeladen, bearbeitet und erneut hochgeladen werden muss. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem eigenen Microsoft 365-Arbeitskonto an. Für die Bearbeitung ist eine Microsoft 365-Lizenz erforderlich, die die Office-Apps im Web enthält. Einige Organisationen genehmigen die App zuerst in Microsoft Entra ID, wie unter [Office 365-Bearbeitung in Catenda erlauben](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) beschrieben.
+Word-, Excel- und PowerPoint-Dateien in Catenda Hub können jetzt im Browser mit den Office-Apps im Web bearbeitet werden. Die Datei bleibt in Catenda Hub, sodass sie nicht mehr heruntergeladen, bearbeitet und erneut hochgeladen werden muss. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem eigenen Microsoft 365-Arbeitskonto an. Für die Bearbeitung ist eine Microsoft 365-Lizenz erforderlich, die die Office-Apps im Web enthält. Einige Organisationen genehmigen die App zuerst in Microsoft Entra ID, wie unter [Office 365-Bearbeitung in Catenda erlauben](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen) beschrieben.
 
 ## 2. **Aktualisierte Funktionen**
 

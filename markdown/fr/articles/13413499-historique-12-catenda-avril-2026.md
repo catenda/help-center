@@ -13,7 +13,7 @@ Les fleurs s'épanouissent et le changement est dans l'air alors que les niveaux
 **Gestion des comptes**
 
 - Organisations
-  - [Configuration de l'organisation](https://support.catenda.com/en/articles/13653794-organization-configuration)
+  - [Configuration de l'organisation](https://support.catenda.com/fr/articles/8224886-options-d-organisation)
   - [Types d'organisation](https://support.catenda.com/fr/articles/13653807-types-d-organisation)
   - [Configuration de l'organisation et du projet](https://support.catenda.com/fr/articles/13653804-organisation-et-configuration-des-projets)
 

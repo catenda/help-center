@@ -96,7 +96,7 @@ _さらに詳しく:_ [アップロード](https://support.catenda.com/ja/articl
 
 _参考:_ [3D ビューア](https://support.catenda.com/ja/articles/8227211-3dビューア), [リビジョンセレクター](https://support.catenda.com/ja/articles/4670279-リビジョンセレクター)
 
-> **注:** [ヘルプセンター](https://support.catenda.com/ja/articles/10576182-ステップ-5-トピック)または[ヘルプメニュー](https://support.catenda.com/ja/collections/2657208-スタートガ-イド)で[ステップ5](https://support.catenda.com/ja/articles/10576182-ステップ-5-トピック)を[はじめに](https://support.catenda.com/ja/collections/2657208-スタートガ-イド)で見つけてください。
+> **注:** ヘルプセンターまたはヘルプメニューで[ステップ5](https://support.catenda.com/ja/articles/10576182-ステップ-5-トピック)を[はじめに](https://support.catenda.com/ja/collections/2657208-スタートガ-イド)で見つけてください。
 
 # ステップ 5 - トピック
 
@@ -19501,7 +19501,7 @@ Catendaが画像を正しく表示するには、提供されたリンクにア�
 
 > **注:** \+ 画像を説明に追加できます \+ 画像をテキストと混在させることができるため、同じコメントまたは説明内に画像の前後両方にテキストを含めることができます。 \+ これらのような画像は表とリストと組み合わせることができます。たとえば、行の開始時にのみ機能するフォーマットチェックボックスの代わりに、文/表の中央にチェックマーク画像を追加することができます \- 画像へのリンクが将来も利用可能であることを保証することはできません。
 
-_Catenda画像ドキュメントリンクを取得する_ [ドキュメントを選択した後、ダウンロードアクションボタンを右クリック](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_133e2bcc57)するか、[ドキュメントを開いた後、最新リビジョンをダウンロードアクションボタンを右クリック](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション)すると、ドキュメントのダウンロードリンクをコピーできます。上記のようなトピックでこのリンクを使用すると、トピックでCatendaドキュメントを使用できるようになります。
+_Catenda画像ドキュメントリンクを取得する_ [ドキュメントを選択した後、ダウンロードアクションボタンを右クリック](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_68ff63fb82)するか、[ドキュメントを開いた後、最新リビジョンをダウンロードアクションボタンを右クリック](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション)すると、ドキュメントのダウンロードリンクをコピーできます。上記のようなトピックでこのリンクを使用すると、トピックでCatendaドキュメントを使用できるようになります。
 
 > **注:** \+ Catenda画像ドキュメントへのリンクを追加すると、Catendaにのみ表示され、トピックが交換される可能性のある他のプラットフォームでは利用できない画像を追加できます。 \+ Catenda画像ドキュメントへのリンクを追加することで、ドキュメントにアクセスできるユーザーのみが画像を見ることができます。 \- Catenda画像ドキュメントへのリンクを追加すると、トピックが同期された可能性のある他のプラットフォームには表示されず、ドキュメントにアクセスできないユーザーには表示されません。
 
@@ -26099,7 +26099,7 @@ _[Navisworksプラグイン](https://support.catenda.com/ja/articles/5085987-cat
 **アカウント管理**
 
 - 組織
-  - [組織構成](https://support.catenda.com/en/articles/13653794-organization-configuration)
+  - [組織構成](https://support.catenda.com/ja/articles/8224886-組織オプション)
   - [組織タイプ](https://support.catenda.com/ja/articles/13653807-組織タイプ)
   - [組織とプロジェクトのセットアップ](https://support.catenda.com/ja/articles/13653804-組織とプロジェクトのセットアップ)
 
