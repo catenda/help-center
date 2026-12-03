@@ -12,25 +12,7 @@ The users page can look something like this:
 
 ## 1. **User types**
 
-There are two types of organization users.
-
-### 1.1 **Organization owner**
-
-Owners are people who organize the organization. The group of owners should be kept few, often one or two owners, as there might be a cost tied to the amount of active projects in the organization.
-
-Organization owners will have access to the following:
-
-- The organization tool
-- Creating projects as long as your plan allows it.
-- Moving projects to other organiations they own. <br>This will free up a spot allowing for new projects to be created.
-
-> **Note:** Organization owners are configured by Catenda. If you wish to add/remove an organization owner, please have your contact person reach out to our support and we will be happy to assist.
-
-### 1.2 **Organization member**
-
-Members are accounts of people that owners often move in and out of projects in this organization. To add a member use the add from domain button on the top right of this page. Organization owners will be able to do the following with organization members:
-
-- Add an organization member to a project without an email invite
+There are two types of organization users: organization owners and organization members. Read more about [what each organization role can do](https://github.com/catenda/help-center-ops/blob/article/organization-options-split/content/202-account-management/202-organizations/113-organization-roles/EN_organization-roles-46kfzsrv.md).
 
 ## 2. **Top buttons**
 

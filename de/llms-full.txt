@@ -1634,7 +1634,7 @@ Bitte wenden Sie sich bei Fragen zu Ihrem Tarif an [sales@catenda.com](mailto:sa
 
 ### 3.1 Option für Dokumentdownload-Titel
 
-Die Option für den Dokument-Download-Titel legt fest, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei ihren [Revisionsnamen](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) behalten lassen oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Namenskonvention nützlich sein und um Dokumente mit demselben Namen zu überschreiben, anstatt jedes Mal mit einer anderen Revisionsnummer.
+Die Option für den Dokument-Download-Titel legt fest, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei ihren Revisionsnamen behalten lassen oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Namenskonvention nützlich sein und um Dokumente mit demselben Namen zu überschreiben, anstatt jedes Mal mit einer anderen Revisionsnummer.
 
 Die Option ist eine der Standardeinstellungen für neue Projekte. Wenn die Organisation sie ändert, gilt die Änderung nur für später erstellte Projekte. Vorhandene Projekte behalten die Einstellung, die sie bereits haben.
 
@@ -1698,13 +1698,13 @@ Unternehmenskunden können die Durchsetzung von MFA für Benutzer anfordern, die
 
 ### 5.2 **Interne SSO-Benutzer benötigen kein MFA**
 
-Diese Option wird zusammen mit **Erzwingen, dass alle Benutzer MFA benötigen** festgelegt. Personen, die sich über [Single Sign-on (SSO)](https://support.catenda.com/de/articles/18706830-single-sign-on-sso) auf den eigenen Domänen der Organisation anmelden, überspringen dann die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren der Organisation an. Ob diese Anmeldung eine MFA erfordert, wird im eigenen Identitätsanbieter der Organisation festgelegt. Alle anderen verwenden in den Projekten der Organisation weiterhin die Catenda-MFA.
+Diese Option wird zusammen mit **Erzwingen, dass alle Benutzer MFA benötigen** festgelegt. Personen, die sich über Single Sign-on (SSO) auf den eigenen Domänen der Organisation anmelden, überspringen dann die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren der Organisation an. Ob diese Anmeldung eine MFA erfordert, wird im eigenen Identitätsanbieter der Organisation festgelegt. Alle anderen verwenden in den Projekten der Organisation weiterhin die Catenda-MFA.
 
 ### 5.3 **Nicht-SSO-Benutzer benötigen MFA**
 
 Alle, die sich mit einem Catenda-Passwort anmelden, verwenden in den Projekten der Organisation die Catenda-MFA. Alle, die sich über SSO anmelden, überspringen die Catenda-MFA und melden sich mit dem eigenen Anmeldeverfahren ihres Unternehmens an, unabhängig davon, ob sie von den eigenen Domänen der Organisation oder von einem anderen Unternehmen stammen. Diese Option eignet sich für eine Organisation, deren Projekte Personen aus anderen Unternehmen umfassen, die sich über das SSO ihres eigenen Unternehmens anmelden, etwa Berater oder Wiederverkäufer. Mit dieser Auswahl vertraut die Organisation darauf, dass jedes Unternehmen, dessen Personen sie zu ihren Projekten einlädt, MFA in seinem eigenen Identitätsanbieter korrekt eingerichtet hat. Ob diese Unternehmen MFA verlangen und wie, liegt in deren eigener Entscheidung.
 
-Weitere Informationen dazu, [welche MFA-Option zu welcher Situation passt](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#sso-and-mfa).
+Weitere Informationen dazu, welche MFA-Option zu welcher Situation passt.
 
 ### 5.4 **Öffentliche Sharing-Funktion deaktivieren**
 
@@ -1732,7 +1732,7 @@ Die Standortverwaltung fügt einem Projekt die Seiten für Standortstrukturen un
 
 ## 7. **Domänen**
 
-Sie können anfordern, dass eine Domäne zu Ihrer Organisation hinzugefügt wird. Wenn eine Domäne bei Ihrer Organisation registriert wurde, wird die Option "Aus Domäne hinzufügen" auf der Benutzerseite Ihrer Organisation im [Organisations-Tool](http://hub.catenda.com/orgs) angezeigt. Dies ermöglicht es Ihnen, Benutzer aus Ihrer Organisation zu Ihren Projekten hinzuzufügen, ohne sie über [E-Mail-Einladungen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) einladen zu müssen. Wenn Sie einen Benutzer aus Ihrer Organisation nicht finden, liegt dies höchstwahrscheinlich daran, dass diese Person noch kein Catenda-Konto erstellt hat und wir diese Person nicht in unserem System haben. Benutzer aus Ihrer Domäne, die noch keine Konten haben, müssen auf reguläre Weise [eingeladen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) werden, damit sie dem Projekt beitreten und ein Konto erstellen können. Benutzer aus Domänen, die nicht hinzugefügt wurden, müssen immer noch mit der regulären [E-Mail-Einladung](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) eingeladen werden.
+Sie können anfordern, dass eine Domäne zu Ihrer Organisation hinzugefügt wird. Wenn eine Domäne bei Ihrer Organisation registriert wurde, wird die Option "Aus Domäne hinzufügen" auf der Benutzerseite Ihrer Organisation im [Organisations-Tool](http://hub.catenda.com/orgs) angezeigt. Dies ermöglicht es Ihnen, Benutzer aus Ihrer Organisation zu Ihren Projekten hinzuzufügen, ohne sie über E-Mail-Einladungen einladen zu müssen. Wenn Sie einen Benutzer aus Ihrer Organisation nicht finden, liegt dies höchstwahrscheinlich daran, dass diese Person noch kein Catenda-Konto erstellt hat und wir diese Person nicht in unserem System haben. Benutzer aus Ihrer Domäne, die noch keine Konten haben, müssen auf reguläre Weise eingeladen werden, damit sie dem Projekt beitreten und ein Konto erstellen können. Benutzer aus Domänen, die nicht hinzugefügt wurden, müssen immer noch mit der regulären E-Mail-Einladung eingeladen werden.
 
 # Organisationsprofilseite
 

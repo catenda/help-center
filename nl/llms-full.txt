@@ -1624,7 +1624,7 @@ Neem contact op met [sales@catenda.com](mailto:sales@catenda.com) voor vragen ov
 
 ### 3.1 Optie voor documentdownload-titel
 
-De optie voor de downloadtitel van documenten bepaalt welke bestandsnaam een gedownload bestand krijgt. U kunt het bestand zijn [revisienaam](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina#h_01e7f2d654) laten behouden, of u kunt de naam van het document in Catenda gebruiken. Dit kan nuttig zijn in combinatie met de naamgevingsafspraak en om documenten met dezelfde naam te overschrijven, in plaats van elke keer een ander revisienummer te gebruiken.
+De optie voor de downloadtitel van documenten bepaalt welke bestandsnaam een gedownload bestand krijgt. U kunt het bestand zijn revisienaam laten behouden, of u kunt de naam van het document in Catenda gebruiken. Dit kan nuttig zijn in combinatie met de naamgevingsafspraak en om documenten met dezelfde naam te overschrijven, in plaats van elke keer een ander revisienummer te gebruiken.
 
 De optie is een van de standaardwaarden voor nieuwe projecten. Wanneer de organisatie deze wijzigt, geldt de wijziging alleen voor projecten die daarna worden gemaakt. Bestaande projecten behouden de instelling die ze al hebben.
 
@@ -1688,13 +1688,13 @@ Bedrijfsklanten kunnen het afdwingen van MFA aanvragen voor gebruikers die deeln
 
 ### 5.2 **Interne SSO-gebruikers vereisen geen MFA**
 
-Deze optie wordt samen met **Afdwingen dat alle gebruikers MFA vereisen** ingesteld. Personen die inloggen via [single sign-on (SSO)](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso) op de eigen domeinen van de organisatie slaan dan Catenda MFA over en loggen in met de eigen inlogprocedure van de organisatie. Of voor die inlog MFA vereist is, wordt ingesteld in de eigen identity provider van de organisatie. Alle anderen gebruiken nog steeds Catenda MFA in de projecten van de organisatie.
+Deze optie wordt samen met **Afdwingen dat alle gebruikers MFA vereisen** ingesteld. Personen die inloggen via single sign-on (SSO) op de eigen domeinen van de organisatie slaan dan Catenda MFA over en loggen in met de eigen inlogprocedure van de organisatie. Of voor die inlog MFA vereist is, wordt ingesteld in de eigen identity provider van de organisatie. Alle anderen gebruiken nog steeds Catenda MFA in de projecten van de organisatie.
 
 ### 5.3 **Vereisen dat niet-SSO-gebruikers MFA hebben**
 
 Iedereen die inlogt met een Catenda-wachtwoord gebruikt Catenda MFA in de projecten van de organisatie. Iedereen die inlogt via SSO slaat Catenda MFA over en logt in met de eigen inlogprocedure van het bedrijf, of ze nu van de eigen domeinen van de organisatie komen of van een ander bedrijf. Deze optie past bij een organisatie waarvan de projecten personen van andere bedrijven bevatten die via de eigen SSO van hun bedrijf inloggen, zoals consultants of wederverkopers. Door deze optie te kiezen vertrouwt de organisatie erop dat elk bedrijf waarvan personen voor haar projecten worden uitgenodigd, MFA correct heeft ingesteld in de eigen identity provider. Of die bedrijven MFA vereisen, en hoe, is hun eigen beslissing.
 
-Lees meer over [welke MFA-optie bij welke situatie past](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso#sso-and-mfa).
+Lees meer over welke MFA-optie bij welke situatie past.
 
 ### 5.4 **Functie voor openbaar delen uitschakelen**
 
@@ -1722,7 +1722,7 @@ Met sitebeheer voeg je de pagina's voor locatiestructuren en formulieren toe aan
 
 ## 7. **Domeinen**
 
-U kunt aanvragen dat een domein aan uw organisatie wordt toegevoegd. Als een domein bij uw organisatie is geregistreerd, wordt de optie "toevoegen van domein" weergegeven op de gebruikerspagina van uw organisatie in het [organisatiegebruikersvenster](http://hub.catenda.com/orgs). Hiermee kunt u gebruikers van uw organisatie aan uw projecten toevoegen zonder hen via [e-mailuitnodigingen](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) uit te nodigen. Als u een gebruiker van uw organisatie niet kunt vinden, is dit waarschijnlijk omdat ze nog geen Catenda-account hebben gemaakt en we ze niet in ons systeem hebben. Gebruikers van uw domein die nog geen account hebben, zullen op de [normale manier](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) moeten worden uitgenodigd, zodat zij het project kunnen verlaten en een account kunnen maken. Gebruikers van domeinen die niet zijn toegevoegd, moeten nog steeds met de reguliere [e-mailuitnodiging](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) worden uitgenodigd.
+U kunt aanvragen dat een domein aan uw organisatie wordt toegevoegd. Als een domein bij uw organisatie is geregistreerd, wordt de optie "toevoegen van domein" weergegeven op de gebruikerspagina van uw organisatie in het [organisatiegebruikersvenster](http://hub.catenda.com/orgs). Hiermee kunt u gebruikers van uw organisatie aan uw projecten toevoegen zonder hen via e-mailuitnodigingen uit te nodigen. Als u een gebruiker van uw organisatie niet kunt vinden, is dit waarschijnlijk omdat ze nog geen Catenda-account hebben gemaakt en we ze niet in ons systeem hebben. Gebruikers van uw domein die nog geen account hebben, zullen op de normale manier moeten worden uitgenodigd, zodat zij het project kunnen verlaten en een account kunnen maken. Gebruikers van domeinen die niet zijn toegevoegd, moeten nog steeds met de reguliere e-mailuitnodiging worden uitgenodigd.
 
 # Organisatiepagina
 

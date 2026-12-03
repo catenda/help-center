@@ -1322,7 +1322,7 @@ Veuillez contacter [sales@catenda.com](mailto:sales@catenda.com) pour toute ques
 
 ### 3.1 Option de titre de téléchargement de document
 
-L'option de titre de téléchargement du document détermine le nom de fichier attribué à un fichier téléchargé. Vous pouvez laisser le fichier conserver son [nom de révision](https://support.catenda.com/fr/articles/8466850-colonnes-sur-la-page-des-documents#h_01e7f2d654), ou utiliser le nom du document dans Catenda. Cela peut être utile en combinaison avec la convention de nommage, et pour écraser des documents portant le même nom au lieu d'avoir un numéro de révision différent à chaque fois.
+L'option de titre de téléchargement du document détermine le nom de fichier attribué à un fichier téléchargé. Vous pouvez laisser le fichier conserver son nom de révision, ou utiliser le nom du document dans Catenda. Cela peut être utile en combinaison avec la convention de nommage, et pour écraser des documents portant le même nom au lieu d'avoir un numéro de révision différent à chaque fois.
 
 L'option est l'une des valeurs par défaut pour les nouveaux projets. Lorsque l'organisation la modifie, la modification s'applique uniquement aux projets créés ultérieurement. Les projets existants conservent le paramètre qu'ils ont déjà.
 
@@ -1386,13 +1386,13 @@ Les clients entreprises peuvent demander l'application du MFA pour les utilisate
 
 ### 5.2 **Les utilisateurs SSO internes ne sont pas tenus d'utiliser MFA**
 
-Cette option est définie en même temps que **Imposer que tous les utilisateurs aient le MFA**. Les personnes qui se connectent via [l'authentification unique (SSO)](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso) sur les domaines propres à l'organisation ignorent alors le MFA de Catenda et se connectent avec la procédure de connexion propre à l'organisation. Le fait que cette connexion exige le MFA est défini dans le fournisseur d'identité propre à l'organisation. Tous les autres utilisateurs utilisent toujours le MFA de Catenda dans les projets de l'organisation.
+Cette option est définie en même temps que **Imposer que tous les utilisateurs aient le MFA**. Les personnes qui se connectent via l'authentification unique (SSO) sur les domaines propres à l'organisation ignorent alors le MFA de Catenda et se connectent avec la procédure de connexion propre à l'organisation. Le fait que cette connexion exige le MFA est défini dans le fournisseur d'identité propre à l'organisation. Tous les autres utilisateurs utilisent toujours le MFA de Catenda dans les projets de l'organisation.
 
 ### 5.3 **Exiger le MFA pour les utilisateurs non SSO**
 
 Toute personne qui se connecte avec un mot de passe Catenda utilise le MFA de Catenda dans les projets de l'organisation. Toute personne qui se connecte via SSO ignore le MFA de Catenda et se connecte avec la procédure de connexion de sa propre entreprise, qu'elle appartienne aux domaines de l'organisation ou à une autre entreprise. Cette option convient à une organisation dont les projets comprennent des personnes d'autres entreprises qui se connectent via le SSO de leur propre entreprise, comme des consultants ou des revendeurs. En la choisissant, l'organisation fait confiance à chaque entreprise dont les personnes sont invitées dans ses projets pour avoir correctement configuré le MFA dans son propre fournisseur d'identité. Le fait que ces entreprises exigent le MFA, et de quelle manière, relève de leur propre décision.
 
-Pour en savoir plus sur [quelle option MFA convient à quelle situation](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso#sso-and-mfa).
+Pour en savoir plus sur quelle option MFA convient à quelle situation.
 
 ### 5.4 **Désactiver la fonctionnalité de partage public**
 
@@ -1420,7 +1420,7 @@ La gestion de site ajoute au projet les pages de structures de localisation et d
 
 ## 7. **Domaines**
 
-Vous pouvez demander qu'un domaine soit ajouté à votre organisation. Si un domaine a été enregistré auprès de votre organisation, l'option "ajouter à partir du domaine" apparaîtra sur la page des utilisateurs de votre organisation dans l'[outil d'organisation](http://hub.catenda.com/orgs). Cela vous permettra d'ajouter des utilisateurs de votre organisation à vos projets sans avoir à les inviter via des [invitations par email](https://support.catenda.com/fr/articles/4670319-comment-puis-je-inviter-un-membre). Si vous ne trouvez pas un utilisateur de votre organisation, c'est très probablement parce qu'il n'a pas encore créé de compte Catenda et nous ne l'avons pas dans notre système. Les utilisateurs de votre domaine qui n'ont pas encore de compte devront être [invités](https://support.catenda.com/fr/articles/4670319-comment-puis-je-inviter-un-membre) de la manière habituelle afin qu'ils puissent rejoindre le projet et créer un compte. Les utilisateurs des domaines qui n'ont pas été ajoutés devront toujours être invités avec l'[invitation par email](https://support.catenda.com/fr/articles/4670319-comment-puis-je-inviter-un-membre) habituelle.
+Vous pouvez demander qu'un domaine soit ajouté à votre organisation. Si un domaine a été enregistré auprès de votre organisation, l'option "ajouter à partir du domaine" apparaîtra sur la page des utilisateurs de votre organisation dans l'[outil d'organisation](http://hub.catenda.com/orgs). Cela vous permettra d'ajouter des utilisateurs de votre organisation à vos projets sans avoir à les inviter via des invitations par email. Si vous ne trouvez pas un utilisateur de votre organisation, c'est très probablement parce qu'il n'a pas encore créé de compte Catenda et nous ne l'avons pas dans notre système. Les utilisateurs de votre domaine qui n'ont pas encore de compte devront être invités de la manière habituelle afin qu'ils puissent rejoindre le projet et créer un compte. Les utilisateurs des domaines qui n'ont pas été ajoutés devront toujours être invités avec l'invitation par email habituelle.
 
 # Organisation et configuration des projets
 

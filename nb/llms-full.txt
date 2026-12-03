@@ -1686,7 +1686,7 @@ Kontakt [sales@catenda.com](mailto:sales@catenda.com) for spørsmål om abonneme
 
 ### 3.1 Alternativ for dokumentnedlastingstittel
 
-Alternativet for tittel ved nedlasting av dokument bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt [revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654), eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig sammen med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for at et nytt revisjonsnummer brukes hver gang.
+Alternativet for tittel ved nedlasting av dokument bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt revisjonsnavn, eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig sammen med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for at et nytt revisjonsnummer brukes hver gang.
 
 Alternativet er ett av standardalternativene for nye prosjekter. Når organisasjonen endrer det, gjelder endringen bare for prosjekter som opprettes etterpå. Eksisterende prosjekter beholder innstillingen de allerede har.
 
@@ -1750,13 +1750,13 @@ Bedriftskunder kan be om håndheving av MFA for brukere som deltar i prosjektene
 
 ### 5.2 **Interne SSO-brukere trenger ikke MFA**
 
-Dette alternativet settes sammen med **Krev at alle brukere har MFA**. Personer som logger inn via [single sign-on (SSO)](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso) på organisasjonens egne domener hopper da over Catenda MFA og logger inn med organisasjonens egen innloggingsprosedyre. Om innloggingen krever MFA, settes i organisasjonens egen identitetsleverandør. Alle andre bruker fortsatt Catenda MFA i organisasjonens prosjekter.
+Dette alternativet settes sammen med **Krev at alle brukere har MFA**. Personer som logger inn via single sign-on (SSO) på organisasjonens egne domener hopper da over Catenda MFA og logger inn med organisasjonens egen innloggingsprosedyre. Om innloggingen krever MFA, settes i organisasjonens egen identitetsleverandør. Alle andre bruker fortsatt Catenda MFA i organisasjonens prosjekter.
 
 ### 5.3 **Krev MFA for ikke-SSO-brukere**
 
 Alle som logger inn med et Catenda-passord bruker Catenda MFA i organisasjonens prosjekter. Alle som logger inn via SSO hopper over Catenda MFA og logger inn med sitt eget selskaps innloggingsprosedyre, enten de er fra organisasjonens egne domener eller fra et annet selskap. Dette alternativet passer for en organisasjon der prosjektene inkluderer personer fra andre selskaper som logger inn via sitt eget selskaps SSO, for eksempel konsulenter eller videreselgere. Ved å velge det stoler organisasjonen på at hvert selskap hvis personer den inviterer til sine prosjekter har MFA satt opp korrekt i sin egen identitetsleverandør. Om disse selskapene krever MFA, og hvordan, er deres egen avgjørelse.
 
-Les mer om [hvilket MFA-alternativ som passer til hvilken situasjon](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso#sso-and-mfa).
+Les mer om hvilket MFA-alternativ som passer til hvilken situasjon.
 
 ### 5.4 **Deaktiver offentlig delingsfunksjon**
 
@@ -1784,7 +1784,7 @@ Stedsadministrasjon legger til sider for stedsstrukturer og skjemaer i et prosje
 
 ## 7. **Domener**
 
-Du kan be om at et domene legges til organisasjonen din. Hvis et domene har blitt registrert med organisasjonen din, vil alternativet "legg til fra domene" vises på brukersiden i organisasjonen din i [organisasjonsverktøyet](http://hub.catenda.com/orgs). Dette lar deg legge til brukere fra organisasjonen din til prosjektene dine uten å måtte invitere dem gjennom [e-postinvitasjoner](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem). Hvis du ikke finner en bruker fra organisasjonen din, er det mest sannsynlig fordi de ikke har opprettet en Catenda-konto ennå og vi har dem ikke i systemet vårt. Brukere fra domenet ditt som ikke har kontoer ennå, må [inviteres](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem) på vanlig måte slik at de kan bli med i prosjektet og lage en konto. Brukere fra domener som ikke har blitt lagt til, må fortsatt inviteres med den vanlige [e-postinvitasjonen](https://support.catenda.com/nb/articles/4670319-hvordan-kan-jeg-invitere-et-medlem).
+Du kan be om at et domene legges til organisasjonen din. Hvis et domene har blitt registrert med organisasjonen din, vil alternativet "legg til fra domene" vises på brukersiden i organisasjonen din i [organisasjonsverktøyet](http://hub.catenda.com/orgs). Dette lar deg legge til brukere fra organisasjonen din til prosjektene dine uten å måtte invitere dem gjennom e-postinvitasjoner. Hvis du ikke finner en bruker fra organisasjonen din, er det mest sannsynlig fordi de ikke har opprettet en Catenda-konto ennå og vi har dem ikke i systemet vårt. Brukere fra domenet ditt som ikke har kontoer ennå, må inviteres på vanlig måte slik at de kan bli med i prosjektet og lage en konto. Brukere fra domener som ikke har blitt lagt til, må fortsatt inviteres med den vanlige e-postinvitasjonen.
 
 # Organisasjonsprofil
 
