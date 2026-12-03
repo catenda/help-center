@@ -468,7 +468,31 @@ The account page can always be found by clicking on the profile picture on the t
 
 At the moment Catenda Hub is available in 23 languages:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_02ffa1fefc"><b>UI Element Name</b></h3></td><td style="background-color: #e3e7fa80; width: 213px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_338fb7ec1d"><b>Language Name</b></h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2e7b8a4441"><b>Country Name</b></h3></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>English</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>English</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>England, USA</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Deutsch</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>German</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Germany, Austria</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>español España</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spanish</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spain</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>català Espanya</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Catalan</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spain</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>français France</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>French</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>France</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hrvatski Hrvatska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Croatian</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Croatia</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Bahasa Indonesia Indonesia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Indonesian</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Indonesia</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>日本語 日本</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Japanese</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Japan</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>norsk bokmål</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norwegian Bokmål</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norway</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>nynorsk Noreg</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norwegian Nynorsk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norway</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nederlands Nederland</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Dutch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Netherlands</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>polski Polska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Polish</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Poland</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ไทย ไทย</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Thai</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Thailand</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>português Brasil</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Portuguese</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Brazil</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>română România</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Romanian</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Romania</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>slovenščina Slovenija</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Slovenian</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Slovenia</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>svenska Sverige</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Swedish</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Sweden</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>magyar Magyarország</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hungarian</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hungary</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>italiano Italia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Italian</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Italy</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lietuvių Lietuva</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Lithuanian</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Lithuania</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Tiếng Việt Việt Nam</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vietnamese</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vietnam</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>简体中文</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Simplified Chinese</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>China</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>繁体中文</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Traditional Chinese</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>China</p></td></tr></tbody></table></div>
+| UI Element Name | Language Name | Country Name |
+|---|---|---|
+| English | English | England, USA |
+| Deutsch | German | Germany, Austria |
+| español España | Spanish | Spain |
+| català Espanya | Catalan | Spain |
+| français France | French | France |
+| hrvatski Hrvatska | Croatian | Croatia |
+| Bahasa Indonesia Indonesia | Indonesian | Indonesia |
+| 日本語 日本 | Japanese | Japan |
+| norsk bokmål | Norwegian Bokmål | Norway |
+| nynorsk Noreg | Norwegian Nynorsk | Norway |
+| Nederlands Nederland | Dutch | Netherlands |
+| polski Polska | Polish | Poland |
+| ไทย ไทย | Thai | Thailand |
+| português Brasil | Portuguese | Brazil |
+| română România | Romanian | Romania |
+| slovenščina Slovenija | Slovenian | Slovenia |
+| svenska Sverige | Swedish | Sweden |
+| magyar Magyarország | Hungarian | Hungary |
+| italiano Italia | Italian | Italy |
+| lietuvių Lietuva | Lithuanian | Lithuania |
+| Tiếng Việt Việt Nam | Vietnamese | Vietnam |
+| 简体中文 | Simplified Chinese | China |
+| 繁体中文 | Traditional Chinese | China |
 
 # Creating a new project
 
@@ -6432,6 +6456,45 @@ The organization's own AI app has admin settings of its own. They decide which A
 To start using Catenda AI Connect, or to ask about other arrangements, contact Catenda sales: [https://catenda.com/get-started](https://catenda.com/get-started) or [sales@catenda.com](mailto:sales@catenda.com).
 
 > **Note:** Project access with Catenda AI Connect is described at three levels. About: this article, for signed-out readers. [Introduction](https://support.catenda.com/en/articles/17778906) _(for signed-in customers exploring AI Connect)_: what it is for. [Details](https://support.catenda.com/en/articles/17778731) _(for AI Connect customers)_: how to set it up and use it. To open the Introduction, sign in to Catenda at [https://hub.catenda.com](https://hub.catenda.com), then open or reload a page of the Help Center.
+
+# Catenda app platform
+
+> The Catenda app platform hosts apps that work alongside Catenda Hub. This article describes the landing page, the top bar, the list of apps and signing in again after inactivity.
+
+The Catenda app platform hosts apps that work alongside Catenda Hub. It is found at [https://apps.catenda.com](https://apps.catenda.com). Each account sees its own set of apps. After signing in, the landing page greets the user and shows the apps the account has access to.
+
+![The landing page of the Catenda app platform](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/01-catenda-app-platform.png)
+
+## 1. **Top bar**
+
+From left to right, the top bar holds the account, the user, the language and **Log out**.
+
+**Account** The dropdown shows the customer account. The platform shows all the apps that this customer account has access to.
+
+**User** The name of the user who is signed in.
+
+**Language** The language picker sets the language of the platform. At the moment the platform is available in 4 languages:
+
+| Language Name | Country Name |
+|---|---|
+| English | England, USA |
+| Polish | Poland |
+| Norwegian | Norway |
+| Danish | Denmark |
+
+**Log out** Signs the user out of the platform.
+
+## 2. **Apps**
+
+The menu on the left lists **Home** and every app the account has access to. The same apps are listed under **Your apps** on the landing page. Selecting an app in either place opens it, and **Home** returns to the landing page.
+
+Catenda Data Export opens as the app **Project Export**, and [its setup has its own article](https://support.catenda.com/en/articles/17779052-catenda-data-export) _(for Data Export customers)_.
+
+## 3. **Signed out after inactivity**
+
+The platform signs a user out after a period of inactivity. The page then shows **Session expired**, and **Log in** opens the sign-in page again.
+
+![The Session expired page with the Log in button](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/02-session-expired.png)
 
 # Catenda Archicad plugin
 
@@ -23647,7 +23710,7 @@ Catenda Hub has several ways to download project data, described in [Exporting a
 
 ## 1. **What it is**
 
-Catenda Data Export keeps a copy of a project's documents, models and topics in storage the organization controls. It runs on a schedule or once, without anybody downloading files by hand.
+Catenda Data Export keeps a copy of a project's documents, models and topics in storage the organization controls. It runs on a schedule or once, without anybody downloading files by hand. It is used in its own app on the [Catenda app platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md).
 
 ## 2. **Project owners and participants**
 
@@ -24519,6 +24582,7 @@ Users accessing Catenda Hub behind a firewall, proxy or other intermediary need 
     - `catenda.com`
     - `*.catenda.com`
         - `webviewer.catenda.com`<br>This subdomain is required to be permitted in the firewall to view the preview of documents on the document preview page.
+        - `apps.catenda.com`<br>This subdomain is required to be permitted in the firewall to use the [Catenda app platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), which hosts apps that work alongside Catenda Hub.
     - `*.*.catenda.com`
 
 We encourage you to use this new domain name. You should not run into problems with more sub-domains like `*.*.*.catenda.com` but if you do it might be easier to allow everything from `catenda.com`

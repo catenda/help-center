@@ -112,6 +112,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Bookmark contents page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8471481-bookmark-contents-page.md)
 - [Bookmarks page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670281-bookmarks-page.md)
 - [Catenda AI Connect and project access](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17778745-q7kwqj4b.md): Catenda AI Connect works only with what each user can already open in Catenda Hub. The organization that runs a project decides whether Catenda AI Connect may be used on that project, and can request a limit for some or all of its projects.
+- [Catenda app platform](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/new-4hx8vfem-4hx8vfem.md): The Catenda app platform hosts apps that work alongside Catenda Hub. This article describes the landing page, the top bar, the list of apps and signing in again after inactivity.
 - [Catenda Archicad plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/5519276-catenda-archicad-plugin.md)
 - [Catenda Desktop Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8358861-catenda-desktop-connector.md)
 - [Catenda Navisworks plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/5085987-catenda-navisworks-plugin.md)
