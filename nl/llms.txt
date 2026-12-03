@@ -193,6 +193,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Nieuwe Labels maken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8626709-nieuwe-labels-maken.md)
 - [Nieuwe statusworkflow - ISO 19650](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9874698-het-publiceren-van-revisies-iso-19650.md)
 - [Objectenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12352750-objectenpagina.md)
+- [Office 365-bewerking toestaan in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706833-ph4b6g8g.md): Hoe een IT-team de Catenda Hub Office Integration in Microsoft Entra ID goedkeurt, zodat gebruikers Word-, Excel- en PowerPoint-bestanden in Catenda kunnen bewerken, en hoe u dit tot sommige gebruikers kunt beperken.
 - [Offline-modus in Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7325268-offline-modus-in-catenda-site.md)
 - [Onderwerp Header - Het onderwerp van een onderwerp](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp.md)
 - [Onderwerpen menu - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7734073-onderwerpen-menu-catenda-site.md)

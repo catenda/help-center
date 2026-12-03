@@ -18788,11 +18788,11 @@ Etter at du har valgt ett eller flere dokument(er) eller mappe(r), vil du se fø
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/04-actions.png)
 
-**Koble/fjern kobling** Hvis du velger et objekt fra en modell i 3D, kan du kople/fjerne koblingen til de valgte elementene.
+_Koble/fjern kobling_ Hvis du velger et objekt fra en modell i 3D, kan du kople/fjerne koblingen til de valgte elementene.
 
-**Forhåndsvisning** Åpne en forhåndsvisning av dokumentet uten å måtte laste inn dokumentsiden. Dette kan være spesielt nyttig i en mappe med mange bilder. Bare synlig når ett enkelt dokument er valgt
+_Forhåndsvisning_ Åpne en forhåndsvisning av dokumentet uten å måtte laste inn dokumentsiden. Dette kan være spesielt nyttig i en mappe med mange bilder. Bare synlig når ett enkelt dokument er valgt
 
-**Last ned** Klikk på last ned for å laste ned det valgte dokumentet. Bare synlig når ett enkelt dokument er valgt
+_Last ned_ Klikk på last ned for å laste ned det valgte dokumentet. Bare synlig når ett enkelt dokument er valgt
 
 ### 5.2 **Navn**
 
@@ -18806,11 +18806,11 @@ Klikk på nedlastingsknappen i denne kolonnen for å laste ned dokumentet.
 
 Hvis noen objekter har blitt koblet til dokumentene dine, vil du kunne se antall koblede objekter her. Hvis du klikker på dette nummeret, kan du:
 
-**Velg objekter**
+_Velg objekter_
 
-**Isoler objekter**
+_Isoler objekter_
 
-**Last som spørring**
+_Last som spørring_
 
 ## 6. **Høyre informasjonsmeny**
 
@@ -18830,6 +18830,14 @@ Etter at du åpner et dokument, vil du kunne se saksmenyalternativet. Her vil du
 
 Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til spfx-solutions OOTB, må det ikke gjøres noen ekstra tillegg. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
 
+Når en bruker kobler til et bibliotek, ber Microsoft dem om å godta disse tillatelsene.
+
+![Dialogen Permissions requested for Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Når en administrator har viderført appen, **Bimsync Sharepoint Library**, for organisasjonen, vises den i Microsoft Entra admin center under **Enterprise applications**. Siden **Permissions** under **Security** viser tillatelsene som en administrator viderførte på fanen **Admin consent**, hver med **Admin consent** under **Granted through**. En gjennomgang for hele organisasjonen viser også _Files.Read.All_. Når en bruker logger inn, ber selve appen bare om _Files.Read_, vist som **Read your files**. For å trekke tilbake gjennomgangen senere, klikk på de tre prikkene på slutten av en rad og klikk **Revoke permission**. _Tilgang kreves:_ Global Administrator eller Cloud Application Administrator
+
+![Fanen Admin consent for Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Begrenset SharePoint-tilgang**
 
 Begrenset SharePoint-tilgang er tilgjengelig for bedriftskunder. En Catenda-organisasjon kan be om at SharePoint-bibliotekene i prosjektene sine bruker begrenset tilgang. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til. Uten dette kan Catenda lese alle nettsteder som den innloggede personen som oppretter biblioteket kan lese. Begrenset tilgang passer for en IT-avdeling som gir apper kun den tilgangen de trenger.
@@ -18838,13 +18846,21 @@ Innstillingen angis per Catenda-organisasjon, for alle prosjekter som organisasj
 
 ### 8.1 **Gi tilgang til et nettsted**
 
-Før et nettsted kan deles, gir Microsoft 365-administratoren den begrensede appen **Bimsync Sharepoint Library (Restricted access)** tilgang til nettstedet, med _Sites.Selected_-tillatelsen. Når den som oppretter biblioteket gir tilgang, viser Microsoft denne begrensede appen med en kortere liste over tillatelser.
+Før et nettsted kan deles, viderfører Microsoft 365-administratoren den begrensede appen, **Bimsync Sharepoint Library (Restricted access)**, tilgang til det nettstedet, med tillatelsen _Sites.Selected_. Når bibliotekoppretteren gir tilgang, viser Microsoft denne begrensede appen. Listen skiller seg i én linje: **Access selected Sites, on behalf of the signed-in user** i stedet for **Read items in all site collections**.
 
-### 8.2 **Velge nettstedet**
+![Dialogen Permissions requested for Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **Kontrollere gjennomgangen**
+
+Gjennomgangen av den begrensede appen kontrolleres [på samme måte](#permissions), på sin egen **Permissions**-side. Fanen **Admin consent** viser _Sites.Selected_ i stedet for _Sites.Read.All_.
+
+![Fanen Admin consent for Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **Velge nettstedet**
 
 Under **Shared folder** i bibliotekinnstillingene limer den som oppretter biblioteket inn adressen til SharePoint-nettstedet, kopiert fra nettleseren mens nettstedet er åpent. Innstillingssiden minner dem om at administratoren må gi tilgang til nettstedet først. Når nettstedet er funnet, velges dokumentbiblioteket og mappen som vanlig.
 
-### 8.3 **Eksisterende biblioteker**
+### 8.4 **Eksisterende biblioteker**
 
 Et SharePoint-bibliotek som ble koblet til før begrenset tilgang ble aktivert, må kobles til på nytt. Den som oppretter biblioteket gir tilgang igjen i bibliotekinnstillingene og limer inn nettstedsadressen. Det samme gjelder når begrenset tilgang slås av igjen.
 
@@ -20437,6 +20453,117 @@ La eieren lukke sin egen sak da bare de vet best om alt ble håndtert eller ikke
 Slik kan tilgangskontroll-dialogboksen se ut etter at den er konfigurert:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/66bsqhfn/02-configured-example.png)
+
+# Tillat Office 365-redigering i Catenda
+
+> Slik viderefører en IT-avdeling Catenda Hub Office Integration i Microsoft Entra ID, slik at brukerne kan redigere Word-, Excel- og PowerPoint-filer i Catenda, og hvordan dette kan begrenses til noen brukere.
+
+Catenda Hub åpner Word-, Excel- og PowerPoint-filer for redigering i nettleseren. Hver bruker logger inn med sin egen Microsoft 365-jobbkonto første gang de redigerer. Hver organisasjon bestemmer hvor langt dette tillates, på ett av tre nivåer:
+
+- En administrator viderefører appen for alle i organisasjonen.
+- Hver bruker viderefører appen selv første gang de redigerer.
+- En administrator tillater appen kun for bestemte brukere eller sikkerhetsgrupper.
+
+Personer fra andre selskaper som ble invitert til et Catenda-prosjekt er ingen unntak. Deres egen organisasjon viderefører appen for dem, slik det er beskrevet i [Personer fra andre organisasjoner](https://support.catenda.com/nb/articles/18706834-catenda-og-microsoft-entra-id#people-from-other-organizations). Denne artikkelen er for den organisasjonens IT-avdeling. Feilmeldinger og en tekst en bruker kan sende til IT-avdelingen, finnes i [Feilsøk Office 365-redigering i Catenda](https://support.catenda.com/nb/articles/18706835-feilsok-office-365-redigering-i-catenda).
+
+## 1. **Krav**
+
+Hver bruker som redigerer trenger en Microsoft 365-forretningslisens som inkluderer redigering i Office-appene på nettet, for eksempel Microsoft 365 Business Standard, Business Premium, eller Office 365 E1, E3 eller E5. En gratis, personlig lisens eller lisens kun for e-post åpner filer skrivebeskyttet.
+
+Brukeren må også ha tillatelse til å redigere filen i Catenda Hub.
+
+Der en brannmur eller proxy filtrerer organisasjonens trafikk, slipper den gjennom Microsoft-domenene som er oppført med [andre domener Catenda Hub trenger](https://support.catenda.com/nb/articles/13927294-nettverksanbefaling#domains).
+
+## 2. **Når gjennomgang er nødvendig**
+
+Første gang en bruker redigerer en fil, ber Microsoft dem om å godta tillatelsene appen ber om. Utgiveren vises som **Catenda AS**, med Microsofts blå verifiserte utgivermerke.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/01-when-approval-is-needed.png)
+
+Om brukeren kan godta, avhenger av organisasjonens innstillinger for brukersamtykke i Entra ID. Der brukere ikke kan videreføre apper selv, ser de i stedet **Krever administratorgjennomgang**, og en administrator viderefører appen for hele organisasjonen.
+
+## 3. **Viderefør for hele organisasjonen**
+
+Når appen er viderefört for organisasjonen én gang, ser ingen bruker tillatelsesforespørselen eller meldingen **Krever administratorgjennomgang**. _Tilgang kreves:_ Global Administrator eller Cloud Application Administrator
+
+Rollen Cloud Application Administrator kan gis til en sikkerhetsgruppe, slik at et team kan viderefør appen og velge hvem som bruker den, som beskrevet i [Cloud Application Administrator](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#cloud-application-administrator).
+
+### 3.1 **Fra tillatelsesforespørselen**
+
+Administratoren viderefører appen på samme måte som en bruker, ved å åpne en fil for redigering. Når administratoren er logget inn med en administratorkonto, ber Microsoft om godkjenning på vegne av hele organisasjonen.
+
+1. Logg inn på Catenda Hub med administratorkontoen og åpne en Word-, Excel- eller PowerPoint-fil for redigering.
+1. I dialogboksen **Forespurte tillatelser** kontrollerer du at utgiveren er **Catenda AS**, og at tillatelsen er **Logg på og les brukerprofil**.
+1. Hvis dialogboksen viser **Samtykke på vegne av organisasjonen**, velger du det.
+1. Klikk **Godta**.
+
+![Dialogboksen Forespurte tillatelser for Catenda Hub Office Integration, Vurdering for organisasjonen](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/02-permissions-requested.png)
+
+### 3.2 **I Entra admin center**
+
+Appen vises under **Enterprise applications** først når én bruker eller administrator har videreført den. Inntil da er den videreført [fra tillatelsesforespørselen](#from-the-permissions-prompt).
+
+Logg på [Microsoft Entra admin center](https://entra.microsoft.com). Gå til **Enterprise applications** > **All applications**. Søk etter **Catenda Hub Office Integration** og åpne den.
+
+![Catenda Hub Office Integration under Bedriftsprogrammer](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/03-find-the-app.png)
+
+Under **Sikkerhet** klikker du på **Tillatelser**. Klikk på **Gi administratorsamtykke for** etterfulgt av organisasjonens navn, og klikk på **Godta**.
+
+![Gi administratorsamtykke på siden Tillatelser for Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
+
+## 4. **Se hvem som har videreført appen**
+
+Permissions-siden for **Catenda Hub Office Integration** viser hvem som så langt har videreført appen. Åpne appen under **Enterprise applications** og klikk **Permissions** under **Security**. _Nødvendig tilgang:_ Global Administrator eller Cloud Application Administrator
+
+### 4.1 **Administratorsamtykke**
+
+Fanen **Admin consent** viser en gjennomgang for hele organisasjonen. Den vises her når en administrator har [videreført appen for organisasjonen](#approve-for-the-whole-organization), med **Admin consent** under **Granted through**. For å trekke tilbake den gjennomgangen senere, klikk på de tre prikkene til slutt i raden og klikk **Revoke permission**.
+
+![Fanen Admin consent på Permissions-siden for Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/09-admin-consent.png)
+
+### 4.2 **Brukersamtykke**
+
+Fanen **User consent** viser brukerne som har videreført appen selv. **Granted by** viser hvor mange brukere som så langt har videreført den. Klikk på tallet for å se hvilke brukere det er.
+
+![Antallet brukere under Granted by på fanen User consent](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/10-user-consent.png)
+
+## 5. **La brukere viderefør selv**
+
+Der organisasjonen tillater brukere å videreføre apper fra verifiserte utgivere, er det ikke nødvendig med et administratortrinn. Hver bruker klikker på **Godta** første gang de redigerer en fil.
+
+Innstillingen finnes i Entra admin center under **Bedriftsprogrammer** > **Sikkerhet** > **Samtykke og tillatelser** > **Innstillinger for brukersamtykke**. _Tilgang kreves:_ Global Administrator eller Privileged Role Administrator
+
+![Samtykke og tillatelser under Sikkerhet i Bedriftsprogrammer](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
+
+## 6. **Begrens til bestemte brukere eller grupper**
+
+Som standard kan alle lisensierte brukere redigere når appen er viderefört. Appen kan i stedet begrenses til bestemte brukere eller sikkerhetsgrupper. _Tilgang kreves:_ Global Administrator eller Cloud Application Administrator
+
+Åpne **Catenda Hub Office Integration** under **Bedriftsprogrammer**. Gå til **Administrer** > **Egenskaper**, sett **Krever tildeling?** til **Ja** og klikk **Lagre**.
+
+![Krever tildeling satt til Ja på siden Egenskaper for Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/06-assignment-required.png)
+
+Gå til **Administrer** > **Brukere og grupper** og klikk **Legg til bruker/gruppe**.
+
+![Legg til bruker/gruppe på siden Brukere og grupper for Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/07-add-user-or-group.png)
+
+Under **Brukere og grupper** klikker du på **Ingen valgt**. Velg brukerne eller sikkerhetsgruppene som kan redigere, og klikk på **Velg**. Klikk på **Tildel**.
+
+![Velge brukere og grupper på siden Legg til tildeling](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/08-add-assignment.png)
+
+En bruker som ikke er tildelt, ser feilen `AADSTS50105` når de prøver å redigere.
+
+En sikkerhetsgruppe holder denne listen kort: personer legges til i gruppen, og gruppen tildeles én gang. Hvordan du oppretter en, er beskrevet i [Use Entra ID security groups with Catenda](https://support.catenda.com/nb/articles/18706836-bruk-entra-id-sikkerhetsgrupper-med-catenda#create-a-security-group).
+
+## 7. **Hva appen kan få tilgang til**
+
+Appen bruker Microsoft-pålogging kun for å bekrefte hvem brukeren er, og at de har en lisens som kan redigere. Den leser ikke organisasjonens e-post, kalendere, SharePoint-områder, OneDrive-filer eller brukerkatalogen.
+
+Den ber om to delegerte tillatelser:
+
+_User.Read_ Logg på og les brukerens profil for å bekrefte brukeren og lisensen.
+
+**offline_access** Hold redigeringsøkten i gang, slik at brukeren ikke må logge inn igjen hver time.
 
 # Trekk tilbake revisjon
 
@@ -23564,7 +23691,7 @@ Et [SharePoint-bibliotek](https://support.catenda.com/nb/articles/5744548-sharep
 
 ### 2.3 **Redigering i Office 365**
 
-En gruppe som er tildelt til appen **Catenda Hub Office Integration**, avgjør hvem som kan redigere Word-, Excel- og PowerPoint-filer i Catenda Hub. Stegene er beskrevet i [Begrens til bestemte brukere eller grupper](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+En gruppe som er tildelt til appen **Catenda Hub Office Integration**, avgjør hvem som kan redigere Word-, Excel- og PowerPoint-filer i Catenda Hub. Stegene er beskrevet i [Begrens til bestemte brukere eller grupper](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda#limit-to-specific-users-or-groups).
 
 ### 2.4 **Catenda-agent i Copilot**
 
@@ -23596,7 +23723,7 @@ Medlemmer av en gruppe som har rollen **SharePoint Administrator**, kan aktivere
 
 ### 3.3 **Cloud-applikasjonsadministrator**
 
-Medlemmer av en gruppe som har rollen **Cloud Application Administrator**, kan gi viderføring til apper fra verifiserte utgivere, som Catenda, og velge hvem som kan bruke dem. Dette dekker både Catenda Hub Office Integration og Catenda SharePoint-appen i Entra ID. Viderføring av Office Integration er beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+Medlemmer av en gruppe som har rollen **Cloud Application Administrator**, kan gi viderføring til apper fra verifiserte utgivere, som Catenda, og velge hvem som kan bruke dem. Dette dekker både Catenda Hub Office Integration og Catenda SharePoint-appen i Entra ID. Viderføring av Office Integration er beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda#approve-for-the-whole-organization).
 
 ### 3.4 **KI Administrator**
 
@@ -23720,7 +23847,7 @@ Catenda-apper vises i Microsoft Entra admin center under **Enterprise applicatio
 
 Lar brukere redigere Word-, Excel- og PowerPoint-filer i nettleseren, inne i Catenda Hub. Filene blir værende i Catenda Hub og lagres ikke i SharePoint eller OneDrive.
 
-Oppsettet er beskrevet i [Tillat Office 365-redigering i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Oppsettet er beskrevet i [Tillat Office 365-redigering i Catenda](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda).
 
 ### 2.2 **Catenda SharePoint**
 
@@ -23789,7 +23916,7 @@ Når pålogging er slått av for en Catenda-app, kan ingen i organisasjonen logg
 
 Når gjennomgangene for en Catenda-app er fjernet, ser brukerne tillatelsesforespørselen igjen. Der brukere ikke har lov til å videreføre apper selv, ser de i stedet **Need admin approval**. _Nødvendig tilgang:_ Global Administrator eller Cloud Application Administrator
 
-_Catenda Hub Office Integration_ Videreført igjen som beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+_Catenda Hub Office Integration_ Videreført igjen som beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda#approve-for-the-whole-organization).
 
 _Catenda SharePoint_ SharePoint-administratoren viderefører API-tilgangen igjen, som beskrevet i [API-tilgang](https://support.catenda.com/nb/articles/9419749-aktivering-av-catenda-sharepoint-appen#api-access).
 
@@ -27601,7 +27728,7 @@ Det nye elementmenyen på [dokumentsiden](https://support.catenda.com/nb/article
 
 ### 1.4 **Redigering i Office 365**
 
-Word-, Excel- og PowerPoint-filer i Catenda Hub kan nå redigeres i nettleseren, med Office-appene på nettet. Filen blir værende i Catenda Hub, så den må ikke lenger lastes ned, redigeres og lastes opp igjen. Hver bruker logger inn med sin egen Microsoft 365-jobbkonto første gang de redigerer. Redigering krever en Microsoft 365-lisens som inkluderer Office-appene på nettet. Noen organisasjoner godkjenner appen i Microsoft Entra ID først, som beskrevet i [Tillat redigering i Office 365 i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Word-, Excel- og PowerPoint-filer i Catenda Hub kan nå redigeres i nettleseren, med Office-appene på nettet. Filen blir værende i Catenda Hub, så den må ikke lenger lastes ned, redigeres og lastes opp igjen. Hver bruker logger inn med sin egen Microsoft 365-jobbkonto første gang de redigerer. Redigering krever en Microsoft 365-lisens som inkluderer Office-appene på nettet. Noen organisasjoner godkjenner appen i Microsoft Entra ID først, som beskrevet i [Tillat redigering i Office 365 i Catenda](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda).
 
 ## 2. **Oppdaterte funksjoner**
 
@@ -28613,21 +28740,21 @@ Takk,
 
 > Hva feilmeldingene betyr når en Word-, Excel- eller PowerPoint-fil i Catenda Hub ikke kan redigeres, og en tekst som kan sendes til organisasjonens IT-team.
 
-Redigering av en Word-, Excel- eller PowerPoint-fil i Catenda Hub krever brukerens Microsoft 365-konto. Når redigering ikke fungerer, forteller meldingen brukeren hvorfor. De fleste av disse løses av organisasjonens IT-team, som beskrevet i [Tillat Office 365-redigering i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Redigering av en Word-, Excel- eller PowerPoint-fil i Catenda Hub krever brukerens Microsoft 365-konto. Når redigering ikke fungerer, forteller meldingen brukeren hvorfor. De fleste av disse løses av organisasjonens IT-team, som beskrevet i [Tillat Office 365-redigering i Catenda](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda).
 
 ## 1. **Feilmeldinger**
 
 ### 1.1 **Krever administratorgjennomgang**
 
-Brukere i organisasjonen kan ikke selv viderefør appen. En administrator viderefører appen som beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+Brukere i organisasjonen kan ikke selv viderefør appen. En administrator viderefører appen som beskrevet i [Viderefør for hele organisasjonen](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda#approve-for-the-whole-organization).
 
 ### 1.2 **AADSTS50105**
 
-Appen er begrenset til bestemte brukere, og denne brukeren er ikke en av dem. En administrator legger til brukeren, eller en gruppe de er med i, som beskrevet i [Begrens til bestemte brukere eller grupper](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+Appen er begrenset til bestemte brukere, og denne brukeren er ikke en av dem. En administrator legger til brukeren, eller en gruppe de er med i, som beskrevet i [Begrens til bestemte brukere eller grupper](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda#limit-to-specific-users-or-groups).
 
 ### 1.3 **Filen åpnes skrivebeskyttet**
 
-Brukerens Microsoft 365-lisens inkluderer ikke redigering i Office-appene på nettet, eller brukeren kan bare se filen i Catenda Hub. Lisensene som kan redigere, er oppført under [Krav](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements).
+Brukerens Microsoft 365-lisens inkluderer ikke redigering i Office-appene på nettet, eller brukeren kan bare se filen i Catenda Hub. Lisensene som kan redigere, er oppført under [Krav](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda#requirements).
 
 ### 1.4 **Tom skjerm eller innloggingsløkke**
 

@@ -21,6 +21,7 @@ Configurez les paramètres de votre projet ou de votre compte
 - [Adhésions au projet - Outil d'organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9003642-adhésions-au-projet-outil-d-organisation.md)
 - [Ajout d'utilisateurs sans invitation par e-mail](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8434846-ajout-d-utilisateurs-sans-invitation-par-e-mail.md)
 - [Authentification Multi-Facteurs](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4969891-authentification-multi-facteur.md): Décrit comment configurer le MFA sur votre compte
+- [Authentification unique (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706830-v0v0kkw4.md): Comment les utilisateurs se connectent à Catenda Hub via le fournisseur d'identité de leur entreprise, comment le SSO est configuré et comment le SSO et la MFA fonctionnent ensemble dans les projets d'une organisation Catenda.
 - [Boutons de compte](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670260-boutons-de-compte.md)
 - [Créer un compte](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8412895-créer-un-compte.md)
 - [Créer un nouveau projet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670245-créer-un-nouveau-projet.md)
@@ -85,6 +86,7 @@ Les fonctionnalités de base de Catenda Hub. Si vous cherchez de l'aide pour une
 - [Application Webpart Catenda SharePoint](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/10538168-application-webpart-catenda-sharepoint.md)
 - [Approbation des documents - Héritage](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5784717-approbation-des-documents-héritage.md): Découvrez comment configurer un flux de travail d'approbation des documents
 - [Approbation ouverte, publiée ou rejetée - Historique](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8349418-approbation-ouverte-publiée-ou-rejetée-historique.md)
+- [Autoriser la modification Office 365 dans Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706833-ph4b6g8g.md): Comment une équipe informatique approuve Catenda Hub Office Integration dans Microsoft Entra ID, afin que ses utilisateurs puissent modifier les fichiers Word, Excel et PowerPoint dans Catenda, et comment limiter cet accès à certains utilisateurs.
 - [Bannière de documents - Navigation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8461918-bannière-de-documents-navigation.md)
 - [Bannière de sujet - Navigation dans les sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/7986346-bannière-de-sujet-navigation-dans-les-sujets.md)
 - [Bibliothèque de classification](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670255-bibliothèque-de-classification.md)

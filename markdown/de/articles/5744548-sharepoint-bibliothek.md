@@ -118,6 +118,14 @@ Nach dem Öffnen eines Dokuments können Sie das Menü Themen sehen. Hier könne
 
 Wenn Dokumente aus einer SharePoint-Dokumentbibliothek in Catenda hochgeladen werden, wird die SharePoint-REST-API verwendet (über die [pnpjs](https://pnp.github.io/pnpjs/)-Bibliothek). Da diese Berechtigungen standardmäßig für SPFx-Lösungen gewährt werden, ist keine zusätzliche Genehmigung erforderlich. Die folgenden Berechtigungen werden benötigt, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Der oben genannte Zugriff wird nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt des Benutzers zu genehmigen. Bei [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) wird stattdessen _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ anstelle von _Sites.Read.All_ verwendet.
 
+Wenn ein Benutzer eine Bibliothek verbindet, fordert Microsoft ihn auf, diese Berechtigungen zu akzeptieren.
+
+![Der Dialog „Angeforderte Berechtigungen“ von Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Sobald ein Administrator die App **Bimsync Sharepoint Library** für die Organisation genehmigt hat, wird sie im Microsoft Entra Admin-Center unter **Unternehmensanwendungen** aufgeführt. Ihre Seite **Berechtigungen** unter **Sicherheit** zeigt die Berechtigungen, die ein Administrator auf der Registerkarte **Administratoreinwilligung** genehmigt hat, jeweils mit **Administratoreinwilligung** unter **Erteilt durch**. Eine Freigabe für die gesamte Organisation enthält außerdem _Files.Read.All_. Wenn sich ein Benutzer anmeldet, fordert die App selbst nur _Files.Read_ an, angezeigt als **Ihre Dateien lesen**. Um die Freigabe später zurückzuziehen, klicken Sie auf die drei Punkte am Ende einer Zeile und dann auf **Berechtigung widerrufen**. _Erforderliche Zugriffsrechte:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+![Die Registerkarte Administratoreinwilligung von Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Eingeschränkter SharePoint-Zugriff**
 
 Eingeschränkter SharePoint-Zugriff ist für Enterprise-Kunden verfügbar. Eine Catenda-Organisation kann beantragen, dass die SharePoint-Bibliotheken in ihren Projekten eingeschränkten Zugriff verwenden. Catenda liest dann nur die SharePoint-Websites, die der Microsoft-365-Administrator des Unternehmens ihr gewährt hat. Ohne diese Option kann Catenda jede Website lesen, die der angemeldete Bibliotheksersteller lesen kann. Eingeschränkter Zugriff eignet sich für eine IT-Abteilung, die Apps nur die Zugriffsrechte gibt, die sie benötigen.
@@ -126,12 +134,20 @@ Die Option wird pro Catenda-Organisation für jedes Projekt dieser Organisation 
 
 ### 8.1 **Eine Website freigeben**
 
-Bevor eine Website freigegeben werden kann, gewährt der Microsoft-365-Administrator der eingeschränkten App **Bimsync Sharepoint Library (Restricted access)** Zugriff auf diese Website, mit der Berechtigung _Sites.Selected_. Wenn der Bibliotheksersteller den Zugriff gewährt, zeigt Microsoft diese eingeschränkte App mit einer kürzeren Berechtigungsliste an.
+Bevor eine Website freigegeben werden kann, gewährt der Microsoft 365-Administrator der eingeschränkten App **Bimsync Sharepoint Library (Restricted access)** Zugriff auf diese Website mit der Berechtigung _Sites.Selected_. Wenn der Bibliotheksersteller den Zugriff erteilt, zeigt Microsoft diese eingeschränkte App an. Ihre Liste unterscheidet sich in einer Zeile: **Ausgewählte Websites im Namen des angemeldeten Benutzers aufrufen** statt **Elemente in allen Websitesammlungen lesen**.
 
-### 8.2 **Auswahl der Website**
+![Der Dialog „Angeforderte Berechtigungen“ von Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **Freigabe prüfen**
+
+Die Freigabe der eingeschränkten App wird [auf die gleiche Weise](#permissions) geprüft, auf ihrer eigenen Seite **Berechtigungen**. Die Registerkarte **Administratoreinwilligung** zeigt _Sites.Selected_ anstelle von _Sites.Read.All_.
+
+![Die Registerkarte Administratoreinwilligung von Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **Auswahl der Website**
 
 Unter **Freigegebener Ordner** in den Bibliothekseinstellungen fügt der Bibliotheksersteller die Adresse der SharePoint-Website ein, die er im Browser bei geöffneter Website kopiert hat. Die Einstellungsseite erinnert daran, dass der Administrator diese Website zuerst freigibt. Sobald die Website gefunden wurde, werden die Dokumentbibliothek und der Ordner wie üblich ausgewählt.
 
-### 8.3 **Vorhandene Bibliotheken**
+### 8.4 **Vorhandene Bibliotheken**
 
 Eine SharePoint-Bibliothek, die vor der Einrichtung des eingeschränkten Zugriffs verbunden war, wird erneut verbunden. Der Bibliotheksersteller gewährt den Zugriff erneut in den Bibliothekseinstellungen und fügt die Website-URL ein. Dasselbe gilt, wenn der eingeschränkte Zugriff wieder deaktiviert wird.

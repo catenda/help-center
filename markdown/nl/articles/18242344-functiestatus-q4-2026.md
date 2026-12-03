@@ -30,7 +30,7 @@ Het nieuwe itemmenu op de [documentenpagina](https://support.catenda.com/nl/arti
 
 ### 1.4 **Office 365-bewerking**
 
-Word-, Excel- en PowerPoint-bestanden in Catenda Hub kunnen nu in de browser worden bewerkt, met de Office-apps op het web. Het bestand blijft in Catenda Hub, dus het hoeft niet meer te worden gedownload, bewerkt en opnieuw geüpload. Elke gebruiker meldt zich de eerste keer dat hij bewerkt aan met zijn eigen werkaccount van Microsoft 365. Bewerken vereist een Microsoft 365-licentie die de Office-apps op het web bevat. Sommige organisaties keuren de app eerst goed in Microsoft Entra ID, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Word-, Excel- en PowerPoint-bestanden in Catenda Hub kunnen nu in de browser worden bewerkt, met de Office-apps op het web. Het bestand blijft in Catenda Hub, dus het hoeft niet meer te worden gedownload, bewerkt en opnieuw geüpload. Elke gebruiker meldt zich de eerste keer dat hij bewerkt aan met zijn eigen werkaccount van Microsoft 365. Bewerken vereist een Microsoft 365-licentie die de Office-apps op het web bevat. Sommige organisaties keuren de app eerst goed in Microsoft Entra ID, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda).
 
 ## 2. **Bijgewerkte functies**
 

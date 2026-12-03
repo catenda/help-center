@@ -30,7 +30,7 @@ Le nouveau menu d'éléments de la [page Documents](https://support.catenda.com/
 
 ### 1.4 **Modification Office 365**
 
-Les fichiers Word, Excel et PowerPoint de Catenda Hub peuvent désormais être modifiés dans le navigateur, avec les applications Office sur le web. Le fichier reste dans Catenda Hub, il n'a donc plus besoin d'être téléchargé, modifié puis téléversé à nouveau. Chaque utilisateur se connecte avec son propre compte professionnel Microsoft 365 la première fois qu'il modifie un fichier. La modification nécessite une licence Microsoft 365 incluant les applications Office sur le web. Certaines organisations approuvent d'abord l'application dans Microsoft Entra ID, comme décrit dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Les fichiers Word, Excel et PowerPoint de Catenda Hub peuvent désormais être modifiés dans le navigateur, avec les applications Office sur le web. Le fichier reste dans Catenda Hub, il n'a donc plus besoin d'être téléchargé, modifié puis téléversé à nouveau. Chaque utilisateur se connecte avec son propre compte professionnel Microsoft 365 la première fois qu'il modifie un fichier. La modification nécessite une licence Microsoft 365 incluant les applications Office sur le web. Certaines organisations approuvent d'abord l'application dans Microsoft Entra ID, comme décrit dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda).
 
 ## 2. **Fonctionnalités mises à jour**
 

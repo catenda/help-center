@@ -78,9 +78,9 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 **リンク/リンク解除** 3D内のモデルからオブジェクトを選択すると、選択した要素にリンク/リンク解除することができます。
 
-**プレビュー** ドキュメントをロードせずにドキュメントのプレビューを開きます。これは、多くの画像があるフォルダで特に便利です。単一ドキュメントが選択されている場合にのみ表示されます
+**プレビュー**ドキュメントをロードせずにドキュメントのプレビューを開きます。これは、多くの画像があるフォルダで特に便利です。単一ドキュメントが選択されている場合にのみ表示されます
 
-**ダウンロード** 「ダウンロード」をクリックして、選択したドキュメントをダウンロードします。単一ドキュメントが選択されている場合にのみ表示されます
+**ダウンロード**「ダウンロード」をクリックして、選択したドキュメントをダウンロードします。単一ドキュメントが選択されている場合にのみ表示されます
 
 ### 5.2 **名前**
 
@@ -118,6 +118,14 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 SharePointドキュメントライブラリからCatendaにドキュメントをアップロードする際は、([pnpjs](https://pnp.github.io/pnpjs/)ライブラリを介して)SharePoint REST APIが使用されます。これらの権限はspfx-solutionsにOOTBで付与されるため、追加の付与は必要ありません。Catendaバックエンドにアクセスするために、アプリには以下の権限が必要です。委任権限のみが次のスコープで使用されます: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーのCatendaプロジェクトへのドキュメント共有の承認のみに使用されます。[制限付きSharePointアクセス](#restricted-sharepoint-access)の場合、_Sites.Read.All_の代わりに_[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_が使用されます。
 
+ユーザーがライブラリを接続すると、Microsoftはこれらのアクセス許可に同意するよう求めます。
+
+![Bimsync Sharepoint Library の「要求されているアクセス許可」ダイアログ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+管理者がアプリ **Bimsync Sharepoint Library** を組織に対して承認すると、そのアプリはMicrosoft Entra 管理センターの **Enterprise applications** に表示されます。**Security** の下にある **Permissions** ページには、管理者が **Admin consent** タブで承認したアクセス許可が表示され、各行の **Granted through** には **Admin consent** と表示されます。組織全体に対する承認では _Files.Read.All_ も表示されます。ユーザーがサインインすると、アプリ自体は _Files.Read_ のみを要求し、これは **Read your files** と表示されます。後で承認を取り消すには、行末の三つの点をクリックし、**Revoke permission** をクリックします。_必要な権限:_ グローバル管理者またはクラウド アプリケーション管理者
+
+![Bimsync Sharepoint Library の「Admin consent」タブ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **制限付きSharePointアクセス**
 
 制限付きSharePointアクセスは、エンタープライズのお客様にご利用いただけます。Catendaの組織は、プロジェクト内のSharePointライブラリに制限付きアクセスを使用するよう要求できます。その場合、Catendaは、会社のMicrosoft 365管理者が付与したSharePointサイトのみを読み取ります。これがない場合、Catendaは、サインインしたライブラリ作成者が読み取れるすべてのサイトを読み取ることができます。制限付きアクセスは、アプリに必要なアクセス権のみを付与するIT部門に適しています。
@@ -126,12 +134,20 @@ SharePointドキュメントライブラリからCatendaにドキュメントを
 
 ### 8.1 **サイトの付与**
 
-サイトを共有する前に、Microsoft 365管理者は、_Sites.Selected_権限を使用して、制限付きアプリ\*\*Bimsync Sharepoint Library (Restricted access)\*\*に、そのサイトへのアクセスを付与します。ライブラリ作成者がアクセスを付与する際、Microsoftには、権限の少ないこの制限付きアプリが表示されます。
+サイトを共有する前に、Microsoft 365 管理者は、制限付きアプリ **Bimsync Sharepoint Library (Restricted access)** に対して、_Sites.Selected_ アクセス許可を使用してそのサイトへのアクセスを許可します。ライブラリ作成者がアクセスを許可すると、Microsoftはこの制限付きアプリを表示します。そのリストは一行だけ異なります。**Read items in all site collections** の代わりに **Access selected Sites, on behalf of the signed-in user** と表示されます。
 
-### 8.2 **サイトの選択**
+![Bimsync Sharepoint Library (Restricted access) の「要求されているアクセス許可」ダイアログ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **承認の確認**
+
+制限付きアプリの承認も、独自の **Permissions** ページで [同じ方法](#permissions) で確認します。その **Admin consent** タブには、_Sites.Read.All_ の代わりに _Sites.Selected_ が表示されます。
+
+![Bimsync Sharepoint Library (Restricted access) の「Admin consent」タブ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **サイトの選択**
 
 ライブラリ設定の**共有フォルダー**で、ライブラリ作成者は、サイトを開いたブラウザーからコピーしたSharePointサイトのアドレスを貼り付けます。設定ページには、管理者がまずそのサイトを付与する必要があることが表示されます。サイトが見つかると、通常どおりドキュメントライブラリとフォルダーを選択します。
 
-### 8.3 **既存のライブラリ**
+### 8.4 **既存のライブラリ**
 
 制限付きアクセスが設定される前に接続されたSharePointライブラリは、再度接続する必要があります。ライブラリ作成者は、ライブラリ設定で再度アクセスを付与し、サイトのURLを貼り付けます。制限付きアクセスがオフに戻された場合も同様です。

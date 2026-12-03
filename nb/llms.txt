@@ -282,6 +282,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Tilgangskontrollnivåer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8967083-tilgangskontrollnivåer.md)
 - [Tilgangsoversikt over dokumenter](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/6660820-tilgangsoversikt-over-dokumenter.md): En oversikt over tilgangsrettigheter for brukere og teams
 - [Tilgangstyring på saksliste](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670296-tilgangstyring-på-saksliste.md): Tilgangskontrollnivåer på sakslister
+- [Tillat Office 365-redigering i Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706833-ph4b6g8g.md): Slik viderefører en IT-avdeling Catenda Hub Office Integration i Microsoft Entra ID, slik at brukerne kan redigere Word-, Excel- og PowerPoint-filer i Catenda, og hvordan dette kan begrenses til noen brukere.
 - [Trekk tilbake revisjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9711174-trekk-tilbake-revisjon.md): I denne artikkelen beskriver vi hvordan du trekker tilbake en revisjon.
 - [Utveksle saker](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670289-utveksle-saker.md)
 - [Valg og klipping fra 2D](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8035360-valg-og-klipping-fra-2d.md)

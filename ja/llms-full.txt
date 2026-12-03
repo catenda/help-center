@@ -6096,6 +6096,117 @@ Catenda エントリを選択して、**アクセス許可をクリア** をク�
 
 多くのテーブルを一度に読み込むと時間がかかる場合があり、その間にサインインが更新されます。長時間の読み込みは、新しいサインイン直後に開始するのが最適です: 上記のようにアクセス許可をクリアしてサインインしてから、読み込みを開始します。
 
+# Catenda での Office 365 編集を許可する
+
+> IT チームが Microsoft Entra ID で Catenda Hub Office Integration を承認し、そのユーザーが Catenda で Word、Excel、PowerPoint ファイルを編集できるようにする方法と、その対象を一部のユーザーに制限する方法について説明します。
+
+Catenda Hub は、Word、Excel、PowerPoint ファイルをブラウザーで編集用に開きます。各ユーザーは、初めて編集する際に自身の Microsoft 365 職場アカウントでサインインします。組織は、次の 3 つのレベルのいずれかで、この機能をどこまで許可するかを決定します:
+
+- 管理者が、組織内のすべてのユーザー向けにアプリを承認します。
+- 各ユーザーが、初めて編集する際に自分でアプリを承認します。
+- 管理者が、特定のユーザーまたはセキュリティ グループに対してのみアプリを許可します。
+
+Catenda プロジェクトに招待された他の組織のユーザーも例外ではありません。その組織が、[他の組織からのユーザー](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id#people-from-other-organizations) で説明されているとおりに、そのユーザー向けにアプリを承認します。この記事は、その組織の IT チーム向けです。エラー メッセージや、ユーザーが IT チームに送信できるテキストは、[Catenda での Office 365 編集のトラブルシューティング](https://support.catenda.com/ja/articles/18706835-catenda-での-office-365-編集のトラブルシューティング) にあります。
+
+## 1. **要件**
+
+編集を行う各ユーザーには、Microsoft 365 Business Standard、Business Premium、Office 365 E1、E3、E5 など、Office on the web での編集を含む Microsoft 365 ビジネス ライセンスが必要です。無料、個人用、またはメールのみのライセンスでは、ファイルは読み取り専用で開きます。
+
+ユーザーには、Catenda Hub でそのファイルを編集する権限も必要です。
+
+ファイアウォールまたはプロキシで組織のトラフィックをフィルターする場合、記載されているMicrosoftドメインと[Catenda Hubに必要なその他のドメイン](https://support.catenda.com/ja/articles/13927294-ネットワークの推奨設定#domains)を許可します。
+
+## 2. **承認が必要な場合**
+
+ユーザーが初めてファイルを編集すると、Microsoft からアプリが要求するアクセス許可を承諾するよう求められます。発行元は、Microsoft の青い確認済み発行元マークとともに **Catenda AS** と表示されます。
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/01-when-approval-is-needed.png)
+
+ユーザーが承諾できるかどうかは、Entra ID の組織のユーザー同意設定によって決まります。ユーザー自身によるアプリの承認が許可されていない場合、ユーザーには代わりに **管理者の承認が必要** と表示され、管理者が組織全体のためにアプリを承認します。
+
+## 3. **組織全体で承認する**
+
+組織のためにアプリを一度承認すると、どのユーザーにもアクセス許可のプロンプトや **管理者の承認が必要** のメッセージが表示されなくなります。_必要なアクセス権:_ グローバル管理者または クラウド アプリケーション管理者
+
+Cloud Application Administratorの役割はセキュリティグループに付与できます。これにより、チームがアプリを承認し、利用するユーザーを選択できます。詳細は[Cloud Application Administrator](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#cloud-application-administrator)を参照してください。
+
+### 3.1 **アクセス許可のプロンプトから**
+
+管理者も、ユーザーと同じ方法、つまりファイルを編集用に開くことでアプリを承認します。管理者アカウントでサインインしている場合、Microsoft は組織全体に代わって承認を求めます。
+
+1. 管理者アカウントで Catenda Hub にサインインし、Word、Excel、または PowerPoint ファイルを編集用に開きます。
+1. **要求されたアクセス許可** ダイアログで、発行元が **Catenda AS** であること、およびアクセス許可が **サインインしてユーザー プロファイルを読み取る** であることを確認します。
+1. ダイアログに **組織に代わって同意** が表示されている場合は、それを選択します。
+1. **承諾** をクリックします。
+
+![Catenda Hub Office Integration の要求されたアクセス許可ダイアログ、組織向けに確認](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/02-permissions-requested.png)
+
+### 3.2 **Entra 管理センターで**
+
+アプリは、一人のユーザーまたは管理者が承認した後にのみ**Enterprise applications**に表示されます。それまでは、[権限のプロンプトから承認](#from-the-permissions-prompt)されます。
+
+[Microsoft Entra 管理センター](https://entra.microsoft.com)にサインインします。**Enterprise applications** > **All applications**に移動します。**Catenda Hub Office Integration**を検索して開きます。
+
+![エンタープライズ アプリケーションの Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/03-find-the-app.png)
+
+**セキュリティ** の下の **アクセス許可** をクリックします。**Grant admin consent for** に続けて組織名をクリックし、**承諾** をクリックします。
+
+![Catenda Hub Office Integration のアクセス許可ページでの管理者の同意の付与](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
+
+## 4. **アプリを承認したユーザーの確認**
+
+**Catenda Hub Office Integration**の**Permissions**ページには、これまでにアプリを承認したユーザーが表示されます。**Enterprise applications**でアプリを開き、**Security**の下の**Permissions**をクリックします。_必要なアクセス権:_ Global Administrator または Cloud Application Administrator
+
+### 4.1 **管理者の同意**
+
+**Admin consent**タブには、組織全体の承認が表示されます。管理者が[組織向けにアプリを承認](#approve-for-the-whole-organization)すると、ここに表示され、**Granted through**の下に**Admin consent**と表示されます。後でその承認を取り消すには、行末の三つの点をクリックし、**Revoke permission**をクリックします。
+
+![Catenda Hub Office IntegrationのPermissionsページにあるAdmin consentタブ](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/09-admin-consent.png)
+
+### 4.2 **ユーザーの同意**
+
+**User consent**タブには、自分でアプリを承認したユーザーが表示されます。**Granted by**には、これまでにアプリを承認したユーザー数が表示されます。その数字をクリックすると、ユーザーの一覧が表示されます。
+
+![User consentタブのGranted by下にあるユーザー数](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/10-user-consent.png)
+
+## 5. **ユーザーが自分で承認する**
+
+組織が確認済みの発行元のアプリをユーザーが承認することを許可している場合、管理者による手順は不要です。各ユーザーは、初めてファイルを編集するときに **承諾** をクリックします。
+
+この設定は、Entra 管理センターの **エンタープライズ アプリケーション** > **セキュリティ** > **同意とアクセス許可** > **ユーザー同意設定** にあります。_必要なアクセス権:_ グローバル管理者または 特権ロール管理者
+
+![エンタープライズ アプリケーションの セキュリティ の下の同意とアクセス許可](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
+
+## 6. **特定のユーザーまたはグループに制限する**
+
+デフォルトでは、アプリが承認されると、ライセンスを持つすべてのユーザーが編集できます。代わりに、アプリを特定のユーザーまたはセキュリティ グループに制限することもできます。_必要なアクセス権:_ グローバル管理者または クラウド アプリケーション管理者
+
+**エンタープライズ アプリケーション** で **Catenda Hub Office Integration** を開きます。**管理** > **プロパティ** に移動し、**割り当てが必要?** を **はい** に設定して **保存** をクリックします。
+
+![Catenda Hub Office Integration のプロパティ ページで 割り当てが必要 が はい に設定されている](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/06-assignment-required.png)
+
+**管理** > **ユーザーとグループ** に移動し、**ユーザー/グループの追加** をクリックします。
+
+![Catenda Hub Office Integration のユーザーとグループ ページの ユーザー/グループの追加](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/07-add-user-or-group.png)
+
+**ユーザーとグループ** の下で、**選択されていません** をクリックします。編集を許可するユーザーまたはセキュリティ グループを選択し、**選択** をクリックします。**割り当て** をクリックします。
+
+![割り当ての追加ページでのユーザーとグループの選択](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/08-add-assignment.png)
+
+割り当てられていないユーザーが編集しようとすると、`AADSTS50105` エラーが表示されます。
+
+セキュリティグループを使うと、このリストを短く保てます。ユーザーをグループに追加し、グループを一度割り当てるだけで済みます。作成方法は[Catendaと併用するEntra IDセキュリティグループの使用](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#create-a-security-group)で説明しています。
+
+## 7. **アプリがアクセスできる内容**
+
+アプリは、Microsoft サインインを使用して、ユーザーが誰であるか、また編集可能なライセンスを持っているかを確認するためだけに使用します。組織のメール、カレンダー、SharePoint サイト、OneDrive ファイル、またはユーザー ディレクトリは読み取りません。
+
+アプリは委任されたアクセス許可を 2 つ要求します:
+
+**User.Read**ユーザーを確認し、そのライセンスを確認するために、サインインしてユーザーのプロファイルを読み取ります。
+
+**offline_access**編集セッションを維持し、ユーザーが毎時間再度サインインを求められないようにします。
+
 # Catenda の PDF 上の QR コード
 
 QR コードは、[ドキュメント設定](https://support.catenda.com/ja/articles/7831371-ドキュメント設定ページ)の[フォルダ設定](https://support.catenda.com/ja/articles/7831371-ドキュメント設定ページ#h_6672c14d90)でフォルダごとに設定できます。
@@ -7579,9 +7690,9 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 **リンク/リンク解除** 3D内のモデルからオブジェクトを選択すると、選択した要素にリンク/リンク解除することができます。
 
-**プレビュー** ドキュメントをロードせずにドキュメントのプレビューを開きます。これは、多くの画像があるフォルダで特に便利です。単一ドキュメントが選択されている場合にのみ表示されます
+**プレビュー**ドキュメントをロードせずにドキュメントのプレビューを開きます。これは、多くの画像があるフォルダで特に便利です。単一ドキュメントが選択されている場合にのみ表示されます
 
-**ダウンロード** 「ダウンロード」をクリックして、選択したドキュメントをダウンロードします。単一ドキュメントが選択されている場合にのみ表示されます
+**ダウンロード**「ダウンロード」をクリックして、選択したドキュメントをダウンロードします。単一ドキュメントが選択されている場合にのみ表示されます
 
 ### 5.2 **名前**
 
@@ -7619,6 +7730,14 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 SharePointドキュメントライブラリからCatendaにドキュメントをアップロードする際は、([pnpjs](https://pnp.github.io/pnpjs/)ライブラリを介して)SharePoint REST APIが使用されます。これらの権限はspfx-solutionsにOOTBで付与されるため、追加の付与は必要ありません。Catendaバックエンドにアクセスするために、アプリには以下の権限が必要です。委任権限のみが次のスコープで使用されます: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーのCatendaプロジェクトへのドキュメント共有の承認のみに使用されます。[制限付きSharePointアクセス](#restricted-sharepoint-access)の場合、_Sites.Read.All_の代わりに_[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_が使用されます。
 
+ユーザーがライブラリを接続すると、Microsoftはこれらのアクセス許可に同意するよう求めます。
+
+![Bimsync Sharepoint Library の「要求されているアクセス許可」ダイアログ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+管理者がアプリ **Bimsync Sharepoint Library** を組織に対して承認すると、そのアプリはMicrosoft Entra 管理センターの **Enterprise applications** に表示されます。**Security** の下にある **Permissions** ページには、管理者が **Admin consent** タブで承認したアクセス許可が表示され、各行の **Granted through** には **Admin consent** と表示されます。組織全体に対する承認では _Files.Read.All_ も表示されます。ユーザーがサインインすると、アプリ自体は _Files.Read_ のみを要求し、これは **Read your files** と表示されます。後で承認を取り消すには、行末の三つの点をクリックし、**Revoke permission** をクリックします。_必要な権限:_ グローバル管理者またはクラウド アプリケーション管理者
+
+![Bimsync Sharepoint Library の「Admin consent」タブ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **制限付きSharePointアクセス**
 
 制限付きSharePointアクセスは、エンタープライズのお客様にご利用いただけます。Catendaの組織は、プロジェクト内のSharePointライブラリに制限付きアクセスを使用するよう要求できます。その場合、Catendaは、会社のMicrosoft 365管理者が付与したSharePointサイトのみを読み取ります。これがない場合、Catendaは、サインインしたライブラリ作成者が読み取れるすべてのサイトを読み取ることができます。制限付きアクセスは、アプリに必要なアクセス権のみを付与するIT部門に適しています。
@@ -7627,13 +7746,21 @@ SharePointドキュメントライブラリからCatendaにドキュメントを
 
 ### 8.1 **サイトの付与**
 
-サイトを共有する前に、Microsoft 365管理者は、_Sites.Selected_権限を使用して、制限付きアプリ\*\*Bimsync Sharepoint Library (Restricted access)\*\*に、そのサイトへのアクセスを付与します。ライブラリ作成者がアクセスを付与する際、Microsoftには、権限の少ないこの制限付きアプリが表示されます。
+サイトを共有する前に、Microsoft 365 管理者は、制限付きアプリ **Bimsync Sharepoint Library (Restricted access)** に対して、_Sites.Selected_ アクセス許可を使用してそのサイトへのアクセスを許可します。ライブラリ作成者がアクセスを許可すると、Microsoftはこの制限付きアプリを表示します。そのリストは一行だけ異なります。**Read items in all site collections** の代わりに **Access selected Sites, on behalf of the signed-in user** と表示されます。
 
-### 8.2 **サイトの選択**
+![Bimsync Sharepoint Library (Restricted access) の「要求されているアクセス許可」ダイアログ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **承認の確認**
+
+制限付きアプリの承認も、独自の **Permissions** ページで [同じ方法](#permissions) で確認します。その **Admin consent** タブには、_Sites.Read.All_ の代わりに _Sites.Selected_ が表示されます。
+
+![Bimsync Sharepoint Library (Restricted access) の「Admin consent」タブ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **サイトの選択**
 
 ライブラリ設定の**共有フォルダー**で、ライブラリ作成者は、サイトを開いたブラウザーからコピーしたSharePointサイトのアドレスを貼り付けます。設定ページには、管理者がまずそのサイトを付与する必要があることが表示されます。サイトが見つかると、通常どおりドキュメントライブラリとフォルダーを選択します。
 
-### 8.3 **既存のライブラリ**
+### 8.4 **既存のライブラリ**
 
 制限付きアクセスが設定される前に接続されたSharePointライブラリは、再度接続する必要があります。ライブラリ作成者は、ライブラリ設定で再度アクセスを付与し、サイトのURLを貼り付けます。制限付きアクセスがオフに戻された場合も同様です。
 
@@ -23487,7 +23614,7 @@ Catenda アプリに割り当てられたグループによって、そのアプ
 
 ### 2.3 **Office 365 での編集**
 
-**Catenda Hub Office Integration** アプリに割り当てられたグループが、Catenda Hub 内の Word、Excel、PowerPoint ファイルを編集できるユーザーを決定します。手順は [特定のユーザーまたはグループに制限する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups) に記載されています。
+**Catenda Hub Office Integration** アプリに割り当てられたグループが、Catenda Hub 内の Word、Excel、PowerPoint ファイルを編集できるユーザーを決定します。手順は [特定のユーザーまたはグループに制限する](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#limit-to-specific-users-or-groups) に記載されています。
 
 ### 2.4 **Copilot の Catenda エージェント**
 
@@ -23519,7 +23646,7 @@ SharePoint 管理者や AI 管理者などの管理者ロールは、個々の�
 
 ### 3.3 **クラウド アプリケーション管理者**
 
-**Cloud Application Administrator** ロールを保持するグループのメンバーは、Catenda など確認済みの発行元のアプリを承認し、利用できるユーザーを選択できます。これには、Entra ID 内の Catenda Hub Office Integration と Catenda SharePoint アプリの両方が含まれます。Office Integration の承認は [組織全体での承認](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) に記載されています。
+**Cloud Application Administrator** ロールを保持するグループのメンバーは、Catenda など確認済みの発行元のアプリを承認し、利用できるユーザーを選択できます。これには、Entra ID 内の Catenda Hub Office Integration と Catenda SharePoint アプリの両方が含まれます。Office Integration の承認は [組織全体での承認](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization) に記載されています。
 
 ### 3.4 **AI 管理者**
 
@@ -23609,7 +23736,7 @@ Catendaアプリは、Microsoft Entra管理センターの**エンタープラ�
 
 ユーザーはCatenda Hub内で、ブラウザーからWord、Excel、PowerPointファイルを編集できます。ファイルはCatenda Hub内に保存され、SharePointやOneDriveには保存されません。
 
-設定方法については、[CatendaでのOffice 365編集の許可](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda)を参照してください。
+設定方法については、[CatendaでのOffice 365編集の許可](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する)を参照してください。
 
 ### 2.2 **Catenda SharePoint**
 
@@ -23678,7 +23805,7 @@ Catendaアプリのサインインがオフになっている場合、組織の�
 
 Catendaアプリの承認が削除されると、ユーザーには再び権限の確認画面が表示されます。ユーザー自身がアプリを承認できない場合は、代わりに**Need admin approval**と表示されます。_必要なアクセス権:_ グローバル管理者またはクラウドアプリケーション管理者
 
-**Catenda Hub Office Integration** [組織全体のための承認](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization)に記載のとおり、再度承認されます。
+**Catenda Hub Office Integration** [組織全体のための承認](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization)に記載のとおり、再度承認されます。
 
 **Catenda SharePoint** [APIアクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載のとおり、SharePoint管理者がそのAPIアクセスを再度承認します。
 
@@ -27515,7 +27642,7 @@ PDF図面を[3Dビューア](https://support.catenda.com/ja/articles/8227211-3d�
 
 ### 1.4 **Office 365編集**
 
-Catenda Hub内のWord、Excel、PowerPointファイルを、Office on the webアプリでブラウザー上から編集できるようになりました。ファイルはCatenda Hub内に残るため、ダウンロード、編集、再アップロードの必要がなくなります。各ユーザーは初回編集時に、自身のMicrosoft 365職場アカウントでサインインします。編集にはOffice on the webアプリを含むMicrosoft 365ライセンスが必要です。一部の組織では、[CatendaでのOffice 365編集の許可](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda)に記載されているとおり、まずMicrosoft Entra IDでアプリの承認が必要です。
+Catenda Hub内のWord、Excel、PowerPointファイルを、Office on the webアプリでブラウザー上から編集できるようになりました。ファイルはCatenda Hub内に残るため、ダウンロード、編集、再アップロードの必要がなくなります。各ユーザーは初回編集時に、自身のMicrosoft 365職場アカウントでサインインします。編集にはOffice on the webアプリを含むMicrosoft 365ライセンスが必要です。一部の組織では、[CatendaでのOffice 365編集の許可](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する)に記載されているとおり、まずMicrosoft Entra IDでアプリの承認が必要です。
 
 ## 2. **更新された機能**
 
@@ -28515,21 +28642,21 @@ Catenda Site で行われた変更が他のセッションで表示されない�
 
 > Catenda Hub 内の Word、Excel、PowerPoint ファイルを編集できない場合のエラーメッセージの意味と、組織の IT チームに送信するテキストについて説明します。
 
-Catenda Hub で Word、Excel、PowerPoint ファイルを編集するには、ユーザーの Microsoft 365 アカウントが必要です。編集できない場合、ユーザーに表示されるメッセージに原因が示されます。これらの大半は、[Catenda での Office 365 編集を許可する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda) に記載のとおり、組織の IT チームが解決します。
+Catenda Hub で Word、Excel、PowerPoint ファイルを編集するには、ユーザーの Microsoft 365 アカウントが必要です。編集できない場合、ユーザーに表示されるメッセージに原因が示されます。これらの大半は、[Catenda での Office 365 編集を許可する](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する) に記載のとおり、組織の IT チームが解決します。
 
 ## 1. **エラーメッセージ**
 
 ### 1.1 **管理者による承認が必要**
 
-組織内のユーザーは、アプリを自分で承認できない場合があります。管理者が、[組織全体に対して承認する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization) の説明に従ってアプリを承認します。
+組織内のユーザーは、アプリを自分で承認できない場合があります。管理者が、[組織全体に対して承認する](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization) の説明に従ってアプリを承認します。
 
 ### 1.2 **AADSTS50105**
 
-このアプリは特定のユーザーに制限されており、このユーザーは対象に含まれていません。管理者が、[特定のユーザーまたはグループに制限する](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups) の説明に従って、ユーザー、またはそのユーザーが所属するグループを追加します。
+このアプリは特定のユーザーに制限されており、このユーザーは対象に含まれていません。管理者が、[特定のユーザーまたはグループに制限する](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#limit-to-specific-users-or-groups) の説明に従って、ユーザー、またはそのユーザーが所属するグループを追加します。
 
 ### 1.3 **ファイルが読み取り専用で開く**
 
-ユーザーの Microsoft 365 ライセンスには Office apps on the web での編集が含まれていないか、ユーザーは Catenda Hub でファイルを閲覧のみできます。編集可能なライセンスは [要件](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements) に記載されています。
+ユーザーの Microsoft 365 ライセンスには Office apps on the web での編集が含まれていないか、ユーザーは Catenda Hub でファイルを閲覧のみできます。編集可能なライセンスは [要件](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#requirements) に記載されています。
 
 ### 1.4 **白い画面またはサインインのループ**
 

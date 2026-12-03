@@ -13081,6 +13081,117 @@ Bovendien kan de productentabel elk aantal kolommen hebben, afhankelijk van het 
 
 Kolom voorkeuren worden niet tussen sessies opgeslagen. Kolommen kunnen niet opnieuw worden geordend, alleen in- of uitgeschakeld. Het is niet mogelijk om de tabel op een ander kolom te sorteren door op de cel in de koppeprij van de kolom te klikken. Het is niet mogelijk om de sorteerrichting van de kolom waarnaar de tabel is gesorteerd, te wijzigen. Het is niet mogelijk om de cel in de koppeprij uit de tabel te verslepen om de rij uit te schakelen. Rijen moeten via het kolommen vervolgkeuzemenu worden uitgeschakeld.
 
+# Office 365-bewerking toestaan in Catenda
+
+> Hoe een IT-team de Catenda Hub Office Integration in Microsoft Entra ID goedkeurt, zodat gebruikers Word-, Excel- en PowerPoint-bestanden in Catenda kunnen bewerken, en hoe u dit tot sommige gebruikers kunt beperken.
+
+Catenda Hub opent Word-, Excel- en PowerPoint-bestanden voor bewerking in de browser. Elke gebruiker meldt zich de eerste keer dat hij bewerkt aan met zijn eigen Microsoft 365-werkaccount. Elke organisatie bepaalt hoe ver dit wordt toegestaan, op een van drie niveaus:
+
+- Een beheerder keurt de app goed voor iedereen in de organisatie.
+- Elke gebruiker keurt de app zelf goed bij de eerste keer dat hij bewerkt.
+- Een beheerder staat de app alleen toe voor specifieke gebruikers of beveiligingsgroepen.
+
+Personen van andere bedrijven die zijn uitgenodigd voor een Catenda-project vormen geen uitzondering. Hun eigen organisatie keurt de app voor hen goed, zoals beschreven in [People from other organizations](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id#people-from-other-organizations). Dit artikel is bedoeld voor het IT-team van die organisatie. Foutmeldingen en een tekst die een gebruiker naar het IT-team kan sturen, staan in [Troubleshoot Office 365 editing in Catenda](https://support.catenda.com/nl/articles/18706835-problemen-met-office-365-bewerking-in-catenda-oplossen).
+
+## 1. **Vereisten**
+
+Elke gebruiker die bewerkt, heeft een zakelijke Microsoft 365-licentie nodig die bewerken in de Office-apps op het web omvat, zoals Microsoft 365 Business Standard, Business Premium, of Office 365 E1, E3 of E5. Een gratis, persoonlijke of alleen-e-mail-licentie opent bestanden alleen-lezen.
+
+De gebruiker heeft ook toestemming nodig om het bestand in Catenda Hub te bewerken.
+
+Waar een firewall of proxy het verkeer van de organisatie filtert, laat die de Microsoft-domeinen door die vermeld staan bij de [andere domeinen die Catenda Hub nodig heeft](https://support.catenda.com/nl/articles/13927294-netwerkadvisering#domains).
+
+## 2. **Wanneer goedkeuring nodig is**
+
+De eerste keer dat een gebruiker een bestand bewerkt, vraagt Microsoft hem de machtigingen te accepteren die de app aanvraagt. De uitgever wordt weergegeven als **Catenda AS**, met Microsoft's blauwe verificatievinkje voor geverifieerde uitgevers.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/01-when-approval-is-needed.png)
+
+Of de gebruiker kan accepteren, hangt af van de instellingen voor gebruikerstoestemming van de organisatie in Entra ID. Als gebruikers apps niet zelf mogen goedkeuren, zien ze in plaats daarvan **Goedkeuring door beheerder vereist**, en een beheerder keurt de app goed voor de hele organisatie.
+
+## 3. **Goedkeuren voor de hele organisatie**
+
+Als de app eenmaal voor de organisatie is goedgekeurd, ziet geen enkele gebruiker de machtigingsprompt of het bericht **Goedkeuring door beheerder vereist**. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+De rol Cloud Application Administrator kan aan een beveiligingsgroep worden toegekend, zodat een team de app kan goedkeuren en kan bepalen wie deze gebruikt, zoals beschreven in [Cloud Application Administrator](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#cloud-application-administrator).
+
+### 3.1 **Vanuit de machtigingsprompt**
+
+De beheerder keurt de app op dezelfde manier goed als een gebruiker, door een bestand te openen om te bewerken. Wanneer aangemeld met een beheerdersaccount, vraagt Microsoft om goedkeuring namens de hele organisatie.
+
+1. Meld u aan bij Catenda Hub met het beheerdersaccount en open een Word-, Excel- of PowerPoint-bestand om te bewerken.
+1. Controleer in het dialoogvenster **Gevraagde machtigingen** of de uitgever **Catenda AS** is en of de machtiging **Aanmelden en gebruikersprofiel lezen** is.
+1. Als het dialoogvenster **Toestemming namens uw organisatie** toont, selecteer deze.
+1. Klik op **Accepteren**.
+
+![Het dialoogvenster Gevraagde machtigingen voor Catenda Hub Office Integration, Beoordelen voor uw organisatie](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/02-permissions-requested.png)
+
+### 3.2 **In het Entra-beheercentrum**
+
+De app wordt pas onder **Enterprise-toepassingen** weergegeven nadat één gebruiker of beheerder deze heeft goedgekeurd. Tot die tijd wordt de app [goedgekeurd via de toestemmingsvraag](#from-the-permissions-prompt).
+
+Meld je aan bij het [Microsoft Entra-beheercentrum](https://entra.microsoft.com). Ga naar **Enterprise-toepassingen** > **Alle toepassingen**. Zoek naar **Catenda Hub Office Integration** en open deze.
+
+![Catenda Hub Office Integration onder Enterprise-applicaties](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/03-find-the-app.png)
+
+Klik onder **Beveiliging** op **Machtigingen**. Klik op **Beheerderstoestemming verlenen voor**, gevolgd door de naam van de organisatie, en klik op **Accepteren**.
+
+![Beheerderstoestemming verlenen op de pagina Machtigingen van Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
+
+## 4. **Zien wie de app heeft goedgekeurd**
+
+De pagina **Machtigingen** van **Catenda Hub Office Integration** toont wie de app tot nu toe heeft goedgekeurd. Open de app onder **Enterprise-toepassingen** en klik onder **Beveiliging** op **Machtigingen**. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+### 4.1 **Beheerderstoestemming**
+
+Het tabblad **Admin consent** toont een goedkeuring voor de hele organisatie. Die verschijnt hier zodra een beheerder de app voor de organisatie heeft [goedgekeurd](#approve-for-the-whole-organization), met **Admin consent** onder **Granted through**. Om die goedkeuring later in te trekken, klik je op de drie puntjes aan het einde van de rij en klik je op **Revoke permission**.
+
+![Het tabblad Admin consent op de pagina Machtigingen van Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/09-admin-consent.png)
+
+### 4.2 **Gebruikerstoestemming**
+
+Het tabblad **User consent** toont de gebruikers die de app zelf hebben goedgekeurd. **Granted by** toont hoeveel gebruikers de app tot nu toe hebben goedgekeurd. Klik op dat getal om te zien welke gebruikers dat zijn.
+
+![Het aantal gebruikers onder Granted by op het tabblad User consent](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/10-user-consent.png)
+
+## 5. **Gebruikers laten het zelf goedkeuren**
+
+Als de organisatie gebruikers toestaat apps van geverifieerde uitgevers zelf goed te keuren, is geen stap van een beheerder nodig. Elke gebruiker klikt de eerste keer dat hij een bestand bewerkt op **Accepteren**.
+
+De instelling staat in het Entra-beheercentrum onder **Enterprise-applicaties** > **Beveiliging** > **Toestemming en machtigingen** > **Instellingen voor gebruikerstoestemming**. _Vereiste toegang:_ Global Administrator of Privileged Role Administrator
+
+![Toestemming en machtigingen onder Beveiliging in Enterprise-applicaties](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
+
+## 6. **Beperken tot specifieke gebruikers of groepen**
+
+Standaard kan elke gebruiker met een licentie bewerken zodra de app is goedgekeurd. De app kan in plaats daarvan worden beperkt tot specifieke gebruikers of beveiligingsgroepen. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+Open **Catenda Hub Office Integration** in **Enterprise-applicaties**. Ga naar **Beheren** > **Eigenschappen**, stel **Toewijzing vereist?** in op **Ja** en klik op **Opslaan**.
+
+![Toewijzing vereist ingesteld op Ja op de pagina Eigenschappen van Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/06-assignment-required.png)
+
+Ga naar **Beheren** > **Gebruikers en groepen** en klik op **Gebruiker/groep toevoegen**.
+
+![Gebruiker/groep toevoegen op de pagina Gebruikers en groepen van Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/07-add-user-or-group.png)
+
+Klik onder **Gebruikers en groepen** op **Niets geselecteerd**. Selecteer de gebruikers of beveiligingsgroepen die mogen bewerken en klik op **Selecteren**. Klik op **Toewijzen**.
+
+![Gebruikers en groepen selecteren op de pagina Toewijzing toevoegen](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/08-add-assignment.png)
+
+Een gebruiker die niet is toegewezen, ziet de fout `AADSTS50105` wanneer hij probeert te bewerken.
+
+Een beveiligingsgroep houdt deze lijst kort: personen worden aan de groep toegevoegd en de groep wordt één keer toegewezen. Het aanmaken ervan wordt beschreven in [Entra ID-beveiligingsgroepen gebruiken met Catenda](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#create-a-security-group).
+
+## 7. **Waartoe de app toegang heeft**
+
+De app gebruikt Microsoft-aanmelding alleen om te bevestigen wie de gebruiker is en dat hij een licentie heeft die bewerken toestaat. Hij leest de e-mail, agenda's, SharePoint-sites, OneDrive-bestanden of gebruikersdirectory van de organisatie niet.
+
+Hij vraagt twee gedelegeerde machtigingen aan:
+
+**User.Read** Aanmelden en het gebruikersprofiel lezen, om de gebruiker en zijn licentie te bevestigen.
+
+**offline_access** De bewerkingssessie actief houden, zodat de gebruiker elk uur niet opnieuw wordt gevraagd om aan te melden.
+
 # Offline-modus in Catenda Site
 
 Of het nu een bouwplaats, een spoorwegtunnel of een diepe kelder van een parkeergarage is, je hebt waarschijnlijk geen verbinding met het internet. Tijdens deze onderbreking kan Catenda Site nog steeds worden gebruikt om samen te werken op uw draagbare apparaten. Dit artikel beschrijft de verschillende manieren waarop Catenda Site kan worden gebruikt om samen te werken zonder toegang tot het netwerk.
@@ -19186,6 +19297,14 @@ Nadat u een document hebt geopend, ziet u het menu Onderwerpen. Hier kunt u uw S
 
 Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze machtigingen standaard aan spfx-solutions zijn toegekend, hoeft er geen extra toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang heeft tot de Catenda-backend. Er worden alleen gedelegeerde machtigingen gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
 
+Wanneer een gebruiker een bibliotheek koppelt, vraagt Microsoft hem of haar deze machtigingen te accepteren.
+
+![Het dialoogvenster Permissions requested van Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Zodra een beheerder de app **Bimsync Sharepoint Library** voor de organisatie heeft goedgekeurd, wordt deze vermeld in het Microsoft Entra admin center onder **Enterprise-toepassingen**. De pagina **Permissions** onder **Security** toont de machtigingen die een beheerder heeft goedgekeurd op het tabblad **Admin consent**, elk met **Admin consent** onder **Granted through**. Een beoordeling voor de hele organisatie vermeldt ook _Files.Read.All_. Wanneer een gebruiker zich aanmeldt, vraagt de app zelf alleen om _Files.Read_, weergegeven als **Read your files**. Om de beoordeling later in te trekken, klikt u op de drie puntjes aan het einde van een rij en klikt u op **Revoke permission**. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+![Het tabblad Admin consent van Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Beperkte SharePoint-toegang**
 
 Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. Een Catenda-organisatie kan vragen dat de SharePoint-bibliotheken in haar projecten beperkte toegang gebruiken. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend. Zonder deze optie kan Catenda elke site lezen die de aangemelde bibliotheekmaker kan lezen. Beperkte toegang past bij een IT-afdeling die apps alleen de toegang geeft die ze nodig hebben.
@@ -19194,13 +19313,21 @@ De optie wordt ingesteld per Catenda-organisatie, voor elk project dat die organ
 
 ### 8.1 **Een site toekennen**
 
-Voordat een site gedeeld kan worden, kent de Microsoft 365-beheerder de beperkte app **Bimsync Sharepoint Library (Restricted access)** toegang tot die site toe, met de machtiging _Sites.Selected_. Wanneer de bibliotheekmaker toegang verleent, toont Microsoft deze beperkte app met een kortere lijst machtigingen.
+Voordat een site gedeeld kan worden, verleent de Microsoft 365-beheerder de beperkte app **Bimsync Sharepoint Library (Restricted access)** toegang tot die site, met de machtiging _Sites.Selected_. Wanneer de bibliotheekmaker toegang verleent, toont Microsoft deze beperkte app. De lijst verschilt op één regel: **Access selected Sites, on behalf of the signed-in user** in plaats van **Read items in all site collections**.
 
-### 8.2 **De site kiezen**
+![Het dialoogvenster Permissions requested van Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **De beoordeling controleren**
+
+De beoordeling van de beperkte app wordt [op dezelfde manier](#permissions) gecontroleerd, op de eigen pagina **Permissions**. Op het tabblad **Admin consent** staat _Sites.Selected_ in plaats van _Sites.Read.All_.
+
+![Het tabblad Admin consent van Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **De site kiezen**
 
 Onder **Gedeelde map** in de bibliotheekinstellingen plakt de bibliotheekmaker het adres van de SharePoint-site, gekopieerd uit de browser terwijl de site geopend is. De instellingenpagina herinnert eraan dat de beheerder eerst die site moet toekennen. Zodra de site is gevonden, worden de documentbibliotheek en de map zoals gebruikelijk gekozen.
 
-### 8.3 **Bestaande bibliotheken**
+### 8.4 **Bestaande bibliotheken**
 
 Een SharePoint-bibliotheek die was verbonden voordat beperkte toegang was ingesteld, wordt opnieuw verbonden. De bibliotheekmaker verleent opnieuw toegang in de bibliotheekinstellingen en plakt de site-URL. Hetzelfde geldt wanneer beperkte toegang weer wordt uitgeschakeld.
 
@@ -23721,7 +23848,7 @@ Catenda-apps staan in het Microsoft Entra-beheercentrum onder **Enterprise-appli
 
 Hiermee kunnen gebruikers Word-, Excel- en PowerPoint-bestanden in de browser bewerken, binnen Catenda Hub. De bestanden blijven in Catenda Hub en worden niet opgeslagen in SharePoint of OneDrive.
 
-De instelling wordt beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+De instelling wordt beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda).
 
 ### 2.2 **Catenda SharePoint**
 
@@ -23790,7 +23917,7 @@ Wanneer de aanmelding voor een Catenda-app is uitgeschakeld, kan niemand in de o
 
 Wanneer de goedkeuringen voor een Catenda-app zijn verwijderd, ziet de gebruiker de machtigingsprompt opnieuw. Als gebruikers apps niet zelf mogen goedkeuren, zien ze in plaats daarvan **Beheerdersgoedkeuring nodig**. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
 
-**Catenda Hub Office Integration** Opnieuw goedgekeurd zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+**Catenda Hub Office Integration** Opnieuw goedgekeurd zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
 
 **Catenda SharePoint** De SharePoint-beheerder keurt de API-toegang opnieuw goed, zoals beschreven in [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
 
@@ -24204,7 +24331,7 @@ Een [SharePoint-bibliotheek](https://support.catenda.com/nl/articles/5744548-sha
 
 ### 2.3 **Office 365-bewerking**
 
-Een groep die is toegewezen aan de app **Catenda Hub Office Integration** bepaalt wie Word-, Excel- en PowerPoint-bestanden in Catenda Hub kan bewerken. De stappen staan in [Beperken tot specifieke gebruikers of groepen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+Een groep die is toegewezen aan de app **Catenda Hub Office Integration** bepaalt wie Word-, Excel- en PowerPoint-bestanden in Catenda Hub kan bewerken. De stappen staan in [Beperken tot specifieke gebruikers of groepen](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#limit-to-specific-users-or-groups).
 
 ### 2.4 **Catenda-agent in Copilot**
 
@@ -24236,7 +24363,7 @@ Leden van een groep die de rol **SharePoint Administrator** heeft, kunnen de Cat
 
 ### 3.3 **Cloud-toepassingsbeheerder**
 
-Leden van een groep die de rol **Cloud Application Administrator** heeft, kunnen apps van geverifieerde uitgevers, zoals Catenda, goedkeuren en bepalen wie ze kan gebruiken. Dit geldt voor zowel de Catenda Hub Office Integration als de Catenda SharePoint-app in Entra ID. Het goedkeuren van de Office Integration wordt beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+Leden van een groep die de rol **Cloud Application Administrator** heeft, kunnen apps van geverifieerde uitgevers, zoals Catenda, goedkeuren en bepalen wie ze kan gebruiken. Dit geldt voor zowel de Catenda Hub Office Integration als de Catenda SharePoint-app in Entra ID. Het goedkeuren van de Office Integration wordt beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
 
 ### 3.4 **KI Administrator**
 
@@ -27280,7 +27407,7 @@ Het nieuwe itemmenu op de [documentenpagina](https://support.catenda.com/nl/arti
 
 ### 1.4 **Office 365-bewerking**
 
-Word-, Excel- en PowerPoint-bestanden in Catenda Hub kunnen nu in de browser worden bewerkt, met de Office-apps op het web. Het bestand blijft in Catenda Hub, dus het hoeft niet meer te worden gedownload, bewerkt en opnieuw geüpload. Elke gebruiker meldt zich de eerste keer dat hij bewerkt aan met zijn eigen werkaccount van Microsoft 365. Bewerken vereist een Microsoft 365-licentie die de Office-apps op het web bevat. Sommige organisaties keuren de app eerst goed in Microsoft Entra ID, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Word-, Excel- en PowerPoint-bestanden in Catenda Hub kunnen nu in de browser worden bewerkt, met de Office-apps op het web. Het bestand blijft in Catenda Hub, dus het hoeft niet meer te worden gedownload, bewerkt en opnieuw geüpload. Elke gebruiker meldt zich de eerste keer dat hij bewerkt aan met zijn eigen werkaccount van Microsoft 365. Bewerken vereist een Microsoft 365-licentie die de Office-apps op het web bevat. Sommige organisaties keuren de app eerst goed in Microsoft Entra ID, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda).
 
 ## 2. **Bijgewerkte functies**
 
@@ -29457,21 +29584,21 @@ Klik in het dialoogvenster Actie vereist op Opnieuw verifiëren. Nadat u zich he
 
 > Wat de foutmeldingen betekenen wanneer een Word-, Excel- of PowerPoint-bestand in Catenda Hub niet bewerkt kan worden, en een tekst om naar het IT-team van de organisatie te sturen.
 
-Voor het bewerken van een Word-, Excel- of PowerPoint-bestand in Catenda Hub is een Microsoft 365-account van de gebruiker nodig. Wanneer bewerken niet lukt, staat in het bericht dat de gebruiker ziet waarom. De meeste hiervan worden opgelost door het IT-team van de organisatie, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Voor het bewerken van een Word-, Excel- of PowerPoint-bestand in Catenda Hub is een Microsoft 365-account van de gebruiker nodig. Wanneer bewerken niet lukt, staat in het bericht dat de gebruiker ziet waarom. De meeste hiervan worden opgelost door het IT-team van de organisatie, zoals beschreven in [Office 365-bewerking in Catenda toestaan](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda).
 
 ## 1. **Foutmeldingen**
 
 ### 1.1 **Goedkeuring door beheerder nodig**
 
-Gebruikers in de organisatie mogen apps niet zelf goedkeuren. Een beheerder keurt de app goed zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+Gebruikers in de organisatie mogen apps niet zelf goedkeuren. Een beheerder keurt de app goed zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
 
 ### 1.2 **AADSTS50105**
 
-De app is beperkt tot specifieke gebruikers en deze gebruiker hoort daar niet bij. Een beheerder voegt de gebruiker toe, of een groep waarvan de gebruiker lid is, zoals beschreven in [Beperken tot specifieke gebruikers of groepen](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+De app is beperkt tot specifieke gebruikers en deze gebruiker hoort daar niet bij. Een beheerder voegt de gebruiker toe, of een groep waarvan de gebruiker lid is, zoals beschreven in [Beperken tot specifieke gebruikers of groepen](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#limit-to-specific-users-or-groups).
 
 ### 1.3 **Het bestand wordt alleen-lezen geopend**
 
-De Microsoft 365-licentie van de gebruiker omvat geen bewerken in de Office-apps op het web, of de gebruiker kan het bestand in Catenda Hub alleen bekijken. De licenties die bewerken mogelijk maken, staan vermeld onder [Vereisten](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements).
+De Microsoft 365-licentie van de gebruiker omvat geen bewerken in de Office-apps op het web, of de gebruiker kan het bestand in Catenda Hub alleen bekijken. De licenties die bewerken mogelijk maken, staan vermeld onder [Vereisten](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#requirements).
 
 ### 1.4 **Leeg scherm of inloglus**
 

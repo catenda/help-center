@@ -78,13 +78,13 @@ Les clients entreprises peuvent demander l'application du MFA pour les utilisate
 
 ### 5.2 **Les utilisateurs SSO internes ne sont pas tenus d'utiliser MFA**
 
-Cette option est définie en même temps que **Imposer que tous les utilisateurs aient le MFA**. Les personnes qui se connectent via [l'authentification unique (SSO)](https://support.catenda.com/en/articles/18706830-single-sign-on-sso) sur les domaines propres à l'organisation ignorent alors le MFA de Catenda et se connectent avec la procédure de connexion propre à l'organisation. Le fait que cette connexion exige le MFA est défini dans le fournisseur d'identité propre à l'organisation. Tous les autres utilisateurs utilisent toujours le MFA de Catenda dans les projets de l'organisation.
+Cette option est définie en même temps que **Imposer que tous les utilisateurs aient le MFA**. Les personnes qui se connectent via [l'authentification unique (SSO)](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso) sur les domaines propres à l'organisation ignorent alors le MFA de Catenda et se connectent avec la procédure de connexion propre à l'organisation. Le fait que cette connexion exige le MFA est défini dans le fournisseur d'identité propre à l'organisation. Tous les autres utilisateurs utilisent toujours le MFA de Catenda dans les projets de l'organisation.
 
 ### 5.3 **Exiger le MFA pour les utilisateurs non SSO**
 
 Toute personne qui se connecte avec un mot de passe Catenda utilise le MFA de Catenda dans les projets de l'organisation. Toute personne qui se connecte via SSO ignore le MFA de Catenda et se connecte avec la procédure de connexion de sa propre entreprise, qu'elle appartienne aux domaines de l'organisation ou à une autre entreprise. Cette option convient à une organisation dont les projets comprennent des personnes d'autres entreprises qui se connectent via le SSO de leur propre entreprise, comme des consultants ou des revendeurs. En la choisissant, l'organisation fait confiance à chaque entreprise dont les personnes sont invitées dans ses projets pour avoir correctement configuré le MFA dans son propre fournisseur d'identité. Le fait que ces entreprises exigent le MFA, et de quelle manière, relève de leur propre décision.
 
-Pour en savoir plus sur [quelle option MFA convient à quelle situation](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#sso-and-mfa).
+Pour en savoir plus sur [quelle option MFA convient à quelle situation](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso#sso-and-mfa).
 
 ### 5.4 **Désactiver la fonctionnalité de partage public**
 

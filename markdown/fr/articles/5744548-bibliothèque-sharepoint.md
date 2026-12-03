@@ -118,6 +118,14 @@ Après avoir ouvert un Document, vous pourrez voir le menu des Sujets. Ici, vous
 
 Lorsque des documents sont importés d'une bibliothèque de documents SharePoint vers Catenda, l'API REST de SharePoint est utilisée (via la bibliothèque [pnpjs](https://pnp.github.io/pnpjs/)). Ces autorisations étant accordées par défaut aux solutions spfx, aucune autorisation supplémentaire n'est nécessaire. Les autorisations suivantes sont nécessaires pour que l'application accède au backend de Catenda. Seules les autorisations déléguées sont utilisées, avec les périmètres suivants : _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Ces accès ne servent qu'à approuver le partage de documents vers le projet Catenda de l'utilisateur. Avec [accès SharePoint restreint](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ est utilisé à la place de _Sites.Read.All_.
 
+Lorsqu'un utilisateur connecte une bibliothèque, Microsoft lui demande d'accepter ces autorisations.
+
+![La boîte de dialogue Autorisations demandées de Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Une fois qu'un administrateur a approuvé l'application, **Bimsync Sharepoint Library**, pour l'organisation, elle apparaît dans le Centre d'administration Microsoft Entra, sous **Applications d'entreprise**. Sa page **Autorisations**, sous **Sécurité**, affiche les autorisations qu'un administrateur a approuvées dans l'onglet **Consentement de l'administrateur**, chacune avec **Consentement de l'administrateur** sous **Accordé via**. Une approbation pour l'ensemble de l'organisation mentionne également _Files.Read.All_. Lorsqu'un utilisateur se connecte, l'application demande uniquement _Files.Read_, affiché comme **Lire vos fichiers**. Pour retirer ultérieurement l'approbation, cliquez sur les trois points à la fin d'une ligne, puis cliquez sur **Révoquer l'autorisation**. _Accès requis :_ Administrateur global ou Administrateur d'applications cloud
+
+![L'onglet Consentement de l'administrateur de Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Accès SharePoint restreint**
 
 L'accès SharePoint restreint est disponible pour les clients entreprises. Une organisation Catenda peut demander que les bibliothèques SharePoint de ses projets utilisent un accès restreint. Catenda ne lit alors que les sites SharePoint que l'administrateur Microsoft 365 de l'entreprise lui a accordés. Sans cette option, Catenda peut lire tous les sites que le créateur connecté de la bibliothèque peut lire. L'accès restreint convient à un service informatique qui n'accorde aux applications que les accès dont elles ont besoin.
@@ -126,12 +134,20 @@ Cette option est définie par organisation Catenda, pour chaque projet que cette
 
 ### 8.1 **Attribution d'un site**
 
-Avant qu'un site puisse être partagé, l'administrateur Microsoft 365 accorde à l'application restreinte **Bimsync Sharepoint Library (Restricted access)** l'accès à ce site, avec l'autorisation _Sites.Selected_. Lorsque le créateur de la bibliothèque accorde l'accès, Microsoft affiche cette application restreinte, avec une liste d'autorisations plus courte.
+Avant qu'un site puisse être partagé, l'administrateur Microsoft 365 accorde à l'application restreinte, **Bimsync Sharepoint Library (Restricted access)**, l'accès à ce site, avec l'autorisation _Sites.Selected_. Lorsque le créateur de la bibliothèque accorde l'accès, Microsoft affiche cette application restreinte. Sa liste diffère sur une ligne : **Accéder aux sites sélectionnés, au nom de l'utilisateur connecté** à la place de **Lire les éléments de toutes les collections de sites**.
 
-### 8.2 **Choix du site**
+![La boîte de dialogue Autorisations demandées de Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **Vérification de la validation**
+
+La validation de l'application restreinte est vérifiée [de la même manière](#permissions), sur sa propre page **Autorisations**. Son onglet **Consentement de l'administrateur** affiche _Sites.Selected_ à la place de _Sites.Read.All_.
+
+![L'onglet Consentement de l'administrateur de Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **Choix du site**
 
 Sous **Dossier partagé** dans les paramètres de la bibliothèque, le créateur de la bibliothèque colle l'adresse du site SharePoint, copiée depuis le navigateur avec le site ouvert. La page des paramètres rappelle que l'administrateur doit d'abord accorder l'accès à ce site. Une fois le site trouvé, la bibliothèque de documents et le dossier sont choisis comme d'habitude.
 
-### 8.3 **Bibliothèques existantes**
+### 8.4 **Bibliothèques existantes**
 
 Une bibliothèque SharePoint connectée avant la définition de l'accès restreint doit être reconnectée. Le créateur de la bibliothèque accorde à nouveau l'accès dans les paramètres de la bibliothèque et colle l'URL du site. Il en va de même lorsque l'accès restreint est de nouveau désactivé.

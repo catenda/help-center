@@ -118,6 +118,14 @@ Nadat u een document hebt geopend, ziet u het menu Onderwerpen. Hier kunt u uw S
 
 Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze machtigingen standaard aan spfx-solutions zijn toegekend, hoeft er geen extra toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang heeft tot de Catenda-backend. Er worden alleen gedelegeerde machtigingen gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
 
+Wanneer een gebruiker een bibliotheek koppelt, vraagt Microsoft hem of haar deze machtigingen te accepteren.
+
+![Het dialoogvenster Permissions requested van Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Zodra een beheerder de app **Bimsync Sharepoint Library** voor de organisatie heeft goedgekeurd, wordt deze vermeld in het Microsoft Entra admin center onder **Enterprise-toepassingen**. De pagina **Permissions** onder **Security** toont de machtigingen die een beheerder heeft goedgekeurd op het tabblad **Admin consent**, elk met **Admin consent** onder **Granted through**. Een beoordeling voor de hele organisatie vermeldt ook _Files.Read.All_. Wanneer een gebruiker zich aanmeldt, vraagt de app zelf alleen om _Files.Read_, weergegeven als **Read your files**. Om de beoordeling later in te trekken, klikt u op de drie puntjes aan het einde van een rij en klikt u op **Revoke permission**. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+![Het tabblad Admin consent van Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Beperkte SharePoint-toegang**
 
 Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. Een Catenda-organisatie kan vragen dat de SharePoint-bibliotheken in haar projecten beperkte toegang gebruiken. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend. Zonder deze optie kan Catenda elke site lezen die de aangemelde bibliotheekmaker kan lezen. Beperkte toegang past bij een IT-afdeling die apps alleen de toegang geeft die ze nodig hebben.
@@ -126,12 +134,20 @@ De optie wordt ingesteld per Catenda-organisatie, voor elk project dat die organ
 
 ### 8.1 **Een site toekennen**
 
-Voordat een site gedeeld kan worden, kent de Microsoft 365-beheerder de beperkte app **Bimsync Sharepoint Library (Restricted access)** toegang tot die site toe, met de machtiging _Sites.Selected_. Wanneer de bibliotheekmaker toegang verleent, toont Microsoft deze beperkte app met een kortere lijst machtigingen.
+Voordat een site gedeeld kan worden, verleent de Microsoft 365-beheerder de beperkte app **Bimsync Sharepoint Library (Restricted access)** toegang tot die site, met de machtiging _Sites.Selected_. Wanneer de bibliotheekmaker toegang verleent, toont Microsoft deze beperkte app. De lijst verschilt op één regel: **Access selected Sites, on behalf of the signed-in user** in plaats van **Read items in all site collections**.
 
-### 8.2 **De site kiezen**
+![Het dialoogvenster Permissions requested van Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **De beoordeling controleren**
+
+De beoordeling van de beperkte app wordt [op dezelfde manier](#permissions) gecontroleerd, op de eigen pagina **Permissions**. Op het tabblad **Admin consent** staat _Sites.Selected_ in plaats van _Sites.Read.All_.
+
+![Het tabblad Admin consent van Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **De site kiezen**
 
 Onder **Gedeelde map** in de bibliotheekinstellingen plakt de bibliotheekmaker het adres van de SharePoint-site, gekopieerd uit de browser terwijl de site geopend is. De instellingenpagina herinnert eraan dat de beheerder eerst die site moet toekennen. Zodra de site is gevonden, worden de documentbibliotheek en de map zoals gebruikelijk gekozen.
 
-### 8.3 **Bestaande bibliotheken**
+### 8.4 **Bestaande bibliotheken**
 
 Een SharePoint-bibliotheek die was verbonden voordat beperkte toegang was ingesteld, wordt opnieuw verbonden. De bibliotheekmaker verleent opnieuw toegang in de bibliotheekinstellingen en plakt de site-URL. Hetzelfde geldt wanneer beperkte toegang weer wordt uitgeschakeld.

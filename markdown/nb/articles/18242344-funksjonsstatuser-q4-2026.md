@@ -30,7 +30,7 @@ Det nye elementmenyen på [dokumentsiden](https://support.catenda.com/nb/article
 
 ### 1.4 **Redigering i Office 365**
 
-Word-, Excel- og PowerPoint-filer i Catenda Hub kan nå redigeres i nettleseren, med Office-appene på nettet. Filen blir værende i Catenda Hub, så den må ikke lenger lastes ned, redigeres og lastes opp igjen. Hver bruker logger inn med sin egen Microsoft 365-jobbkonto første gang de redigerer. Redigering krever en Microsoft 365-lisens som inkluderer Office-appene på nettet. Noen organisasjoner godkjenner appen i Microsoft Entra ID først, som beskrevet i [Tillat redigering i Office 365 i Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Word-, Excel- og PowerPoint-filer i Catenda Hub kan nå redigeres i nettleseren, med Office-appene på nettet. Filen blir værende i Catenda Hub, så den må ikke lenger lastes ned, redigeres og lastes opp igjen. Hver bruker logger inn med sin egen Microsoft 365-jobbkonto første gang de redigerer. Redigering krever en Microsoft 365-lisens som inkluderer Office-appene på nettet. Noen organisasjoner godkjenner appen i Microsoft Entra ID først, som beskrevet i [Tillat redigering i Office 365 i Catenda](https://support.catenda.com/nb/articles/18706833-tillat-office-365-redigering-i-catenda).
 
 ## 2. **Oppdaterte funksjoner**
 

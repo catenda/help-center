@@ -451,6 +451,87 @@ Les clients Enterprise peuvent demander qu'une [option d'organisation](https://s
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q7gf11z1/07-who-can-enforce-mfa-on-projects.png)
 
+# Authentification unique (SSO)
+
+> Comment les utilisateurs se connectent à Catenda Hub via le fournisseur d'identité de leur entreprise, comment le SSO est configuré et comment le SSO et la MFA fonctionnent ensemble dans les projets d'une organisation Catenda.
+
+Avec le Single sign-on (SSO), les utilisateurs se connectent à Catenda Hub avec le compte de leur entreprise au lieu d'un mot de passe Catenda. Le fournisseur d'identité de leur entreprise, tel que Microsoft Entra ID ou Google Workspace, vérifie leur identité. Le SSO est disponible pour les clients entreprise.
+
+Deux notions sont facilement confondues dans cet article. L'**entreprise** est le domaine de messagerie avec lequel une personne se connecte, ainsi que son fournisseur d'identité. L'**organisation Catenda** possède les projets dans Catenda Hub, et ses règles s'appliquent à toutes les personnes de ces projets. Le SSO relève de l'entreprise, tandis que les règles MFA relèvent de l'organisation Catenda.
+
+## 1. **Connexion avec le SSO**
+
+Le SSO est configuré par domaine de messagerie, pour tous les utilisateurs de ce domaine ou pour [certaines personnes seulement](#test-users-and-who-uses-sso). Lorsqu'une telle personne saisit son adresse e-mail sur la [page de connexion](https://support.catenda.com/fr/articles/7891486-page-de-connexion), le champ du mot de passe disparaît. Catenda Hub affiche **This account uses SSO. Click on continue to sign in.** Le bouton **Continue** ouvre la page de connexion de l'entreprise ; après s'être connectée là-bas, la personne revient dans Catenda Hub.
+
+Une personne se connecte une fois par session de navigateur. Une fois connectée avec le compte de son entreprise, même dans une autre application, Catenda Hub s'ouvre immédiatement sans demander à nouveau le mot de passe. Après la fermeture puis la réouverture du navigateur, elle doit se reconnecter une fois de plus.
+
+Le fournisseur d'identité envoie à Catenda Hub l'adresse e-mail de la personne. Cette adresse doit être strictement identique à l'adresse e-mail de son compte Catenda. Lorsque l'entreprise modifie l'adresse e-mail ou le domaine d'une personne, son compte Catenda doit être modifié en conséquence.
+
+### 1.1 **Personnes d'autres entreprises**
+
+Les projets Catenda incluent souvent des personnes d'autres entreprises. Chacune se connecte selon la configuration de sa propre entreprise : via le SSO de son entreprise si elle en dispose, et avec son mot de passe Catenda sinon. L'invitation à un projet ne modifie pas la manière dont une personne se connecte.
+
+## 2. **Comptes utilisateurs**
+
+Catenda Hub gère sa propre liste de comptes utilisateurs, et le SSO utilise le compte ayant la même adresse e-mail.
+
+### 2.1 **Sans SCIM**
+
+Une personne qui n'a pas encore de compte Catenda en crée un de la manière habituelle, avec un nom d'utilisateur et un mot de passe, lors de la première connexion. À partir de la connexion suivante, elle se connecte via le SSO. Les propriétaires de l'organisation peuvent ajouter les utilisateurs de l'entreprise aux projets de l'organisation depuis la [page des utilisateurs](https://support.catenda.com/fr/articles/8508311-page-utilisateurs-outil-d-organisation).
+
+### 2.2 **Avec SCIM**
+
+SCIM permet au fournisseur d'identité de l'entreprise de créer, mettre à jour et supprimer lui-même les comptes Catenda, via l'API SCIM de Catenda. Le compte existe alors déjà lors de la première connexion de la personne, qui accède donc immédiatement au SSO. Lorsqu'une personne quitte l'entreprise, sa suppression dans le fournisseur d'identité supprime également son accès à Catenda. SCIM est lié à une organisation Catenda, et les domaines qu'il gère appartiennent à cette organisation. L'API SCIM est décrite à l'intention des développeurs sur [developers.catenda.com](https://developers.catenda.com/).
+
+En savoir plus sur [la connexion et SCIM avec Microsoft Entra ID](https://support.catenda.com/fr/articles/18706834-catenda-et-microsoft-entra-id#users-in-catenda).
+
+## 3. **SSO et MFA**
+
+Une organisation Catenda peut exiger l'authentification multifacteur (MFA) dans les projets qu'elle possède. Cette règle s'applique à toutes les personnes qui ouvrent ces projets, y compris celles d'autres entreprises. Les personnes qui se connectent via le SSO utilisent la procédure de connexion de leur propre entreprise. C'est leur entreprise qui décide, dans son fournisseur d'identité, si cette connexion requiert la MFA.
+
+Les trois options MFA sont des [options de l'organisation](https://support.catenda.com/fr/articles/8224886-options-d-organisation#project-owner-rules) que le support Catenda définit à la demande de l'organisation.
+
+### 3.1 **Imposer l'authentification MFA à tous les utilisateurs**
+
+Toutes les personnes qui ouvrent les projets de l'organisation utilisent la MFA Catenda. Cette option convient à une organisation où toutes les personnes de ses projets se connectent avec un mot de passe Catenda.
+
+### 3.2 **Les utilisateurs SSO internes ne nécessitent pas de MFA**
+
+Cette option est définie avec **Enforce that all users require MFA**. Les personnes qui se connectent via le SSO sur les domaines propres à l'organisation n'utilisent alors pas la MFA Catenda et se connectent avec la procédure de connexion de l'organisation. C'est dans le fournisseur d'identité de l'organisation que l'on définit si cette connexion requiert la MFA. Les autres utilisent la MFA Catenda. Cette option convient à une organisation disposant de son propre SSO, où aucune personne d'une autre entreprise ne se connecte via le SSO dans ses projets.
+
+### 3.3 **Exiger l'authentification MFA pour les utilisateurs non SSO**
+
+Toutes les personnes qui se connectent avec un mot de passe Catenda utilisent la MFA Catenda. Toutes les personnes qui se connectent via le SSO n'utilisent pas la MFA Catenda et se connectent avec la procédure de connexion de leur propre entreprise, qu'elles soient issues des domaines de l'organisation ou d'une autre entreprise. Cette option convient à une organisation dont les projets comprennent des personnes d'autres entreprises, comme des consultants ou des revendeurs, qui se connectent via le SSO de leur propre entreprise. En la choisissant, l'organisation fait confiance à chaque entreprise dont elle invite les collaborateurs dans ses projets pour configurer correctement la MFA dans son propre fournisseur d'identité. Le fait que ces entreprises exigent la MFA, et de quelle manière, relève de leur propre décision.
+
+> **Important :** Avant d'exiger la MFA, vérifiez si les projets de l'organisation comprennent des personnes qui se connectent via le SSO d'une autre entreprise. Ces personnes conservent leur accès aux projets avec **Require non SSO users to have MFA**.
+
+## 4. **Configuration du SSO**
+
+Le SSO est configuré pour les clients entreprise sur demande, en contactant le support Catenda. Il fonctionne avec tout fournisseur d'identité prenant en charge SAML, la norme du SSO.
+
+### 4.1 **Microsoft Entra ID**
+
+Microsoft Entra ID est le nouveau nom d'Azure Active Directory (Azure AD). L'administrateur de l'entreprise crée une application d'entreprise pour Catenda dans Microsoft Entra ID, avec une connexion SAML et ces valeurs :
+
+- **Entity ID :** `https://hub.catenda.com/metadata.xml`
+- **URL Assertion Consumer Service (ACS) :** `https://hub.catenda.com/sso/saml/v2/attribute`
+- **URL de connexion :** `https://hub.catenda.com/signin`
+
+L'URL ACS n'accepte que les données de connexion du fournisseur d'identité ; elle affiche donc une erreur lorsqu'elle est ouverte dans un navigateur. L'administrateur envoie ensuite au support Catenda l'**App Federation Metadata URL** et le **Federation Metadata XML** de la nouvelle application.
+
+### 4.2 **Google Workspace**
+
+Le SSO avec Google Workspace est configuré comme décrit par Google dans [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+
+### 4.3 **Utilisateurs test et utilisation du SSO**
+
+Le SSO est d'abord activé pour une liste d'utilisateurs test. Une fois qu'ils se sont connectés avec succès, il est activé pour le reste de l'entreprise.
+
+Le SSO peut aussi être limité à l'aide de l'une de ces listes, envoyées avec les métadonnées :
+
+- **Allow list:** seules les personnes figurant sur la liste se connectent via le SSO.
+- **Block list:** toutes les personnes du domaine se connectent via le SSO, sauf celles figurant sur la liste.
+
 # Boutons de compte
 
 Les boutons de compte sont toujours disponibles en haut à droite de n'importe quelle page Catenda Hub. Voici à quoi les boutons de compte peuvent ressembler :
@@ -1305,13 +1386,13 @@ Les clients entreprises peuvent demander l'application du MFA pour les utilisate
 
 ### 5.2 **Les utilisateurs SSO internes ne sont pas tenus d'utiliser MFA**
 
-Cette option est définie en même temps que **Imposer que tous les utilisateurs aient le MFA**. Les personnes qui se connectent via [l'authentification unique (SSO)](https://support.catenda.com/en/articles/18706830-single-sign-on-sso) sur les domaines propres à l'organisation ignorent alors le MFA de Catenda et se connectent avec la procédure de connexion propre à l'organisation. Le fait que cette connexion exige le MFA est défini dans le fournisseur d'identité propre à l'organisation. Tous les autres utilisateurs utilisent toujours le MFA de Catenda dans les projets de l'organisation.
+Cette option est définie en même temps que **Imposer que tous les utilisateurs aient le MFA**. Les personnes qui se connectent via [l'authentification unique (SSO)](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso) sur les domaines propres à l'organisation ignorent alors le MFA de Catenda et se connectent avec la procédure de connexion propre à l'organisation. Le fait que cette connexion exige le MFA est défini dans le fournisseur d'identité propre à l'organisation. Tous les autres utilisateurs utilisent toujours le MFA de Catenda dans les projets de l'organisation.
 
 ### 5.3 **Exiger le MFA pour les utilisateurs non SSO**
 
 Toute personne qui se connecte avec un mot de passe Catenda utilise le MFA de Catenda dans les projets de l'organisation. Toute personne qui se connecte via SSO ignore le MFA de Catenda et se connecte avec la procédure de connexion de sa propre entreprise, qu'elle appartienne aux domaines de l'organisation ou à une autre entreprise. Cette option convient à une organisation dont les projets comprennent des personnes d'autres entreprises qui se connectent via le SSO de leur propre entreprise, comme des consultants ou des revendeurs. En la choisissant, l'organisation fait confiance à chaque entreprise dont les personnes sont invitées dans ses projets pour avoir correctement configuré le MFA dans son propre fournisseur d'identité. Le fait que ces entreprises exigent le MFA, et de quelle manière, relève de leur propre décision.
 
-Pour en savoir plus sur [quelle option MFA convient à quelle situation](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#sso-and-mfa).
+Pour en savoir plus sur [quelle option MFA convient à quelle situation](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso#sso-and-mfa).
 
 ### 5.4 **Désactiver la fonctionnalité de partage public**
 
@@ -4541,6 +4622,117 @@ Les révisions obsolètes peuvent être supprimées de la demande d'approbation 
 
 **Menu d'action** Supprimer de la demande d'approbation - Ici, les créateurs d'approbation ou les administrateurs peuvent supprimer une révision de la demande d'approbation tant que toutes les révisions de la demande d'approbation n'ont pas été publiées.
 
+# Autoriser la modification Office 365 dans Catenda
+
+> Comment une équipe informatique approuve Catenda Hub Office Integration dans Microsoft Entra ID, afin que ses utilisateurs puissent modifier les fichiers Word, Excel et PowerPoint dans Catenda, et comment limiter cet accès à certains utilisateurs.
+
+Catenda Hub ouvre les fichiers Word, Excel et PowerPoint pour les modifier dans le navigateur. Chaque utilisateur se connecte avec son propre compte professionnel Microsoft 365 la première fois qu'il modifie un fichier. Chaque organisation décide dans quelle mesure elle autorise cela, à l'un des trois niveaux suivants :
+
+- Un administrateur approuve l'application pour l'ensemble de l'organisation.
+- Chaque utilisateur approuve lui-même l'application la première fois qu'il modifie un fichier.
+- Un administrateur autorise l'application uniquement pour des utilisateurs ou groupes de sécurité spécifiques.
+
+Les personnes d'autres entreprises invitées à un projet Catenda ne font pas exception. Leur propre organisation approuve l'application pour elles, comme décrit dans [Personnes d'autres organisations](https://support.catenda.com/fr/articles/18706834-catenda-et-microsoft-entra-id#people-from-other-organizations). Cet article s'adresse à l'équipe informatique de cette organisation. Les messages d'erreur, ainsi qu'un texte que l'utilisateur peut envoyer à l'équipe informatique, figurent dans [Dépannage de la modification Office 365 dans Catenda](https://support.catenda.com/fr/articles/18706835-depanner-la-modification-office-365-dans-catenda).
+
+## 1. **Prérequis**
+
+Chaque utilisateur qui modifie des fichiers a besoin d'une licence professionnelle Microsoft 365 incluant la modification dans les applications Office sur le web, telle que Microsoft 365 Business Standard, Business Premium, ou Office 365 E1, E3 ou E5. Une licence gratuite, personnelle ou limitée à la messagerie ouvre les fichiers en lecture seule.
+
+L'utilisateur doit également disposer de l'autorisation de modifier le fichier dans Catenda Hub.
+
+Lorsqu'un pare-feu ou un proxy filtre le trafic de l'organisation, il laisse passer les domaines Microsoft répertoriés avec les [autres domaines dont Catenda Hub a besoin](https://support.catenda.com/fr/articles/13927294-recommandation-reseau#domains).
+
+## 2. **Quand une approbation est nécessaire**
+
+La première fois qu'un utilisateur modifie un fichier, Microsoft lui demande d'accepter les autorisations demandées par l'application. L'éditeur est affiché comme **Catenda AS**, avec la coche bleue de vérification d'éditeur de Microsoft.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/01-when-approval-is-needed.png)
+
+La possibilité pour l'utilisateur d'accepter dépend des paramètres de consentement utilisateur de l'organisation dans Entra ID. Lorsque les utilisateurs ne peuvent pas approuver eux-mêmes les applications, ils voient à la place **Approbation de l'administrateur requise**, et un administrateur approuve l'application pour l'ensemble de l'organisation.
+
+## 3. **Approuver pour l'ensemble de l'organisation**
+
+Approuver l'application une seule fois pour l'organisation signifie qu'aucun utilisateur ne voit la demande d'autorisations ni le message **Approbation de l'administrateur requise**. _Accès requis :_ Administrateur général ou Administrateur d'application cloud
+
+Le rôle Cloud Application Administrator peut être attribué à un groupe de sécurité, afin qu'une équipe puisse approuver l'application et choisir qui l'utilise, comme décrit dans [Cloud Application Administrator](https://support.catenda.com/fr/articles/18706836-utiliser-les-groupes-de-securite-entra-id-avec-catenda#cloud-application-administrator).
+
+### 3.1 **Depuis la demande d'autorisations**
+
+L'administrateur approuve l'application de la même façon qu'un utilisateur, en ouvrant un fichier pour le modifier. Connecté avec un compte administrateur, Microsoft demande l'approbation au nom de l'ensemble de l'organisation.
+
+1. Connectez-vous à Catenda Hub avec le compte administrateur et ouvrez un fichier Word, Excel ou PowerPoint pour le modifier.
+1. Dans la boîte de dialogue **Autorisations demandées**, vérifiez que l'éditeur est **Catenda AS** et que l'autorisation est **Se connecter et lire le profil utilisateur**.
+1. Si la boîte de dialogue affiche **Consentement au nom de votre organisation**, sélectionnez-le.
+1. Cliquez sur **Accepter**.
+
+![Boîte de dialogue Autorisations demandées pour Catenda Hub Office Integration, Examiner pour votre organisation](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/02-permissions-requested.png)
+
+### 3.2 **Dans le centre d'administration Entra**
+
+L'application n'apparaît sous **Applications d'entreprise** qu'une fois qu'un utilisateur ou un administrateur l'a approuvée. Jusque-là, elle est approuvée [depuis la boîte de dialogue d'autorisation](#from-the-permissions-prompt).
+
+Connectez-vous au [Centre d'administration Microsoft Entra](https://entra.microsoft.com). Accédez à **Applications d'entreprise** > **Toutes les applications**. Recherchez **Catenda Hub Office Integration** et ouvrez-la.
+
+![Catenda Hub Office Integration dans Applications d'entreprise](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/03-find-the-app.png)
+
+Sous **Sécurité**, cliquez sur **Autorisations**. Cliquez sur **Accorder le consentement de l'administrateur pour**, suivi du nom de l'organisation, puis cliquez sur **Accepter**.
+
+![Accorder le consentement de l'administrateur sur la page Autorisations de Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/04-grant-admin-consent.png)
+
+## 4. **Voir qui a approuvé l'application**
+
+La page **Autorisations** de **Catenda Hub Office Integration** indique qui a approuvé l'application jusqu'à présent. Ouvrez l'application dans **Applications d'entreprise** et, sous **Sécurité**, cliquez sur **Autorisations**. _Accès requis :_ Administrateur global ou Cloud Application Administrator
+
+### 4.1 **Consentement administrateur**
+
+L'onglet **Consentement administrateur** indique une approbation pour l'ensemble de l'organisation. Il apparaît ici une fois qu'un administrateur a [approuvé l'application pour l'organisation](#approve-for-the-whole-organization), avec **Consentement administrateur** sous **Accordé via**. Pour retirer cette approbation par la suite, cliquez sur les trois points à la fin de la ligne, puis cliquez sur **Révoquer l'autorisation**.
+
+![L'onglet Consentement administrateur de la page Autorisations de Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/09-admin-consent.png)
+
+### 4.2 **Consentement utilisateur**
+
+L'onglet **Consentement utilisateur** indique les utilisateurs qui ont approuvé eux-mêmes l'application. **Accordé par** indique le nombre d'utilisateurs ayant approuvé l'application jusqu'à présent. Cliquez sur ce nombre pour voir quels sont ces utilisateurs.
+
+![Le nombre d'utilisateurs sous Accordé par sur l'onglet Consentement utilisateur](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/10-user-consent.png)
+
+## 5. **Laisser les utilisateurs approuver eux-mêmes**
+
+Lorsque l'organisation autorise les utilisateurs à approuver les applications d'éditeurs vérifiés, aucune étape d'administration n'est nécessaire. Chaque utilisateur clique sur **Accepter** la première fois qu'il modifie un fichier.
+
+Le paramètre se trouve dans le centre d'administration Entra, sous **Applications d'entreprise** > **Sécurité** > **Consentement et autorisations** > **Paramètres de consentement utilisateur**. _Accès requis :_ Administrateur général ou Administrateur de rôle privilégié
+
+![Consentement et autorisations sous Sécurité dans Applications d'entreprise](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/05-consent-and-permissions.png)
+
+## 6. **Limiter à certains utilisateurs ou groupes**
+
+Par défaut, chaque utilisateur disposant d'une licence peut modifier les fichiers une fois l'application approuvée. L'application peut plutôt être limitée à des utilisateurs ou groupes de sécurité spécifiques. _Accès requis :_ Administrateur général ou Administrateur d'application cloud
+
+Ouvrez **Catenda Hub Office Integration** dans **Applications d'entreprise**. Accédez à **Gérer** > **Propriétés**, définissez **Affectation requise ?** sur **Oui** et cliquez sur **Enregistrer**.
+
+![Affectation requise définie sur Oui sur la page Propriétés de Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/06-assignment-required.png)
+
+Accédez à **Gérer** > **Utilisateurs et groupes**, puis cliquez sur **Ajouter un utilisateur/groupe**.
+
+![Ajouter un utilisateur/groupe sur la page Utilisateurs et groupes de Catenda Hub Office Integration](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/07-add-user-or-group.png)
+
+Sous **Utilisateurs et groupes**, cliquez sur **Aucune sélection**. Sélectionnez les utilisateurs ou groupes de sécurité autorisés à modifier, puis cliquez sur **Sélectionner**. Cliquez sur **Affecter**.
+
+![Sélection des utilisateurs et groupes sur la page Ajouter une affectation](https://raw.githubusercontent.com/catenda/help-center/main/images/ph4b6g8g/08-add-assignment.png)
+
+Un utilisateur non affecté voit l'erreur `AADSTS50105` lorsqu'il essaie de modifier un fichier.
+
+Un groupe de sécurité permet de limiter la taille de cette liste : les personnes sont ajoutées au groupe, et le groupe est attribué une seule fois. La création d'un groupe est décrite dans [Utiliser les groupes de sécurité Entra ID avec Catenda](https://support.catenda.com/fr/articles/18706836-utiliser-les-groupes-de-securite-entra-id-avec-catenda#create-a-security-group).
+
+## 7. **Ce à quoi l'application peut accéder**
+
+L'application utilise la connexion Microsoft uniquement pour confirmer l'identité de l'utilisateur et qu'il dispose d'une licence permettant la modification. Elle ne lit pas la messagerie, les calendriers, les sites SharePoint, les fichiers OneDrive ni l'annuaire des utilisateurs de l'organisation.
+
+Elle demande deux autorisations déléguées :
+
+**User.Read** Se connecter et lire le profil de l'utilisateur, pour confirmer l'utilisateur et sa licence.
+
+**offline_access** Maintenir la session de modification active, afin que l'utilisateur ne soit pas invité à se reconnecter toutes les heures.
+
 # Bannière de documents - Navigation
 
 Si vous sélectionnez un document sur la [page des documents](https://support.catenda.com/fr/articles/8204673-page-documents) ou dans une bibliothèque, une nouvelle fenêtre s'ouvrira pour ce document. Vous verrez toujours la dernière révision lors de l'ouverture d'un document. La page du document peut ressembler à ceci:
@@ -4872,6 +5064,14 @@ Après avoir ouvert un Document, vous pourrez voir le menu des Sujets. Ici, vous
 
 Lorsque des documents sont importés d'une bibliothèque de documents SharePoint vers Catenda, l'API REST de SharePoint est utilisée (via la bibliothèque [pnpjs](https://pnp.github.io/pnpjs/)). Ces autorisations étant accordées par défaut aux solutions spfx, aucune autorisation supplémentaire n'est nécessaire. Les autorisations suivantes sont nécessaires pour que l'application accède au backend de Catenda. Seules les autorisations déléguées sont utilisées, avec les périmètres suivants : _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Ces accès ne servent qu'à approuver le partage de documents vers le projet Catenda de l'utilisateur. Avec [accès SharePoint restreint](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ est utilisé à la place de _Sites.Read.All_.
 
+Lorsqu'un utilisateur connecte une bibliothèque, Microsoft lui demande d'accepter ces autorisations.
+
+![La boîte de dialogue Autorisations demandées de Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/06-permissions.png)
+
+Une fois qu'un administrateur a approuvé l'application, **Bimsync Sharepoint Library**, pour l'organisation, elle apparaît dans le Centre d'administration Microsoft Entra, sous **Applications d'entreprise**. Sa page **Autorisations**, sous **Sécurité**, affiche les autorisations qu'un administrateur a approuvées dans l'onglet **Consentement de l'administrateur**, chacune avec **Consentement de l'administrateur** sous **Accordé via**. Une approbation pour l'ensemble de l'organisation mentionne également _Files.Read.All_. Lorsqu'un utilisateur se connecte, l'application demande uniquement _Files.Read_, affiché comme **Lire vos fichiers**. Pour retirer ultérieurement l'approbation, cliquez sur les trois points à la fin d'une ligne, puis cliquez sur **Révoquer l'autorisation**. _Accès requis :_ Administrateur global ou Administrateur d'applications cloud
+
+![L'onglet Consentement de l'administrateur de Bimsync Sharepoint Library](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/07-permissions.png)
+
 ## 8. **Accès SharePoint restreint**
 
 L'accès SharePoint restreint est disponible pour les clients entreprises. Une organisation Catenda peut demander que les bibliothèques SharePoint de ses projets utilisent un accès restreint. Catenda ne lit alors que les sites SharePoint que l'administrateur Microsoft 365 de l'entreprise lui a accordés. Sans cette option, Catenda peut lire tous les sites que le créateur connecté de la bibliothèque peut lire. L'accès restreint convient à un service informatique qui n'accorde aux applications que les accès dont elles ont besoin.
@@ -4880,13 +5080,21 @@ Cette option est définie par organisation Catenda, pour chaque projet que cette
 
 ### 8.1 **Attribution d'un site**
 
-Avant qu'un site puisse être partagé, l'administrateur Microsoft 365 accorde à l'application restreinte **Bimsync Sharepoint Library (Restricted access)** l'accès à ce site, avec l'autorisation _Sites.Selected_. Lorsque le créateur de la bibliothèque accorde l'accès, Microsoft affiche cette application restreinte, avec une liste d'autorisations plus courte.
+Avant qu'un site puisse être partagé, l'administrateur Microsoft 365 accorde à l'application restreinte, **Bimsync Sharepoint Library (Restricted access)**, l'accès à ce site, avec l'autorisation _Sites.Selected_. Lorsque le créateur de la bibliothèque accorde l'accès, Microsoft affiche cette application restreinte. Sa liste diffère sur une ligne : **Accéder aux sites sélectionnés, au nom de l'utilisateur connecté** à la place de **Lire les éléments de toutes les collections de sites**.
 
-### 8.2 **Choix du site**
+![La boîte de dialogue Autorisations demandées de Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/08-granting-a-site.png)
+
+### 8.2 **Vérification de la validation**
+
+La validation de l'application restreinte est vérifiée [de la même manière](#permissions), sur sa propre page **Autorisations**. Son onglet **Consentement de l'administrateur** affiche _Sites.Selected_ à la place de _Sites.Read.All_.
+
+![L'onglet Consentement de l'administrateur de Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
+
+### 8.3 **Choix du site**
 
 Sous **Dossier partagé** dans les paramètres de la bibliothèque, le créateur de la bibliothèque colle l'adresse du site SharePoint, copiée depuis le navigateur avec le site ouvert. La page des paramètres rappelle que l'administrateur doit d'abord accorder l'accès à ce site. Une fois le site trouvé, la bibliothèque de documents et le dossier sont choisis comme d'habitude.
 
-### 8.3 **Bibliothèques existantes**
+### 8.4 **Bibliothèques existantes**
 
 Une bibliothèque SharePoint connectée avant la définition de l'accès restreint doit être reconnectée. Le créateur de la bibliothèque accorde à nouveau l'accès dans les paramètres de la bibliothèque et colle l'URL du site. Il en va de même lorsque l'accès restreint est de nouveau désactivé.
 
@@ -22992,11 +23200,11 @@ Catenda conserve sa propre liste des utilisateurs d'une organisation, et les per
 
 ### 1.1 **Connexion unique**
 
-La connexion unique (SSO) est disponible pour les clients entreprises et ne s'applique qu'aux personnes pour lesquelles elle a été [configurée](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#setting-up-sso). La connexion unique fonctionne avec différents fournisseurs d'identité, dont Entra ID. Avec Entra ID comme fournisseur, les utilisateurs de l'entreprise se connectent à Catenda avec leur compte professionnel Microsoft, sur la page de connexion Microsoft de leur entreprise. Seules les personnes du groupe de sécurité auquel le service informatique a donné accès à Catenda peuvent se connecter. Sans SCIM, une personne crée son compte Catenda de la manière habituelle la première fois, puis se connecte via la connexion unique par la suite. Entra ID gère son mot de passe et l'authentification multifacteur.
+La connexion unique (SSO) est disponible pour les clients entreprises et ne s'applique qu'aux personnes pour lesquelles elle a été [configurée](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso#setting-up-sso). La connexion unique fonctionne avec différents fournisseurs d'identité, dont Entra ID. Avec Entra ID comme fournisseur, les utilisateurs de l'entreprise se connectent à Catenda avec leur compte professionnel Microsoft, sur la page de connexion Microsoft de leur entreprise. Seules les personnes du groupe de sécurité auquel le service informatique a donné accès à Catenda peuvent se connecter. Sans SCIM, une personne crée son compte Catenda de la manière habituelle la première fois, puis se connecte via la connexion unique par la suite. Entra ID gère son mot de passe et l'authentification multifacteur.
 
 Une personne se connecte une fois par session de navigateur. Une fois connectée avec son compte professionnel Microsoft, même dans une autre application, Catenda s'ouvre immédiatement sans lui demander à nouveau son mot de passe. Après la fermeture puis la réouverture du navigateur, elle se connecte une nouvelle fois.
 
-La connexion unique est configurée par domaine de messagerie : les personnes d'autres entreprises présentes dans les mêmes projets se connectent via la connexion unique de leur propre entreprise ou avec leur mot de passe Catenda. En savoir plus sur [le fonctionnement combiné de la connexion unique et de l'authentification multifacteur](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#sso-and-mfa).
+La connexion unique est configurée par domaine de messagerie : les personnes d'autres entreprises présentes dans les mêmes projets se connectent via la connexion unique de leur propre entreprise ou avec leur mot de passe Catenda. En savoir plus sur [le fonctionnement combiné de la connexion unique et de l'authentification multifacteur](https://support.catenda.com/fr/articles/18706830-authentification-unique-sso#sso-and-mfa).
 
 ### 1.2 **Utilisateurs de l'organisation avec SCIM**
 
@@ -23020,7 +23228,7 @@ Les applications Catenda figurent dans le centre d'administration Microsoft Entr
 
 Permet aux utilisateurs de modifier des fichiers Word, Excel et PowerPoint dans le navigateur, dans Catenda Hub. Les fichiers restent dans Catenda Hub et ne sont pas stockés dans SharePoint ni OneDrive.
 
-La configuration est décrite dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+La configuration est décrite dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda).
 
 ### 2.2 **Catenda SharePoint**
 
@@ -23089,7 +23297,7 @@ Lorsque la connexion est désactivée pour une application Catenda, personne dan
 
 Lorsque les approbations d'une application Catenda ont été supprimées, les utilisateurs voient à nouveau l'invite d'autorisations. Lorsque les utilisateurs ne peuvent pas approuver les applications eux-mêmes, ils voient à la place **Approbation de l'administrateur requise**. _Accès requis :_ Administrateur général ou Administrateur d'applications cloud
 
-**Intégration Catenda Hub Office** Approuvée à nouveau comme décrit dans [Approuver pour toute l'organisation](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+**Intégration Catenda Hub Office** Approuvée à nouveau comme décrit dans [Approuver pour toute l'organisation](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda#approve-for-the-whole-organization).
 
 **Catenda SharePoint** L'administrateur SharePoint approuve à nouveau son accès API, comme décrit dans [Accès API](https://support.catenda.com/fr/articles/9419749-activation-de-l-application-catenda-sharepoint#api-access).
 
@@ -25374,7 +25582,7 @@ Une [bibliothèque SharePoint](https://support.catenda.com/fr/articles/5744548-b
 
 ### 2.3 **Édition Office 365**
 
-Un groupe assigné à l'application **Catenda Hub Office Integration** détermine qui peut modifier les fichiers Word, Excel et PowerPoint dans Catenda Hub. Les étapes sont décrites dans [Limiter à des utilisateurs ou groupes spécifiques](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+Un groupe assigné à l'application **Catenda Hub Office Integration** détermine qui peut modifier les fichiers Word, Excel et PowerPoint dans Catenda Hub. Les étapes sont décrites dans [Limiter à des utilisateurs ou groupes spécifiques](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda#limit-to-specific-users-or-groups).
 
 ### 2.4 **Agent Catenda dans Copilot**
 
@@ -25406,7 +25614,7 @@ Les membres d'un groupe qui détient le rôle **Administrateur SharePoint** peuv
 
 ### 3.3 **Administrateur d'application cloud**
 
-Les membres d'un groupe qui détient le rôle **Administrateur d'application cloud** peuvent approuver les applications d'éditeurs vérifiés, comme Catenda, et choisir qui peut les utiliser. Cela couvre à la fois l'application Catenda Hub Office Integration et l'application Catenda SharePoint dans Entra ID. L'approbation de Office Integration est décrite dans [Approuver pour toute l'organisation](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+Les membres d'un groupe qui détient le rôle **Administrateur d'application cloud** peuvent approuver les applications d'éditeurs vérifiés, comme Catenda, et choisir qui peut les utiliser. Cela couvre à la fois l'application Catenda Hub Office Integration et l'application Catenda SharePoint dans Entra ID. L'approbation de Office Integration est décrite dans [Approuver pour toute l'organisation](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda#approve-for-the-whole-organization).
 
 ### 3.4 **Administrateur IA**
 
@@ -28107,7 +28315,7 @@ Le nouveau menu d'éléments de la [page Documents](https://support.catenda.com/
 
 ### 1.4 **Modification Office 365**
 
-Les fichiers Word, Excel et PowerPoint de Catenda Hub peuvent désormais être modifiés dans le navigateur, avec les applications Office sur le web. Le fichier reste dans Catenda Hub, il n'a donc plus besoin d'être téléchargé, modifié puis téléversé à nouveau. Chaque utilisateur se connecte avec son propre compte professionnel Microsoft 365 la première fois qu'il modifie un fichier. La modification nécessite une licence Microsoft 365 incluant les applications Office sur le web. Certaines organisations approuvent d'abord l'application dans Microsoft Entra ID, comme décrit dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+Les fichiers Word, Excel et PowerPoint de Catenda Hub peuvent désormais être modifiés dans le navigateur, avec les applications Office sur le web. Le fichier reste dans Catenda Hub, il n'a donc plus besoin d'être téléchargé, modifié puis téléversé à nouveau. Chaque utilisateur se connecte avec son propre compte professionnel Microsoft 365 la première fois qu'il modifie un fichier. La modification nécessite une licence Microsoft 365 incluant les applications Office sur le web. Certaines organisations approuvent d'abord l'application dans Microsoft Entra ID, comme décrit dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda).
 
 ## 2. **Fonctionnalités mises à jour**
 
@@ -29538,21 +29746,21 @@ Si vous voyez cet écran, veuillez contacter le support.
 
 > Ce que signifient les messages d'erreur lorsqu'un fichier Word, Excel ou PowerPoint dans Catenda Hub ne peut pas être modifié, et un texte à envoyer à l'équipe informatique de l'organisation.
 
-La modification d'un fichier Word, Excel ou PowerPoint dans Catenda Hub nécessite le compte Microsoft 365 de l'utilisateur. Lorsque la modification ne fonctionne pas, le message affiché à l'utilisateur indique la raison. La plupart de ces cas sont résolus par l'équipe informatique de l'organisation, comme décrit dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda).
+La modification d'un fichier Word, Excel ou PowerPoint dans Catenda Hub nécessite le compte Microsoft 365 de l'utilisateur. Lorsque la modification ne fonctionne pas, le message affiché à l'utilisateur indique la raison. La plupart de ces cas sont résolus par l'équipe informatique de l'organisation, comme décrit dans [Autoriser la modification Office 365 dans Catenda](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda).
 
 ## 1. **Messages d'erreur**
 
 ### 1.1 **Validation par un administrateur requise**
 
-Les utilisateurs de l'organisation ne peuvent pas approuver eux-mêmes les applications. Un administrateur approuve l'application comme décrit dans [Approuver pour toute l'organisation](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#approve-for-the-whole-organization).
+Les utilisateurs de l'organisation ne peuvent pas approuver eux-mêmes les applications. Un administrateur approuve l'application comme décrit dans [Approuver pour toute l'organisation](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda#approve-for-the-whole-organization).
 
 ### 1.2 **AADSTS50105**
 
-L'application est limitée à des utilisateurs spécifiques, et cet utilisateur n'en fait pas partie. Un administrateur ajoute l'utilisateur, ou un groupe dont il fait partie, comme décrit dans [Limiter à des utilisateurs ou groupes spécifiques](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#limit-to-specific-users-or-groups).
+L'application est limitée à des utilisateurs spécifiques, et cet utilisateur n'en fait pas partie. Un administrateur ajoute l'utilisateur, ou un groupe dont il fait partie, comme décrit dans [Limiter à des utilisateurs ou groupes spécifiques](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda#limit-to-specific-users-or-groups).
 
 ### 1.3 **Le fichier s'ouvre en lecture seule**
 
-La licence Microsoft 365 de l'utilisateur n'inclut pas la modification dans les applications Office sur le web, ou l'utilisateur ne peut que consulter le fichier dans Catenda Hub. Les licences permettant la modification sont listées sous [Prérequis](https://support.catenda.com/en/articles/18706833-allow-office-365-editing-in-catenda#requirements).
+La licence Microsoft 365 de l'utilisateur n'inclut pas la modification dans les applications Office sur le web, ou l'utilisateur ne peut que consulter le fichier dans Catenda Hub. Les licences permettant la modification sont listées sous [Prérequis](https://support.catenda.com/fr/articles/18706833-autoriser-la-modification-office-365-dans-catenda#requirements).
 
 ### 1.4 **Écran vide ou boucle de connexion**
 
