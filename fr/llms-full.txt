@@ -2903,13 +2903,13 @@ Si vous souhaitez télécharger les révisions antérieures d'un document, vous 
 Les actions qui ont le même comportement que dans la liste des documents incluent :
 
 - [Nouvelle révision](https://support.catenda.com/fr/articles/4670293-telechargement-d-une-nouvelle-revision-de-document)
-- [Lier et délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d9a539f267)
-- [Nouveau brouillon](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fb8963d8e5)
-- [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_f80b6a94f2)
-- [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_33d57b9d3d)
-- [Supprimer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_33d57b9d3d)
-- [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_02cfc15b02)
-- [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fbf2be74c3)
+- [Lier et délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)
+- [Nouveau brouillon](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e)
+- [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_683a62ce15)
+- [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36)
+- [Supprimer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36)
+- [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5975cf1bba)
+- [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_b4e91f2bbe)
 
 ## 2. **Actions de révision de document**
 
@@ -4773,7 +4773,7 @@ Les actions de document se trouvent vers le haut à droite du document et peuven
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-En savoir plus sur ce que font les différentes actions de document [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_16671d6fc5).
+En savoir plus sur ce que font les différentes actions de document [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b).
 
 ## 4. **Menu d'information de droite**
 
@@ -11999,7 +11999,7 @@ Si le nouveau workflow de statut avec révisions partagées au lieu de révision
 
 ### 6.1 **Télécharger**
 
-Utilisez l'action de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'[option titre de téléchargement de document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute l'organisation, de sorte que les membres du projet ne peuvent pas la demander ou la modifier eux-mêmes. Indépendamment du type de révision, les révisions peuvent également être téléchargées via le menu des révisions ci-dessous. Dans l'[onglet espace de travail](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_cfc9a53600) du [tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision partagée du document est téléchargée via l'action d'élément existant. Dans l'[onglet publié](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_cfc9a53600) du [tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision publiée du document est téléchargée via l'action d'élément existant. _Accès requis :_ Accès en lecture au document et case à cocher affichage des révisions partagées cochée.
+Utilisez l'action de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'[option titre de téléchargement de document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute l'organisation, de sorte que les membres du projet ne peuvent pas la demander ou la modifier eux-mêmes. Indépendamment du type de révision, les révisions peuvent également être téléchargées via le menu des révisions ci-dessous. Dans l'[onglet espace de travail](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision partagée du document est téléchargée via l'action d'élément existant. Dans l'[onglet publié](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision publiée du document est téléchargée via l'action d'élément existant. _Accès requis :_ Accès en lecture au document et case à cocher affichage des révisions partagées cochée.
 
 ### 6.2 **Publier**
 
@@ -20051,7 +20051,7 @@ Si des documents portant le même nom que les fichiers dans un fichier zip impor
 
 ## 4. **Action dans la structure des documents**
 
-Avec un seul document sélectionné, l'action de nouvelle révision peut également être trouvée dans le [menu d'action de l'élément existant](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5785139ce3) qui apparaît lorsqu'un élément est sélectionné en haut du tableau des documents. L'avantage de cette action est qu'il n'y a aucune confusion sur le nom du document. Le document est sélectionné et le fichier que vous avez choisi est téléchargé vers le document qui a été sélectionné sans avoir à vous soucier de son nom. _Accès requis :_ Accès en écriture au document
+Avec un seul document sélectionné, l'action de nouvelle révision peut également être trouvée dans le [menu d'action de l'élément existant](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) qui apparaît lorsqu'un élément est sélectionné en haut du tableau des documents. L'avantage de cette action est qu'il n'y a aucune confusion sur le nom du document. Le document est sélectionné et le fichier que vous avez choisi est téléchargé vers le document qui a été sélectionné sans avoir à vous soucier de son nom. _Accès requis :_ Accès en écriture au document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -20071,7 +20071,7 @@ Les fichiers peuvent être téléchargés de quatre façons différentes. Le fic
 
 ### 1.1 **1. Bouton de téléchargement**
 
-Pour télécharger un nouveau Document ou une révision, appuyez sur le [bouton +](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_7c8e07223e) en haut à droite. Cela ouvrira le [menu de téléchargement de Document](#h_00fa77db3e).
+Pour télécharger un nouveau Document ou une révision, appuyez sur le [bouton +](https://support.catenda.com/fr/articles/18666755-actions-sur-les-nouveaux-elements#h_ff4085ad15) en haut à droite. Cela ouvrira le [menu de téléchargement de Document](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -20079,7 +20079,7 @@ Le téléchargement d'un fichier de cette manière vous permettra de choisir si 
 
 ### 1.2 **2. Bouton nouvelle révision**
 
-Avec un Document sélectionné dans la structure du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5785139ce3) se trouve dans le [menu hamburger d'élément sélectionné](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fb4e9ef375) vers le haut du tableau des Documents. Dans un aperçu du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document#h_c18a9b8abf) dans le [menu hamburger d'élément existant](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document) vers le haut à droite de la page peut être utilisée. Le téléchargement d'un fichier de cette manière créera une nouvelle révision et non un nouveau Document.
+Avec un Document sélectionné dans la structure du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) se trouve dans le [menu hamburger d'élément sélectionné](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b) vers le haut du tableau des Documents. Dans un aperçu du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document#h_c18a9b8abf) dans le [menu hamburger d'élément existant](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document) vers le haut à droite de la page peut être utilisée. Le téléchargement d'un fichier de cette manière créera une nouvelle révision et non un nouveau Document.
 
 ### 1.3 **3. Glisser-déposer**
 
@@ -25168,7 +25168,7 @@ Le menu d'action d'élément sélectionné peut inclure différentes actions en 
 
 - [Actions d'élément sélectionné du sujet](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets#h_b5c00c149b)
 - [Actions d'élément sélectionné de la page Modèles](https://support.catenda.com/fr/articles/9431936-actions-de-la-page-modeles#h_9c268c45ed)
-- [Actions d'élément sélectionné de la page Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fb4e9ef375)
+- [Actions d'élément sélectionné de la page Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b)
 
 ### 2.4 Désélectionner tout
 

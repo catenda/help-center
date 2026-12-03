@@ -8,7 +8,7 @@ Filer kan lastes opp på fire ulike måter. Filen vil ende opp i mappen du er i 
 
 ### 1.1 **1. Last opp-knapp**
 
-For å laste opp et nytt dokument eller revisjon, trykk på [+-knappen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_7c8e07223e) øverst til høyre. Dette vil åpne [last opp dokument-menyen](#h_00fa77db3e).
+For å laste opp et nytt dokument eller revisjon, trykk på [+-knappen](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_ff4085ad15) øverst til høyre. Dette vil åpne [last opp dokument-menyen](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -16,7 +16,7 @@ Når du laster opp en fil på denne måten, kan du velge om du vil ha en ny revi
 
 ### 1.2 **2. Ny revisjon-knapp**
 
-Med et dokument valgt i dokumentstrukturen, kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5785139ce3) finnes i [hamburgermenyen for valgte element](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_fb4e9ef375) mot toppen av dokumenttabellen. I en dokumentforhåndsvisning kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger#h_c18a9b8abf) i [hamburgermenyen for eksisterende element](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger) mot øverst til høyre på siden brukes. Når du laster opp en fil på denne måten, vil det opprettes en ny revisjon og ikke et nytt dokument.
+Med et dokument valgt i dokumentstrukturen, kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e) finnes i [hamburgermenyen for valgte element](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b) mot toppen av dokumenttabellen. I en dokumentforhåndsvisning kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger#h_c18a9b8abf) i [hamburgermenyen for eksisterende element](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger) mot øverst til høyre på siden brukes. Når du laster opp en fil på denne måten, vil det opprettes en ny revisjon og ikke et nytt dokument.
 
 ### 1.3 **3. Dra og slip**
 

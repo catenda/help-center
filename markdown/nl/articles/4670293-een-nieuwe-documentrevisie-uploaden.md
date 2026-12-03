@@ -16,7 +16,7 @@ Als documenten met dezelfde naam als de bestanden in een zip-bestand dat is geï
 
 ## 4. **Actie in documentstructuur**
 
-Als één document is geselecteerd, kan de actie voor nieuwe revisie ook worden gevonden in het [menu voor bestaande elementacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5785139ce3) dat verschijnt wanneer een element aan de bovenkant van de documenttabel is geselecteerd. Een voordeel van deze actie is dat er geen verwarring ontstaat over de naam van het document. Het document is geselecteerd en het bestand dat u hebt gekozen, wordt naar het geselecteerde document geüpload zonder dat u zich zorgen hoeft te maken over de naam. _Vereiste toegang:_ Schrijftoegang tot het document
+Als één document is geselecteerd, kan de actie voor nieuwe revisie ook worden gevonden in het [menu voor bestaande elementacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e) dat verschijnt wanneer een element aan de bovenkant van de documenttabel is geselecteerd. Een voordeel van deze actie is dat er geen verwarring ontstaat over de naam van het document. Het document is geselecteerd en het bestand dat u hebt gekozen, wordt naar het geselecteerde document geüpload zonder dat u zich zorgen hoeft te maken over de naam. _Vereiste toegang:_ Schrijftoegang tot het document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 

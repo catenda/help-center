@@ -19,13 +19,13 @@ Si vous souhaitez télécharger les révisions antérieures d'un document, vous 
 Les actions qui ont le même comportement que dans la liste des documents incluent :
 
 - [Nouvelle révision](https://support.catenda.com/fr/articles/4670293-telechargement-d-une-nouvelle-revision-de-document)
-- [Lier et délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d9a539f267)
-- [Nouveau brouillon](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fb8963d8e5)
-- [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_f80b6a94f2)
-- [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_33d57b9d3d)
-- [Supprimer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_33d57b9d3d)
-- [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_02cfc15b02)
-- [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fbf2be74c3)
+- [Lier et délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)
+- [Nouveau brouillon](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e)
+- [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_683a62ce15)
+- [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36)
+- [Supprimer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36)
+- [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5975cf1bba)
+- [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_b4e91f2bbe)
 
 ## 2. **Actions de révision de document**
 

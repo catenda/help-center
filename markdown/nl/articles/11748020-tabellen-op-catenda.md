@@ -70,7 +70,7 @@ Het menu met geselecteerde itemacties kan verschillende acties bevatten, afhanke
 
 - [Geselecteerde itemacties onderwerpenboard](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen#h_b5c00c149b)
 - [Geselecteerde itemacties modelenpagina](https://support.catenda.com/nl/articles/9431936-acties-op-de-pagina-modellen#h_9c268c45ed)
-- [Geselecteerde itemacties documentenpagina](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_fb4e9ef375)
+- [Geselecteerde itemacties documentenpagina](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b)
 
 ### 2.4 Alles deselecteren
 

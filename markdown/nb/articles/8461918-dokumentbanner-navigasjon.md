@@ -38,7 +38,7 @@ Dokumenthandlinger finnes mot øverst til høyre på dokumentet og kan se slik u
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Les mer om hva de ulike dokumenthandlingene gjør [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_16671d6fc5).
+Les mer om hva de ulike dokumenthandlingene gjør [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b).
 
 ## 4. **Høyre informasjonsmeny**
 

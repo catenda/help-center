@@ -38,7 +38,7 @@ Documentacties vindt u rechtsboven het document en kunnen er als volgt uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Lees meer over wat de verschillende documentacties doen [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_16671d6fc5).
+Lees meer over wat de verschillende documentacties doen [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b).
 
 ## 4. **Rechtsinformatiemenu**
 

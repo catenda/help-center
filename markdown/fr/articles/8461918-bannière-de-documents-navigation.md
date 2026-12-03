@@ -38,7 +38,7 @@ Les actions de document se trouvent vers le haut à droite du document et peuven
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-En savoir plus sur ce que font les différentes actions de document [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_16671d6fc5).
+En savoir plus sur ce que font les différentes actions de document [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b).
 
 ## 4. **Menu d'information de droite**
 

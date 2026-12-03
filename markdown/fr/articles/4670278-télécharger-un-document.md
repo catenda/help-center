@@ -8,7 +8,7 @@ Les fichiers peuvent être téléchargés de quatre façons différentes. Le fic
 
 ### 1.1 **1. Bouton de téléchargement**
 
-Pour télécharger un nouveau Document ou une révision, appuyez sur le [bouton +](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_7c8e07223e) en haut à droite. Cela ouvrira le [menu de téléchargement de Document](#h_00fa77db3e).
+Pour télécharger un nouveau Document ou une révision, appuyez sur le [bouton +](https://support.catenda.com/fr/articles/18666755-actions-sur-les-nouveaux-elements#h_ff4085ad15) en haut à droite. Cela ouvrira le [menu de téléchargement de Document](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -16,7 +16,7 @@ Le téléchargement d'un fichier de cette manière vous permettra de choisir si 
 
 ### 1.2 **2. Bouton nouvelle révision**
 
-Avec un Document sélectionné dans la structure du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5785139ce3) se trouve dans le [menu hamburger d'élément sélectionné](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_fb4e9ef375) vers le haut du tableau des Documents. Dans un aperçu du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document#h_c18a9b8abf) dans le [menu hamburger d'élément existant](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document) vers le haut à droite de la page peut être utilisée. Le téléchargement d'un fichier de cette manière créera une nouvelle révision et non un nouveau Document.
+Avec un Document sélectionné dans la structure du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) se trouve dans le [menu hamburger d'élément sélectionné](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b) vers le haut du tableau des Documents. Dans un aperçu du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document#h_c18a9b8abf) dans le [menu hamburger d'élément existant](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document) vers le haut à droite de la page peut être utilisée. Le téléchargement d'un fichier de cette manière créera une nouvelle révision et non un nouveau Document.
 
 ### 1.3 **3. Glisser-déposer**
 

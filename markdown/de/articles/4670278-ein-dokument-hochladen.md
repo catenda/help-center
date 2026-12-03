@@ -8,7 +8,7 @@ Dateien können auf vier verschiedene Arten hochgeladen werden. Die Datei landet
 
 ### 1.1 **1. Upload-Schaltfläche**
 
-Um ein neues Dokument oder eine neue Version hochzuladen, drücken Sie die [Schaltfläche +](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_7c8e07223e) oben rechts. Dies öffnet das [Upload-Dokumentmenü](#h_00fa77db3e).
+Um ein neues Dokument oder eine neue Version hochzuladen, drücken Sie die [Schaltfläche +](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_ff4085ad15) oben rechts. Dies öffnet das [Upload-Dokumentmenü](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -16,7 +16,7 @@ Wenn Sie eine Datei auf diese Weise hochladen, können Sie wählen, ob Sie eine 
 
 ### 1.2 **2. Schaltfläche "Neue Version"**
 
-Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5785139ce3) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_fb4e9ef375) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
+Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
 
 ### 1.3 **3. Drag-and-Drop**
 

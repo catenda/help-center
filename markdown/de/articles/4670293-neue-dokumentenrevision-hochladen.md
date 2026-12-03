@@ -16,7 +16,7 @@ Wenn Dokumente mit dem gleichen Namen wie die Dateien in einer Zip-Datei, die mi
 
 ## 4. **Aktion in Dokumentstruktur**
 
-Mit einem ausgewählten Dokument kann die neue Revisionsaktion auch im [vorhandenen Elementaktionsmenü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5785139ce3) gefunden werden, das oben in der Dokumenttabelle angezeigt wird, wenn ein Element ausgewählt ist. Ein Vorteil dieser Aktion besteht darin, dass keine Verwechslung über den Dokumentnamen entsteht. Das Dokument ist ausgewählt und die von Ihnen gewählte Datei wird zu dem ausgewählten Dokument hochgeladen, ohne sich Gedanken über den Namen machen zu müssen. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument
+Mit einem ausgewählten Dokument kann die neue Revisionsaktion auch im [vorhandenen Elementaktionsmenü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) gefunden werden, das oben in der Dokumenttabelle angezeigt wird, wenn ein Element ausgewählt ist. Ein Vorteil dieser Aktion besteht darin, dass keine Verwechslung über den Dokumentnamen entsteht. Das Dokument ist ausgewählt und die von Ihnen gewählte Datei wird zu dem ausgewählten Dokument hochgeladen, ohne sich Gedanken über den Namen machen zu müssen. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 

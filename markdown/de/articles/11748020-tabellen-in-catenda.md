@@ -70,7 +70,7 @@ Das Menü für Aktionen bei ausgewählten Elementen kann je nach Inhalt der Zeil
 
 - [Aktionen für ausgewählte Elemente im Themenbrett](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle#h_b5c00c149b)
 - [Aktionen für ausgewählte Elemente auf der Seite "Modelle"](https://support.catenda.com/de/articles/9431936-aktionen-auf-der-seite-modelle#h_9c268c45ed)
-- [Aktionen für ausgewählte Elemente auf der Seite "Dokumente"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_fb4e9ef375)
+- [Aktionen für ausgewählte Elemente auf der Seite "Dokumente"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b)
 
 ### 2.4 Alle abwählen
 

@@ -4580,13 +4580,13 @@ Als u eerdere revisies van een document wilt downloaden, kunt u dit doen in het 
 Acties met hetzelfde gedrag als in de documentlijst zijn onder meer:
 
 - [Nieuwe revision](https://support.catenda.com/nl/articles/4670293-een-nieuwe-documentrevisie-uploaden)
-- [Koppeling en ontkoppeling](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d9a539f267)
-- [Nieuwe concept](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_fb8963d8e5)
-- [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_f80b6a94f2)
-- [Model maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_33d57b9d3d)
-- [Model verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_33d57b9d3d)
-- [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_02cfc15b02)
-- [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_fbf2be74c3)
+- [Koppeling en ontkoppeling](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)
+- [Nieuwe concept](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e)
+- [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)
+- [Model maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_71ef193b36)
+- [Model verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_71ef193b36)
+- [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5975cf1bba)
+- [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_b4e91f2bbe)
 
 ## 2. **Acties voor documentrevision**
 
@@ -7130,7 +7130,7 @@ Documentacties vindt u rechtsboven het document en kunnen er als volgt uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Lees meer over wat de verschillende documentacties doen [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_16671d6fc5).
+Lees meer over wat de verschillende documentacties doen [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b).
 
 ## 4. **Rechtsinformatiemenu**
 
@@ -7789,7 +7789,7 @@ Bestanden kunnen op vier verschillende manieren worden geüpload. Het bestand ko
 
 ### 1.1 **1. Uploadknop**
 
-Als u een nieuw document of revisie wilt uploaden, drukt u op de [+ knop](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_7c8e07223e) rechtsboven. Dit opent het [menu voor uploaden van documenten](#h_00fa77db3e).
+Als u een nieuw document of revisie wilt uploaden, drukt u op de [+ knop](https://support.catenda.com/nl/articles/18666755-nieuwe-itemacties#h_ff4085ad15) rechtsboven. Dit opent het [menu voor uploaden van documenten](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -7797,7 +7797,7 @@ Als u op deze manier een bestand uploadt, kunt u kiezen of u een nieuwe revisie 
 
 ### 1.2 **2. Knop Nieuwe revisie**
 
-Wanneer een document is geselecteerd in de documentstructuur, kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5785139ce3) worden gevonden in het [menu met geselecteerde item-hamburgermenu](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_fb4e9ef375) boven aan de documenttabel. In een documentvoorbeeld kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision#h_c18a9b8abf) in het [bestaande hamburgermenu van items](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision) rechtsboven op de pagina worden gebruikt. Als u op deze manier een bestand uploadt, wordt een nieuwe revisie gemaakt en geen nieuw document.
+Wanneer een document is geselecteerd in de documentstructuur, kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e) worden gevonden in het [menu met geselecteerde item-hamburgermenu](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b) boven aan de documenttabel. In een documentvoorbeeld kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision#h_c18a9b8abf) in het [bestaande hamburgermenu van items](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision) rechtsboven op de pagina worden gebruikt. Als u op deze manier een bestand uploadt, wordt een nieuwe revisie gemaakt en geen nieuw document.
 
 ### 1.3 **3. Slepen en neerzetten**
 
@@ -8410,7 +8410,7 @@ Als documenten met dezelfde naam als de bestanden in een zip-bestand dat is geï
 
 ## 4. **Actie in documentstructuur**
 
-Als één document is geselecteerd, kan de actie voor nieuwe revisie ook worden gevonden in het [menu voor bestaande elementacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5785139ce3) dat verschijnt wanneer een element aan de bovenkant van de documenttabel is geselecteerd. Een voordeel van deze actie is dat er geen verwarring ontstaat over de naam van het document. Het document is geselecteerd en het bestand dat u hebt gekozen, wordt naar het geselecteerde document geüpload zonder dat u zich zorgen hoeft te maken over de naam. _Vereiste toegang:_ Schrijftoegang tot het document
+Als één document is geselecteerd, kan de actie voor nieuwe revisie ook worden gevonden in het [menu voor bestaande elementacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e) dat verschijnt wanneer een element aan de bovenkant van de documenttabel is geselecteerd. Een voordeel van deze actie is dat er geen verwarring ontstaat over de naam van het document. Het document is geselecteerd en het bestand dat u hebt gekozen, wordt naar het geselecteerde document geüpload zonder dat u zich zorgen hoeft te maken over de naam. _Vereiste toegang:_ Schrijftoegang tot het document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -18055,7 +18055,7 @@ Als de nieuwe statusworkflow met gedeelde revisies in plaats van conceptrevisies
 
 ### 6.1 **Download**
 
-Gebruik de downloadactie om de huidige revisie te downloaden. De naam van het gedownloade bestand kan worden beïnvloed door de [optie voor documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze niet zelf aanvragen of wijzigen. Ongeacht het revisietypen kunnen revisies ook worden gedownload via het revisiemenu hieronder. In het [werkruimtetabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_cfc9a53600) van de [documenttabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatst gedeelde revisie in het document gedownload via de actie voor bestaande elementen. In het [gepubliceerde tabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_cfc9a53600) van de [documenttabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatst gepubliceerde revisie in het document gedownload via de actie voor bestaande elementen. _Vereiste toegang:_ Leestoegang tot het document en het selectievakje gedeelde revisies weergeven is ingeschakeld.
+Gebruik de downloadactie om de huidige revisie te downloaden. De naam van het gedownloade bestand kan worden beïnvloed door de [optie voor documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze niet zelf aanvragen of wijzigen. Ongeacht het revisietypen kunnen revisies ook worden gedownload via het revisiemenu hieronder. In het [werkruimtetabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311) van de [documenttabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatst gedeelde revisie in het document gedownload via de actie voor bestaande elementen. In het [gepubliceerde tabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311) van de [documenttabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatst gepubliceerde revisie in het document gedownload via de actie voor bestaande elementen. _Vereiste toegang:_ Leestoegang tot het document en het selectievakje gedeelde revisies weergeven is ingeschakeld.
 
 ### 6.2 **Publiceren**
 
@@ -25194,7 +25194,7 @@ Het menu met geselecteerde itemacties kan verschillende acties bevatten, afhanke
 
 - [Geselecteerde itemacties onderwerpenboard](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen#h_b5c00c149b)
 - [Geselecteerde itemacties modelenpagina](https://support.catenda.com/nl/articles/9431936-acties-op-de-pagina-modellen#h_9c268c45ed)
-- [Geselecteerde itemacties documentenpagina](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_fb4e9ef375)
+- [Geselecteerde itemacties documentenpagina](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b)
 
 ### 2.4 Alles deselecteren
 

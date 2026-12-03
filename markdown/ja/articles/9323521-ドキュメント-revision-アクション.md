@@ -19,13 +19,13 @@
 ドキュメントリストと同じ動作を持つアクションには、以下のものが含まれます。
 
 - [新規 revision](https://support.catenda.com/ja/articles/4670293-新しいドキュメントリビジョンをアップロード)
-- [リンクと解除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_d9a539f267)
-- [新規ドラフト](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_fb8963d8e5)
-- [移動](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_f80b6a94f2)
-- [モデルを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_33d57b9d3d)
-- [モデルを削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_33d57b9d3d)
-- [プレビュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_02cfc15b02)
-- [削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_fbf2be74c3)
+- [リンクと解除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_d33bc8042b)
+- [新規ドラフト](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_6f2e84666e)
+- [移動](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_683a62ce15)
+- [モデルを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_71ef193b36)
+- [モデルを削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_71ef193b36)
+- [プレビュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_5975cf1bba)
+- [削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_b4e91f2bbe)
 
 ## 2. **ドキュメント revision アクション**
 

@@ -16,7 +16,7 @@ Si des documents portant le même nom que les fichiers dans un fichier zip impor
 
 ## 4. **Action dans la structure des documents**
 
-Avec un seul document sélectionné, l'action de nouvelle révision peut également être trouvée dans le [menu d'action de l'élément existant](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5785139ce3) qui apparaît lorsqu'un élément est sélectionné en haut du tableau des documents. L'avantage de cette action est qu'il n'y a aucune confusion sur le nom du document. Le document est sélectionné et le fichier que vous avez choisi est téléchargé vers le document qui a été sélectionné sans avoir à vous soucier de son nom. _Accès requis :_ Accès en écriture au document
+Avec un seul document sélectionné, l'action de nouvelle révision peut également être trouvée dans le [menu d'action de l'élément existant](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) qui apparaît lorsqu'un élément est sélectionné en haut du tableau des documents. L'avantage de cette action est qu'il n'y a aucune confusion sur le nom du document. Le document est sélectionné et le fichier que vous avez choisi est téléchargé vers le document qui a été sélectionné sans avoir à vous soucier de son nom. _Accès requis :_ Accès en écriture au document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 

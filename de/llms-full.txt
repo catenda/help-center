@@ -7037,7 +7037,7 @@ Dokumentaktionen finden Sie oben rechts des Dokuments und können etwa so ausseh
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Weitere Informationen darüber, was die verschiedenen Dokumentaktionen tun, finden Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_16671d6fc5).
+Weitere Informationen darüber, was die verschiedenen Dokumentaktionen tun, finden Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b).
 
 ## 4. **Rechtes Informationsmenü**
 
@@ -7381,13 +7381,13 @@ Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie
 Aktionen, die sich gleich wie in der Dokumentliste verhalten, umfassen:
 
 - [Neue Revision](https://support.catenda.com/de/articles/4670293-neue-dokumentenrevision-hochladen)
-- [Verknüpfen und Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d9a539f267)
-- [Neuer Entwurf](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_fb8963d8e5)
-- [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_f80b6a94f2)
-- [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_33d57b9d3d)
-- [Modell entfernen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_33d57b9d3d)
-- [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_02cfc15b02)
-- [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_fbf2be74c3)
+- [Verknüpfen und Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)
+- [Neuer Entwurf](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e)
+- [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)
+- [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36)
+- [Modell entfernen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36)
+- [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5975cf1bba)
+- [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_b4e91f2bbe)
 
 ## 2. **Dokumentrevisions-Aktionen**
 
@@ -7991,7 +7991,7 @@ Dateien können auf vier verschiedene Arten hochgeladen werden. Die Datei landet
 
 ### 1.1 **1. Upload-Schaltfläche**
 
-Um ein neues Dokument oder eine neue Version hochzuladen, drücken Sie die [Schaltfläche +](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_7c8e07223e) oben rechts. Dies öffnet das [Upload-Dokumentmenü](#h_00fa77db3e).
+Um ein neues Dokument oder eine neue Version hochzuladen, drücken Sie die [Schaltfläche +](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente#h_ff4085ad15) oben rechts. Dies öffnet das [Upload-Dokumentmenü](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -7999,7 +7999,7 @@ Wenn Sie eine Datei auf diese Weise hochladen, können Sie wählen, ob Sie eine 
 
 ### 1.2 **2. Schaltfläche "Neue Version"**
 
-Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5785139ce3) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_fb4e9ef375) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
+Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
 
 ### 1.3 **3. Drag-and-Drop**
 
@@ -13143,7 +13143,7 @@ Wenn Dokumente mit dem gleichen Namen wie die Dateien in einer Zip-Datei, die mi
 
 ## 4. **Aktion in Dokumentstruktur**
 
-Mit einem ausgewählten Dokument kann die neue Revisionsaktion auch im [vorhandenen Elementaktionsmenü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5785139ce3) gefunden werden, das oben in der Dokumenttabelle angezeigt wird, wenn ein Element ausgewählt ist. Ein Vorteil dieser Aktion besteht darin, dass keine Verwechslung über den Dokumentnamen entsteht. Das Dokument ist ausgewählt und die von Ihnen gewählte Datei wird zu dem ausgewählten Dokument hochgeladen, ohne sich Gedanken über den Namen machen zu müssen. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument
+Mit einem ausgewählten Dokument kann die neue Revisionsaktion auch im [vorhandenen Elementaktionsmenü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) gefunden werden, das oben in der Dokumenttabelle angezeigt wird, wenn ein Element ausgewählt ist. Ein Vorteil dieser Aktion besteht darin, dass keine Verwechslung über den Dokumentnamen entsteht. Das Dokument ist ausgewählt und die von Ihnen gewählte Datei wird zu dem ausgewählten Dokument hochgeladen, ohne sich Gedanken über den Namen machen zu müssen. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -14987,7 +14987,7 @@ Wenn der neue Status-Workflow mit gemeinsam genutzten Revisionen statt Draft-Rev
 
 ### 6.1 **Herunterladen**
 
-Verwenden Sie die Download-Aktion, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die [Option zum Herunterladen von Dokumenten](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das Revisions-Menü unten heruntergeladen werden. In der [Registerkarte "Arbeitsbereich"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_cfc9a53600) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte gemeinsame Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. In der [Registerkarte "Veröffentlicht"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_cfc9a53600) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und das Kontrollkästchen "Gemeinsame Revisionen anzeigen" aktiviert.
+Verwenden Sie die Download-Aktion, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die [Option zum Herunterladen von Dokumenten](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das Revisions-Menü unten heruntergeladen werden. In der [Registerkarte "Arbeitsbereich"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte gemeinsame Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. In der [Registerkarte "Veröffentlicht"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und das Kontrollkästchen "Gemeinsame Revisionen anzeigen" aktiviert.
 
 ### 6.2 **Veröffentlichen**
 
@@ -24871,7 +24871,7 @@ Das Menü für Aktionen bei ausgewählten Elementen kann je nach Inhalt der Zeil
 
 - [Aktionen für ausgewählte Elemente im Themenbrett](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle#h_b5c00c149b)
 - [Aktionen für ausgewählte Elemente auf der Seite "Modelle"](https://support.catenda.com/de/articles/9431936-aktionen-auf-der-seite-modelle#h_9c268c45ed)
-- [Aktionen für ausgewählte Elemente auf der Seite "Dokumente"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_fb4e9ef375)
+- [Aktionen für ausgewählte Elemente auf der Seite "Dokumente"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b)
 
 ### 2.4 Alle abwählen
 

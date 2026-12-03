@@ -6378,7 +6378,7 @@ Dokumenthandlinger finnes mot øverst til høyre på dokumentet og kan se slik u
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Les mer om hva de ulike dokumenthandlingene gjør [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_16671d6fc5).
+Les mer om hva de ulike dokumenthandlingene gjør [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b).
 
 ## 4. **Høyre informasjonsmeny**
 
@@ -6917,13 +6917,13 @@ Hvis du vil laste ned tidligere revisjoner av et dokument, kan du gjøre det i [
 Handlinger som har samme oppførsel som i dokumentlisten inkluderer:
 
 - [Ny revisjon](https://support.catenda.com/nb/articles/4670293-laster-opp-ny-dokumentrevisjon)
-- [Link og koble fra](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d9a539f267)
-- [Nytt utkast](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_fb8963d8e5)
-- [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_f80b6a94f2)
-- [Opprett modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_33d57b9d3d)
-- [Fjern modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_33d57b9d3d)
-- [Forhåndsvisning](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_02cfc15b02)
-- [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_fbf2be74c3)
+- [Link og koble fra](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)
+- [Nytt utkast](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e)
+- [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)
+- [Opprett modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_71ef193b36)
+- [Fjern modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_71ef193b36)
+- [Forhåndsvisning](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5975cf1bba)
+- [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_b4e91f2bbe)
 
 ## 2. **Dokumentrevisjonshandlinger**
 
@@ -9817,7 +9817,7 @@ Hvis den nye statusarbeidsflyten med delte revisjoner i stedet for utkastrevisjo
 
 ### 6.1 **Last ned**
 
-Bruk nedlastingshandlingen for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen sin, slik at prosjektmedlemmer ikke kan be om eller endre det selv. Uavhengig av revisjontype kan revisjoner også lastes ned via revisjonmenyen nedenfor. I [arbeidsstedfanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_cfc9a53600) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste delte revisjonen i dokumentet ned via den eksisterende elementhandlingen. I [publisert fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_cfc9a53600) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste publiserte revisjonen i dokumentet ned via den eksisterende elementhandlingen. _Tilgang påkrevd:_ Lesestatus til dokumentet og avmerkingsboksen for visning av delte revisjoner er merket av.
+Bruk nedlastingshandlingen for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen sin, slik at prosjektmedlemmer ikke kan be om eller endre det selv. Uavhengig av revisjontype kan revisjoner også lastes ned via revisjonmenyen nedenfor. I [arbeidsstedfanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste delte revisjonen i dokumentet ned via den eksisterende elementhandlingen. I [publisert fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste publiserte revisjonen i dokumentet ned via den eksisterende elementhandlingen. _Tilgang påkrevd:_ Lesestatus til dokumentet og avmerkingsboksen for visning av delte revisjoner er merket av.
 
 ### 6.2 **Publiser**
 
@@ -12130,7 +12130,7 @@ Filer kan lastes opp på fire ulike måter. Filen vil ende opp i mappen du er i 
 
 ### 1.1 **1. Last opp-knapp**
 
-For å laste opp et nytt dokument eller revisjon, trykk på [+-knappen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_7c8e07223e) øverst til høyre. Dette vil åpne [last opp dokument-menyen](#h_00fa77db3e).
+For å laste opp et nytt dokument eller revisjon, trykk på [+-knappen](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer#h_ff4085ad15) øverst til høyre. Dette vil åpne [last opp dokument-menyen](#h_00fa77db3e).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -12138,7 +12138,7 @@ Når du laster opp en fil på denne måten, kan du velge om du vil ha en ny revi
 
 ### 1.2 **2. Ny revisjon-knapp**
 
-Med et dokument valgt i dokumentstrukturen, kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5785139ce3) finnes i [hamburgermenyen for valgte element](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_fb4e9ef375) mot toppen av dokumenttabellen. I en dokumentforhåndsvisning kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger#h_c18a9b8abf) i [hamburgermenyen for eksisterende element](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger) mot øverst til høyre på siden brukes. Når du laster opp en fil på denne måten, vil det opprettes en ny revisjon og ikke et nytt dokument.
+Med et dokument valgt i dokumentstrukturen, kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e) finnes i [hamburgermenyen for valgte element](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b) mot toppen av dokumenttabellen. I en dokumentforhåndsvisning kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger#h_c18a9b8abf) i [hamburgermenyen for eksisterende element](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger) mot øverst til høyre på siden brukes. Når du laster opp en fil på denne måten, vil det opprettes en ny revisjon og ikke et nytt dokument.
 
 ### 1.3 **3. Dra og slip**
 
@@ -12206,7 +12206,7 @@ Hvis dokumenter med samme navn som filene i en zip-fil som importeres med [zip-i
 
 ## 4. **Handling i dokumentstruktur**
 
-Med ett enkelt dokument valgt kan handlingen for ny revisjon også finnes i [menyen for eksisterende elementhandling](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5785139ce3) som vises når et element velges øverst i dokumenttabellen. En fordel med denne handlingen er at det ikke er forvirrende hva dokumentnavnet er. Dokumentet er valgt og filen du valgte lastes opp til dokumentet som har blitt valgt uten å måtte bekymre deg for hva det heter. _Tilgang kreves:_ Skrivetilgang til dokumentet
+Med ett enkelt dokument valgt kan handlingen for ny revisjon også finnes i [menyen for eksisterende elementhandling](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e) som vises når et element velges øverst i dokumenttabellen. En fordel med denne handlingen er at det ikke er forvirrende hva dokumentnavnet er. Dokumentet er valgt og filen du valgte lastes opp til dokumentet som har blitt valgt uten å måtte bekymre deg for hva det heter. _Tilgang kreves:_ Skrivetilgang til dokumentet
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -25372,7 +25372,7 @@ Handlingsmenyen for valgte elementer kan inneholde ulike handlinger avhengig av 
 
 - [Saksliste valgte varslingshandlinger](https://support.catenda.com/nb/articles/4670284-handlinger-i-saksrelatert-tabell#h_b5c00c149b)
 - [Valgte elementhandlinger for modellsiden](https://support.catenda.com/nb/articles/9431936-modellsideoversiktshandlinger#h_9c268c45ed)
-- [Valgte elementhandlinger for dokumentsiden](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_fb4e9ef375)
+- [Valgte elementhandlinger for dokumentsiden](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b)
 
 ### 2.4 Fjern valget fra alle
 

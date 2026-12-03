@@ -12320,13 +12320,13 @@ _必要なアクセス権:_ トピックリストへの書き込みアクセス
 ドキュメントリストと同じ動作を持つアクションには、以下のものが含まれます。
 
 - [新規 revision](https://support.catenda.com/ja/articles/4670293-新しいドキュメントリビジョンをアップロード)
-- [リンクと解除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_d9a539f267)
-- [新規ドラフト](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_fb8963d8e5)
-- [移動](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_f80b6a94f2)
-- [モデルを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_33d57b9d3d)
-- [モデルを削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_33d57b9d3d)
-- [プレビュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_02cfc15b02)
-- [削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_fbf2be74c3)
+- [リンクと解除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_d33bc8042b)
+- [新規ドラフト](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_6f2e84666e)
+- [移動](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_683a62ce15)
+- [モデルを作成](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_71ef193b36)
+- [モデルを削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_71ef193b36)
+- [プレビュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_5975cf1bba)
+- [削除](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_b4e91f2bbe)
 
 ## 2. **ドキュメント revision アクション**
 
@@ -12720,7 +12720,7 @@ Catenda Hubの新機能は、包括的な注釈機能です。この機能は、
 
 ### 1.1 **1. アップロードボタン**
 
-新しいドキュメントまたはリビジョンをアップロードするには、右上の[+ボタン](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_7c8e07223e)を押します。これにより[ドキュメントをアップロードメニュー](#h_00fa77db3e)が開きます。
+新しいドキュメントまたはリビジョンをアップロードするには、右上の[+ボタン](https://support.catenda.com/ja/articles/18666755-新規アイテムのアクション#h_ff4085ad15)を押します。これにより[ドキュメントをアップロードメニュー](#h_00fa77db3e)が開きます。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/y90qfgry/01-1-upload-button.png)
 
@@ -12728,7 +12728,7 @@ Catenda Hubの新機能は、包括的な注釈機能です。この機能は、
 
 ### 1.2 **2. 新規リビジョンボタン**
 
-ドキュメント構造で選択されたドキュメントの[新規リビジョンアクション](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_5785139ce3)は、ドキュメントテーブルの上部にある[選択項目ハンバーガーメニュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_fb4e9ef375)にあります。ドキュメントプレビューでは、ページの右上にある[既存項目ハンバーガーメニュー](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション)内の[新規リビジョンアクション](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション#h_c18a9b8abf)を使用できます。この方法でファイルをアップロードすると、新規ドキュメントではなく新規リビジョンが作成されます。
+ドキュメント構造で選択されたドキュメントの[新規リビジョンアクション](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_6f2e84666e)は、ドキュメントテーブルの上部にある[選択項目ハンバーガーメニュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_8472c3104b)にあります。ドキュメントプレビューでは、ページの右上にある[既存項目ハンバーガーメニュー](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション)内の[新規リビジョンアクション](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション#h_c18a9b8abf)を使用できます。この方法でファイルをアップロードすると、新規ドキュメントではなく新規リビジョンが作成されます。
 
 ### 1.3 **3. ドラッグアンドドロップ**
 
@@ -12856,7 +12856,7 @@ Catendaでファイルタイプの内容を表示できるかどうかを確認�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-異なるドキュメントアクションの機能の詳細については、[こちら](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_16671d6fc5)をご覧ください。
+異なるドキュメントアクションの機能の詳細については、[こちら](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_8472c3104b)をご覧ください。
 
 ## 4. **右側の情報メニュー**
 
@@ -16765,7 +16765,7 @@ revisionの[revision名](https://support.catenda.com/ja/articles/8466850-ドキ�
 
 ### 6.1 **ダウンロード**
 
-ダウンロードアクションを使用して、現在のrevisionをダウンロードしてください。ダウンロードされたファイルの名前は、[ドキュメントダウンロードタイトルオプション](https://support.catenda.com/ja/articles/8224886-組織オプション#h_5564d6602f)の影響を受ける可能性があります。プロジェクトオーナーは組織全体のこのオプションを構成するため、プロジェクトメンバーはそれ自体をリクエストまたは変更することはできません。revision種別に関係なく、revisionは以下のrevisionsメニューからもダウンロードできます。[ドキュメントテーブル](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)の[ワークスペースタブ](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_cfc9a53600)では、ドキュメント内の最後の共有revisionは既存要素アクションを経由してダウンロードされます。[ドキュメントテーブル](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)の[公開タブ](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_cfc9a53600)では、ドキュメント内の最後の公開revisionは既存要素アクションを経由してダウンロードされます。_必要なアクセス権:_ドキュメントへの読み取りアクセスおよび共有revisionsの表示チェックボックスがチェックされている。
+ダウンロードアクションを使用して、現在のrevisionをダウンロードしてください。ダウンロードされたファイルの名前は、[ドキュメントダウンロードタイトルオプション](https://support.catenda.com/ja/articles/8224886-組織オプション#h_5564d6602f)の影響を受ける可能性があります。プロジェクトオーナーは組織全体のこのオプションを構成するため、プロジェクトメンバーはそれ自体をリクエストまたは変更することはできません。revision種別に関係なく、revisionは以下のrevisionsメニューからもダウンロードできます。[ドキュメントテーブル](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)の[ワークスペースタブ](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_a5d47a4311)では、ドキュメント内の最後の共有revisionは既存要素アクションを経由してダウンロードされます。[ドキュメントテーブル](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)の[公開タブ](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_a5d47a4311)では、ドキュメント内の最後の公開revisionは既存要素アクションを経由してダウンロードされます。_必要なアクセス権:_ドキュメントへの読み取りアクセスおよび共有revisionsの表示チェックボックスがチェックされている。
 
 ### 6.2 **公開**
 
@@ -20176,7 +20176,7 @@ Catenda Siteでは、公開リビジョンのみが表示されます。
 
 ## 4. **ドキュメント構造内のアクション**
 
-単一のドキュメントが選択されている場合、新しいリビジョンアクションは、ドキュメントテーブルの上部に向かって要素が選択されたときに表示される[既存の要素アクションメニュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_5785139ce3)にも表示されます。このアクションの利点は、ドキュメント名が何であるかについて混乱がないことです。ドキュメントが選択され、選択したファイルが選択されたドキュメントにアップロードされます。名前について心配する必要はありません。_必要なアクセス権:_ ドキュメントへの書き込みアクセス
+単一のドキュメントが選択されている場合、新しいリビジョンアクションは、ドキュメントテーブルの上部に向かって要素が選択されたときに表示される[既存の要素アクションメニュー](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_6f2e84666e)にも表示されます。このアクションの利点は、ドキュメント名が何であるかについて混乱がないことです。ドキュメントが選択され、選択したファイルが選択されたドキュメントにアップロードされます。名前について心配する必要はありません。_必要なアクセス権:_ ドキュメントへの書き込みアクセス
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -23883,7 +23883,7 @@ Catendaアプリの承認が削除されると、ユーザーには再び権限�
 
 - [トピックリスト選択項目アクション](https://support.catenda.com/ja/articles/4670284-トピックテーブルのアクション#h_b5c00c149b)
 - [モデルページ選択項目アクション](https://support.catenda.com/ja/articles/9431936-モデルページアクション#h_9c268c45ed)
-- [ドキュメントページ選択項目アクション](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_fb4e9ef375)
+- [ドキュメントページ選択項目アクション](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション#h_8472c3104b)
 
 ### 2.4 すべての選択を解除
 
