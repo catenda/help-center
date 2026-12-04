@@ -12,25 +12,7 @@ La page utilisateurs peut ressembler à ceci :
 
 ## 1. **Types d'utilisateurs**
 
-Il existe deux types d'utilisateurs d'organisation.
-
-### 1.1 **Propriétaire d'organisation**
-
-Les propriétaires sont des personnes qui organisent l'organisation. Le groupe de propriétaires doit rester restreint, souvent un ou deux propriétaires, car il peut y avoir un coût lié au nombre de projets actifs dans l'organisation.
-
-Les propriétaires d'organisation auront accès aux éléments suivants :
-
-- L'outil d'organisation
-- Créer des projets tant que votre plan le permet.
-- Déplacer les projets vers d'autres organisations qu'ils possèdent. <br>Cela libérera une place permettant de créer de nouveaux projets.
-
-> **Remarque :** Les propriétaires d'organisation sont configurés par Catenda. Si vous souhaitez ajouter ou supprimer un propriétaire d'organisation, veuillez demander à votre personne de contact de nous contacter et nous serons heureux de vous aider.
-
-### 1.2 **Membre d'organisation**
-
-Les Membres sont des comptes de personnes que les propriétaires déplacent souvent dans et hors des projets de cette organisation. Pour ajouter un Membre, utilisez le bouton ajouter à partir du domaine en haut à droite de cette page. Les propriétaires d'organisation pourront faire ce qui suit avec les Membres d'organisation :
-
-- Ajouter un Membre d'organisation à un projet sans invitation par courrier électronique
+Il existe deux types d'utilisateurs de l'organisation : les propriétaires de l'organisation et les membres de l'organisation. En savoir plus sur [ce que chaque rôle d'organisation peut faire](https://support.catenda.com/fr/articles/18730930-roles-de-l-organisation).
 
 ## 2. **Boutons supérieurs**
 
@@ -40,7 +22,7 @@ Si vous avez enregistré votre domaine auprès de Catenda, vous pourrez voir ce 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/03-add-from-domain.png)
 
-Vous pouvez demander l'enregistrement de votre domaine en contactant l'assistance via le bouton de chat noir à côté de votre photo de profil en haut à droite ou en envoyant un courrier électronique à [support@catenda.com](mailto:support@catenda.com). Cliquer sur ce bouton ouvrira la boîte de dialogue ajouter à partir du domaine
+Vous pouvez demander l'enregistrement de votre domaine en contactant le support via le bouton de chat noir situé à côté de votre photo de profil, en haut à droite, ou en envoyant un e-mail à [support@catenda.com](mailto:support@catenda.com). En cliquant sur ce bouton, la boîte de dialogue « Ajouter depuis le domaine » s'ouvrira
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/04-add-from-domain.png)
 
@@ -84,7 +66,7 @@ Supprimez les Membres sélectionnés de l'organisation
 
 Ici, vous verrez une liste des utilisateurs qui font partie de votre organisation.
 
-> **Remarque :** il ne s'agit pas de tous les utilisateurs qui font partie des projets appartenant à votre organisation. Les utilisateurs qui font partie des projets se trouvent sur la [page d'adhésion aux projets](https://support.catenda.com/fr/articles/9003642-adhesions-au-projet-outil-d-organisation).
+> **Remarque :** il ne s'agit pas de tous les utilisateurs faisant partie des projets appartenant à votre organisation. Les utilisateurs faisant partie de projets se trouvent sur la [page des membres du projet](https://support.catenda.com/fr/articles/9003642-adhesions-au-projet-outil-d-organisation).
 
 ### 5.1 **Case à cocher**
 

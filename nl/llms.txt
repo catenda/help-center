@@ -36,12 +36,16 @@ Configureer de instellingen van uw project of account
 - [Leden pagina uitnodigen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670263-leden-pagina-uitnodigen.md)
 - [Ledenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8228836-ledenpagina.md)
 - [Meervoudige Factorverificatie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4969891-multi-factor-authenticatie.md): Beschrijft hoe u MFA op uw account instelt
+- [MFA-opties voor een organisatie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18730931-x2swj1kp.md)
 - [Navigatiemenu - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7338516-navigatiemenu-catenda-site.md)
 - [Nieuwe leden uitnodigen voor het project](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670247-nieuwe-leden-uitnodigen-voor-het-project.md)
+- [Optie Document download title](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18730928-bz0rm16f.md)
 - [Organisatie- en projectinstellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13653804-organisatie-en-projectinstellingen.md)
+- [Organisatiedomeinen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18730929-akxkbshr.md)
 - [Organisatieopties](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8224886-organisatieopties.md)
 - [Organisatiepagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8281910-organisatiepagina.md)
 - [Organisatieprofiel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8497478-organisatieprofiel.md)
+- [Organisatierollen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18730930-46kfzsrv.md)
 - [Organisatietypen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13653807-organisatietypen.md)
 - [Overnemen voor een ander lid](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9520447-overnemen-voor-een-ander-lid.md)
 - [Pagina Accountnotificaties](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7439223-pagina-accountnotificaties.md)
@@ -104,6 +108,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Catenda SharePoint Application - Webpart](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/10538168-catenda-sharepoint-application-webpart.md)
 - [Catenda SharePoint-toepassing](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8396496-catenda-sharepoint-toepassing.md)
 - [Catenda Tekla Plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/6549656-catenda-tekla-plugin.md): Verbind Catenda Hub en Tekla
+- [Catenda-appplatform](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/new-4hx8vfem-4hx8vfem.md): Het Catenda-appplatform biedt apps die samenwerken met Catenda Hub. Dit artikel beschrijft de startpagina, de bovenbalk, de lijst met apps en opnieuw inloggen na inactiviteit.
 - [Catenda-invoegtoepassingen & integraties](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8396532-catenda-plugins-en-integraties.md): Verbind Catenda met uw favoriete hulpmiddel
 - [Checklists binnen Issues](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/5036461-controlelijsten-binnen-problemen.md): Een gemakkelijke manier om de voortgang op de site bij te houden.
 - [Classificatiebibliotheek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670255-classificatiebibliotheek.md)
@@ -322,12 +327,14 @@ Korte video's
 ## Gebruiksvoorbeelden
 
 - [Clash-coördinatie op schaal beheren](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13845605-clash-coördinatie-op-schaal-beheren.md)
+- [De Catenda SharePoint-app laten goedkeuren via een beveiligingscontrole](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18730184-05g5trwc.md): Branche: Openbare bouwprojecten. Persona: Maren, digitaal adviseur bij een gemeentelijk bouwbedrijf.
 - [Designreview en wijzigingsorders in een hoogbouw](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12323690-ontwerpbeoordeling-en-wijzigingsorders-in-een-highrise-constructieproject.md): Industrie: Commerciële Bouw. Persoon: Maria, een projectarchitect bij een groot bedrijf.
 - [Documentbeoordeling in goedkeuringswerkstroom](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12628468-documentbeoordeling-in-goedkeuringswerkstroom.md)
 - [Goedkeuringen beheren als beheerder](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12620829-goedkeuringen-beheren-als-beheerder.md)
 - [Goedkeuringen indienen en beheren: gids voor opstellers](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12627979-goedkeuringen-indienen-en-beheren-gids-voor-opstellers.md)
 - [Goedkeuringsbeslissingen gemakkelijk gemaakt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12629484-goedkeuringsbeslissingen-gemakkelijk-gemaakt.md)
 - [Naamgeving van revisies - Use Cases](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/15886912-naamgeving-van-revisies-use-cases.md): Verken praktijkvoorbeelden van revisienamen. Leer hoe teams ruimte en leesbaarheid in balans brengen met versiereeksen, statusmapping en compacte YYMMDD- of duidelijke YYYYMMDD-voorvoegsels voor chronologische documentsortering.
+- [Office 365-bewerking voor een bedrijf en zijn projectpartners](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18730183-j3hv27fe.md): Branche: Projecten voor openbare gebouwen. Persona: Astrid, een digital lead bij een eigenaar van openbare gebouwen.
 - [Ontwerpcoördinatie en probleemoplossing - Ziekenhuis](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12320207-digitale-ontwerpcoördinatie-en-probleemoplossing-voor-een-ziekenhuisproject.md): Industrie: Gezondheidszorg Bouw / BIM (Building Information Modeling). Persona: David, een BIM-coördinator voor een groot bouwbedrijf.
 - [Wekelijkse Clash-rapporten](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13847707-wekelijkse-clash-rapporten.md)
 

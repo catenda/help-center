@@ -241,25 +241,7 @@ Die Benutzerseite kann so aussehen:
 
 ## 1. **Benutzertypen**
 
-Es gibt zwei Arten von Organisationsbenutzern.
-
-### 1.1 **Organisationseigentümer**
-
-Eigentümer sind Personen, die die Organisation verwalten. Die Gruppe der Eigentümer sollte klein gehalten werden, oft nur ein oder zwei Eigentümer, da möglicherweise Kosten für die Anzahl der aktiven Projekte in der Organisation anfallen.
-
-Organisationseigentümer haben Zugriff auf Folgendes:
-
-- Das Organisationsverwaltungstool
-- Erstellen von Projekten, solange Ihr Plan dies zulässt.
-- Verschieben von Projekten zu anderen Organisationen, die sie besitzen. <br>Dies gibt einen Platz frei, um neue Projekte zu erstellen.
-
-> **Hinweis:** Organisationseigentümer werden von Catenda konfiguriert. Wenn Sie einen Organisationseigentümer hinzufügen oder entfernen möchten, wenden Sie sich bitte an Ihren Ansprechpartner, damit dieser unseren Support kontaktiert, und wir helfen Ihnen gerne weiter.
-
-### 1.2 **Organisationsmitglied**
-
-Mitglieder sind Konten von Personen, die Eigentümer häufig in und aus Projekten in dieser Organisation verschieben. Um ein Mitglied hinzuzufügen, verwenden Sie die Schaltfläche „Aus Domäne hinzufügen" oben rechts auf dieser Seite. Organisationseigentümer können mit Organisationsmitgliedern Folgendes tun:
-
-- Ein Organisationsmitglied zu einem Projekt hinzufügen, ohne es per E-Mail einzuladen
+Es gibt zwei Arten von Organisationsbenutzern: Organisationsinhaber und Organisationsmitglieder. Weitere Informationen dazu, was jede Organisationsrolle tun kann, finden Sie unter [Organisationsrollen](https://support.catenda.com/de/articles/18730930-organisationsrollen).
 
 ## 2. **Schaltflächen oben**
 
@@ -313,7 +295,7 @@ Entfernen Sie die ausgewählten Mitglieder aus der Organisation
 
 Hier sehen Sie eine Liste der Benutzer, die Teil Ihrer Organisation sind.
 
-> **Hinweis:** Dies sind nicht alle Benutzer, die Teil von Projekten Ihrer Organisation sind. Benutzer, die Teil von Projekten sind, finden Sie auf der [Projektmitgliedschaftsseite](https://support.catenda.com/de/articles/9003642-projektmitgliedschaften-organisationswerkzeug).
+> **Hinweis:** Dies sind nicht alle Benutzer, die Teil von Projekten Ihrer Organisation sind. Benutzer, die Teil von Projekten sind, finden Sie auf der [Seite „Projektmitgliedschaft“](https://support.catenda.com/de/articles/9003642-projektmitgliedschaften-organisationswerkzeug).
 
 ### 5.1 **Kontrollkästchen**
 
@@ -1247,6 +1229,24 @@ Anwendungen, denen Zugriff auf das Konto gewährt wurde, werden angezeigt. Klick
 
 **Zugriff widerrufen** Klicken Sie auf "Zugriff widerrufen", um den Zugriff zu widerrufen, der dieser Anwendung gewährt wurde. Danach muss der Zugriff erneut gewährt werden, um diese Anwendung weiterhin mit diesem Konto zu nutzen. Je nach Anwendung kann der Benutzer aufgefordert werden, den Zugriff erneut zu gewähren, oder es kann ein Fehler auftreten und kein neuer Zugriff angefordert werden. In diesem Fall hilft es oft, sich abzumelden und wieder anzumelden, um die Verbindung zurückzusetzen.
 
+# MFA-Optionen für eine Organisation
+
+Organisationen werden von Catenda eingerichtet, und ihre Optionen werden vom Catenda-Support geändert.
+
+## 1. **Alle Benutzer zur Nutzung von MFA verpflichten**
+
+Unternehmenskunden können beantragen, dass MFA für Benutzer erzwungen wird, die an ihren Projekten teilnehmen. Bei dieser Option müssen alle Benutzer MFA eingerichtet haben, um Projekten beizutreten, die Ihrer Organisation gehören. Ein Unternehmen mit mehreren Organisationen fährt am besten, wenn MFA für alle erzwungen wird, denn ein Projektverbund ist nur so sicher wie sein schwächstes Glied.
+
+## 2. **Interne SSO-Benutzer benötigen kein MFA**
+
+Diese Option wird zusammen mit **Alle Benutzer zur Nutzung von MFA verpflichten** festgelegt. Personen, die sich über [Single Sign-on (SSO)](https://support.catenda.com/de/articles/18706830-single-sign-on-sso) auf den eigenen Domains der Organisation anmelden, umgehen dann Catenda MFA und melden sich über das eigene Anmeldeverfahren der Organisation an. Ob für diese Anmeldung MFA erforderlich ist, wird im eigenen Identity Provider der Organisation festgelegt. Alle anderen verwenden in den Projekten der Organisation weiterhin Catenda MFA.
+
+## 3. **Nicht-SSO-Benutzer zur Nutzung von MFA verpflichten**
+
+Alle, die sich mit einem Catenda-Passwort anmelden, verwenden Catenda MFA in den Projekten der Organisation. Alle, die sich über SSO anmelden, umgehen Catenda MFA und melden sich über das eigene Anmeldeverfahren ihres Unternehmens an, unabhängig davon, ob sie von den eigenen Domains der Organisation oder von einem anderen Unternehmen stammen. Diese Option eignet sich für Organisationen, deren Projekte Personen von anderen Unternehmen einschließen, die sich über das SSO ihres eigenen Unternehmens anmelden, etwa Berater oder Wiederverkäufer. Mit dieser Auswahl vertraut die Organisation darauf, dass jedes Unternehmen, dessen Personen sie zu ihren Projekten einlädt, MFA in seinem eigenen Identity Provider korrekt eingerichtet hat. Ob und wie diese Unternehmen MFA verlangen, liegt in deren eigener Entscheidung.
+
+Weitere Informationen darüber, [welche MFA-Option zu welcher Situation passt](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#sso-and-mfa), finden Sie hier.
+
 # Mitglieder und Teams-Seite
 
 Die Seite "Mitglieder" finden Sie als Unterseite der [Projekteinstellungsseite](https://support.catenda.com/de/articles/4670273-seite-projekteinstellungen).
@@ -1574,6 +1574,48 @@ Ein neues Mitglied kann hinzugefügt werden, indem Sie zu folgendem gehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2n4vhvx6/01-intro.png)
 
+# Option „Dokument-Download-Titel“
+
+Die Option „Dokument-Download-Titel“ legt fest, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei [ihren Revisionsnamen behalten](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) lassen oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Benennungskonvention nützlich sein sowie zum Überschreiben von Dateien mit demselben Namen, anstatt jedes Mal eine neue Revisionsnummer zu erhalten.
+
+Die Option ist eine der Standardeinstellungen für neue Projekte. Wenn die Organisation sie ändert, gilt die Änderung nur für Projekte, die danach erstellt werden. Bestehende Projekte behalten die Einstellung, die sie bereits haben.
+
+## 1. **Optionen**
+
+**Beispiel:** Der Name des Projekts lautet _testproject._ Zwei Dateien werden mit jeweils zwei Revisionen hochgeladen: _test01.pdf_ und _test02.pdf_ Die Namen der Dokumente werden anschließend geändert in: _changed01.pdf_ und _changed02.pdf_
+
+**Optionen:** Die folgenden Optionen legen fest, wie diese beiden Dateien beim Herunterladen benannt werden.
+
+**Revision file name** \<Revision name>.\<Extension> _test01.pdf_ und _test02.pdf_
+
+**Document title** \<Document name>.\<Extension> _changed01.pdf_ und _changed02.pdf_
+
+**Document title with revision number** \<Document name>\<Revision number>.\<Extension> _changed01.pdf #2_ und _changed02.pdf #2_
+
+**Project title with Document title and Revision number** \<Project name>\<Document name>\<Revision number>.\<Extension> _testproject changed01.pdf #2_ und _testproject changed02.pdf #2_
+
+## 2. **Wo die Option gilt**
+
+Die Option gilt, wenn Sie eine einzelne Datei herunterladen, und wenn Sie mehrere Dateien gleichzeitig herunterladen. Sie gilt für Dokumente, die aus dem Bereich Dokumente heruntergeladen werden, und für Modelle, die aus dem Bereich Modelle heruntergeladen werden. Sie gilt auch, wenn Sie auf der Seite „Sammlungen“ auf **Sammlung herunterladen** klicken.
+
+## 3. **Ausnahmen von der Option**
+
+Einige Downloads ignorieren die Option.
+
+**Öffentliche Links** Wenn Sie eine Sammlung mit einem öffentlichen Link teilen, lädt die Person, die den Link öffnet, von der Seite Catenda Transfer herunter. Die Dateien, die sie herunterladen, behalten immer ihren Revisionsnamen.
+
+**Annotations-Werkzeugleiste** Wenn Sie im Aktionsmenü der Annotations-Werkzeugleiste in der Dokumentvorschau herunterladen, erhält die Datei immer den Revisionsnamen, unabhängig von der Einstellung der Option. Wenn Sie im selben Menü **Speichern unter** wählen, können Sie den gewünschten Dateinamen eingeben.
+
+## 4. **Herausforderungen bei der Option**
+
+Zwei Projekte in derselben Organisation können dieselbe Datei unterschiedlich benennen. Die Option ist nur ein Standardwert für neue Projekte, daher behält ein Projekt, das vor der Änderung der Option erstellt wurde, seine alte Einstellung bei.
+
+Dasselbe Dokument kann je nach Download-Weg auch unterschiedliche Namen erhalten. Die Annotations-Werkzeugleiste und öffentliche Links verwenden immer den Revisionsnamen, während andere Downloads der Option folgen.
+
+Wenn Sie eine Option wählen, die den Dokumentnamen verwendet, hängt der Dateiname vom Dokumentnamen in Catenda ab. Wenn eine neue Revision hochgeladen wird und der Dokumentname nicht aktualisiert wird, kann der heruntergeladenen Datei eine Information fehlen, die im Revisionsnamen enthalten war. Aus diesem Grund behalten manche Organisationen die Option **Revision file name** bei.
+
+Bei der Option **Revision file name** behält eine Datei, die mit einem unklaren Namen hochgeladen wurde, diesen Namen beim Herunterladen bei.
+
 # Organisation und Projekteinrichtung
 
 Für Anfänger bei Catenda in aktiven Bauprojekten kann eine neue Organisation manuell von der Kontaktperson bei Catenda erstellt werden. Benutzer mit Zugriff zum Erstellen von Projekten können ihr eigenes Projekt in dieser Plattformorganisation erstellen, während Projekte von der Catenda-Kontaktperson in der Plattformorganisation für diejenigen erstellt werden können, die dies nicht können. Aus struktureller Perspektive können Projekte auf verschiedene Weise innerhalb der Plattform gruppiert werden, um unterschiedliche betriebliche Anforderungen zu erfüllen. Beispielsweise kann ein Unternehmen eine einzelne Plattformorganisation als Container für alle seine Projekte nutzen oder sich entscheiden, Projekte auf mehrere unterschiedliche Plattformorganisationen zu verteilen.
@@ -1617,6 +1659,10 @@ Je nach Organisationskonfiguration haben Eigentümer möglicherweise die Möglic
 ### 2.3 **Datenverwaltung**
 
 Innerhalb autorisierter volumenbasierter Einrichtungen können Projekte in eine Organisationskonfiguration übergeleitet werden, die für reduzierte Aktivitätsstufen vorgesehen ist. Dies ermöglicht weiteren Datenzugriff und gelegentliche Wartungsaufgaben, wie z. B. spezifische Datenabrufe oder kleinere Aktualisierungen, während die primäre Organisation für intensive Zusammenarbeit optimiert bleibt. Die Verfügbarkeit und funktionalen Grenzen dieser Übergänge unterliegen den spezifischen Bedingungen der Kontoeinrichtung.
+
+# Organisationsdomains
+
+Sie können beantragen, dass eine Domain zu Ihrer Organisation hinzugefügt wird. Wenn eine Domain bei Ihrer Organisation registriert wurde, erscheint die Option „add from domain“ auf der Benutzerseite Ihrer Organisation im [organization tool](http://hub.catenda.com/orgs). Damit können Sie Benutzer aus Ihrer Organisation zu Ihren Projekten hinzufügen, ohne sie über [E-Mail-Einladungen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) einladen zu müssen. Wenn Sie einen Benutzer aus Ihrer Organisation nicht finden, liegt das höchstwahrscheinlich daran, dass dieser noch kein Catenda-Konto erstellt hat und wir ihn nicht in unserem System haben. Benutzer aus Ihrer Domain, die noch kein Konto haben, müssen auf die übliche Weise [eingeladen](https://support.catenda.com/de/articles/4670319-wie-kann-ich-ein-mitglied-einladen) werden, damit sie dem Projekt beitreten und ein Catenda-Konto erstellen können.
 
 # Organisationsoptionen
 
@@ -1759,6 +1805,30 @@ _Benutzer_ - Hier finden Sie Eigentümer und reguläre Benutzer auf der [Benutze
 **Projekte** Zeigt alle Projekte an, die Teil dieser Organisation sind, auf der [Projektseite der Organisation](https://support.catenda.com/de/articles/8505058-seite-projekte-organisationstool).
 
 _Projektmitgliedschaften_ - [Mitglieder, die Teil der Projekte sind](https://support.catenda.com/de/articles/9003642-projektmitgliedschaften-organisationswerkzeug) in dieser Organisation
+
+# Organisationsrollen
+
+Benutzer können als Mitglieder oder Eigentümer einer Organisation hinzugefügt werden.
+
+## 1. **Organisationseigentümer**
+
+Eigentümer sind Personen, die die Organisation verwalten. Die Gruppe der Eigentümer sollte klein gehalten werden, oft ein bis zwei Eigentümer, da Projekte nicht häufig verschoben werden müssen. Das Verschieben eines Projekts in eine andere Organisation kann sich auf den Plan der Organisation auswirken.
+
+Eigentümer von Organisationen können in der [Organisations-Tool](http://hub.catenda.com/orgs) eine Übersicht über die Organisation einsehen. In diesem Tool können sie:
+
+- Projekte in andere Organisationen verschieben, die sie besitzen. <br>Archive sind oft eine separate Organisation. <br>Durch das Verschieben eines Projekts wird ein Platz frei, sodass neue Projekte erstellt werden können.
+- Neue Projekte innerhalb der Organisation erstellen, sofern der Plan dies zulässt.
+- Der Organisation gehörende Projekte löschen.
+- Organisationsmitglieder ohne Einladung zu Projekten hinzufügen.
+- Benutzer zu Organisationsprojekten einladen, ohne selbst Teil des Projekts sein zu müssen.
+
+> **Hinweis:** Organisationseigentümer werden von Catenda konfiguriert. Wenn Sie einen Organisationseigentümer hinzufügen oder entfernen möchten, bitten Sie Ihre Kontaktperson, sich an unseren Support zu wenden. Wir helfen Ihnen gerne weiter.
+
+## 2. **Mitglieder der Organisation**
+
+Mitglieder sind Konten von Personen, die Eigentümer häufig in Projekte dieser Organisation hinzufügen und zwischen Projekten verschieben. Mitglieder einer Organisation bemerken selbst keinen Unterschied. Die Mitgliedschaft dient ausschließlich den Organisationseigentümern. Sie ermöglicht es ihnen, diese Benutzer zu Projekten der Organisation hinzuzufügen und einfacher zwischen Projekten zu verschieben.
+
+Um ein Mitglied hinzuzufügen, verwenden Sie die Schaltfläche **Add from domain** oben rechts auf der [Benutzerseite](https://support.catenda.com/de/articles/8508311-benutzerseite-organisationsverwaltungstool#add-from-domain) des Organisations-Tools. Organisationseigentümer können ein Organisationsmitglied ohne E-Mail-Einladung zu einem Projekt hinzufügen.
 
 # Organisationsseite
 
@@ -2458,7 +2528,31 @@ Die Kontoseite kann immer aufgerufen werden, indem Sie auf das Profilbild oben r
 
 Derzeit ist Catenda Hub in 23 Sprachen verfügbar:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_02ffa1fefc"><b>Name des Benutzeroberflächenelements</b></h3></td><td style="background-color: #e3e7fa80; width: 213px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_338fb7ec1d"><b>Sprachname</b></h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2e7b8a4441"><b>Länder-/Regionsname</b></h3></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Englisch</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Englisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>England, USA</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Deutsch</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Deutsch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Deutschland, Österreich</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>español España</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spanisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spanien</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>català Espanya</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Katalanisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spanien</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>français France</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Französisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Frankreich</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hrvatski Hrvatska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kroatisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kroatien</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Bahasa Indonesia Indonesia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Indonesisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Indonesien</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>日本語 日本</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Japanisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Japan</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>norsk bokmål</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norwegisch Bokmål</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norwegen</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>nynorsk Noreg</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norwegisch Nynorsk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Norwegen</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nederlands Nederland</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Niederländisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Niederlande</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>polski Polska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Polnisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Polen</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ไทย ไทย</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Thailändisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Thailand</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>português Brasil</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Portugiesisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Brasilien</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>română România</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Rumänisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Rumänien</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>slovenščina Slovenija</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Slowenisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Slowenien</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>svenska Sverige</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Schwedisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Schweden</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>magyar Magyarország</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Ungarisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Ungarn</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>italiano Italia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Italienisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Italien</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lietuvių Lietuva</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Litauisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Litauen</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Tiếng Việt Việt Nam</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vietnamesisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vietnam</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>简体中文</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vereinfachtes Chinesisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>China</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>繁体中文</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Traditionelles Chinesisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>China</p></td></tr></tbody></table></div>
+| UI-Elementname             | Sprachname                | Ländername              |
+| -------------------------- | ------------------------- | ----------------------- |
+| Englisch                   | Englisch                  | England, USA            |
+| Deutsch                    | Deutsch                   | Deutschland, Österreich |
+| español España             | Spanisch                  | Spanien                 |
+| català Espanya             | Katalanisch               | Spanien                 |
+| français France            | Französisch               | Frankreich              |
+| hrvatski Hrvatska          | Kroatisch                 | Kroatien                |
+| Bahasa Indonesia Indonesia | Indonesisch               | Indonesien              |
+| 日本語 日本                     | Japanisch                 | Japan                   |
+| norsk bokmål               | Norwegisch Bokmål         | Norwegen                |
+| nynorsk Noreg              | Norwegisch Nynorsk        | Norwegen                |
+| Nederlands Nederland       | Niederländisch            | Niederlande             |
+| polski Polska              | Polnisch                  | Polen                   |
+| ไทย ไทย                    | Thailändisch              | Thailand                |
+| português Brasil           | Portugiesisch             | Brasilien               |
+| română România             | Rumänisch                 | Rumänien                |
+| slovenščina Slovenija      | Slowenisch                | Slowenien               |
+| svenska Sverige            | Schwedisch                | Schweden                |
+| magyar Magyarország        | Ungarisch                 | Ungarn                  |
+| italiano Italia            | Italienisch               | Italien                 |
+| lietuvių Lietuva           | Litauisch                 | Litauen                 |
+| Tiếng Việt Việt Nam        | Vietnamesisch             | Vietnam                 |
+| 简体中文                       | Vereinfachtes Chinesisch  | China                   |
+| 繁体中文                       | Traditionelles Chinesisch | China                   |
 
 # Übernahme für ein anderes Mitglied
 
@@ -4511,7 +4605,7 @@ Normale SharePoint-Benutzer können die Aktivierung der Catenda SharePoint-App a
 
 ## 2. **SharePoint-Administratoren**
 
-Als Administrator in einer SharePoint-Umgebung können Sie die App aktivieren, indem Sie auf Zur Apps-Website hinzufügen klicken. Dabei werden Sie aufgefordert, den Datenzugriff zu bestätigen. _Erforderlicher Zugriff:_ [SharePoint-Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#sharepoint-administrator) oder Globaler Administrator
+Als Administrator in einer SharePoint-Umgebung können Sie die App aktivieren, indem Sie auf Zur Apps-Website hinzufügen klicken. Dabei werden Sie aufgefordert, den Datenzugriff zu bestätigen. _Erforderlicher Zugriff:_ [SharePoint-Administrator](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#sharepoint-administrator) oder Globaler Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
@@ -4549,7 +4643,7 @@ Klicken Sie im nächsten Menü auf "Entfernen"
 
 Obwohl die Catenda-Anwendung möglicherweise aktiviert ist, können Benutzer sich nach dem Entfernen dieses Zugriffs nicht mit Catenda verbinden.
 
-Wer in der Organisation die App verwenden darf, wird in Microsoft Entra ID festgelegt, wie unter [Einschränken, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben. Eine der App zugewiesene Sicherheitsgruppe gewährt einem ganzen Team gleichzeitig Zugriff, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben.
+Wer in der Organisation die App verwenden darf, wird in Microsoft Entra ID festgelegt, wie unter [Einschränken, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben. Eine der App zugewiesene Sicherheitsgruppe gewährt einem ganzen Team gleichzeitig Zugriff, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#catenda-sharepoint) beschrieben.
 
 ## 3. **App-Verfügbarkeit**
 
@@ -6497,6 +6591,45 @@ Durch Auswahl eines Catenda-Projekts wird die Liste des issue boards in diesem P
 1. Version des Catenda Hub-Plugins
 1. Abmelden von Ihrem Catenda Hub-Konto
 
+# Catenda-App-Plattform
+
+> Die Catenda-App-Plattform stellt Apps bereit, die zusammen mit Catenda Hub funktionieren. Dieser Artikel beschreibt die Startseite, die Kopfleiste, die Liste der Apps und die erneute Anmeldung nach Inaktivität.
+
+Die Catenda-App-Plattform stellt Apps bereit, die zusammen mit Catenda Hub funktionieren. Sie ist unter [https://apps.catenda.com](https://apps.catenda.com) erreichbar. Jedes Konto sieht seine eigenen Apps. Nach der Anmeldung begrüßt die Startseite den Benutzer und zeigt die Apps, auf die das Konto Zugriff hat.
+
+![Die Startseite der Catenda-App-Plattform](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/01-catenda-app-platform.png)
+
+## 1. **Kopfleiste**
+
+Von links nach rechts enthält die Kopfleiste das Konto, den Benutzer, die Sprache und **Abmelden**.
+
+**Konto** Das Dropdown-Menü zeigt das Kundenkonto. Die Plattform zeigt alle Apps, auf die dieses Kundenkonto Zugriff hat.
+
+**Benutzer** Der Name des angemeldeten Benutzers.
+
+**Sprache** Die Sprachauswahl legt die Sprache der Plattform fest. Derzeit ist die Plattform in 4 Sprachen verfügbar:
+
+| Sprachname | Ländername   |
+| ---------- | ------------ |
+| Englisch   | England, USA |
+| Polnisch   | Polen        |
+| Norwegisch | Norwegen     |
+| Dänisch    | Dänemark     |
+
+**Abmelden** Meldet den Benutzer von der Plattform ab.
+
+## 2. **Apps**
+
+Das Menü auf der linken Seite listet **Home** und jede App auf, auf die das Konto Zugriff hat. Dieselben Apps sind unter **Your apps** auf der Startseite aufgeführt. Ein Klick auf eine App an beiden Stellen öffnet sie, und **Home** führt zurück zur Startseite.
+
+Catenda Data Export wird als App **Project Export** geöffnet, und [ihre Einrichtung wird in einem eigenen Artikel beschrieben](https://support.catenda.com/de/articles/17779052-catenda-datenexport) _(für Data-Export-Kunden)_.
+
+## 3. **Abmeldung nach Inaktivität**
+
+Die Plattform meldet einen Benutzer nach einem Zeitraum ohne Aktivität automatisch ab. Danach zeigt die Seite **Sitzung abgelaufen** an, und über **Anmelden** wird die Anmeldeseite erneut geöffnet.
+
+![Die Seite „Sitzung abgelaufen“ mit der Schaltfläche „Anmelden“](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/02-session-expired.png)
+
 # CatendaSP-App hinzufügen und entfernen
 
 > **Hinweis:** Die Installationsdatei für das Plugin finden Sie in [diesem Artikel](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen).
@@ -6543,7 +6676,7 @@ Unmittelbar nach dem Hinzufügen der Catenda SharePoint-App wird sie als ausgegr
 
 ## 3. **Was Sie das IT-Team fragen sollten**
 
-Durch das Hinzufügen der App zu einer Website wird die Schaltfläche **In Catenda veröffentlichen** angezeigt. Damit die Schaltfläche funktioniert, muss die IT-Abteilung der Organisation außerdem den API-Zugriff der App genehmigt und den Benutzern der Website die Nutzung der App in Microsoft Entra ID erlaubt haben. Am schnellsten geht dies über eine Sicherheitsgruppe für die Benutzer der Website, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben. Einen Text zum Senden an das IT-Team finden Sie unter [Text zum Senden an das IT-Team](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app#text-to-send-to-the-it-team).
+Durch das Hinzufügen der App zu einer Website wird die Schaltfläche **In Catenda veröffentlichen** angezeigt. Damit die Schaltfläche funktioniert, muss die IT-Abteilung der Organisation außerdem den API-Zugriff der App genehmigt und den Benutzern der Website die Nutzung der App in Microsoft Entra ID erlaubt haben. Am schnellsten geht dies über eine Sicherheitsgruppe für die Benutzer der Website, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#catenda-sharepoint) beschrieben. Einen Text zum Senden an das IT-Team finden Sie unter [Text zum Senden an das IT-Team](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app#text-to-send-to-the-it-team).
 
 ## 4. **App entfernen**
 
@@ -8444,7 +8577,7 @@ Klicken Sie unter **Benutzer und Gruppen** auf **Nichts ausgewählt**. Wählen S
 
 ![Auswählen von Benutzern und Gruppen auf der Seite „Zuweisung hinzufügen“](https://raw.githubusercontent.com/catenda/help-center/main/images/mvypnmta/03-add-assignment.png)
 
-Eine Sicherheitsgruppe hält diese Liste kurz: Personen werden der Gruppe hinzugefügt, und die Gruppe wird einmal zugewiesen. Wie Sie eine Sicherheitsgruppe erstellen und welche weiteren Möglichkeiten es gibt, Gruppen mit Catenda zu verwenden, wird in [Verwenden von Microsoft Entra ID-Sicherheitsgruppen mit Catenda](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda) beschrieben.
+Eine Sicherheitsgruppe hält diese Liste kurz: Personen werden der Gruppe hinzugefügt, und die Gruppe wird einmal zugewiesen. Wie Sie eine Sicherheitsgruppe erstellen und welche weiteren Möglichkeiten es gibt, Gruppen mit Catenda zu verwenden, wird in [Verwenden von Microsoft Entra ID-Sicherheitsgruppen mit Catenda](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden) beschrieben.
 
 ## 5. **App zu einer Website hinzufügen**
 
@@ -13541,7 +13674,7 @@ Ob der Benutzer akzeptieren kann, hängt von den Benutzereinwilligungseinstellun
 
 Wenn die Anwendung einmal für die Organisation genehmigt wird, sieht kein Benutzer die Berechtigungsabfrage oder die Meldung **Administratorgenehmigung erforderlich**. _Erforderlicher Zugriff:_ Globaler Administrator oder Cloud-Anwendungsadministrator
 
-Die Rolle Cloud Application Administrator kann einer Sicherheitsgruppe zugewiesen werden, sodass ein Team die App genehmigen und festlegen kann, wer sie verwendet, wie unter [Cloud Application Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#cloud-application-administrator) beschrieben.
+Die Rolle Cloud Application Administrator kann einer Sicherheitsgruppe zugewiesen werden, sodass ein Team die App genehmigen und festlegen kann, wer sie verwendet, wie unter [Cloud Application Administrator](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#cloud-application-administrator) beschrieben.
 
 ### 3.1 **Über die Berechtigungsabfrage**
 
@@ -13608,7 +13741,7 @@ Klicken Sie unter **Benutzer und Gruppen** auf **Nichts ausgewählt**. Wählen S
 
 Ein nicht zugewiesener Benutzer sieht beim Bearbeiten den Fehler `AADSTS50105`.
 
-Eine Sicherheitsgruppe hält diese Liste kurz: Personen werden der Gruppe hinzugefügt, und die Gruppe wird einmal zugewiesen. Wie sie erstellt wird, ist in [Verwenden von Entra-ID-Sicherheitsgruppen mit Catenda](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#create-a-security-group) beschrieben.
+Eine Sicherheitsgruppe hält diese Liste kurz: Personen werden der Gruppe hinzugefügt, und die Gruppe wird einmal zugewiesen. Wie sie erstellt wird, ist in [Verwenden von Entra-ID-Sicherheitsgruppen mit Catenda](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#create-a-security-group) beschrieben.
 
 ## 7. **Worauf die Anwendung zugreifen kann**
 
@@ -21217,6 +21350,98 @@ Um Catenda AI Connect in ChatGPT zu nutzen, kontaktieren Sie den Catenda-Vertrie
 
 > **Hinweis:** Catenda AI Connect for ChatGPT wird auf drei Ebenen beschrieben. Über: dieser Artikel, für nicht angemeldete Leser. [Einführung](https://support.catenda.com/de/articles/18485791) _(für angemeldete Kunden, die AI Connect erkunden)_: wofür es gedacht ist. [Details](https://support.catenda.com/de/articles/17778881) _(für Kunden mit AI Connect)_: wie es eingerichtet und verwendet wird. Um die Einführung zu öffnen, melden Sie sich unter [https://hub.catenda.com](https://hub.catenda.com) bei Catenda an und öffnen oder laden Sie dann eine Seite des Hilfecenters neu.
 
+# Über Catenda AI Connect für Claude
+
+> Mit Catenda AI Connect für Claude können Teams Claude zu ihren Catenda-Hub-Projekten befragen, Projektdaten prüfen und Routinearbeiten übergeben. Was es ist, was eine Organisation vorbereitet und wie der Einstieg funktioniert.
+
+> **Wichtig:** Catenda AI Connect befindet sich im Early Access. Funktionen und Einrichtungsschritte ändern sich häufig, daher kann das, was auf dem Bildschirm erscheint, von diesem Artikel abweichen.
+
+> **Hinweis:** Dieser Artikel richtet sich an nicht angemeldete Leser. Links zu allen drei Ebenen dieses Themas stehen am Ende dieses Artikels.
+
+Viele Teams nutzen Claude, die KI-App von Anthropic, bereits zum Schreiben, Recherchieren und Analysieren. Catenda AI Connect bringt ihre Catenda-Hub-Projekte in genau dieses Claude. Fragen zu einem Projekt werden in einfacher Sprache gestellt und anhand der aktuellen model, Dokumente und Themen beantwortet. Wenn die Organisation Claude Änderungen erlaubt, werden die Ergebnisse außerdem als Themen in Catenda Hub erfasst.
+
+## 1. **Was es ist**
+
+Claude verbindet sich über den Catenda-Connector mit Catenda Hub. Der Connector verwendet MCP (das Model Context Protocol), einen offenen Standard, den Claude für die Verbindung mit anderen Systemen unterstützt.
+
+Teams arbeiten weiterhin in dem Claude, das sie kennen, und Catenda Hub bleibt die einzige Quelle für Projektinformationen. Alles, was Claude erstellt oder ändert, wird wie jede andere Koordinationsarbeit in Catenda Hub erfasst.
+
+So kann der Catenda-Connector in Claude aussehen, sobald er verbunden ist:
+
+![Der Catenda-Connector auf dem Tab „Yours“ der Seite „Connectors“, markiert als „Connected“](https://catenda.github.io/help-center-ops/images/zbsbf5va/01-what-it-is.png)
+
+## 2. **Wofür Teams es nutzen**
+
+### 2.1 **Fragen**
+
+Fragen werden anhand der aktuellen Projektdaten beantwortet, mit Quellenangaben. Zum Beispiel:
+
+```
+Was hat sich diese Woche im Projekt geändert und welche Themen sind überfällig?
+```
+
+### 2.2 **Prüfen**
+
+Themen, model und Dokumente werden anhand der Projektanforderungen geprüft. Sie können sich auf Lieferungen oder andere Aufgaben beziehen. Zum Beispiel:
+
+```
+Prüfe diese Lieferung anhand unseres BIM Execution Plan und liste auf, was nicht erfüllt ist.
+```
+
+### 2.3 **Delegieren**
+
+Strukturierte Routinearbeit wird als Entwürfe erledigt, die eine Person genehmigt. Zum Beispiel:
+
+```
+Wandle diese Besprechungsprotokolle in Themen um, jeweils mit einem Verantwortlichen und einer Frist.
+```
+
+## 3. **Anforderungen**
+
+### 3.1 **In einer Organisation**
+
+Eine Organisation nutzt Catenda AI Connect mit einem Claude Team- oder Enterprise-Tarif. Ein Owner dieser Claude-Organisation verwaltet Connectors für alle Mitglieder. Claude-Tarife werden bei Anthropic auf deren Website gekauft.
+
+### 3.2 **Mit einem persönlichen Konto**
+
+Catenda AI Connect funktioniert auch mit einem persönlichen Claude-Pro- oder Max-Konto. Ein persönliches Konto kann sich nur verbinden, wenn die Organisation Catenda nicht darum gebeten hat, Catenda AI Connect auf Benutzer mit der eigenen Domain zu beschränken. Ein persönliches Konto folgt den eigenen Claude-Einstellungen und nicht denen der Organisation. Deshalb sollte in der KI-Richtlinie der Organisation festgelegt werden, ob persönliche Konten für Arbeitsdaten verwendet werden dürfen.
+
+## 4. **Vorbereitung der Organisation**
+
+Einige Dinge entscheidet die Organisation einmal, bevor ein Team startet.
+
+### 4.1 **Ein Connector für alle**
+
+Ein Owner fügt den Catenda-Connector einmal zu Claude der Organisation hinzu. Danach steht er den Mitgliedern zur Verfügung, sodass niemand ihn selbst einrichten muss. Bei einem Enterprise-Tarif kann der Owner ihn auch nur bestimmten Gruppen zuweisen.
+
+## 5. **Zugriff und Kontrolle**
+
+Die Organisation entscheidet, was Claude in Catenda Hub tun darf, und jedes Mitglied behält seinen eigenen Zugriff.
+
+### 5.1 **Was Claude tun darf**
+
+Die Organisation legt fest, welche Arten von Aktionen Claude in Catenda Hub ausführen darf: Lesen, Schreiben oder Löschen. Jede Art kann erlaubt, auf Genehmigung vor der Ausführung gesetzt oder blockiert werden. Der Zugriff kann auch pro Funktion festgelegt werden, zum Beispiel damit Claude Themen erstellen, alles andere aber nur lesen darf. Eine Organisation, die nur Antworten möchte, kann Claude auf Lesen beschränken. Mitglieder können diese Einstellungen für sich selbst strenger machen.
+
+### 5.2 **Eigener Zugriff jedes Mitglieds**
+
+Jedes Mitglied meldet sich mit seinem eigenen Catenda-Konto am Connector an. Claude arbeitet dann genau mit den Zugriffsrechten, die dieses Mitglied in Catenda Hub hat. Die Projektberechtigungen gelten unverändert, und Zugriffsrechte bleiben an einem Ort verwaltet.
+
+### 5.3 **Zugriff auf Dokumente**
+
+Claude öffnet und liest ein Dokument in einem eigenen geschützten Arbeitsbereich. Dieser Arbeitsbereich erreicht nur die Internetadressen, die die Organisation erlaubt. Damit Claude Dokumente aus Catenda Hub lesen kann, erlaubt ein Owner in den Claude-Einstellungen der Organisation den Netzwerkzugriff auf Catenda.
+
+## 6. **Erste Schritte**
+
+Catenda AI Connect ist im Early Access verfügbar.
+
+Catenda AI Connect ist nicht nur für Organisationen gedacht, denen Projekte in Catenda Hub gehören. Eine Organisation, die zu den Projekten anderer Organisationen eingeladen wird, kann es ebenfalls erhalten. [Catenda AI Connect und Projektzugriff](https://support.catenda.com/de/articles/17778745-catenda-ai-connect-und-projektzugriff) beschreibt dies ausführlicher.
+
+Catenda AI Connect funktioniert auch mit anderen KI-Apps, wie in [Über Catenda AI Connect für Claude](https://support.catenda.com/de/articles/17778695-uber-catenda-ai-connect) beschrieben.
+
+Um Catenda AI Connect zu nutzen, kontaktieren Sie den Catenda-Vertrieb: [https://catenda.com/get-started](https://catenda.com/get-started) oder [sales@catenda.com](mailto:sales@catenda.com).
+
+> **Hinweis:** Catenda AI Connect for Claude wird auf drei Ebenen beschrieben. Info: dieser Artikel, für nicht angemeldete Leser. [Einführung](https://support.catenda.com/de/articles/18485783) _(für angemeldete Kunden, die AI Connect kennenlernen)_: wofür es gedacht ist. [Details](https://support.catenda.com/de/articles/17778825) _(für Kunden von AI Connect)_: wie es eingerichtet und verwendet wird. Um die Einführung zu öffnen, melden Sie sich unter [https://hub.catenda.com](https://hub.catenda.com) bei Catenda an und öffnen oder laden Sie dann eine Seite des Hilfecenters neu.
+
 # Über Catenda AI Connect für Gemini
 
 > Catenda AI Connect bringt Projektdaten aus Catenda Hub in Gemini. Wofür Teams es nutzen, was die Organisation vor dem Start benötigt und wie man beginnt.
@@ -21289,7 +21514,7 @@ Catenda AI Connect ist nicht nur für Organisationen gedacht, die Projekte in Ca
 
 Um Catenda AI Connect in Gemini zu nutzen, wenden Sie sich an den Vertrieb von Catenda: [https://catenda.com/get-started](https://catenda.com/get-started) oder [sales@catenda.com](mailto:sales@catenda.com).
 
-> **Hinweis:** Catenda AI Connect für Gemini wird auf drei Ebenen beschrieben. Über: dieser Artikel, für abgemeldete Leser. [Einführung](https://support.catenda.com/en/articles/18485781) _(für angemeldete Kunden, die AI Connect erkunden)_: wofür es gedacht ist. [Details](https://support.catenda.com/en/articles/18485784) _(für Kunden von AI Connect)_: wie es eingerichtet und verwendet wird. Um die Einführung zu öffnen, melden Sie sich unter [https://hub.catenda.com](https://hub.catenda.com) bei Catenda an und öffnen oder laden Sie dann eine Seite des Help Centers neu.
+> **Hinweis:** Catenda AI Connect für Gemini wird auf drei Ebenen beschrieben. Über: dieser Artikel, für abgemeldete Leser. [Einführung](https://support.catenda.com/de/articles/18485781) _(für angemeldete Kunden, die AI Connect erkunden)_: wofür es gedacht ist. [Details](https://support.catenda.com/de/articles/18485784) _(für Kunden von AI Connect)_: wie es eingerichtet und verwendet wird. Um die Einführung zu öffnen, melden Sie sich unter [https://hub.catenda.com](https://hub.catenda.com) bei Catenda an und öffnen oder laden Sie dann eine Seite des Help Centers neu.
 
 # Über Catenda AI Connect für Microsoft Copilot
 
@@ -22334,6 +22559,104 @@ Durch die Verwendung von Catendas Document Preview-, Kommentierungs- und PDF-Ver
 
 Kommentierungen werden direkt auf den relevanten Dokumenten vorgenommen und bieten einen präzisen visuellen Kontext, der viel klarer ist als nur Textbeschreibungen. Alle Beteiligten, vom Designbüro bis zum Feld, schauen sich dieselben Informationen an.
 
+# Die Catenda SharePoint-App durch eine Sicherheitsprüfung erhalten
+
+> Branche: Öffentlicher Gebäudebau. Persona: Maren, digitale Beraterin bei einem kommunalen Bauunternehmen.
+
+## 1. **Die Ausgangslage**
+
+Maren ist digitale Beraterin bei einem kommunalen Bauunternehmen. Das Unternehmen ist eines von mehreren Unternehmen im Besitz der Kommune. Jedes davon hat eine eigene Microsoft-365-Umgebung mit eigenem SharePoint und eigener Microsoft Entra ID. Die IT-Organisation der Kommune verwaltet all diese Umgebungen und wendet für alle denselben Sicherheitsstandard an.
+
+### 1.1 **Beteiligte Personen**
+
+Sverre ist Projektmanager bei Marens Unternehmen. Er besitzt die SharePoint-Site seines Schulprojekts und verwaltet dieses Projekt gemeinsam mit Maren in Catenda Hub. Samira ist IT-Spezialistin bei Marens Unternehmen. Olav ist Sicherheitsspezialist bei der IT-Organisation der Kommune. Linh arbeitet dort ebenfalls als SharePoint-Administrator der Umgebung von Marens Unternehmen.
+
+### 1.2 **Herausforderung**
+
+Sverres Team erstellt seine Dokumente in SharePoint und teilt sie mit den Auftragnehmern in Catenda Hub. Die Catenda SharePoint-App fügt den Dokumentbibliotheken einer SharePoint-Site eine Schaltfläche **Publish to Catenda** hinzu sowie Catenda-Webparts zu ihren Seiten. Die App wird für die gesamte Microsoft-365-Umgebung des Unternehmens aktiviert, nicht für eine einzelne Site. Das Unternehmen entscheidet dies nicht selbst: Die IT-Organisation der Kommune führt eine Sicherheitsanalyse durch, bevor sie eine App in einer der von ihr verwalteten Umgebungen aktiviert. Das dauert, und sie beginnt mit einer Anfrage des Unternehmens. Deren erste Frage lautet, wer was tun darf, sobald die App aktiviert ist.
+
+### 1.3 **Ziel**
+
+Maren braucht eine Anfrage, die diese Frage beantwortet, damit die Sicherheitsanalyse beginnen kann. Die Anfrage muss zeigen, wer die App aktivieren kann, wer sie einer Site hinzufügen kann und wer sie verwenden kann.
+
+## 2. **So arbeitet Maren mit der Catenda SharePoint-App**
+
+Drei getrennte Kontrollen bestimmen, was mit der App geschieht, und jede hat ihren eigenen Verantwortlichen.
+
+### 2.1 **Sverre fragt Maren**
+
+Sverre, der Projektmanager, möchte die Schaltfläche **Publish to Catenda** auf der Site seines Projekts. Als Site-Besitzer fügt er Apps seiner Site selbst hinzu, aber die Catenda SharePoint-App wird dort noch nicht angeboten. Maren kümmert sich um alles, was das Unternehmen rund um Catenda organisiert, also fragt er sie.
+
+### 2.2 **Maren ordnet die drei Kontrollen zu**
+
+Maren liest nach, wie die App [für eine SharePoint-Umgebung aktiviert wird](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app) und wie ein Administrator [einschränkt, wer sie verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann). Sie notiert die drei Kontrollen für die Anfrage.
+
+**Die App aktivieren** Die App wird im SharePoint admin center für die Umgebung des Unternehmens aktiviert. Ihr [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) wird dort ebenfalls genehmigt, durch einen Application Administrator oder Global Administrator. Die Rolle SharePoint Administrator kann von einer Sicherheitsgruppe [übernommen werden](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#sharepoint-administrator), sodass die IT-Organisation genau festlegt, wer Apps aktivieren darf. _Erforderlicher Zugriff:_ SharePoint Administrator oder Global Administrator
+
+**Die App einer Site hinzufügen** Sobald die App aktiviert ist, fügt ein Site-Besitzer sie seiner eigenen Site hinzu. Die Schaltfläche **Publish to Catenda** erscheint dann in den Dokumentbibliotheken dieser Site. Jeder Site-Besitzer in der Umgebung des Unternehmens kann das tun. _Erforderlicher Zugriff:_ Site-Besitzer oder Site-Sammlungsadministrator auf der SharePoint-Site
+
+**Die App verwenden** Microsoft Entra ID entscheidet, wer die App verwenden kann. Wenn **Assignment required** aktiviert ist, melden sich nur die Benutzer und Gruppen an, die der App **Catenda SharePoint** zugewiesen sind, und zwar über sie. Dies gilt für die Schaltfläche und für die Webparts auf jeder Site, der die App hinzugefügt wurde. Alle anderen werden bei der Anmeldung mit dem Fehler `AADSTS50105` abgewiesen, auch dort, wo die Schaltfläche angezeigt wird. Für sie werden keine Kontodaten an Catenda weitergegeben, und nichts wird mit einem Catenda-Konto verknüpft. _Erforderlicher Zugriff:_ Global Administrator oder Cloud Application Administrator
+
+Die dritte Kontrolle ist für Maren am wichtigsten. Jeder Site-Besitzer im Unternehmen kann die App einer Site hinzufügen, und die Personen auf dieser Site können sie erst verwenden, wenn die IT-Organisation sie zugewiesen hat.
+
+### 2.3 **Samira stellt die Anfrage**
+
+Eine Anfrage an die IT-Organisation der Kommune kommt vom eigenen IT-Team des Unternehmens. Daher bringt Maren ihre Notizen zu Samira, der IT-Spezialistin. Samira macht daraus eine Anfrage mit vier Teilen:
+
+- Aktivieren Sie die Catenda SharePoint-App mit **Only enable this app**, damit sie einen Standort nur dann erreicht, wenn der Site-Besitzer sie hinzufügt.
+- Genehmigen Sie den API-Zugriff der App.
+- Legen Sie **Assignment required** für die **Catenda SharePoint**-App in Microsoft Entra ID fest.
+- Weisen Sie eine Sicherheitsgruppe zu, die mit einer kleinen Testgruppe aus Sverres Projekt beginnt.
+
+Die Anfrage beschreibt auch, wie die Gruppe wächst: Zuerst testen einige wenige Personen, danach wird das restliche Projektteam von Sverre hinzugefügt, und andere Projekte folgen. Samira fügt die Links zu den Artikeln hinzu, die Maren verwendet hat, und bittet darum, dass die Sicherheitsanalyse beginnt.
+
+### 2.4 **Olav prüft die Anfrage**
+
+Olav, der Sicherheitsspezialist, prüft die Anfrage im Rahmen der Sicherheitsanalyse. Er hält [fest, welche Konten Catenda erreichen](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#which-accounts-reach-catenda), und was gesendet wird:
+
+- Die App arbeitet mit der Identität der Person, die sie verwendet.
+- Zum Veröffentlichen meldet sie die Person mit ihrem Microsoft-Arbeitskonto an und sucht das Catenda-Konto mit derselben E-Mail-Adresse.
+- Die Person gewährt der App einmalig Zugriff auf ihr eigenes Catenda-Konto.
+- Eine veröffentlichte Datei wird in einer einseitigen Übertragung von SharePoint nach Catenda übertragen.
+
+Er stellt außerdem fest, dass jede Kontrolle einen Eigentümer hat. Der SharePoint-Administrator aktiviert die App, ein Site-Besitzer fügt sie einer Website hinzu, und Microsoft Entra ID führt die Liste der Personen, die sie verwenden. Olav, der Sicherheitsspezialist, genehmigt die Anfrage unter der Bedingung, dass **Assignment required** aktiviert bleibt.
+
+### 2.5 **Linh konfiguriert die App**
+
+Linh, der SharePoint-Administrator, aktiviert die App im SharePoint admin center mit **Only enable this app**. _Erforderlicher Zugriff:_ SharePoint Administrator oder Global Administrator
+
+Der [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) der App wird im selben Admin-Center genehmigt. _Erforderlicher Zugriff:_ Application Administrator oder Global Administrator
+
+Linh öffnet die **Catenda SharePoint**-App in Microsoft Entra ID und [aktiviert die Zuweisungspflicht](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#require-assignment): Linh setzt **Assignment required?** auf **Yes** und weist die Sicherheitsgruppe für Sverres Projekt zu. _Erforderlicher Zugriff:_ Global Administrator oder Cloud Application Administrator
+
+Sverre, der Projektmanager, Maren und ein Dokumentenverantwortlicher sind die ersten Mitglieder der Gruppe.
+
+### 2.6 **Sverre fügt die App hinzu und veröffentlicht**
+
+Sverre, der Projektmanager, [fügt die App zur Website seines Projekts hinzu](https://support.catenda.com/de/articles/9453368-catendasp-app-hinzufugen-und-entfernen). Die Schaltfläche **Publish to Catenda** wird nun in den Bibliotheken der Website angezeigt.
+
+Er wählt eine Datei aus, klickt auf **Publish to Catenda** und meldet sich mit seinem Arbeitskonto an. Beim ersten Mal gewährt er der App Zugriff auf sein Catenda-Konto. Anschließend wählt er in Catenda Hub das Projekt, die Bibliothek und den Ordner aus und [veröffentlicht die Datei](https://support.catenda.com/de/articles/8396496-catenda-sharepoint-anwendung#publishing-the-file).
+
+### 2.7 **Eine kleine Gruppe testet zuerst**
+
+In den ersten Wochen sind die drei Personen in der Sicherheitsgruppe die Einzigen, die veröffentlichen. Sie veröffentlichen in die Ordner, die sie täglich verwenden, und prüfen, ob jede Datei als neues Dokument oder als neue Revision in Catenda Hub ankommt.
+
+Die anderen Personen auf der Website sehen die Schaltfläche ebenfalls. Für sie endet der Klick mit dem Fehler `AADSTS50105`, und Sverre, der Projektmanager, teilt ihnen mit, dass die App noch getestet wird.
+
+### 2.8 **Die Gruppe wächst**
+
+Nach dem Test bittet Samira, die IT-Spezialistin, Linh, den SharePoint-Administrator, [den Rest des Projektteams von Sverre](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#add-users-and-groups) zur Gruppe hinzuzufügen. Sonst ändert sich nichts: Die App ist bereits aktiviert, und sie ist bereits auf der Website. Wenn ein anderes Projekt die Schaltfläche möchte, werden seine Personen auf dieselbe Weise hinzugefügt, und sein Site-Besitzer fügt die App hinzu.
+
+## 3. **Warum es mit getrennten Kontrollen funktioniert**
+
+Jede Kontrolle beantwortet eine Frage der Sicherheitsanalyse, und jede hat einen Eigentümer. Die Rolle SharePoint Administrator entscheidet, wer die App für die Umgebung aktiviert. Site-Besitzer entscheiden, wo die Schaltfläche angezeigt wird. Die Zuweisung in Microsoft Entra ID entscheidet, wer die App verwendet und welches Konto mit Catenda verbunden ist.
+
+Die letzte Kontrolle liegt bei der IT-Organisation. Die App für die Umgebung des Unternehmens zu aktivieren, gewährt daher genau den Personen Zugriff, die die IT-Organisation zugewiesen hat.
+
+## 4. **Das Ergebnis**
+
+Die IT-Organisation der Kommune hat die App mit einer Sicherheitsgruppe in der Umgebung des Unternehmens aktiviert, mit drei Personen getestet und dann für das gesamte Projektteam von Sverre geöffnet. Das Team von Sverre veröffentlicht mit der Schaltfläche **Publish to Catenda** von SharePoint nach Catenda Hub. Das nächste Projekt, das die Schaltfläche möchte, bittet darum, dass seine Personen zur Gruppe hinzugefügt werden, und sein Site-Besitzer fügt die App hinzu.
+
 # Dokumentprüfung im Genehmigungsworkflow
 
 Dieser Artikel wurde durch Abfragen unseres KI-Supportagenten generiert. Die am unteren Ende bereitgestellte Aufforderung kann verwendet werden, um Ihre eigene, aktualisierte Version dieses Anwendungsfalls zu generieren, da sich die Supportartikel, auf denen die KI trainiert wurde, im Laufe der Zeit ändern.
@@ -22755,6 +23078,90 @@ Ihr Ziel ist, dass die von Ihnen eingereichten Dokumente mit der geringsten Anza
 ### 7.5 **Anreiz**
 
 Wenn Sie einen Fehler in einem Dokument machen, werden reale Konsequenzen aus dem Fehler entstehen. Die falschen Materialien werden verwendet oder etwas wird rückwärts gebaut. Durch Ihre Dokumente kommunizieren Sie mit den Projektmitgliedern, aber sie verstehen Sie nicht immer. Wenn Sie die Dokumente nicht so gestalten, dass alle Parteien sie leicht verstehen, entstehen Verzögerungen im Projekt. Der Erfolg der anderen Beteiligten des Projekts hängt davon ab, wie gut Sie die Projektdokumente entworfen haben. Wenn Sie sie nicht gut entwerfen, ist es wahrscheinlich, dass viele Menschen die Konsequenzen für Fehler in Dokumenten tragen werden, die letztendlich von Ihnen entworfen wurden. Alles im Projekt kann irgendwie auf Sie zurückgeführt werden.
+
+# Office 365-Bearbeitung für ein Unternehmen und seine Projektpartner
+
+> Branche: Öffentliche Bauprojekte. Persona: Astrid, Digital Lead bei einem öffentlichen Bauherrn.
+
+## 1. **Die Ausgangssituation**
+
+Astrid ist Digital Lead bei einem öffentlichen Bauherrn, der seine Bauprojekte in Catenda Hub abwickelt. Kolleginnen und Kollegen wenden sich mit ihren Fragen zu Catenda an sie, und wenn etwas mit der IT-Abteilung geklärt werden muss, spricht sie für sie.
+
+### 1.1 **Beteiligte Personen**
+
+Astrid arbeitet mit Emil zusammen, dem Microsoft 365-Administrator in der IT-Abteilung des Unternehmens. Camille ist Architektin bei einem Planungsbüro, das zu einem der Projekte des Unternehmens eingeladen wurde.
+
+### 1.2 **Herausforderung**
+
+Word-, Excel- und PowerPoint-Dateien in Catenda Hub lassen sich im Browser mit den Office-Apps im Web bearbeiten. Jeder Benutzer meldet sich beim ersten Bearbeiten mit seinem Microsoft 365-Arbeitskonto an. Wenn Astrids Kolleginnen und Kollegen es ausprobieren, zeigt Microsoft ihnen **Administratorgenehmigung erforderlich** an. In ihrer Organisation muss ein Administrator eine App genehmigen, bevor Personen sie verwenden können. Camille, die Architektin, sieht dieselbe Meldung, obwohl sie sich mit dem Arbeitskonto ihres eigenen Büros anmeldet.
+
+### 1.3 **Ziel**
+
+Astrid möchte, dass alle in ihrem Unternehmen Office-Dateien in Catenda Hub bearbeiten können, ohne einzeln Zugriff anzufragen. Außerdem möchte sie Camille, der Architektin, und den anderen eingeladenen Unternehmen sagen, was sie bei ihren eigenen IT-Teams anfragen sollen.
+
+## 2. **Wie Astrid mit der Office 365-Bearbeitung arbeitet**
+
+Die App, die die Dateien zum Bearbeiten öffnet, heißt **Catenda Hub Office Integration**. Jede Organisation legt in Microsoft Entra ID fest, wie weit sie die App für die eigenen Personen zulässt.
+
+### 2.1 **Anfrage an die IT-Abteilung**
+
+Astrid schreibt an Emil, den Microsoft 365-Administrator. Sie geht vom [Text aus, den ein Benutzer an das IT-Team senden kann](https://support.catenda.com/de/articles/18706835-fehlerbehebung-fur-office-365-bearbeitung-in-catenda#text-to-send-to-the-it-team), und bittet um Freigabe für alle Benutzer im Unternehmen statt nur für sich selbst. Ihre Anfrage nennt die App, ihren Herausgeber und die angeforderten Berechtigungen. Außerdem führt sie die drei Möglichkeiten auf, wie eine Organisation die App zulassen kann:
+
+- Ein Administrator genehmigt die App für alle in der Organisation.
+- Jeder Benutzer genehmigt die App selbst beim ersten Bearbeiten.
+- Ein Administrator lässt die App nur für bestimmte Benutzer oder Sicherheitsgruppen zu.
+
+### 2.2 **Emil richtet die App für eine Testgruppe ein**
+
+Emil, der Microsoft 365-Administrator, prüft zuerst [, worauf die App zugreifen kann](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#what-the-app-can-access). Der Herausgeber ist **Catenda AS** mit dem Häkchen für verifizierte Herausgeber von Microsoft. Die App fordert zwei delegierte Berechtigungen an: `User.Read`, um den Benutzer anzumelden und sein Profil zu lesen, und `offline_access`, um die Bearbeitungssitzung aufrechtzuerhalten. Die Microsoft-Anmeldung dient nur dazu, die Identität des Benutzers zu bestätigen und festzustellen, ob er eine Lizenz mit Bearbeitungsrechten besitzt. Die Dateien bleiben in Catenda Hub.
+
+Da die App nur wenig verlangt, entscheidet Emil, dass am Ende alle im Unternehmen sie erhalten. Zuerst möchte er sie aber mit wenigen Personen testen.
+
+Zwei Einstellungen der App machen das möglich. Die Genehmigung regelt die Berechtigungen für die gesamte Organisation, sodass niemand sie bestätigen muss. Die Zuweisung regelt, wer bearbeiten darf. Die Genehmigung kommt zuerst, weil die App im Microsoft Entra Admin Center erst nach der Genehmigung aufgeführt wird. Emil erledigt beides in einem Zug, sodass die App von Anfang an auf die Testgruppe beschränkt ist. _Erforderliche Zugriffsrechte:_ Globaler Administrator oder Cloud-Anwendungsadministrator
+
+Nachdem er sich mit seinem Administratorkonto bei Catenda Hub angemeldet hat, öffnet er eine Word-Datei zum Bearbeiten. Im Dialog **Angeforderte Berechtigungen** wählt er **Im Namen Ihrer Organisation zustimmen** und klickt auf **Akzeptieren**. Damit [genehmigt er die App für die gesamte Organisation](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#approve-for-the-whole-organization).
+
+Diese Genehmigung allein erlaubt jedem lizenzierten Benutzer im Unternehmen das Bearbeiten. Deshalb [beschränkt er die App sofort auf eine Sicherheitsgruppe](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#limit-to-specific-users-or-groups). Er setzt **Zuweisung erforderlich?** auf **Ja** bei der App und weist eine Sicherheitsgruppe zu. Die Gruppe enthält Astrid und das Team eines Projekts.
+
+### 2.3 **Die Testgruppe bearbeitet**
+
+Zwei Wochen lang bearbeitet nur diese Gruppe Office-Dateien in Catenda Hub. Eine Kollegin oder ein Kollege außerhalb der Gruppe sieht den Fehler `AADSTS50105`, und Astrid teilt ihnen mit, dass die App noch getestet wird.
+
+Der Test zeigt einen Punkt, der noch zu klären ist: die Lizenzen. Jeder Benutzer, der bearbeitet, besitzt eine Microsoft 365-Business-Lizenz, die [die Bearbeitung in den Office-Apps im Web umfasst](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#requirements). Mit einer anderen Lizenz wird eine Datei schreibgeschützt geöffnet. Emil, der Microsoft 365-Administrator, prüft vor dem nächsten Schritt, welche Lizenzen die Projektmitarbeitenden des Unternehmens besitzen.
+
+### 2.4 **Emil öffnet die App für alle**
+
+Nach dem Test setzt Emil, der Microsoft 365-Administrator, **Zuweisung erforderlich?** wieder auf **Nein**. Die Genehmigung ist bereits vorhanden. Ab dann kann jeder im Unternehmen mit einer Lizenz zur Bearbeitung direkt bearbeiten. Astrid informiert ihre Kolleginnen und Kollegen darüber und teilt mit, was die Testgruppe erfahren hat.
+
+### 2.5 **Camille fragt, was sie ihrem IT-Team sagen soll**
+
+Camille, die Architektin, sieht nach dem Öffnen der App für alle im Unternehmen von Astrid weiterhin **Administratorgenehmigung erforderlich**. Sie fragt Astrid, was ihr Büro tun muss.
+
+Astrid erklärt, dass sich jede Person mit dem Arbeitskonto ihrer eigenen Organisation bei Microsoft anmeldet. Die Genehmigung für Camille erfolgt daher in der Microsoft Entra ID ihres eigenen Büros, wie bei allen [Personen aus anderen Organisationen](https://support.catenda.com/de/articles/18706834-catenda-und-microsoft-entra-id#people-from-other-organizations). Emils Genehmigung gilt nur für das Unternehmen von Astrid.
+
+Astrid erzählt ihr anschließend, wie ihr eigenes Unternehmen es eingerichtet hat und warum. Die IT-Abteilung hat die App für die gesamte Organisation genehmigt, weil die App nur verlangt, den Benutzer anzumelden und sein Profil zu lesen, und danach niemand Zugriff anfragen muss. Zuerst wurde mit einem Projektteam über eine Sicherheitsgruppe getestet, danach wurde die App für alle geöffnet. Das Büro von Camille kann dasselbe tun oder eine der beiden anderen Möglichkeiten wählen.
+
+**Benutzer genehmigen die App selbst** Wenn das Büro [Benutzern erlaubt, Apps](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#let-users-approve-it-themselves) von verifizierten Herausgebern zu genehmigen, klickt jede Person beim ersten Bearbeiten auf **Akzeptieren**. Der Administrator des Büros kann dann [sehen, wer die App genehmigt hat](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#see-who-has-approved-the-app), was zeigt, wer sie nutzt und wer eine Lizenz mit Bearbeitungsrechten benötigt.
+
+**Bestimmte Benutzer oder Gruppen** Der Administrator [beschränkt die App auf bestimmte Benutzer oder eine Sicherheitsgruppe](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#limit-to-specific-users-or-groups). Nur diese Personen können bearbeiten, und eine neue Person erhält Zugriff, indem sie der Gruppe hinzugefügt wird.
+
+Astrid sendet Camille den Link zu [den Schritten für ein IT-Team](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen), damit sie ihn weitergeben kann.
+
+### 2.6 **Die eigene Einrichtung von Camilles Büro**
+
+Camille, die Architektin, leitet den Link und Astrids Erklärung an das IT-Team ihres Büros weiter. Nur einige Mitarbeitende des Büros besitzen eine Lizenz, die die Bearbeitung in den Office-Apps im Web umfasst. Das IT-Team lässt Benutzer die App selbst genehmigen. Nach den ersten Wochen zeigt der Tab **Benutzerzustimmung** der App, welche Personen sie genehmigt haben. Das IT-Team nutzt diese Liste, um festzulegen, wer eine Lizenz zur Bearbeitung erhält.
+
+### 2.7 **Das Projektteam bearbeitet in Catenda Hub**
+
+Camille, die Architektin, öffnet die Raumliste, eine Excel-Datei, im Projekt in Catenda Hub und bearbeitet sie im Browser. Kolleginnen und Kollegen von Astrid aktualisieren die Besprechungsprotokolle auf dieselbe Weise. Die Dateien bleiben in Catenda Hub, sodass sie nicht mehr heruntergeladen, bearbeitet und erneut hochgeladen werden müssen.
+
+## 3. **Warum es mit Microsoft Entra ID funktioniert**
+
+Jede Organisation entscheidet für ihre eigenen Personen an einem Ort, den ihr IT-Team bereits verwaltet. Ein Unternehmen, das andere Unternehmen zu seinen Projekten einlädt, überlässt deren Konten diesen selbst. Die drei Möglichkeiten, die App zuzulassen, erlauben einem IT-Team zu wählen, wie viel Kontrolle es behalten möchte: eine Genehmigung für alle, eine Genehmigung pro Benutzer oder eine Liste mit Benutzern und Gruppen.
+
+## 4. **Das Ergebnis**
+
+Alle im Unternehmen von Astrid bearbeiten Word-, Excel- und PowerPoint-Dateien in Catenda Hub, ohne Zugriff anzufragen. Der Test mit einem Projektteam hat die Lizenzfragen geklärt, bevor das ganze Unternehmen startete. Das Büro von Camille hat seine eigene Einrichtung, gewählt von seinem eigenen IT-Team, und weiß, wer die App nutzt. Wenn ein neues Unternehmen einem Projekt beitritt, schickt Astrid ihm dieselbe Erklärung und denselben Link.
 
 # Verwaltung der Clash-Koordination im großen Maßstab
 
@@ -23589,7 +23996,7 @@ Dies sind die Microsoft-Rollen, die die Catenda-Apps verwalten:
 
 ## 5. **Sicherheitsgruppen**
 
-Eine Sicherheitsgruppe gewährt einem gesamten Team mit einem Schritt Zugriff auf eine Catenda-App oder eine Administratorrolle. Alle Stellen, an denen eine Gruppe mit Catenda verwendet werden kann, sind unter [Entra ID-Sicherheitsgruppen mit Catenda verwenden](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda) beschrieben.
+Eine Sicherheitsgruppe gewährt einem gesamten Team mit einem Schritt Zugriff auf eine Catenda-App oder eine Administratorrolle. Alle Stellen, an denen eine Gruppe mit Catenda verwendet werden kann, sind unter [Entra ID-Sicherheitsgruppen mit Catenda verwenden](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden) beschrieben.
 
 ## 6. **Zugriff prüfen**
 
@@ -23620,7 +24027,7 @@ Wenn die Genehmigungen für eine Catenda-App entfernt wurden, sehen Benutzer ern
 
 **Catenda Hub Office-Integration** Wie unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#approve-for-the-whole-organization) beschrieben erneut genehmigt.
 
-**Catenda SharePoint** Der SharePoint-Administrator genehmigt den API-Zugriff erneut, wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
+**Catenda SharePoint** Ein Anwendungsadministrator oder Globaler Administrator genehmigt den API-Zugriff erneut, wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
 
 **Benutzer und Gruppen** Wenn eine App eine Zuweisung erfordert und Benutzer daraus entfernt wurden, werden sie wie unter [Benutzer und Gruppen hinzufügen](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#add-users-and-groups) beschrieben wieder hinzugefügt.
 
@@ -23883,6 +24290,82 @@ Wenn ein Gerät sowohl eine dedizierte GPU als auch eine in die CPU integrierte 
 ## 2. **Monitoreinstellung**
 
 Es wird empfohlen, die Standardauflösungs- und Aktualisierungsfrequenz-Einstellungen für jeden der für das Betriebssystem verfügbaren Monitore zu konfigurieren.
+
+# Entra-ID-Sicherheitsgruppen mit Catenda verwenden
+
+> Hier erfahren Sie an einer Stelle, wie Microsoft-Entra-ID-Sicherheitsgruppen festlegen, wer Catendas Microsoft-Integrationen nutzen kann, und wer die Administratorrollen innehat, mit denen diese verwaltet werden.
+
+Eine Sicherheitsgruppe in Microsoft Entra ID fasst Personen unter einem Namen zusammen. Eine Gruppe wird bei Catenda auf zwei Arten verwendet. Sie kann einer Catenda-App zugewiesen werden, sodass ihre Mitglieder diese App nutzen können. Sie kann außerdem eine Administratorrolle innehaben, sodass ihre Mitglieder die Apps verwalten können. Zugriff gewähren bedeutet danach nur noch, die Person zur Gruppe hinzuzufügen. Dieser Artikel richtet sich an den Microsoft-365-Administrator der Organisation.
+
+## 1. **Eine Sicherheitsgruppe erstellen**
+
+_Erforderlicher Zugriff:_ Groups Administrator, User Administrator oder Global Administrator
+
+Melden Sie sich beim [Microsoft Entra admin center](https://entra.microsoft.com) an. Gehen Sie zu **Gruppen** > **Alle Gruppen** und klicken Sie auf **Neue Gruppe**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/01-a-group-for-an-app.png)
+
+Legen Sie den **Gruppentyp** auf **Security** fest. Geben Sie einen **Gruppennamen** und eine **Gruppenbeschreibung** ein, z. B. `Catenda SharePoint users`. Fügen Sie unter **Mitglieder** die Benutzer hinzu.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/02-a-group-for-an-app.png)
+
+Klicken Sie auf **Erstellen**.
+
+Eine Gruppe kann ihre Mitglieder manuell aufnehmen oder sie automatisch anhand einer Regel aktualisieren, bei der **Membership type** auf **Dynamic User** gesetzt ist. Dynamische Gruppen benötigen eine Microsoft-Entra-ID-P1-Lizenz.
+
+## 2. **Gruppen für Catenda-Apps**
+
+Eine einer Catenda-App zugewiesene Gruppe legt fest, wer diese App nutzen kann. Es handelt sich um eine normale Sicherheitsgruppe, die wie unter [Eine Sicherheitsgruppe erstellen](#create-a-security-group) beschrieben angelegt wird.
+
+### 2.1 **Catenda SharePoint**
+
+Die App **Catenda SharePoint** fügt SharePoint die Schaltfläche **Publish to Catenda** und die Catenda-Webparts hinzu. Ein Website-Besitzer fügt sie seiner Website hinzu, danach wird die Schaltfläche für alle Personen auf dieser Website angezeigt. Zum Veröffentlichen meldet sich eine Person mit ihrem Arbeitskonto an, und die App findet ihr Catenda-Konto über dieselbe E-Mail-Adresse.
+
+Ist **Assignment required** aktiviert, können sich nur Personen anmelden, die der App zugewiesen sind, direkt oder über eine Gruppe, in der sie Mitglied sind. Alle anderen sehen beim Klicken auf **Publish to Catenda** den Fehler `AADSTS50105`, und ihr Arbeitskonto wird nicht an Catenda weitergegeben. Eine der App zugewiesene Sicherheitsgruppe hält den Aufwand gering: Personen, die veröffentlichen müssen, werden einfach der Gruppe hinzugefügt. Die Schritte sind unter [Die Nutzung der Catenda-SharePoint-App einschränken](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#require-assignment) beschrieben.
+
+### 2.2 **SharePoint-Bibliothek**
+
+Eine [SharePoint-Bibliothek](https://support.catenda.com/de/articles/5744548-sharepoint-bibliothek) zeigt einen SharePoint-Ordner in einem Catenda-Hub-Projekt an. Die Verbindung erfolgt über die App **Bimsync Sharepoint Library** oder **Bimsync Sharepoint Library (Restricted access)** mit [eingeschränktem SharePoint-Zugriff](https://support.catenda.com/de/articles/5744548-sharepoint-bibliothek#restricted-sharepoint-access), der für Enterprise-Kunden verfügbar ist. Eine dieser App zugewiesene Gruppe legt fest, wer Catenda Zugriff gewähren darf, wenn eine SharePoint-Bibliothek hinzugefügt wird. Die Schritte sind dieselben wie bei [Catenda SharePoint](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann#require-assignment), nur in der Bibliotheks-App.
+
+### 2.3 **Office-365-Bearbeitung**
+
+Eine der App **Catenda Hub Office Integration** zugewiesene Gruppe legt fest, wer Word-, Excel- und PowerPoint-Dateien in Catenda Hub bearbeiten kann. Die Schritte sind unter [Auf bestimmte Benutzer oder Gruppen beschränken](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#limit-to-specific-users-or-groups) beschrieben.
+
+### 2.4 **Catenda-Agent in Copilot**
+
+Gruppen legen fest, wer Agenten in Copilot Studio erstellen kann, wer den Agenten testen kann, bevor er im Unternehmensspeicher veröffentlicht wird, und wer ihn anschließend installieren kann. Wo die einzelnen Gruppen ausgewählt werden, ist unter [Wo die Gruppen verwendet werden](https://support.catenda.com/de/articles/18706831-rollen-und-gruppen-fur-einen-catenda-agenten-in-copilot#where-the-groups-are-used) beschrieben.
+
+## 3. **Gruppen für Administratorrollen**
+
+Eine Administratorrolle, etwa SharePoint-Administrator oder KI-Administrator, kann einer Gruppe statt einzelnen Personen zugewiesen werden. Jedes Mitglied der Gruppe hat dann die Rolle. _Erforderlicher Zugriff:_ Privileged Role Administrator oder Global Administrator
+
+### 3.1 **Eine Rolle einer Gruppe zuweisen**
+
+Eine Gruppe, die eine Rolle innehaben soll, wird bei der Erstellung rollenzuweisbar gemacht:
+
+1. Erstellen Sie die Gruppe wie unter [Eine Sicherheitsgruppe erstellen](#create-a-security-group) beschrieben.
+1. Legen Sie vor dem Klicken auf **Erstellen** die Option **Microsoft Entra-Rollen können der Gruppe zugewiesen werden** auf **Ja** fest.
+
+Anschließend wird der Gruppe die Rolle zugewiesen:
+
+1. Gehen Sie zu **Rollen und Administratoren** > **Microsoft Entra ID-Rollen**, suchen Sie nach der Rolle und öffnen Sie sie.
+1. Klicken Sie auf **Zuweisungen hinzufügen**, wählen Sie die Gruppe aus und klicken Sie auf **Hinzufügen**.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/wrfd8vp6/03-a-group-for-an-administrator-role.png)
+
+Die Einstellung wird bei der Erstellung der Gruppe gewählt und bleibt bei der Gruppe. Mitglieder einer rollenzuweisbaren Gruppe werden manuell hinzugefügt. Rollenzuweisbare Gruppen benötigen eine Microsoft-Entra-ID-P1-Lizenz.
+
+### 3.2 **SharePoint-Administrator**
+
+Mitglieder einer Gruppe, der die Rolle **SharePoint-Administrator** zugewiesen ist, können die Catenda SharePoint-App aktivieren. Der [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) der App wird von einem Anwendungsadministrator oder globalen Administrator genehmigt. Wie die App aktiviert wird, ist unter [Aktivieren der Catenda SharePoint-App](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app) beschrieben.
+
+### 3.3 **Cloud-Anwendungsadministrator**
+
+Mitglieder einer Gruppe, der die Rolle **Cloud-Anwendungsadministrator** zugewiesen ist, können Apps von verifizierten Herausgebern, wie Catenda, genehmigen und festlegen, wer sie verwenden darf. Dies betrifft sowohl die Catenda Hub Office-Integration als auch die Catenda SharePoint-App in Entra ID. Wie die Office-Integration genehmigt wird, ist unter [Für die gesamte Organisation genehmigen](https://support.catenda.com/de/articles/18706833-office-365-bearbeitung-in-catenda-zulassen#approve-for-the-whole-organization) beschrieben.
+
+### 3.4 **KI-Administrator**
+
+Mitglieder einer Gruppe, der die Rolle **KI-Administrator** zugewiesen ist, können einen Catenda-Agenten im Unternehmensspeicher veröffentlichen und dessen Updates genehmigen. Die Rolle wird unter [Im Unternehmensspeicher veröffentlichen](https://support.catenda.com/de/articles/18706831-rollen-und-gruppen-fur-einen-catenda-agenten-in-copilot#publish-to-the-company-store) beschrieben.
 
 # Exportieren aller Projektdaten
 
@@ -24305,6 +24788,7 @@ Benutzer, die auf Catenda Hub hinter einer Firewall, einem Proxy oder einem ande
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
+    - `apps.catenda.com`<br>Diese Subdomain muss in der Firewall freigegeben werden, damit die [Catenda-App-Plattform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) genutzt werden kann, die Apps hostet, die zusammen mit Catenda Hub funktionieren.
   - `*.*.catenda.com`
 
 Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine Probleme mit weiteren Subdomänen wie `*.*.*.catenda.com` haben, aber falls doch, könnte es einfacher sein, alles von `catenda.com` zuzulassen
@@ -24351,7 +24835,7 @@ Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine 
   - Tekla-Plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Für Solibri, das Themen und Dokumente synchronisiert<br>Andere [Plugins und Integrationen, die Themen oder Dokumente synchronisieren](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen) können diese ebenfalls benötigen.
+- Für Solibri, das Themen und Dokumente synchronisiert<br>Andere [Plugins und Integrationen, die Themen oder Dokumente synchronisieren](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen), können diese ebenfalls benötigen.
   - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Themen über BCF und Dokumente über OpenCDE.
   - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Auswahl von Dokumenten, wodurch Catenda Hub im Browser geöffnet wird.
   - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Themen, für Verbindungen, die mit der älteren Adresse eingerichtet wurden.
@@ -24361,7 +24845,7 @@ Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine 
 
 ### 3.1 **Port 80**
 
-Dieser Port ist optional, wird aber für das beste Benutzererlebnis im Browser empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die eine Anfrage an Port 80 senden, werden auf die entsprechende verschlüsselte Anfrage an Port 443 umgeleitet.
+Dieser Port ist optional, wird aber für das beste Nutzungserlebnis im Browser empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die eine Anfrage an Port 80 senden, werden auf die entsprechende verschlüsselte Anfrage an Port 443 umgeleitet.
 
 ### 3.2 **Port 443**
 
@@ -25462,7 +25946,7 @@ Catenda Hub bietet mehrere Möglichkeiten zum Herunterladen von Projektdaten, di
 
 ## 1. **Was es ist**
 
-Catenda Data Export bewahrt eine Kopie der Dokumente, Modelle und Themen eines Projekts in dem Speicher auf, den die Organisation kontrolliert. Es wird nach einem Zeitplan oder einmalig ausgeführt, ohne dass jemand Dateien manuell herunterlädt.
+Catenda Data Export speichert eine Kopie der Dokumente, Modelle und Themen eines Projekts in einem Speicher, den die Organisation kontrolliert. Es läuft nach einem Zeitplan oder einmalig, ohne dass jemand Dateien manuell herunterladen muss. Es wird in einer eigenen App auf der [Catenda-App-Plattform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) verwendet.
 
 ## 2. **Projektbesitzer und Teilnehmer**
 
@@ -25478,9 +25962,9 @@ Eine Organisation, die an Projekten anderer Organisationen beteiligt ist, kann C
 
 ## 3. **Erste Schritte**
 
-Wenn Sie es nutzen möchten, wenden Sie sich an den Catenda-Vertrieb, um mit einem ersten Projekt zu beginnen: [https://catenda.com/get-started](https://catenda.com/get-started) oder [sales@catenda.com](mailto:sales@catenda.com).
+Um es zu nutzen, wenden Sie sich an den Catenda-Vertrieb wegen des Einstiegs mit einem ersten Projekt: [https://catenda.com/get-started](https://catenda.com/get-started) oder [sales@catenda.com](mailto:sales@catenda.com).
 
-> **Hinweis:** Catenda Data Export wird auf drei Ebenen beschrieben. Über: dieser Artikel, für nicht angemeldete Leser. [Einführung](https://support.catenda.com/de/articles/17779027) _(für angemeldete Kunden, die Data Export erkunden)_: wozu es dient. [Details](https://support.catenda.com/de/articles/17779052) _(für Data Export-Kunden)_: wie es eingerichtet und verwendet wird. Um die Einführung zu öffnen, melden Sie sich unter [https://hub.catenda.com](https://hub.catenda.com) bei Catenda an und öffnen oder laden Sie dann eine Seite des Help Center neu.
+> **Hinweis:** Catenda Data Export wird auf drei Ebenen beschrieben. Über: dieser Artikel für nicht angemeldete Leser. [Einführung](https://support.catenda.com/de/articles/17779027) _(für angemeldete Kunden, die Data Export erkunden)_: wofür es gedacht ist. [Details](https://support.catenda.com/de/articles/17779052) _(für Data Export-Kunden)_: wie es eingerichtet und verwendet wird. Um die Einführung zu öffnen, melden Sie sich unter [https://hub.catenda.com](https://hub.catenda.com) bei Catenda an und öffnen oder laden Sie dann eine Seite des Hilfecenters neu.
 
 # 3D-Messaktualisierung!
 
@@ -29438,7 +29922,7 @@ Klicken Sie auf "Heruntergeladene Dateien anzeigen", um den Speicherort der heru
 
 > Was zu prüfen ist, wenn „Publish to Catenda“ in SharePoint fehlt, nichts bewirkt oder mit AADSTS50105 endet, sowie ein Text für das IT-Team der Organisation.
 
-**Publish to Catenda** funktioniert, sobald vier Voraussetzungen erfüllt sind. Der SharePoint-Administrator hat die App aktiviert und ihren API-Zugriff genehmigt. Ein Websiteinhaber hat die App zur Website hinzugefügt. In Microsoft Entra ID ist der Benutzer zur Nutzung der App berechtigt. Beim ersten Mal verbindet außerdem jeder Benutzer sein eigenes Catenda-Konto.
+**Publish to Catenda** funktioniert, sobald vier Voraussetzungen erfüllt sind. Der SharePoint-Administrator hat die App aktiviert und deren API-Zugriff genehmigt. Ein Websiteinhaber hat die App zur Website hinzugefügt. In Microsoft Entra ID darf der Benutzer die App verwenden. Beim ersten Mal verbindet außerdem jeder Benutzer sein eigenes Catenda-Konto.
 
 ## 1. **Probleme**
 
@@ -29448,7 +29932,7 @@ Die App ist noch nicht zur Website hinzugefügt oder wird gerade installiert. Ei
 
 ### 1.2 **Publish to Catenda wird angezeigt, verbindet sich aber nicht**
 
-Der API-Zugriff für die App wurde nicht genehmigt. Die Schaltfläche und das Webpart werden dann angezeigt, aber es können keine Daten mit Catenda ausgetauscht werden. Ein SharePoint-Administrator genehmigt den Zugriff wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
+Der API-Zugriff für die App wurde nicht genehmigt. Die Schaltfläche und das Webpart werden dann angezeigt, aber es können keine Daten mit Catenda ausgetauscht werden. Ein Application Administrator oder Global Administrator genehmigt ihn wie unter [API-Zugriff](https://support.catenda.com/de/articles/9419749-aktivierung-der-catenda-sharepoint-app#api-access) beschrieben.
 
 ### 1.3 **AADSTS50105**
 

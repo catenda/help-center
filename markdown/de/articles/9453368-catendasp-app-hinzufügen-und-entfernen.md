@@ -44,7 +44,7 @@ Unmittelbar nach dem Hinzufügen der Catenda SharePoint-App wird sie als ausgegr
 
 ## 3. **Was Sie das IT-Team fragen sollten**
 
-Durch das Hinzufügen der App zu einer Website wird die Schaltfläche **In Catenda veröffentlichen** angezeigt. Damit die Schaltfläche funktioniert, muss die IT-Abteilung der Organisation außerdem den API-Zugriff der App genehmigt und den Benutzern der Website die Nutzung der App in Microsoft Entra ID erlaubt haben. Am schnellsten geht dies über eine Sicherheitsgruppe für die Benutzer der Website, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben. Einen Text zum Senden an das IT-Team finden Sie unter [Text zum Senden an das IT-Team](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app#text-to-send-to-the-it-team).
+Durch das Hinzufügen der App zu einer Website wird die Schaltfläche **In Catenda veröffentlichen** angezeigt. Damit die Schaltfläche funktioniert, muss die IT-Abteilung der Organisation außerdem den API-Zugriff der App genehmigt und den Benutzern der Website die Nutzung der App in Microsoft Entra ID erlaubt haben. Am schnellsten geht dies über eine Sicherheitsgruppe für die Benutzer der Website, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#catenda-sharepoint) beschrieben. Einen Text zum Senden an das IT-Team finden Sie unter [Text zum Senden an das IT-Team](https://support.catenda.com/de/articles/18706839-fehlerbehebung-fur-die-catenda-sharepoint-app#text-to-send-to-the-it-team).
 
 ## 4. **App entfernen**
 

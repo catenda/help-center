@@ -32,14 +32,18 @@ Konfigurieren Sie die Einstellungen Ihres Projekts oder Kontos
 - [Kontenschaltflächen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670260-kontenschaltflächen.md)
 - [Kontobenachrichtigungseinstellungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8272435-kontobenachrichtigungseinstellungen.md)
 - [Kontoseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6880968-kontoseite.md)
+- [MFA-Optionen für eine Organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18730931-x2swj1kp.md)
 - [Mitglieder und Teams-Seite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670291-mitglieder-und-teams-seite.md)
 - [Mitgliedseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8228836-mitgliedseite.md)
 - [Multi-Faktor-Authentifizierung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4969891-multi-faktor-authentifizierung.md): Beschreibt, wie Sie MFA auf Ihrem Konto einrichten
 - [Navigationsmenü - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7338516-navigationsmenü-catenda-site.md)
 - [Neue Mitglieder zum Projekt einladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670247-neue-mitglieder-zum-projekt-einladen.md)
+- [Option „Dokument-Download-Titel“](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18730928-bz0rm16f.md)
 - [Organisation und Projekteinrichtung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13653804-organisation-und-projekteinrichtung.md)
+- [Organisationsdomains](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18730929-akxkbshr.md)
 - [Organisationsoptionen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8224886-organisationsoptionen.md)
 - [Organisationsprofilseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8497478-organisationsprofilseite.md)
+- [Organisationsrollen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18730930-46kfzsrv.md)
 - [Organisationsseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8281910-organisationsseite.md)
 - [Organisationstypen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13653807-organisationstypen.md)
 - [Projektmitgliedschaften - Organisationswerkzeug](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9003642-projektmitgliedschaften-organisationswerkzeug.md)
@@ -102,6 +106,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Catenda SharePoint Application - Webpart](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/10538168-catenda-sharepoint-application-webpart.md)
 - [Catenda SharePoint-Anwendung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8396496-catenda-sharepoint-anwendung.md)
 - [Catenda Tekla Plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6549656-catenda-tekla-plugin.md): Verbinden Sie Catenda Hub und Tekla
+- [Catenda-App-Plattform](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/new-4hx8vfem-4hx8vfem.md): Die Catenda-App-Plattform stellt Apps bereit, die zusammen mit Catenda Hub funktionieren. Dieser Artikel beschreibt die Startseite, die Kopfleiste, die Liste der Apps und die erneute Anmeldung nach Inaktivität.
 - [CatendaSP-App hinzufügen und entfernen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9453368-catendasp-app-hinzufügen-und-entfernen.md)
 - [Checklisten innerhalb von Problemen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/5036461-checkliste-in-aufgaben.md): Eine einfache Möglichkeit, den Fortschritt auf der Website zu verfolgen.
 - [Dashboard - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7213817-dashboard-catenda-site.md)
@@ -283,6 +288,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Ändern des Namens Ihres Projekts](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670256-ändern-des-namens-ihres-projekts.md)
 - [Über Catenda AI Connect](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/17778695-3abb6spn.md): Catenda AI Connect verbindet die KI, die eine Organisation bereits nutzt, wie Claude, Microsoft Copilot, ChatGPT oder Gemini, mit den Catenda-Hub-Projekten, an denen sie beteiligt ist. Was es ist, wie es funktioniert und wie man beginnt.
 - [Über Catenda AI Connect für ChatGPT](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18485787-gmt6wpsx.md): Catenda AI Connect bringt Projektdaten aus Catenda Hub in ChatGPT. Hier erfahren Sie, wofür Teams es verwenden, was eine Organisation vor dem Start prüft und wie Sie loslegen.
+- [Über Catenda AI Connect für Claude](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18485792-zbsbf5va.md): Mit Catenda AI Connect für Claude können Teams Claude zu ihren Catenda-Hub-Projekten befragen, Projektdaten prüfen und Routinearbeiten übergeben. Was es ist, was eine Organisation vorbereitet und wie der Einstieg funktioniert.
 - [Über Catenda AI Connect für Gemini](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18485789-qcm4t9m5.md): Catenda AI Connect bringt Projektdaten aus Catenda Hub in Gemini. Wofür Teams es nutzen, was die Organisation vor dem Start benötigt und wie man beginnt.
 - [Über Catenda AI Connect für Microsoft Copilot](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18485785-dvhm7pka.md): Catenda AI Connect bringt Projektdaten aus Catenda Hub über einen Agenten in Microsoft 365 Copilot und Teams. Wofür Teams es nutzen, was eine Organisation einrichtet und wie Sie beginnen, erfahren Sie hier.
 - [Über Catenda Desktop Connector für Systemimages](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/17778686-v0ka4j3n.md): Eine Version des Catenda Desktop Connector für Organisationen, die Software in einem Betriebssystem-Image installieren, die angefordert werden kann.
@@ -323,10 +329,12 @@ Kurze Videos
 - [Anwendungsfälle zur Benennungsrevision](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/15886912-anwendungsfälle-zur-benennungsrevision.md): Entdecken Sie reale Beispiele für Revisionsbenennungen. Erfahren Sie, wie Teams Platz und Lesbarkeit ausbalancieren – mit Versionsfolgen, Statusabbildung und kompakten YYMMDD- oder klaren YYYYMMDD-Präfixen für die chronologische Sortierung.
 - [Design-Koordination und Problemlösung - Krankenhaus](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12320207-digitale-designkoordination-und-problemlösung-für-ein-krankenhausprojekt.md): Branche: Gesundheitswesen-Konstruktion / BIM (Building Information Modeling). Persona: David, BIM-Koordinator bei einem großen Generalunternehmer.
 - [Designüberprüfung und Änderungsaufträge bei einem Hochhaus](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12323690-design-review-und-änderungsaufträge-in-einem-hochhausprojekt.md): Branche: Gewerblicher Hochbau. Persona: Maria, eine Projektarchitektin in einem großen Unternehmen.
+- [Die Catenda SharePoint-App durch eine Sicherheitsprüfung erhalten](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18730184-05g5trwc.md): Branche: Öffentlicher Gebäudebau. Persona: Maren, digitale Beraterin bei einem kommunalen Bauunternehmen.
 - [Dokumentprüfung im Genehmigungsworkflow](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12628468-dokumentprüfung-im-genehmigungsworkflow.md)
 - [Endgültige Freigabeentscheidungen leicht gemacht](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12629484-endgültige-freigabeentscheidungen-leicht-gemacht.md)
 - [Genehmigungen als Administrator verwalten](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12620829-genehmigungen-als-administrator-verwalten.md)
 - [Genehmigungen einreichen und verwalten: Leitfaden für Verfasser](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12627979-genehmigungen-einreichen-und-verwalten-leitfaden-für-verfasser.md)
+- [Office 365-Bearbeitung für ein Unternehmen und seine Projektpartner](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18730183-j3hv27fe.md): Branche: Öffentliche Bauprojekte. Persona: Astrid, Digital Lead bei einem öffentlichen Bauherrn.
 - [Verwaltung der Clash-Koordination im großen Maßstab](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13845605-verwaltung-der-clash-koordination-im-großen-maßstab.md)
 - [Wöchentliche Clash-Berichte](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13847707-wöchentliche-clash-berichte.md)
 
@@ -349,6 +357,7 @@ FAQ zu Catenda
 - [Einen Benutzer Zugriff auf einen einzelnen Ordner gewähren](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8009637-einen-benutzer-zugriff-auf-einen-einzelnen-ordner-gewähren.md)
 - [Empfehlung für Anwendungssoftware](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13927149-empfehlung-für-anwendungssoftware.md)
 - [Empfehlung für Systemsoftware](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13927605-empfehlung-für-systemsoftware.md)
+- [Entra-ID-Sicherheitsgruppen mit Catenda verwenden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706836-wrfd8vp6.md): Hier erfahren Sie an einer Stelle, wie Microsoft-Entra-ID-Sicherheitsgruppen festlegen, wer Catendas Microsoft-Integrationen nutzen kann, und wer die Administratorrollen innehat, mit denen diese verwaltet werden.
 - [Exportieren aller Projektdaten](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7946690-exportieren-aller-projektdaten.md): Überblick über Exportmethoden für Projektdaten, Dokumente, Modelle und Topics in Catenda Hub. Optionen: Desktop Connector-Synchronisierung, PDF/A-Berichte, Prüfung von Zugriffsberechtigungen und automatische Cloud-Backups zu AWS S3 oder Azure Blob.
 - [Filterergebnisse begrenzen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8551755-filterergebnisse-begrenzen.md)
 - [Hardwareempfehlung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6921941-systemanforderungen-und-optimierung.md): Finden Sie empfohlene Hardwarespezifikationen und Optimierungstipps für das beste Erlebnis mit Catenda Hub.

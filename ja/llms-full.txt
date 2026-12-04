@@ -673,6 +673,48 @@ _メンバー_ - デフォルトメンバーは、デフォルトでほとんど
 
 この設定はメンバー設定を上書きするため、ユーザーメンバーページでこのユーザーが通常のメンバーとして表示されている場合でも、プロジェクト内では管理者である可能性があることに注意してください。
 
+# ドキュメントのダウンロードタイトルオプション
+
+ドキュメントダウンロードタイトルオプションは、ダウンロードしたファイルに付けられるファイル名を決定します。ファイルに[リビジョン名](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム#h_01e7f2d654)を維持させるか、Catenda内のドキュメント名を使用させるかを選択できます。これは命名規則と組み合わせて使用する場合や、同じ名前のドキュメントを毎回新しいリビジョン番号で保存せず上書きする場合に便利です。
+
+このオプションは新しいプロジェクトのデフォルト設定の一つです。組織がこの設定を変更した場合、その変更は以降に作成されたプロジェクトにのみ適用されます。既存のプロジェクトは、現在の設定をそのまま維持します。
+
+## 1. **オプション**
+
+**例:**プロジェクトの名前は _testproject._ です。二つのファイルがそれぞれ二つのリビジョンでアップロードされています: _test01.pdf_ と _test02.pdf_ その後、ドキュメントの名前が _changed01.pdf_ と _changed02.pdf_ に変更されます
+
+**オプション:**以下のオプションは、これら二つのファイルをダウンロードするときの名前を決定します。
+
+**リビジョンファイル名** \<Revision name>.\<Extension> _test01.pdf_ および _test02.pdf_
+
+**ドキュメントタイトル** \<Document name>.\<Extension> _changed01.pdf_ および _changed02.pdf_
+
+**リビジョン番号付きドキュメントタイトル** \<Document name>\<Revision number>.\<Extension> _changed01.pdf #2_ および _changed02.pdf #2_
+
+**ドキュメントタイトルとリビジョン番号を含むプロジェクトタイトル** \<Project name>\<Document name>\<Revision number>.\<Extension> _testproject changed01.pdf #2_ および _testproject changed02.pdf #2_
+
+## 2. **オプションが適用される場所**
+
+このオプションは、単一ファイルをダウンロードする場合と、複数ファイルを一度にダウンロードする場合に適用されます。ドキュメントセクションからダウンロードするドキュメントと、モデルセクションからダウンロードするモデルに適用されます。また、コレクションページで**コレクションをダウンロード**をクリックした場合にも適用されます。
+
+## 3. **オプションの例外**
+
+一部のダウンロードでは、このオプションは無視されます。
+
+**パブリックリンク**コレクションをパブリックリンクで共有すると、リンクを開いた人はCatenda Transferページからダウンロードします。ダウンロードされたファイルは、常にリビジョン名のままです。
+
+**注釈ツールバー**ドキュメントプレビューの注釈ツールバーにあるアクションメニューからダウンロードすると、オプションの設定にかかわらず、ファイルは常にリビジョン名になります。同じメニューで**名前を付けて保存**を選択すると、任意のファイル名を入力できます。
+
+## 4. **オプションの課題**
+
+同じ組織内の二つのプロジェクトで、同じファイルに異なる名前が付けられる場合があります。このオプションは新しいプロジェクトのデフォルトに過ぎないため、オプションを変更する前に作成されたプロジェクトは、古い設定を維持します。
+
+同じドキュメントでも、ダウンロード元によって異なる名前が付く場合があります。注釈ツールバーとパブリックリンクは常にリビジョン名を使用しますが、その他のダウンロードはオプションに従います。
+
+ドキュメント名を使用するオプションを選択した場合、ファイル名はCatenda内のドキュメント名に依存します。新しいリビジョンがアップロードされ、ドキュメント名が更新されていない場合、ダウンロードしたファイルにはリビジョン名に含まれていた情報が欠落することがあります。このため、一部の組織では**リビジョンファイル名**オプションを維持しています。
+
+**リビジョンファイル名**オプションを使用すると、不明確な名前でアップロードされたファイルは、ダウンロード時にもその名前を維持します。
+
 # ナビゲーションメニュー - Catenda Site
 
 メニューの外側の暗い領域をタップしてこのメニューを閉じることができます。メニューの上部またはメニュー内の他の場所から下にドラッグしてメニューを閉じることもできます
@@ -1447,25 +1489,7 @@ _必要なアクセス:_ プロジェクト設定ページで[新規メンバー
 
 ## 1. **ユーザータイプ**
 
-組織ユーザーには2つのタイプがあります。
-
-### 1.1 **組織オーナー**
-
-オーナーは組織を管理する人です。オーナーグループは少数に保つ必要があります。通常は1人または2人です。組織内のアクティブなプロジェクトの数に関連したコストが発生する可能性があるためです。
-
-組織オーナーは以下にアクセスできます:
-
-- 組織ツール
-- ご利用のプランで許可されている限りプロジェクトを作成できます。
-- 他の所有している組織にプロジェクトを移動します。<br>これにより、新しいプロジェクトを作成するためのスポットが解放されます。
-
-> **注:** 組織オーナーはCatendaにより設定されます。組織オーナーを追加/削除したい場合は、ご担当の方から当社サポートまでお問い合わせください。喜んでお手伝いさせていただきます。
-
-### 1.2 **組織メンバー**
-
-メンバーは、オーナーが通常この組織内のプロジェクトに出入りさせる人のアカウントです。メンバーを追加するには、このページの右上にある「ドメインから追加」ボタンを使用します。組織オーナーは、組織メンバーに対して以下の操作を行うことができます:
-
-- メールで招待することなくプロジェクトに組織メンバーを追加する
+組織ユーザーには二種類あります：組織オーナーと組織メンバーです。[各組織ロールでできること](https://support.catenda.com/ja/articles/18730930-組織の役割)の詳細はこちらをご覧ください。
 
 ## 2. **トップボタン**
 
@@ -1475,7 +1499,7 @@ Catendaにドメインを登録している場合は、このボタンが表示�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/03-add-from-domain.png)
 
-ドメインを登録するリクエストは、プロフィール画像の横にある黒いチャットボタンからサポートに連絡するか、[support@catenda.com](mailto:support@catenda.com)にメールを送信してリクエストできます。このボタンをクリックすると、ドメインから追加ダイアログが開きます。
+プロフィール写真の右側にある黒いチャットボタンからサポートに連絡するか、[support@catenda.com](mailto:support@catenda.com) にメールを送信して、ドメインの登録をリクエストできます。このボタンをクリックすると Add from domain ダイアログが開きます
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/04-add-from-domain.png)
 
@@ -1503,13 +1527,13 @@ _オーナー_ - 組織のオーナー _メンバー_ - 組織メンバー
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/06-add-to-projects.png)
 
-**プロジェクトを選択** ユーザーを追加したいプロジェクトを選択してください
+**プロジェクトを選択**ユーザーを追加したいプロジェクトを選択してください
 
-**プロジェクトロールを選択** これらのプロジェクトで彼らが持つロールを選択してください
+**プロジェクトロールを選択**これらのプロジェクトで彼らが持つロールを選択してください
 
-**ユーザーを選択** メールで招待することなく、選択したプロジェクトにユーザーを追加する前にユーザーを追加または削除してください。組織のメンバーであるユーザーのみがこのように追加できます。その他のユーザーはメールで招待される必要があります。
+**ユーザーを選択**メールで招待することなく、選択したプロジェクトにユーザーを追加する前にユーザーを追加または削除してください。組織のメンバーであるユーザーのみがこのように追加できます。その他のユーザーはメールで招待される必要があります。
 
-**メールで招待** プロジェクトの一部である必要なくメールでユーザーを招待します。これらのユーザーは、プロジェクト管理者がプロジェクト招待ページ経由で招待する場合と同じように、送信されたメール内の招待リンクをクリックする必要があります。
+**メールで招待**プロジェクトの一部である必要なくメールでユーザーを招待します。これらのユーザーは、プロジェクト管理者がプロジェクト招待ページ経由で招待する場合と同じように、送信されたメール内の招待リンクをクリックする必要があります。
 
 ### 4.2 **メンバーを削除**
 
@@ -1519,7 +1543,7 @@ _オーナー_ - 組織のオーナー _メンバー_ - 組織メンバー
 
 ここでは、組織に属するユーザーのリストが表示されます。
 
-> **注:** これらは、組織に属するプロジェクトに含まれるすべてのユーザーではありません。プロジェクトに含まれるユーザーは[プロジェクトメンバーシップページ](https://support.catenda.com/ja/articles/9003642-プロジェクトメンバー-組織ツール)で確認できます。
+> **注:** ここに表示されるのは、組織に属するプロジェクトのすべてのユーザーではありません。プロジェクトに参加しているユーザーは、[プロジェクトメンバーページ](https://support.catenda.com/ja/articles/9003642-プロジェクトメンバー-組織ツール)で確認できます。
 
 ### 5.1 **チェックボックス**
 
@@ -1721,7 +1745,31 @@ Catenda HubでコードをMFAから削除した後、コードは接続したア
 
 現在、Catenda Hubは23の言語で利用可能です：
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_02ffa1fefc"><b>UIエレメント名</b></h3></td><td style="background-color: #e3e7fa80; width: 213px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_338fb7ec1d"><b>言語名</b></h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2e7b8a4441"><b>国名</b></h3></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>英語</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>英語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>イギリス、USA</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Deutsch</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドイツ語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ドイツ、オーストリア</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>español España</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スペイン語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スペイン</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>català Espanya</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>カタルーニャ語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スペイン</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>français France</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>フランス語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>フランス</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hrvatski Hrvatska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>クロアチア語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>クロアチア</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Bahasa Indonesia Indonesia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>インドネシア語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>インドネシア</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>日本語 日本</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>日本語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>日本</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>norsk bokmål</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ノルウェー語ボークモール</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ノルウェー</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>nynorsk Noreg</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ノルウェー語ニーノシク</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ノルウェー</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nederlands Nederland</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オランダ語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>オランダ</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>polski Polska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ポーランド語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ポーランド</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ไทย ไทย</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>タイ語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>タイ</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>português Brasil</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ポルトガル語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ブラジル</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>română România</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ルーマニア語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ルーマニア</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>slovenščina Slovenija</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スロベニア語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スロベニア</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>svenska Sverige</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スウェーデン語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>スウェーデン</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>magyar Magyarország</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ハンガリー語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ハンガリー</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>italiano Italia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>イタリア語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>イタリア</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lietuvių Lietuva</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>リトアニア語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>リトアニア</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Tiếng Việt Việt Nam</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ベトナム語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ベトナム</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>简体中文</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>簡体字中国語</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>中国</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>繁体中文</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>繁体字中国語</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>中国</p></td></tr></tbody></table></div>
+| UI要素名                      | 言語名          | 国名          |
+| -------------------------- | ------------ | ----------- |
+| 英語                         | 英語           | イングランド、アメリカ |
+| Deutsch                    | ドイツ語         | ドイツ、オーストリア  |
+| español España             | スペイン語        | スペイン        |
+| català Espanya             | カタルーニャ語      | スペイン        |
+| français France            | フランス語        | フランス        |
+| hrvatski Hrvatska          | クロアチア語       | クロアチア       |
+| Bahasa Indonesia Indonesia | インドネシア語      | インドネシア      |
+| 日本語 日本                     | 日本語          | 日本          |
+| norsk bokmål               | ノルウェー語ブークモール | ノルウェー       |
+| nynorsk Noreg              | ノルウェー語ニーノシュク | ノルウェー       |
+| Nederlands Nederland       | オランダ語        | オランダ        |
+| polski Polska              | ポーランド語       | ポーランド       |
+| ไทย ไทย                    | タイ語          | タイ          |
+| português Brasil           | ポルトガル語       | ブラジル        |
+| română România             | ルーマニア語       | ルーマニア       |
+| slovenščina Slovenija      | スロベニア語       | スロベニア       |
+| svenska Sverige            | スウェーデン語      | スウェーデン      |
+| magyar Magyarország        | ハンガリー語       | ハンガリー       |
+| italiano Italia            | イタリア語        | イタリア        |
+| lietuvių Lietuva           | リトアニア語       | リトアニア       |
+| Tiếng Việt Việt Nam        | ベトナム語        | ベトナム        |
+| 简体中文                       | 簡体字中国語       | 中国          |
+| 繁体中文                       | 繁体字中国語       | 中国          |
 
 # 新しいプロジェクトを作成する
 
@@ -1889,6 +1937,52 @@ Catendaで積極的な建設プロジェクトを開始する場合、新しい�
 ### 2.3 **データ管理**
 
 認可されたボリュームベースのセットアップ内では、プロジェクトを低アクティビティレベルを想定した組織構成に遷移させることができます。これにより、継続的なデータ参照と特定のデータ取得やマイナーな更新などの不定期なメンテナンスタスクが可能になり、プライマリ組織を高強度コラボレーション向けに最適化された状態に保つことができます。これらの遷移の可用性と機能的制限は、アカウント設定の特定の条件に従うものです。
+
+# 組織のMFAオプション
+
+組織はCatendaによって設定され、そのオプションはCatendaサポートによってのみ変更されます。
+
+## 1. **すべてのユーザーにMFAを必須とする**
+
+エンタープライズのお客様は、プロジェクトに参加するユーザーに対するMFAの強制適用を依頼できます。このオプションを有効にすると、組織が所有するプロジェクトに参加するには、すべてのユーザーがMFAを設定している必要があります。プロジェクトのセキュリティは最も脆弱な箇所によって決まるため、複数の組織を持つ企業には、すべての組織でMFAを強制することが推奨されます。
+
+## 2. **内部SSOユーザーにはMFAは不要**
+
+このオプションは**すべてのユーザーにMFAを必須とする**と併せて設定されます。組織独自のドメインで[シングルサインオン（SSO）](https://support.catenda.com/ja/articles/18706830-シングルサインオン-sso)によりサインインするユーザーは、Catenda MFAをスキップし、組織独自のサインイン手順を使用します。そのサインインでMFAが必要かどうかは、組織独自のIDプロバイダーで設定されます。それ以外のユーザーは、組織のプロジェクトでCatenda MFAを引き続き使用します。
+
+## 3. **SSO以外のユーザーにMFAを必須とする**
+
+Catendaパスワードでサインインするユーザーは、組織のプロジェクトでCatenda MFAを使用します。SSOでサインインするユーザーは、Catenda MFAをスキップし、所属企業独自のサインイン手順を使用します。これは、組織独自のドメインのユーザーでも、他社のユーザーでも同様です。このオプションは、コンサルタントやリセラーなど、自社のSSOでサインインする他社の人員がプロジェクトに含まれる組織に適しています。このオプションを選択すると、組織はプロジェクトに招待する各社が、自社のIDプロバイダーでMFAを正しく設定していることを信頼することになります。それらの企業がMFAを必須とするかどうか、およびその方法は各社の判断に委ねられます。
+
+[どのMFAオプションがどの状況に適しているか](https://support.catenda.com/ja/articles/18706830-シングルサインオン-sso#sso-and-mfa)について詳しくは、こちらをご覧ください。
+
+# 組織のドメイン
+
+ドメインを組織に追加するようリクエストできます。ドメインが組織に登録されると、組織の[組織ツール](http://hub.catenda.com/orgs)内のユーザーページに「ドメインから追加」オプションが表示されます。これにより、[メール招待](https://support.catenda.com/ja/articles/4670319-メンバーを招待するにはどうすればよいですか)を経由せずに、組織のユーザーをプロジェクトに直接追加できます。組織内のユーザーが見つからない場合、そのユーザーはまだCatendaアカウントを作成しておらず、当社のシステムに登録されていない可能性が高いです。ドメインに属していてまだアカウントを持たないユーザーは、通常の方法で[招待](https://support.catenda.com/ja/articles/4670319-メンバーを招待するにはどうすればよいですか)され、プロジェクトに参加してアカウントを作成する必要があります。
+
+# 組織の役割
+
+ユーザーは組織のメンバーまたはオーナーとして追加できます。
+
+## 1. **組織オーナー**
+
+オーナーは組織を管理する人です。オーナーのグループは少人数に保つことが推奨されます（多くの場合1～2名）。プロジェクトは頻繁に移動する必要がないためです。プロジェクトを別の組織に移動すると、組織のプランに影響する場合があります。
+
+組織オーナーは、[組織ツール](http://hub.catenda.com/orgs)で組織の概要を確認でき、このツールでは次のことができます:
+
+- 所有する他の組織にプロジェクトを移動します。 <br>アーカイブは多くの場合、別の組織になります。 <br>プロジェクトを移動すると空きが生まれ、新しいプロジェクトを作成できるようになります。
+- プランで許可されている場合、組織内に新しいプロジェクトを作成します。
+- 組織が所有するプロジェクトを削除します。
+- 招待せずに、組織のメンバーをプロジェクトに追加します。
+- プロジェクトの参加者でなくても、組織のプロジェクトにユーザーを招待します。
+
+> **注:** 組織オーナーはCatendaによって設定されます。組織オーナーを追加または削除したい場合は、担当者からCatenda サポートにご連絡ください。喜んでお手伝いいたします。
+
+## 2. **組織メンバー**
+
+メンバーは、オーナーがこの組織内のプロジェクトに頻繁に追加・移動するアカウントです。組織のメンバー自身には違いは表示されません。メンバーシップは組織オーナー向けのものであり、オーナーがこれらのユーザーを組織のプロジェクトに追加したり、プロジェクト間で簡単に移動したりできるようにするためのものです。
+
+メンバーを追加するには、組織ツールの[ユーザーページ](https://support.catenda.com/ja/articles/8508311-ユーザーページ-組織ツール#add-from-domain)の右上にある**Add from domain**ボタンを使用します。組織オーナーは、メール招待なしで組織メンバーをプロジェクトに追加できます。
 
 # 組織オプション
 
@@ -6319,6 +6413,45 @@ _BlueBeam Revu_ BlueBeam Revu にプレースホルダーを配置してドキ�
 後処理メニューで、「隣接画像を結合」オプションを選択します。これは、画像が通常 2 つに分割されるため、それを再び組み合わせるためです。ページサイズがデフォルト オプションとして存在しない場合は、ここに独自のカスタム オプションを追加できます：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/c86kfdqw/14-document-history.png)
+
+# Catenda アプリプラットフォーム
+
+> Catenda アプリプラットフォームでは、Catenda Hub と連携して動作するアプリをホストしています。この記事では、ランディングページ、トップバー、アプリの一覧、非アクティブ後の再サインインについて説明します。
+
+Catenda アプリプラットフォームでは、Catenda Hub と連携して動作するアプリをホストしています。プラットフォームは [https://apps.catenda.com](https://apps.catenda.com) からアクセスできます。各アカウントには、それぞれ独自のアプリのセットが表示されます。サインイン後、ランディングページにユーザーへの挨拶が表示され、アカウントがアクセスできるアプリが表示されます。
+
+![Catenda アプリプラットフォームのランディングページ](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/01-catenda-app-platform.png)
+
+## 1. **トップバー**
+
+トップバーには、左から右に、アカウント、ユーザー、言語、**ログアウト**があります。
+
+**アカウント**ドロップダウンには、顧客アカウントが表示されます。プラットフォームには、この顧客アカウントがアクセスできるすべてのアプリが表示されます。
+
+**ユーザー**サインインしているユーザーの名前です。
+
+**言語**言語ピッカーでは、プラットフォームの言語を設定します。現在、プラットフォームは4つの言語で利用できます:
+
+| 言語名    | 国名          |
+| ------ | ----------- |
+| 英語     | イングランド、アメリカ |
+| ポーランド語 | ポーランド       |
+| ノルウェー語 | ノルウェー       |
+| デンマーク語 | デンマーク       |
+
+**ログアウト**ユーザーをプラットフォームからサインアウトします。
+
+## 2. **アプリ**
+
+左側のメニューには、**ホーム**と、アカウントがアクセスできるすべてのアプリが表示されます。同じアプリは、ランディングページの**マイアプリ**にも表示されます。いずれかの場所でアプリを選択すると、そのアプリが開きます。**ホーム**を選択すると、ランディングページに戻ります。
+
+Catenda Data Export は、アプリ **Project Export** として開きます。その設定方法については、[別の記事](https://support.catenda.com/ja/articles/17779052-catenda-data-export)をご覧ください _(Data Export のお客様向け)_。
+
+## 3. **非アクティブ後のサインアウト**
+
+プラットフォームは、一定期間操作がないとユーザーを自動的にサインアウトします。その後、ページに**セッションの有効期限切れ**が表示され、**ログイン**を選択するとサインインページが再び開きます。
+
+![ログインボタンが表示されたセッション有効期限切れページ](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/02-session-expired.png)
 
 # Catenda アーカイビング ポータルについて
 
@@ -22344,6 +22477,104 @@ SolibriからBCFレポートをインポートする場合、Sarahは正しい�
 
 あなたの成功は、手動データの再入力がゼロで契約milestoneに時間通りに到達することで測定されます。コンテキストで文書化されていない決定は、起こらなかった決定であることを知っています。あなたの目標は、プロジェクトの履歴に対する変更不可能な保険ポリシーとして機能する"clash-free"レポートを提供することです。
 
+# セキュリティレビューを経て Catenda SharePoint アプリを入手する
+
+> 業種：公共建築プロジェクト。ペルソナ：自治体建設会社のデジタルアドバイザー、Maren。
+
+## 1. **状況**
+
+Maren は自治体建設会社のデジタルアドバイザーです。同社は市が所有する複数の会社のひとつです。各社はそれぞれ独自の Microsoft 365 環境、SharePoint、Microsoft Entra ID を持っています。市の IT 組織はこれらすべての環境を管理し、同一のセキュリティ基準を適用しています。
+
+### 1.1 **関係者**
+
+Sverre は Maren の会社のプロジェクトマネージャーです。彼は自身の学校プロジェクトの SharePoint サイトを所有しており、Maren と共に Catenda Hub でそのプロジェクトを管理しています。Samira は Maren の会社の IT スペシャリストです。Olav は市の IT 組織のセキュリティスペシャリストです。Linh も同組織に所属し、Maren の会社の環境の SharePoint 管理者を務めています。
+
+### 1.2 **課題**
+
+Sverre のチームは SharePoint でドキュメントを作成し、Catenda Hub で請負業者と共有しています。Catenda SharePoint アプリは、SharePoint サイトのドキュメント ライブラリに **Publish to Catenda** ボタンを追加し、そのページに Catenda Web パーツを追加します。このアプリは、特定のサイトではなく、会社の Microsoft 365 環境全体に対して有効化されます。会社自身がこれを決めることはできません。市の IT 組織が、管理するいずれかの環境でアプリを有効にする前にセキュリティ分析を実施します。これには時間がかかり、会社からのリクエストから始まります。最初の質問は、アプリが有効になった後に誰が何をできるかです。
+
+### 1.3 **目標**
+
+Maren は、セキュリティ分析を開始できるよう、この質問に答えるリクエストを求めています。リクエストには、誰がアプリを有効にできるか、誰がサイトに追加できるか、誰が利用できるかを示す必要があります。
+
+## 2. **Maren による Catenda SharePoint アプリの扱い方**
+
+アプリで何が起こるかを決める三つの個別の管理があり、それぞれに独自の所有者がいます。
+
+### 2.1 **Sverre が Maren に依頼**
+
+プロジェクトマネージャーの Sverre は、自分のプロジェクトのサイトに **Publish to Catenda** ボタンを表示させたいと考えています。サイトオーナーとして、彼は自分のサイトにアプリを自分で追加しますが、Catenda SharePoint アプリはまだそこに表示されていません。Maren は会社が Catenda に関して手配する事項を担当しているため、彼は彼女に依頼します。
+
+### 2.2 **Maren が三つの管理を整理する**
+
+Maren は、SharePoint 環境で [アプリを有効にする方法](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする)と、管理者が [利用者を制限する方法](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する)を確認します。リクエストのために三つの管理を書き留めます。
+
+**アプリを有効にする**アプリは、会社の環境向けに SharePoint 管理センターで有効にします。[API アクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)も、Application Administrator または Global Administrator が同じ場所で承認します。SharePoint Administrator のロールは [セキュリティ グループに割り当てる](https://support.catenda.com/ja/articles/18706836-catenda-で-entra-id-セキュリティ-グループを使用する#sharepoint-administrator)ことができるため、IT 組織がアプリを有効にできる人を正確に決められます。_必要なアクセス権:_ SharePoint Administrator または Global Administrator
+
+**サイトへのアプリの追加**アプリを有効にした後、サイトオーナーが自分のサイトにアプリを追加します。その後、そのサイトのドキュメント ライブラリに **Publish to Catenda** ボタンが表示されます。会社の環境内のすべてのサイトオーナーがこれを行えます。_必要なアクセス権:_ SharePoint サイトのサイトオーナーまたはサイト コレクション管理者
+
+**アプリの利用** Microsoft Entra ID が、アプリを利用できる人を決定します。**Assignment required** が有効な場合、**Catenda SharePoint** アプリに割り当てられたユーザーとグループのみがこのアプリを通じてサインインできます。これはボタンと Web パーツの両方に適用され、アプリが追加されたすべてのサイトで有効です。それ以外の人はサインイン時に `AADSTS50105` エラーで止められます。ボタンが表示されている場合でも同様です。そうした人のアカウント情報は Catenda と共有されず、Catenda アカウントとも紐づけられません。_必要なアクセス権:_ Global Administrator または Cloud Application Administrator
+
+三つ目の管理は Maren にとって最も重要です。会社のどのサイトオーナーもサイトにアプリを追加できますが、そのサイトのユーザーは、IT 組織から割り当てられた後にのみアプリを利用できます。
+
+### 2.3 **Samira がリクエストを作成する**
+
+市の IT 組織へのリクエストは会社の IT チームから行われるため、Maren は自分のメモを IT スペシャリストの Samira に持参します。Samira はそれらを、四つの部分からなるリクエストにまとめます:
+
+- **Only enable this app**を使用してCatenda SharePointアプリをオンにし、サイトのオーナーがアプリを追加した場合にのみ、そのサイトでアプリが利用可能になるようにします。
+- アプリのAPIアクセスを承認します。
+- Microsoft Entra IDで**Catenda SharePoint**アプリの**Assignment required**を設定します。
+- セキュリティグループを一つ割り当てます。最初は、Sverreのプロジェクトの小規模なテストグループから始めます。
+
+申請書には、グループの拡大方法も記載されています。まず数名がテストを行い、その後Sverreのプロジェクトチームの残りのメンバーを追加し、他のプロジェクトも続きます。また、Marenが使用した記事のリンクを追加し、セキュリティ分析の開始を依頼します。
+
+### 2.4 **Olavが申請を評価します**
+
+セキュリティ専門家のOlavは、セキュリティ分析のために申請内容を確認します。彼は[どのアカウントがCatendaに到達するか](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#which-accounts-reach-catenda)、および何が送信されるかを記録します：
+
+- アプリは、それを使用する人自身のIDで動作します。
+- 公開時には、Microsoftの職場アカウントでユーザーをサインインさせ、同じメールアドレスを持つCatendaアカウントを検索します。
+- ユーザーは、自身のCatendaアカウントへのアプリのアクセスを一度許可します。
+- 公開されたファイルは、SharePointからCatendaへ一方向のトランザクションで送信されます。
+
+彼はまた、各コントロールに所有者が一人ずついることも確認します。SharePoint管理者がアプリをオンにし、サイトオーナーがサイトにアプリを追加し、Microsoft Entra IDがアプリを使用する人のリストを保持します。セキュリティ専門家のOlavは、**Assignment required**がオンのままであることを条件に申請を承認します。
+
+### 2.5 **Linhがアプリを構成します**
+
+SharePoint管理者のLinhは、SharePoint管理センターで**Only enable this app**を使用してアプリをオンにします。_必要なアクセス権:_ SharePoint Administrator または Global Administrator
+
+アプリの[API access](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)は、同じ管理センターで承認されます。_必要なアクセス権:_ Application Administrator または Global Administrator
+
+次に、Microsoft Entra IDで**Catenda SharePoint**アプリを開き、[割り当てを必須にします](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#require-assignment)。**Assignment required?**を**Yes**に設定し、Sverreのプロジェクトのセキュリティグループを割り当てます。_必要なアクセス権:_ Global Administrator または Cloud Application Administrator
+
+プロジェクトマネージャーのSverre、Maren、ドキュメント管理者一人が、グループの最初のメンバーです。
+
+### 2.6 **Sverreがアプリを追加して公開します**
+
+プロジェクトマネージャーのSverreは、[プロジェクトのサイトにアプリを追加します](https://support.catenda.com/ja/articles/9453368-catendasp-アプリの追加と削除)。サイトのドキュメントライブラリに**Publish to Catenda**ボタンが表示されるようになります。
+
+彼はファイルを選択し、**Publish to Catenda**をクリックして、職場アカウントでサインインします。初回は、自身のCatendaアカウントへのアプリのアクセスを許可します。次に、Catenda Hubでプロジェクト、ライブラリ、フォルダーを選択し、[ファイルを公開します](https://support.catenda.com/ja/articles/8396496-catenda-sharepoint-アプリケーション#publishing-the-file)。
+
+### 2.7 **小規模なグループが最初にテストします**
+
+最初の数週間は、セキュリティグループの三人のみがファイルを公開します。彼らは日常的に使用するフォルダーに公開し、各ファイルがCatenda Hubに新しいドキュメントまたは新しいリビジョンとして届くことを確認します。
+
+サイト上の他のユーザーにもボタンは表示されます。彼らがクリックすると、エラー`AADSTS50105`が表示されます。プロジェクトマネージャーのSverreは、アプリがまだテスト中であることを彼らに伝えます。
+
+### 2.8 **グループが拡大します**
+
+テスト後、ITスペシャリストのSamiraは、SharePoint管理者のLinhに、[Sverreのプロジェクトチームの残りのメンバーを追加](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#add-users-and-groups)するよう依頼します。それ以外は変更ありません。アプリはすでにオンになっており、サイトにもすでに追加されています。別のプロジェクトがボタンを必要とする場合、そのメンバーも同様に追加され、サイトオーナーがアプリを追加します。
+
+## 3. **分離されたコントロールで機能する理由**
+
+各コントロールはセキュリティ分析の一つの質問に答えており、それぞれに所有者が一人ずついます。SharePoint Administratorロールは、環境でアプリをオンにする人を決定します。サイトオーナーは、ボタンが表示される場所を決定します。Microsoft Entra IDでの割り当ては、アプリを使用する人、およびCatendaに接続されるアカウントを決定します。
+
+最後のコントロールはIT組織が管理します。したがって、会社の環境でアプリをオンにすると、IT組織が割り当てた正確なユーザーのみがアクセスできるようになります。
+
+## 4. **結果**
+
+自治体のIT組織は、一つのセキュリティグループで会社の環境のアプリをオンにし、三人でテストしたうえで、Sverreのプロジェクトチーム全体に開放しました。Sverreのチームは、**Publish to Catenda**ボタンを使用してSharePointからCatenda Hubへ公開しています。ボタンを必要とする次のプロジェクトは、メンバーをグループに追加するよう依頼し、サイトオーナーがアプリを追加します。
+
 # リビジョン命名ユースケース
 
 > 実世界のリビジョン命名例を探索します。バージョンシーケンス、ステータスマッピング、およびコンパクトなYYMMDDまたは明確なYYYYMMDD接頭辞を使用してスペースと読みやすさのバランスを取る方法を学び、年代順のドキュメントソート用に最適化されています。
@@ -22475,6 +22706,90 @@ Oliverは日次サイトレポートを処理し、各レポートが生成さ�
 - **ドキュメント識別子:** オン。
 
 **4.4.4 結果** Oliverが`260115_Report.pdf`と`260201_Report.pdf`のようなファイルをアップロードすると、ドキュメント識別子がアクティブであるため、個別のドキュメントが作成されます。年月が最初に来て、一貫した2桁のパッディングを使用するため、ドキュメントテーブルは自動的にファイルを完璧な年代順に並べ替えます。
+
+# 会社とそのプロジェクトパートナーのための Office 365 編集
+
+> 業界: 公共建築プロジェクト。ペルソナ: 公共建築発注者のデジタルリードであるAstrid。
+
+## 1. **状況**
+
+Astridは、Catenda Hubで建築プロジェクトを進めている公共建築発注者のデジタルリードです。同僚はCatendaに関する質問を彼女に相談し、IT部門との調整が必要な場合は彼女が同僚を代表して対応します。
+
+### 1.1 **関係者**
+
+Astridは、社内IT部門のMicrosoft 365管理者であるEmilと協力しています。Camilleは、同社のプロジェクトの一つに招待された設計事務所の建築家です。
+
+### 1.2 **課題**
+
+Catenda Hub内のWord、Excel、PowerPointファイルは、Web版Officeアプリを使ってブラウザーで編集できます。各ユーザーは、初めて編集する際に自分のMicrosoft 365職場アカウントでサインインします。Astridの同僚が試すと、Microsoftは**管理者の承認が必要**と表示します。その組織では、ユーザーがアプリを使う前に管理者がアプリを承認する必要があります。建築家のCamilleも、自社の職場アカウントでサインインしているにもかかわらず、同じメッセージが表示されます。
+
+### 1.3 **目標**
+
+Astridは、社内の全員が個別にアクセス許可を求めることなく、Catenda HubでOfficeファイルを編集できるようにしたいと考えています。また、建築家のCamilleや他の招待企業に対して、自社のITチームに何を依頼すべきかを伝えたいと考えています。
+
+## 2. **Astridが Office 365 編集を活用する方法**
+
+ファイルを編集用に開くアプリは**Catenda Hub Office Integration**と呼ばれます。各組織は、自社の従業員に対してこのアプリをどこまで許可するかを、Microsoft Entra IDで決定します。
+
+### 2.1 **IT部門への依頼**
+
+Astridは、Microsoft 365管理者のEmilに連絡します。彼女は[ユーザーがITチームに送れる文章](https://support.catenda.com/ja/articles/18706835-catenda-での-office-365-編集のトラブルシューティング#text-to-send-to-the-it-team)を出発点とし、自分個人ではなく社内の全ユーザーを対象にするよう依頼します。依頼には、アプリ、その発行元、要求するアクセス許可を明記します。また、組織がアプリを許可できる三つの方法も挙げます:
+
+- 管理者が組織内の全員のためにアプリを承認します。
+- 各ユーザーが初めて編集する際に、自分でアプリを承認します。
+- 管理者が特定のユーザーまたはセキュリティグループに限ってアプリを許可します。
+
+### 2.2 **Emilがテストグループ向けにアプリを設定**
+
+Microsoft 365管理者のEmilはまず、[アプリがアクセスできる内容](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#what-the-app-can-access)を確認します。発行元は**Catenda AS**で、Microsoftの確認済み発行元のチェックマークが付いています。アプリは二つの委任されたアクセス許可を要求します。`User.Read`はユーザーのサインインとプロファイルの読み取り用、`offline_access`は編集セッションを継続するためのものです。Microsoftのサインインは、ユーザーが誰であるか、また編集可能なライセンスを持っていることの確認のみに使用されます。ファイルはCatenda Hub内に残ります。
+
+アプリが要求する権限は少ないため、Emilは最終的に社内の全員が利用できるようにすることを決めます。まずは少人数で動作を確認したいと考えています。
+
+これを可能にするのは、アプリの二つの設定です。承認により組織全体のアクセス許可が確定するため、誰もアクセス許可に同意を求められることがありません。割り当てにより、編集できるユーザーが決まります。アプリは承認された後にのみMicrosoft Entra管理センターに表示されるため、承認が先に行われます。Emilはこの二つを一度の作業で行い、アプリを最初からテストグループに限定します。_必要なアクセス権限:_ グローバル管理者またはクラウドアプリケーション管理者
+
+管理者アカウントでCatenda Hubにサインインし、Wordファイルを編集用に開きます。**要求されているアクセス許可**ダイアログで**組織に代わって同意する**を選択し、**承諾**をクリックします。これにより[組織全体でアプリが承認されます](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization)。
+
+この承認だけでは、ライセンスを持つ社内の全ユーザーが編集できてしまいます。そのため、彼はすぐに[アプリをセキュリティグループに限定します](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#limit-to-specific-users-or-groups)。アプリで**割り当てが必要?**を**はい**に設定し、一つのセキュリティグループを割り当てます。このグループには、Astridと一つのプロジェクトのチームが含まれます。
+
+### 2.3 **テストグループが編集**
+
+二週間の間、このグループのみがCatenda HubでOfficeファイルを編集します。グループ外の同僚にはエラー`AADSTS50105`が表示されますが、Astridはアプリがまだテスト中であることを伝えます。
+
+テストで整理が必要な点が一つ明らかになりました。ライセンスです。編集するユーザーはそれぞれ、[Web版Officeアプリでの編集を含む](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#requirements)Microsoft 365 Businessライセンスを持っている必要があります。他のライセンスでは、ファイルは読み取り専用で開きます。Microsoft 365管理者のEmilは、次の手順の前に、社内のプロジェクトスタッフが持っているライセンスを確認します。
+
+### 2.4 **Emilがアプリを全員に開放**
+
+テスト後、Microsoft 365管理者のEmilは**割り当てが必要?**を**いいえ**に戻します。承認はすでに完了しています。以降は、編集可能なライセンスを持つ社内の全員が、すぐに編集できるようになります。Astridはテストグループから得られた知見とともに、その旨を同僚に知らせます。
+
+### 2.5 **Camilleが ITチームへの伝達内容を確認**
+
+アプリがAstridの会社の全員に開放された後も、建築家のCamilleには引き続き**管理者の承認が必要**と表示されます。彼女は、自社が何をする必要があるかをAstridに尋ねます。
+
+Astridは、各ユーザーが自分の組織の職場アカウントでMicrosoftにサインインすることを説明します。そのため、Camilleの承認は、他組織のすべての[ユーザー](https://support.catenda.com/ja/articles/18706834-catendaとmicrosoft-entra-id#people-from-other-organizations)と同様に、彼女自身の会社のMicrosoft Entra IDで行われます。Emilの承認はAstridの会社のみを対象としています。
+
+続いてAstridは、自社がどのように設定したか、またその理由を説明します。アプリはユーザーのサインインとプロファイルの読み取りのみを要求し、その後にアクセス許可を求める必要がないため、同社のIT部門は組織全体でアプリを承認しました。まずセキュリティグループを通じて一つのプロジェクトチームでテストし、その後アプリを全員に開放しました。Camilleの会社も同じ方法を取ることも、他の二つの方法のいずれかを選ぶこともできます。
+
+**ユーザーが自分で承認**会社が、確認済みの発行元からのアプリについて[ユーザーにアプリの承認を許可している](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#let-users-approve-it-themselves)場合、各ユーザーは初めて編集する際に**承諾**をクリックします。その後、会社の管理者は[アプリを承認したユーザーを確認](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#see-who-has-approved-the-app)できます。これにより、誰がアプリを使用しているか、誰が編集可能なライセンスを必要としているかがわかります。
+
+**特定のユーザーまたはグループ**管理者は[アプリを特定のユーザーまたはセキュリティグループに限定](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#limit-to-specific-users-or-groups)します。編集できるのはそれらのユーザーのみで、新しいユーザーはグループに追加されることでアクセスできるようになります。
+
+Astridは、Camilleに転送してもらうため、[ITチーム向けの手順](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する)へのリンクを送ります。
+
+### 2.6 **Camilleの会社が独自の設定を選択**
+
+建築家のCamilleは、リンクとAstridの説明を自社のITチームに転送します。同社では、Web版Officeアプリでの編集を含むライセンスを持つのは一部の社員のみです。同社のITチームは、ユーザー自身がアプリを承認できるようにしています。最初の数週間後、アプリの**ユーザー同意**タブに、アプリを承認したユーザーが表示されます。ITチームはそのリストを使って、編集可能なライセンスを誰に付与するかを判断します。
+
+### 2.7 **プロジェクトチームがCatenda Hubで編集**
+
+建築家のCamilleは、Catenda Hub内のプロジェクトでExcelファイルの部屋一覧を開き、ブラウザーで編集します。Astridの同僚も同じ方法で議事録を更新します。ファイルはCatenda Hub内に残るため、ダウンロード、編集、再アップロードの手間がなくなりました。
+
+## 3. **Microsoft Entra IDで機能する理由**
+
+各組織は、ITチームがすでに管理している場所で、自社の社員について決定します。プロジェクトに他社を招待する企業は、それらの企業のアカウントの管理を各社に任せます。アプリを許可する三つの方法により、ITチームは管理の程度を選択できます。全員向けに一度承認する、ユーザーごとに承認する、またはユーザーとグループのリストを作成する、のいずれかです。
+
+## 4. **結果**
+
+Astridの会社の全員が、アクセスを求めることなく、Catenda HubでWord、Excel、PowerPointファイルを編集しています。一つのプロジェクトチームでのテストにより、全社導入前にライセンスの問題が解決されました。Camilleの会社は、自社のITチームが選択した独自の設定を持ち、アプリの利用者を把握しています。新しい会社がプロジェクトに参加する際には、Astridは同じ説明と同じリンクを送ります。
 
 # 承認の提出と管理: ドラッフターズガイド
 
@@ -23361,7 +23676,7 @@ Catenda Hubにはプロジェクトデータをダウンロードするいくつ
 
 ## 1. **概要**
 
-Catenda Data Exportは、組織が管理するストレージにプロジェクトのドキュメント、モデル、およびトピックのコピーを保持します。スケジュールに従って、または一度だけ実行され、誰も手動でファイルをダウンロードする必要がありません。
+Catenda Data Exportは、組織が管理するストレージに、プロジェクトのドキュメント、モデル、トピックのコピーを保持します。スケジュールに従って実行されるか、一度だけ実行され、ファイルを手動でダウンロードする必要はありません。[Catenda app platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md)上の独自のアプリで使用されます。
 
 ## 2. **プロジェクトオーナーと参加者**
 
@@ -23377,9 +23692,9 @@ Catenda Data Exportは、Catenda Hubでプロジェクトを所有する組織�
 
 ## 3. **始め方**
 
-使用するには、最初のプロジェクトを開始するためにCatendaセールスに問い合わせてください: [https://catenda.com/get-started](https://catenda.com/get-started) または [sales@catenda.com](mailto:sales@catenda.com)。
+利用を開始するには、最初のプロジェクトの開始について Catenda の営業担当者にお問い合わせください: [https://catenda.com/get-started](https://catenda.com/get-started) または [sales@catenda.com](mailto:sales@catenda.com)。
 
-> **注:** Catenda Data Exportは三つのレベルで説明されています。概要: この記事(サインアウトしている読者向け)。[はじめに](https://support.catenda.com/ja/articles/17779027) _(Data Exportを確認しているサインイン済みのお客様向け)_: 用途について説明します。[詳細](https://support.catenda.com/ja/articles/17779052) _(Data Exportのお客様向け)_: 設定方法と使用方法について説明します。はじめにを開くには、[https://hub.catenda.com](https://hub.catenda.com)でCatendaにサインインし、ヘルプセンターのページを開くか再読み込みしてください。
+> **注:** Catenda Data Exportは三つのレベルで説明されています。概要: サインアウトしている読者向けの本記事。[はじめに](https://support.catenda.com/ja/articles/17779027) _（Data Exportを検討しているサインイン済みのお客様向け）_: 機能の目的。[詳細](https://support.catenda.com/ja/articles/17779052) _（Data Exportのお客様向け）_: 設定と使用方法。はじめにを開くには、[https://hub.catenda.com](https://hub.catenda.com) でCatendaにサインインし、ヘルプセンターのページを開くか再読み込みしてください。
 
 # Catenda Desktop Connector FAQ
 
@@ -23642,15 +23957,15 @@ SharePoint 管理者や AI 管理者などの管理者ロールは、個々の�
 
 ### 3.2 **SharePoint 管理者**
 
-**SharePoint 管理者** ロールを保持するグループのメンバーは、Catenda SharePoint アプリをオンにし、その API アクセスを承認できます。アプリのオン化は [Catenda SharePoint アプリの有効化](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする) に記載されています。
+**SharePoint Administrator** ロールを持つグループのメンバーは、Catenda SharePoint アプリをオンにできます。アプリの[API アクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)は、Application Administrator または Global Administrator によって承認されます。アプリをオンにする方法は、[Catenda SharePoint アプリを有効にする](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする)に記載されています。
 
 ### 3.3 **クラウド アプリケーション管理者**
 
-**Cloud Application Administrator** ロールを保持するグループのメンバーは、Catenda など確認済みの発行元のアプリを承認し、利用できるユーザーを選択できます。これには、Entra ID 内の Catenda Hub Office Integration と Catenda SharePoint アプリの両方が含まれます。Office Integration の承認は [組織全体での承認](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization) に記載されています。
+**Cloud Application Administrator** ロールを持つグループのメンバーは、Catenda などの検証済みパブリッシャーのアプリを承認し、それらを使用できるユーザーを選択できます。これには、Entra ID 内の Catenda Hub Office Integration と Catenda SharePoint アプリの両方が含まれます。Office Integration の承認方法は、[組織全体での承認](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization)に記載されています。
 
 ### 3.4 **AI 管理者**
 
-**AI Administrator** ロールを保持するグループのメンバーは、Catenda エージェントを会社ストアに公開し、その更新を承認できます。このロールは [会社ストアへの公開](https://support.catenda.com/ja/articles/18706831-copilot-で-catenda-エージェントのロールとグループ#publish-to-the-company-store) に記載されています。
+**AI Administrator** ロールを持つグループのメンバーは、Catenda エージェントを会社ストアに公開し、その更新を承認できます。このロールについては、[会社ストアへの公開](https://support.catenda.com/ja/articles/18706831-copilot-で-catenda-エージェントのロールとグループ#publish-to-the-company-store)に記載されています。
 
 # Catendaでの入札
 
@@ -23807,9 +24122,9 @@ Catendaアプリの承認が削除されると、ユーザーには再び権限�
 
 **Catenda Hub Office Integration** [組織全体のための承認](https://support.catenda.com/ja/articles/18706833-catenda-での-office-365-編集を許可する#approve-for-the-whole-organization)に記載のとおり、再度承認されます。
 
-**Catenda SharePoint** [APIアクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載のとおり、SharePoint管理者がそのAPIアクセスを再度承認します。
+**Catenda SharePoint** アプリケーション管理者またはグローバル管理者が、[API access](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載のとおり、APIアクセスを再度承認します。
 
-**ユーザーとグループ**アプリで割り当てが必要な場合に、そのアプリからユーザーが削除されていたときは、[ユーザーとグループの追加](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#add-users-and-groups)に記載のとおり、再度追加します。
+**ユーザーとグループ** アプリで割り当てが必要な場合に、そのアプリからユーザーが削除されていたときは、[ユーザーとグループの追加](https://support.catenda.com/ja/articles/18706832-catenda-sharepoint-アプリを使用できるユーザーを制限する#add-users-and-groups)に記載のとおり、再度追加します。
 
 # Catendaのテーブル
 
@@ -25007,6 +25322,7 @@ _ファイル構造の例_
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>このサブドメインは、ドキュメントプレビューページでドキュメントのプレビューを表示するために、ファイアウォールで許可される必要があります。
+    - `apps.catenda.com`<br>このサブドメインは、Catenda Hub と連携して動作するアプリをホストする [Catenda アプリプラットフォーム](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) を使用するために、ファイアウォールで許可する必要があります。
   - `*.*.catenda.com`
 
 この新しいドメイン名の使用をお勧めします。`*.*.*.catenda.com`などのサブドメインが増えても問題が発生しないはずですが、発生した場合は`catenda.com`からのすべてを許可する方が簡単かもしれません
@@ -25053,17 +25369,17 @@ _ファイル構造の例_
   - Teklaプラグイン
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- トピックとドキュメントを同期する Solibri 向け<br>[トピックまたはドキュメントを同期する、その他のプラグインおよび統合機能](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)でも、これらが必要になる場合があります。
-  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>BCF 経由のトピック、および OpenCDE 経由のドキュメント。
-  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>ドキュメントを選択すると、ブラウザーで Catenda Hub が開きます。
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>旧アドレスで設定された接続のトピック。
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>旧アドレスで設定された接続のドキュメント。
+- トピックとドキュメントを同期する Solibri の場合<br>トピックまたはドキュメントを同期するその他の[プラグインおよび統合](https://support.catenda.com/ja/articles/8396532-catenda-プラグイン-統合)でも、これらが必要になる場合があります。
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>BCF によるトピック、および OpenCDE によるドキュメント。
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>ドキュメントの選択。ブラウザーで Catenda Hub が開きます。
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>トピック。旧アドレスで設定された接続用です。
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>ドキュメント。旧アドレスで設定された接続用です。
 
 ## 3. **ポート設定**
 
 ### 3.1 **ポート80**
 
-このポートは任意ですが、ブラウザー内での最適なユーザー エクスペリエンスのために推奨されます。プロトコル: TCP（hub.catenda.com および [www.hub.catenda.com](http://www.hub.catenda.com) のみ）ポート 80 へのリクエストは、ポート 443 での暗号化された同等の呼び出しにリダイレクトされます。
+このポートは省略可能ですが、ブラウザーでの最適なユーザーエクスペリエンスのために推奨されます。プロトコル: TCP（hub.catenda.com および [www.hub.catenda.com](http://www.hub.catenda.com) のみ）。ポート 80 でリクエストを行うクライアントは、暗号化された同等のリクエストであるポート 443 にリダイレクトされます。
 
 ### 3.2 **ポート443**
 
@@ -28556,7 +28872,7 @@ Revit LT が[サードパーティ アドインまたはプラグイン](https:/
 
 > Publish to Catenda が SharePoint で表示されない、何もしない、または AADSTS50105 で終了する場合に確認すべき事項と、組織の IT チームに送信するテキスト。
 
-**Publish to Catenda** は、次の四つの条件がそろうと機能します。SharePoint 管理者がアプリを有効にし、その API アクセスを承認しています。サイト所有者がアプリをサイトに追加しています。Microsoft Entra ID で、ユーザーにアプリの使用が許可されています。初回は、各ユーザーが自身の Catenda アカウントも接続します。
+**Publish to Catenda** は、次の四つの条件が満たされると機能します。SharePoint管理者がアプリを有効にし、そのAPIアクセスが承認されていること。サイトオーナーがアプリをサイトに追加していること。Microsoft Entra IDでユーザーがアプリの使用を許可されていること。初回には、各ユーザーが自分のCatendaアカウントも接続します。
 
 ## 1. **問題**
 
@@ -28566,7 +28882,7 @@ Revit LT が[サードパーティ アドインまたはプラグイン](https:/
 
 ### 1.2 **Publish to Catenda は表示されるが接続しない**
 
-このアプリの API アクセスが承認されていません。その場合、ボタンとウェブパーツは表示されますが、Catenda とデータをやり取りできません。SharePoint 管理者が[API アクセス](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載の手順で承認します。
+アプリのAPIアクセスが承認されていません。その場合、ボタンとWebパーツは表示されますが、Catendaとのデータ交換はできません。アプリケーション管理者またはグローバル管理者が、[API access](https://support.catenda.com/ja/articles/9419749-catenda-sharepoint-アプリを有効にする#api-access)に記載の手順に従ってAPIアクセスを承認します。
 
 ### 1.3 **AADSTS50105**
 

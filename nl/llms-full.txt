@@ -420,7 +420,31 @@ De accountpagina kunt u altijd vinden door op uw profielfoto in de rechterbovenh
 
 Op dit moment is Catenda Hub beschikbaar in 23 talen:
 
-<div class="intercom-interblocks-table-container"><table role="presentation" style="border: 1px solid #c6c9c0; border-radius: 6px; border-collapse: separate; border-spacing: 0;"><tbody><tr><td style="background-color: #e3e7fa80; padding: 8px;"><h3 id="h_02ffa1fefc"><b>Naam van UI-element</b></h3></td><td style="background-color: #e3e7fa80; width: 213px; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_338fb7ec1d"><b>Taalnaam</b></h3></td><td style="background-color: #e3e7fa80; border-left: 1px solid #c6c9c0; padding: 8px;"><h3 id="h_2e7b8a4441"><b>Landnaam</b></h3></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Engels</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Engels</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Engeland, USA</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Deutsch</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Duits</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Duitsland, Oostenrijk</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>español España</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spaans</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spanje</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>català Espanya</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Catalaans</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Spanje</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>français France</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Frans</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Frankrijk</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>hrvatski Hrvatska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kroatisch</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Kroatië</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Bahasa Indonesia Indonesia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Indonesisch</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Indonesië</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>日本語 日本</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Japans</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Japan</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>norsk bokmål</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Noors Bokmål</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Noorwegen</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>nynorsk Noreg</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Noors Nynorsk</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Noorwegen</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nederlands Nederland</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nederlands</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Nederland</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>polski Polska</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Pools</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Polen</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>ไทย ไทย</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Thais</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Thailand</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>português Brasil</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Portugees</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Brazilië</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>română România</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Roemeens</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Roemenië</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>slovenščina Slovenija</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Sloveens</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Slovenië</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>svenska Sverige</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Zweeds</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Zweden</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>magyar Magyarország</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hongaars</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Hongarije</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>italiano Italia</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Italiaans</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Italië</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>lietuvių Lietuva</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Litouws</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Litouwen</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Tiếng Việt Việt Nam</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vietnamees</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vietnam</p></td></tr><tr><td style="background-color: #e8e8e880; border-top: 1px solid #c6c9c0; padding: 8px;"><p>简体中文</p></td><td style="background-color: #e8e8e880; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Vereenvoudigd Chinees</p></td><td style="background-color: #e8e8e880; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>China</p></td></tr><tr><td style="background-color: #00000000; border-top: 1px solid #c6c9c0; padding: 8px;"><p>繁体中文</p></td><td style="background-color: #00000000; width: 213px; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>Traditioneel Chinees</p></td><td style="background-color: #00000000; border-left: 1px solid #c6c9c0; border-top: 1px solid #c6c9c0; padding: 8px;"><p>China</p></td></tr></tbody></table></div>
+| UI-elementnaam             | Taalnaam              | Landnaam              |
+| -------------------------- | --------------------- | --------------------- |
+| English                    | Engels                | Engeland, VS          |
+| Deutsch                    | Duits                 | Duitsland, Oostenrijk |
+| español España             | Spaans                | Spanje                |
+| català Espanya             | Catalaans             | Spanje                |
+| français France            | Frans                 | Frankrijk             |
+| hrvatski Hrvatska          | Kroatisch             | Kroatië               |
+| Bahasa Indonesia Indonesia | Indonesisch           | Indonesië             |
+| 日本語 日本                     | Japans                | Japan                 |
+| norsk bokmål               | Noors Bokmål          | Noorwegen             |
+| nynorsk Noreg              | Noors Nynorsk         | Noorwegen             |
+| Nederlands Nederland       | Nederlands            | Nederland             |
+| polski Polska              | Pools                 | Polen                 |
+| ไทย ไทย                    | Thais                 | Thailand              |
+| português Brasil           | Portugees             | Brazilië              |
+| română România             | Roemeens              | Roemenië              |
+| slovenščina Slovenija      | Sloveens              | Slovenië              |
+| svenska Sverige            | Zweeds                | Zweden                |
+| magyar Magyarország        | Hongaars              | Hongarije             |
+| italiano Italia            | Italiaans             | Italië                |
+| lietuvių Lietuva           | Litouws               | Litouwen              |
+| Tiếng Việt Việt Nam        | Vietnamees            | Vietnam               |
+| 简体中文                       | Vereenvoudigd Chinees | China                 |
+| 繁体中文                       | Traditioneel Chinees  | China                 |
 
 # Een account maken
 
@@ -1142,25 +1166,7 @@ De gebruikerspagina kan er als volgt uitzien:
 
 ## 1. **Gebruikerstypen**
 
-Er zijn twee soorten organisatiegebruikers.
-
-### 1.1 **Organisatieeigenaar**
-
-Eigenaren zijn mensen die de organisatie organiseren. De groep eigenaren moet klein blijven, vaak één of twee eigenaren, omdat er kosten aan het aantal actieve projecten in de organisatie kunnen zijn verbonden.
-
-Organisatieeigenaren hebben toegang tot het volgende:
-
-- De organisatietool
-- Projecten maken zolang uw plan dit toestaat.
-- Projecten verplaatsen naar andere organisaties die zij bezitten. <br>Dit maakt ruimte vrij voor het aanmaken van nieuwe projecten.
-
-> **Opmerking:** Organisatieeigenaren worden geconfigureerd door Catenda. Als u een organisatieeigenaar wilt toevoegen/verwijderen, laat uw contactpersoon ons ondersteuningsteam bereiken en wij helpen u graag.
-
-### 1.2 **Organisatielid**
-
-Leden zijn accounts van mensen die eigenaren vaak in en uit projecten in deze organisatie verplaatsen. Om een lid toe te voegen, klikt u op de knop 'Toevoegen vanaf domein' in de rechterbovenhoek van deze pagina. Organisatieeigenaren kunnen het volgende doen met organisatieleden:
-
-- Voeg een organisatielid toe aan een project zonder een e-mailuitnodiging
+Er zijn twee soorten organisatiegebruikers: organisatie-eigenaren en organisatieleden. Lees meer over [wat elke organisatierol kan doen](https://support.catenda.com/nl/articles/18730930-organisatierollen).
 
 ## 2. **Bovenste knoppen**
 
@@ -1170,7 +1176,7 @@ Als u uw domein bij Catenda hebt geregistreerd, ziet u deze knop.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/03-add-from-domain.png)
 
-U kunt uw domein registreren door ondersteuning in te schakelen via de zwarte chatknop naast uw profielfoto in de rechterbovenhoek of door een e-mail naar [support@catenda.com](mailto:support@catenda.com) te sturen. Als u op deze knop klikt, wordt het dialoogvenster 'Toevoegen vanaf domein' geopend
+U kunt registratie van uw domein aanvragen door contact op te nemen met support via de zwarte chatknop naast uw profielfoto rechtsboven of door een e-mail te sturen naar [support@catenda.com](mailto:support@catenda.com). Door op deze knop te klikken opent u het dialoogvenster Toevoegen vanuit domein
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/04-add-from-domain.png)
 
@@ -1214,7 +1220,7 @@ Verwijder de geselecteerde leden uit de organisatie
 
 Hier ziet u een lijst met gebruikers die deel uitmaken van uw organisatie.
 
-> **Opmerking:** dit zijn niet alle gebruikers die deel uitmaken van projecten die tot uw organisatie behoren. Gebruikers die deel uitmaken van projecten vindt u op de [pagina voor projectlidmaatschap](https://support.catenda.com/nl/articles/9003642-projectleden-organisatietool).
+> **Opmerking:** dit zijn niet alle gebruikers die deel uitmaken van projecten die eigendom zijn van uw organisatie. Gebruikers die deel uitmaken van projecten zijn te vinden op de [projectledenpagina](https://support.catenda.com/nl/articles/9003642-projectleden-organisatietool).
 
 ### 5.1 **Selectievakje**
 
@@ -1531,6 +1537,24 @@ Enterprise-klanten kunnen verzoeken om een [organisatieoptie](https://support.ca
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q7gf11z1/07-who-can-enforce-mfa-on-projects.png)
 
+# MFA-opties voor een organisatie
+
+Organisaties worden ingesteld door Catenda, en hun opties worden gewijzigd door Catenda-support.
+
+## 1. **Afdwingen dat alle gebruikers MFA vereisen**
+
+Enterprise-klanten kunnen het afdwingen van MFA aanvragen voor gebruikers die deelnemen aan hun projecten. Met deze optie moeten alle gebruikers MFA hebben ingesteld om deel te nemen aan projecten die eigendom zijn van uw organisatie. Een bedrijf met meerdere organisaties is het best beschermd wanneer MFA voor al die organisaties wordt afgedwongen, omdat een set projecten niet sterker is dan de zwakste schakel.
+
+## 2. **Interne SSO-gebruikers hebben geen MFA nodig**
+
+Deze optie wordt samen met **Afdwingen dat alle gebruikers MFA vereisen** ingesteld. Personen die zich aanmelden via [single sign-on (SSO)](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso) op de eigen domeinen van de organisatie slaan Catenda MFA dan over en melden zich aan met de eigen aanmeldprocedure van de organisatie. Of die aanmelding MFA vereist, wordt ingesteld in de eigen identity provider van de organisatie. Alle anderen gebruiken nog steeds Catenda MFA in de projecten van de organisatie.
+
+## 3. **Vereis MFA voor niet-SSO-gebruikers**
+
+Iedereen die zich aanmeldt met een Catenda-wachtwoord, gebruikt Catenda MFA in de projecten van de organisatie. Iedereen die zich aanmeldt via SSO, slaat Catenda MFA over en meldt zich aan met de eigen aanmeldprocedure van het eigen bedrijf, of ze nu van de domeinen van de organisatie komen of van een ander bedrijf. Deze optie past bij een organisatie waarvan de projecten mensen van andere bedrijven omvatten die zich aanmelden via de SSO van hun eigen bedrijf, zoals consultants of wederverkopers. Door deze optie te kiezen vertrouwt de organisatie erop dat elk bedrijf waarvan de mensen zij uitnodigt voor haar projecten, MFA correct heeft ingesteld in de eigen identity provider. Of die bedrijven MFA vereisen en hoe, is hun eigen beslissing.
+
+Lees meer over [welke MFA-optie bij welke situatie past](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso#sso-and-mfa).
+
 # Navigatiemenu - Catenda Site
 
 U kunt dit menu sluiten door op het donkere gebied buiten het menu te tikken. U kunt het menu ook sluiten door naar beneden te slepen vanaf de bovenkant of ergens anders in het menu
@@ -1563,6 +1587,48 @@ Een nieuw lid kan worden toegevoegd door naar het volgende te gaan:
     <div class="intercom-container intercom-align-center"><img alt="mceclip0.png" src="https://raw.githubusercontent.com/catenda/help-center/main/images/2n4vhvx6/inline-f2a8c555ff22.png"/></div>
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2n4vhvx6/01-intro.png)
+
+# Optie Document download title
+
+De optie Document download title bepaalt welke bestandsnaam een gedownload bestand krijgt. Je kunt het bestand zijn [revisienaam](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina#h_01e7f2d654) laten behouden, of je kunt de documentnaam in Catenda gebruiken. Dit kan handig zijn in combinatie met de naamgevingsafspraak, en om bestanden met dezelfde naam te overschrijven in plaats van elke keer een ander revisienummer te krijgen.
+
+De optie is een van de standaardinstellingen voor nieuwe projecten. Wanneer de organisatie deze wijzigt, geldt de wijziging alleen voor projecten die daarna worden aangemaakt. Bestaande projecten behouden de instelling die ze al hebben.
+
+## 1. **Opties**
+
+**Voorbeeld:** De naam van het project is _testproject._ Er worden twee bestanden geüpload, elk met twee revisies: _test01.pdf_ en _test02.pdf_. De namen van de documenten worden daarna gewijzigd in: _changed01.pdf_ en _changed02.pdf_
+
+**Opties:** De onderstaande opties bepalen hoe deze twee bestanden heten wanneer je ze downloadt.
+
+**Revisiebestandsnaam** \<Revision name>.\<Extension> _test01.pdf_ en _test02.pdf_
+
+**Documenttitel** \<Document name>.\<Extension> _changed01.pdf_ en _changed02.pdf_
+
+**Documenttitel met revisienummer** \<Document name>\<Revision number>.\<Extension> _changed01.pdf #2_ en _changed02.pdf #2_
+
+**Projecttitel met documenttitel en revisienummer** \<Project name>\<Document name>\<Revision number>.\<Extension> _testproject changed01.pdf #2_ en _testproject changed02.pdf #2_
+
+## 2. **Waar de optie van toepassing is**
+
+De optie is van toepassing wanneer je één bestand downloadt en wanneer je meerdere bestanden tegelijk downloadt. Hij geldt voor documenten die je downloadt uit de sectie Documenten en voor modellen die je downloadt uit de sectie Modellen. Hij geldt ook wanneer je op de knop **Download collection** op de pagina Collections Page klikt.
+
+## 3. **Uitzonderingen op de optie**
+
+Een paar downloads negeren de optie.
+
+**Publieke koppelingen** Als je een collectie deelt met een publieke koppeling, downloadt de persoon die de koppeling opent vanaf de pagina Catenda Transfer. De bestanden die die persoon downloadt, behouden altijd hun revisienaam.
+
+**Annotatiewerkbalk** Wanneer je downloadt via het actiemenu in de annotatiewerkbalk van de documentvoorbeeld, krijgt het bestand altijd de revisienaam, ongeacht de ingestelde optie. Als je in hetzelfde menu **Save As** kiest, kun je zelf de gewenste bestandsnaam invoeren.
+
+## 4. **Uitdagingen met de optie**
+
+Twee projecten in dezelfde organisatie kunnen hetzelfde bestand verschillend benoemen. De optie is alleen een standaard voor nieuwe projecten, dus een project dat is aangemaakt voordat de optie werd gewijzigd, behoudt zijn oude instelling.
+
+Hetzelfde document kan ook een andere naam krijgen, afhankelijk van waar je het downloadt. De annotatiewerkbalk en publieke koppelingen gebruiken altijd de revisienaam, terwijl de overige downloads de optie volgen.
+
+Als je een optie kiest die de documentnaam gebruikt, hangt de bestandsnaam af van de documentnaam in Catenda. Wanneer een nieuwe revisie wordt geüpload en de documentnaam niet wordt bijgewerkt, kan het gedownloade bestand informatie missen die in de revisienaam stond. Daarom houden sommige organisaties de optie **Revisiebestandsnaam** aan.
+
+Met de optie **Revisiebestandsnaam** behoudt een bestand dat met een onduidelijke naam is geüpload, die naam wanneer het wordt gedownload.
 
 # Organisatie- en projectinstellingen
 
@@ -1607,6 +1673,10 @@ Afhankelijk van de configuratie van de organisatie, hebben eigenaren mogelijk de
 ### 2.3 **Gegevensbeheer**
 
 Binnen geautoriseerde volume-gebaseerde instellingen kunnen projecten worden overgezet naar een organisatieconfiguratie die is bedoeld voor verminderde activiteitsniveaus. Dit maakt voortdurende gegevensraadpleging en af en toe onderhoudstaken mogelijk, zoals specifieke gegevensopvraging of kleine updates, terwijl de primaire organisatie wordt geoptimaliseerd voor samenwerking met hoge intensiteit. De beschikbaarheid en functionele beperkingen van deze overgangen zijn onderhevig aan de specifieke voorwaarden van de accountconfiguratie.
+
+# Organisatiedomeinen
+
+U kunt verzoeken een domein aan uw organisatie toe te voegen. Als een domein bij uw organisatie is geregistreerd, verschijnt de optie "add from domain" op de pagina Gebruikers van uw organisatie in de [organisatietool](http://hub.catenda.com/orgs). Hiermee kunt u gebruikers van uw organisatie aan uw projecten toevoegen zonder dat u hen via [e-mailuitnodigingen](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) hoeft uit te nodigen. Als u een gebruiker van uw organisatie niet kunt vinden, komt dat waarschijnlijk doordat hij of zij nog geen Catenda-account heeft aangemaakt en nog niet in ons systeem staat. Gebruikers van uw domein die nog geen account hebben, moeten op de gebruikelijke manier worden [uitgenodigd](https://support.catenda.com/nl/articles/4670319-hoe-kan-ik-een-lid-uitnodigen) zodat zij aan het project kunnen deelnemen en een account kunnen aanmaken.
 
 # Organisatieopties
 
@@ -1783,6 +1853,30 @@ _Gebruikers_ - Hier kunt u eigenaren en normale gebruikers vinden op de [organis
 **Projecten** Toont alle projecten die deel uitmaken van deze organisatie op de [organisatieprojectpagina](https://support.catenda.com/nl/articles/8505058-projectpagina-organisatietool).
 
 _Projectlidmaatschappen_ - [Leden die deel uitmaken van de projecten](https://support.catenda.com/nl/articles/9003642-projectleden-organisatietool) in deze organisatie
+
+# Organisatierollen
+
+Gebruikers kunnen als Leden of eigenaren aan een organisatie worden toegevoegd.
+
+## 1. **Organisatie-eigenaar**
+
+Eigenaren zijn personen die de organisatie beheren. De groep eigenaren moet beperkt blijven, vaak één of twee eigenaren, omdat projecten niet vaak hoeven te worden verplaatst. Het verplaatsen van een project naar een andere organisatie kan het plan van de organisatie beïnvloeden.
+
+Eigenaren van organisaties kunnen een overzicht van de organisatie zien in de [organisatietool](http://hub.catenda.com/orgs). In deze tool kunnen zij:
+
+- Projecten verplaatsen naar andere organisaties die zij bezitten. <br>Archieven zijn vaak een aparte organisatie. <br>Door een project te verplaatsen komt er een plek vrij, zodat er nieuwe projecten kunnen worden aangemaakt.
+- Nieuwe projecten binnen de organisatie aanmaken, als het plan dit toestaat.
+- Projecten verwijderen die eigendom zijn van de organisatie.
+- Leden van de organisatie zonder uitnodiging toevoegen aan projecten.
+- Gebruikers uitnodigen voor projecten van de organisatie, zonder zelf deelnemer van het project te hoeven zijn.
+
+> **Let op:** Organisatie-eigenaren worden door Catenda ingesteld. Als u een organisatie-eigenaar wilt toevoegen of verwijderen, laat dan uw contactpersoon contact opnemen met onze support, dan helpen wij u graag verder.
+
+## 2. **Organisatielid**
+
+Leden zijn accounts van personen die eigenaren regelmatig in en uit projecten van deze organisatie verplaatsen. Leden van een organisatie merken hier zelf niets van. Het lidmaatschap is uitsluitend bedoeld voor de organisatie-eigenaren. Het stelt hen in staat deze gebruikers gemakkelijker toe te voegen aan projecten van de organisatie en tussen projecten te verplaatsen.
+
+Om een lid toe te voegen, gebruikt u de knop **Add from domain** rechtsboven op de [gebruikerspagina](https://support.catenda.com/nl/articles/8508311-gebruikerspagina-organisatietool#add-from-domain) van de organisatietool. Organisatie-eigenaren kunnen een organisatielid zonder e-mailuitnodiging aan een project toevoegen.
 
 # Organisatietypen
 
@@ -6611,6 +6705,45 @@ Het selecteren van een Catenda-project geeft de lijst met issue boards in dit pr
 1. Export-instellingen voor IFC-upload naar Catenda Hub
 1. Versie van Catenda Hub-plugin
 1. Meld u af uit uw Catenda Hub-account
+
+# Catenda-appplatform
+
+> Het Catenda-appplatform biedt apps die samenwerken met Catenda Hub. Dit artikel beschrijft de startpagina, de bovenbalk, de lijst met apps en opnieuw inloggen na inactiviteit.
+
+Het Catenda-appplatform biedt apps die samenwerken met Catenda Hub. Het is te vinden op [https://apps.catenda.com](https://apps.catenda.com). Elk account ziet zijn eigen set apps. Na het inloggen begroet de startpagina de gebruiker en toont de apps waartoe het account toegang heeft.
+
+![De startpagina van het Catenda-appplatform](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/01-catenda-app-platform.png)
+
+## 1. **Bovenbalk**
+
+Van links naar rechts bevat de bovenbalk het account, de gebruiker, de taal en **Uitloggen**.
+
+**Account** Het dropdownmenu toont het klantaccount. Het platform toont alle apps waartoe dit klantaccount toegang heeft.
+
+**Gebruiker** De naam van de gebruiker die is ingelogd.
+
+**Taal** Met de taalkiezer stelt u de taal van het platform in. Op dit moment is het platform beschikbaar in 4 talen:
+
+| Taal   | Land         |
+| ------ | ------------ |
+| Engels | Engeland, VS |
+| Pools  | Polen        |
+| Noors  | Noorwegen    |
+| Deens  | Denemarken   |
+
+**Uitloggen** Logt de gebruiker uit van het platform.
+
+## 2. **Apps**
+
+Het menu aan de linkerkant toont **Home** en elke app waartoe het account toegang heeft. Dezelfde apps staan vermeld onder **Jouw apps** op de startpagina. Als u op een app klikt op een van beide plekken, wordt deze geopend; **Home** brengt u terug naar de startpagina.
+
+Catenda Data Export wordt geopend als de app **Project Export**, en [de instelling ervan wordt in een eigen artikel beschreven](https://support.catenda.com/nl/articles/17779052-catenda-data-export) _(voor klanten van Data Export)_.
+
+## 3. **Automatisch uitgelogd na inactiviteit**
+
+Het platform logt een gebruiker automatisch uit na een periode van inactiviteit. De pagina toont dan **Sessie verlopen**, en via **Inloggen** opent u de inlogpagina opnieuw.
+
+![De pagina Sessie verlopen met de knop Inloggen](https://raw.githubusercontent.com/catenda/help-center/main/images/4hx8vfem/02-session-expired.png)
 
 # Catenda-invoegtoepassingen & integraties
 
@@ -22348,6 +22481,104 @@ Het project bevindt zich in een kritieke coördinatiefase en uw clash-detectieso
 
 Uw succes wordt gemeten door contractuele milestones op tijd te halen met nul handmatige gegevensherintervoer. U weet dat een beslissing die niet in context wordt gedocumenteerd, een beslissing is die niet heeft plaatsgevonden. Uw doel is om een "clash-vrij" rapport op te stellen dat fungeert als een onveranderbaar verzekeringspolis voor de projectgeschiedenis.
 
+# De Catenda SharePoint-app laten goedkeuren via een beveiligingscontrole
+
+> Branche: Openbare bouwprojecten. Persona: Maren, digitaal adviseur bij een gemeentelijk bouwbedrijf.
+
+## 1. **De situatie**
+
+Maren is digitaal adviseur bij een gemeentelijk bouwbedrijf. Het bedrijf is een van meerdere bedrijven die eigendom zijn van de gemeente. Elk van hen heeft een eigen Microsoft 365-omgeving, met een eigen SharePoint en een eigen Microsoft Entra ID. De IT-organisatie van de gemeente beheert al deze omgevingen en hanteert voor alle dezelfde beveiligingsnorm.
+
+### 1.1 **Betrokken personen**
+
+Sverre is projectmanager bij het bedrijf van Maren. Hij is eigenaar van de SharePoint-site van zijn schoolproject en beheert dat project samen met Maren in Catenda Hub. Samira is IT-specialist bij het bedrijf van Maren. Olav is beveiligingsspecialist bij de IT-organisatie van de gemeente. Linh werkt daar ook, als SharePoint-beheerder van de omgeving van het bedrijf van Maren.
+
+### 1.2 **Uitdaging**
+
+Het team van Sverre maakt zijn Documenten in SharePoint en deelt ze met de aannemers in Catenda Hub. De Catenda SharePoint-app voegt een **Publish to Catenda**-knop toe aan de Bibliotheken van een SharePoint-site, en Catenda-webparts aan de pagina's. De app wordt ingeschakeld voor de volledige Microsoft 365-omgeving van het bedrijf, niet voor één site. Het bedrijf beslist dat niet zelf: de IT-organisatie van de gemeente voert een beveiligingsanalyse uit voordat ze een app inschakelt in een van de omgevingen die ze beheert. Dat kost tijd, en het begint met een verzoek van het bedrijf. De eerste vraag is wie wat mag doen zodra de app aan staat.
+
+### 1.3 **Doel**
+
+Maren wil een verzoek dat die vraag beantwoordt, zodat de beveiligingsanalyse kan beginnen. Het verzoek moet laten zien wie de app kan inschakelen, wie hem aan een site kan toevoegen en wie hem kan gebruiken.
+
+## 2. **Hoe Maren met de Catenda SharePoint-app werkt**
+
+Drie afzonderlijke controles bepalen wat er met de app gebeurt, en elk heeft een eigen eigenaar.
+
+### 2.1 **Sverre vraagt Maren**
+
+Sverre, de projectmanager, wil de **Publish to Catenda**-knop op de site van zijn project. Als site-eigenaar voegt hij zelf apps toe aan zijn site, maar de Catenda SharePoint-app wordt daar nog niet aangeboden. Maren regelt wat het bedrijf rond Catenda organiseert, dus hij vraagt het aan haar.
+
+### 2.2 **Maren brengt de drie controles in kaart**
+
+Maren leest hoe de app [wordt ingeschakeld voor een SharePoint-omgeving](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen) en hoe een beheerder [beperkt wie hem kan gebruiken](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken). Ze schrijft de drie controles voor het verzoek op.
+
+**De app inschakelen** De app wordt ingeschakeld in het SharePoint-beheercentrum, voor de omgeving van het bedrijf. De [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access) wordt daar ook goedgekeurd, door een Application Administrator of Global Administrator. De rol SharePoint Administrator kan [worden toegewezen aan een beveiligingsgroep](https://support.catenda.com/nl/articles/18706836-gebruik-entra-id-beveiligingsgroepen-met-catenda#sharepoint-administrator), zodat de IT-organisatie precies bepaalt wie apps inschakelt. _Vereiste toegang:_ SharePoint Administrator of Global Administrator
+
+**De app aan een site toevoegen** Zodra de app aan staat, voegt een site-eigenaar hem toe aan de eigen site. De **Publish to Catenda**-knop verschijnt dan in de Bibliotheken van die site. Elke site-eigenaar in de omgeving van het bedrijf kan dit doen. _Vereiste toegang:_ Site-eigenaar of site collection administrator op de SharePoint-site
+
+**De app gebruiken** Microsoft Entra ID bepaalt wie de app kan gebruiken. Met **Assignment required** ingeschakeld kunnen alleen de gebruikers en groepen die aan de **Catenda SharePoint**-app zijn toegewezen zich via de app aanmelden. Dit geldt voor de knop en voor de webparts, op elke site waaraan de app is toegevoegd. Iedereen die niet is toegewezen, wordt bij het aanmelden tegengehouden met de fout `AADSTS50105`, ook waar de knop wel zichtbaar is. Voor hen worden geen accountgegevens gedeeld met Catenda, en wordt niets gekoppeld aan een Catenda-account. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+De derde controle is het belangrijkst voor Maren. Elke site-eigenaar in het bedrijf kan de app aan een site toevoegen, en de mensen op die site gebruiken de app pas nadat de IT-organisatie hen heeft toegewezen.
+
+### 2.3 **Samira doet het verzoek**
+
+Een verzoek aan de IT-organisatie van de gemeente komt van het eigen IT-team van het bedrijf, dus Maren brengt haar aantekeningen naar Samira, de IT-specialist. Samira zet ze om in een verzoek met vier onderdelen:
+
+- Zet de Catenda SharePoint-app aan met **Only enable this app**, zodat de app pas een site bereikt wanneer de eigenaar van die site de app toevoegt.
+- Keur de API-toegang van de app goed.
+- Stel **Assignment required** in voor de **Catenda SharePoint**-app in Microsoft Entra ID.
+- Wijs één beveiligingsgroep toe, te beginnen met een kleine testgroep uit het project van Sverre.
+
+Het verzoek beschrijft ook hoe de groep groeit: eerst testen een paar mensen, daarna wordt de rest van het projectteam van Sverre toegevoegd, en volgen andere projecten. Zij voegt de Koppelingen toe naar de artikelen die Maren gebruikte en vraagt om de beveiligingsanalyse te starten.
+
+### 2.4 **Olav beoordeelt het verzoek**
+
+Olav, de beveiligingsspecialist, bekijkt het verzoek voor de beveiligingsanalyse. Hij noteert [welke accounts Catenda bereiken](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#which-accounts-reach-catenda), en wat er wordt verzonden:
+
+- De app werkt met de identiteit van de persoon die hem gebruikt.
+- Om te publiceren meldt de app de persoon aan met het Microsoft-werkaccount en zoekt het Catenda-account op met hetzelfde e-mailadres.
+- De persoon verleent de app eenmalig toegang tot het eigen Catenda-account.
+- Een gepubliceerd bestand gaat in een eenrichtingstransactie van SharePoint naar Catenda.
+
+Hij ziet ook dat elke controle één eigenaar heeft. De SharePoint-beheerder schakelt de app in, een site-eigenaar voegt hem toe aan een site, en Microsoft Entra ID bevat de lijst met personen die hem gebruiken. Olav, de beveiligingsspecialist, keurt het verzoek goed op voorwaarde dat **Assignment required** ingeschakeld blijft.
+
+### 2.5 **Linh configureert de app**
+
+Linh, de SharePoint-beheerder, zet de app aan in de SharePoint admin center met **Only enable this app**. _Vereiste toegang:_ SharePoint Administrator of Global Administrator
+
+De [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access) van de app wordt goedgekeurd in hetzelfde admin center. _Vereiste toegang:_ Application Administrator of Global Administrator
+
+Daarna opent zij de **Catenda SharePoint**-app in Microsoft Entra ID en [vereist toewijzing](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#require-assignment): zij zet **Assignment required?** op **Ja** en wijst de beveiligingsgroep voor het project van Sverre toe. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+Sverre, de projectmanager, Maren en één documentbeheerder zijn de eerste leden van de groep.
+
+### 2.6 **Sverre voegt de app toe en publiceert**
+
+Sverre, de projectmanager, [voegt de app toe aan de site van zijn project](https://support.catenda.com/nl/articles/9453368-de-catendasp-app-toevoegen-en-verwijderen). De knop **Publish to Catenda** verschijnt nu in de documentbibliotheken van de site.
+
+Hij selecteert een bestand, klikt op **Publish to Catenda** en meldt zich aan met zijn werkaccount. De eerste keer verleent hij de app toegang tot zijn Catenda-account. Vervolgens selecteert hij het project, de Bibliotheek en de map in Catenda Hub, en [publiceert het bestand](https://support.catenda.com/nl/articles/8396496-catenda-sharepoint-toepassing#publishing-the-file).
+
+### 2.7 **Een kleine groep test eerst**
+
+Gedurende de eerste weken zijn de drie personen in de beveiligingsgroep de enigen die publiceren. Zij publiceren naar de mappen die ze elke dag gebruiken en controleren of elk bestand in Catenda Hub aankomt als nieuw document of als nieuwe revisie.
+
+De andere personen op de site zien de knop ook. Voor hen eindigt een klik met de fout `AADSTS50105`, en Sverre, de projectmanager, vertelt hen dat de app nog wordt getest.
+
+### 2.8 **De groep groeit**
+
+Na de test vraagt Samira, de IT-specialist, aan Linh, de SharePoint-beheerder, om [de rest van het projectteam van Sverre](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#add-users-and-groups) aan de groep toe te voegen. Verder verandert er niets: de app staat al aan en is al op de site ingeschakeld. Wanneer een ander project de knop wil, worden de mensen op dezelfde manier toegevoegd en voegt de eigenaar van de site de app toe.
+
+## 3. **Waarom het werkt met afzonderlijke controles**
+
+Elke controle beantwoordt één vraag van de beveiligingsanalyse en heeft één eigenaar. De rol SharePoint Administrator bepaalt wie de app inschakelt voor de omgeving. Site-eigenaren bepalen waar de knop zichtbaar is. De toewijzing in Microsoft Entra ID bepaalt wie de app gebruikt en welk account aan Catenda is gekoppeld.
+
+De laatste controle ligt bij de IT-organisatie. Door de app voor de omgeving van het bedrijf in te schakelen, krijgen dus precies de personen toegang die de IT-organisatie heeft toegewezen.
+
+## 4. **Het resultaat**
+
+De IT-organisatie van de gemeente heeft de app in de omgeving van het bedrijf ingeschakeld met één beveiligingsgroep, getest met drie personen en daarna opengesteld voor het hele projectteam van Sverre. Het team van Sverre publiceert vanuit SharePoint naar Catenda Hub met de knop **Publish to Catenda**. Het volgende project dat de knop wil, vraagt om de toevoeging van zijn mensen aan de groep, en de eigenaar van de site voegt de app toe.
+
 # Designreview en wijzigingsorders in een hoogbouw
 
 > Industrie: Commerciële Bouw. Persoon: Maria, een projectarchitect bij een groot bedrijf.
@@ -22950,6 +23181,90 @@ Een datumreeks zoals `260126` kan gemakkelijk worden verkeerd begrepen, omdat ni
 - **Document Identifier:** Aan.
 
 **4.4.4 Resultaat** Wanneer Oliver bestanden als `260115_Report.pdf` en `260201_Report.pdf` uploadt, worden afzonderlijke documenten gemaakt omdat de Document Identifier actief is. Omdat het jaar en de maand eerst komen en consistent dubbel-cijferige opvulling gebruiken, sorteert de documenttabel automatisch de bestanden in perfecte chronologische volgorde.
+
+# Office 365-bewerking voor een bedrijf en zijn projectpartners
+
+> Branche: Projecten voor openbare gebouwen. Persona: Astrid, een digital lead bij een eigenaar van openbare gebouwen.
+
+## 1. **De situatie**
+
+Astrid is digital lead bij een eigenaar van openbare gebouwen die zijn bouwprojecten beheert in Catenda Hub. Collega's wenden zich tot haar met vragen over Catenda, en zij spreekt namens hen wanneer iets met de IT-afdeling geregeld moet worden.
+
+### 1.1 **Betrokken personen**
+
+Astrid werkt samen met Emil, de Microsoft 365-beheerder bij de IT-afdeling van het bedrijf. Camille is architect bij een ontwerpbureau dat is uitgenodigd voor een van de projecten van het bedrijf.
+
+### 1.2 **Uitdaging**
+
+Word-, Excel- en PowerPoint-bestanden in Catenda Hub kunnen in de browser worden bewerkt, met de Office-apps op het web. Elke gebruiker meldt zich de eerste keer dat hij of zij bewerkt aan met een eigen werkaccount van Microsoft 365. Wanneer collega's van Astrid dit proberen, toont Microsoft **Goedkeuring door beheerder nodig**. In hun organisatie keurt een beheerder een app goed voordat mensen deze gebruiken. Camille, de architect, ziet dezelfde melding, hoewel zij inlogt met het werkaccount van haar eigen bureau.
+
+### 1.3 **Doel**
+
+Astrid wil dat iedereen in haar bedrijf Office-bestanden in Catenda Hub kan bewerken zonder per persoon om toegang te vragen. Ze wil Camille, de architect, en de andere uitgenodigde bedrijven ook vertellen wat ze aan hun eigen IT-teams moeten vragen.
+
+## 2. **Hoe Astrid met Office 365-bewerking werkt**
+
+De app die de bestanden opent voor bewerking heet **Catenda Hub Office Integration**. Elke organisatie bepaalt in Microsoft Entra ID hoe ver zij de app toestaat voor haar eigen mensen.
+
+### 2.1 **De IT-afdeling vragen**
+
+Astrid schrijft Emil, de Microsoft 365-beheerder. Ze begint met de [tekst die een gebruiker naar het IT-team kan sturen](https://support.catenda.com/nl/articles/18706835-problemen-met-office-365-bewerking-in-catenda-oplossen#text-to-send-to-the-it-team), en vraagt om alle gebruikers in het bedrijf in plaats van voor zichzelf. Haar verzoek noemt de app, de uitgever en de machtigingen die de app vraagt. Ze somt ook de drie manieren op waarop een organisatie de app kan toestaan:
+
+- Een beheerder keurt de app goed voor iedereen in de organisatie.
+- Elke gebruiker keurt de app zelf goed bij de eerste keer dat hij of zij bewerkt.
+- Een beheerder staat de app alleen toe voor specifieke gebruikers of beveiligingsgroepen.
+
+### 2.2 **Emil stelt de app in voor een testgroep**
+
+Emil, de Microsoft 365-beheerder, controleert eerst [tot wat de app toegang heeft](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#what-the-app-can-access). De uitgever is **Catenda AS**, met het vinkje van Microsoft voor geverifieerde uitgevers. De app vraagt twee gedelegeerde machtigingen: `User.Read`, om de gebruiker aan te melden en het profiel te lezen, en `offline_access`, om de bewerkingssessie gaande te houden. Het gebruikt de Microsoft-aanmelding alleen om te bevestigen wie de gebruiker is en dat die een licentie heeft die bewerken mogelijk maakt. De bestanden blijven in Catenda Hub.
+
+Omdat de app zo weinig vraagt, besluit Emil dat uiteindelijk iedereen in het bedrijf er toegang toe krijgt. Eerst wil hij zien hoe het werkt met een paar mensen.
+
+Twee instellingen van de app maken dat mogelijk. De goedkeuring regelt de machtigingen voor de hele organisatie, zodat niemand ze hoeft te accepteren. De toewijzing regelt wie kan bewerken. De goedkeuring komt eerst, omdat de app pas in het Microsoft Entra-beheercentrum wordt weergegeven nadat ze is goedgekeurd. Emil doet beide in één keer, zodat de app vanaf het begin beperkt is tot de testgroep. _Vereiste toegang:_ Global Administrator of Cloud Application Administrator
+
+Emil meldt zich aan bij Catenda Hub met zijn beheerdersaccount en opent een Word-bestand om te bewerken. In het dialoogvenster **Gevraagde machtigingen** selecteert hij **Namens uw organisatie toestemming geven** en klikt op **Accepteren**, waarmee [de app voor de hele organisatie wordt goedgekeurd](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
+
+Op zichzelf zorgt die goedkeuring ervoor dat elke gelicentieerde gebruiker in het bedrijf kan bewerken. Daarom beperkt hij meteen [de app tot één beveiligingsgroep](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#limit-to-specific-users-or-groups). Hij stelt **Toewijzing vereist?** in op **Ja** voor de app en wijst één beveiligingsgroep toe. De groep bevat Astrid en het team van één project.
+
+### 2.3 **De testgroep bewerkt**
+
+Twee weken lang bewerkt alleen die groep Office-bestanden in Catenda Hub. Een collega buiten de groep ziet de fout `AADSTS50105`, en Astrid vertelt hem of haar dat de app nog wordt getest.
+
+De test laat één ding zien dat moet worden geregeld: de licenties. Elke gebruiker die bewerkt, heeft een zakelijke Microsoft 365-licentie die [bewerken in de Office-apps op het web omvat](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#requirements). Met een andere licentie wordt een bestand alleen-lezen geopend. Emil, de Microsoft 365-beheerder, controleert welke licenties het projectpersoneel van het bedrijf heeft voordat de volgende stap wordt gezet.
+
+### 2.4 **Emil opent de app voor iedereen**
+
+Na de test zet Emil, de Microsoft 365-beheerder, **Toewijzing vereist?** terug op **Nee**. De goedkeuring is al geregeld. Vanaf dan gaat iedereen in het bedrijf met een licentie die bewerken mogelijk maakt direct naar bewerken. Astrid kondigt dit aan bij haar collega's, met wat de testgroep heeft geleerd.
+
+### 2.5 **Camille vraagt wat ze aan haar IT-team moet vertellen**
+
+Camille, de architect, ziet nog steeds **Goedkeuring door beheerder nodig** nadat de app voor iedereen in Astrids bedrijf is opengesteld. Ze vraagt Astrid wat haar bureau moet doen.
+
+Astrid legt uit dat iedereen zich bij Microsoft aanmeldt met het werkaccount van de eigen organisatie. De goedkeuring voor Camille gebeurt dus in het Microsoft Entra ID van haar eigen bureau, zoals voor alle [mensen van andere organisaties](https://support.catenda.com/nl/articles/18706834-catenda-en-microsoft-entra-id#people-from-other-organizations). De goedkeuring van Emil geldt alleen voor het bedrijf van Astrid.
+
+Astrid vertelt daarna hoe haar eigen bedrijf het heeft ingesteld, en waarom. De IT-afdeling heeft de app goedgekeurd voor de hele organisatie, omdat de app alleen vraagt om de gebruiker aan te melden en het profiel te lezen, en niemand daarna toegang hoeft aan te vragen. Eerst is getest met één projectteam via een beveiligingsgroep, en daarna is de app voor iedereen opengesteld. Het bureau van Camille kan hetzelfde doen, of kiezen voor een van de andere twee manieren.
+
+**Gebruikers keuren het zelf goed** Waar het bureau [gebruikers apps laat goedkeuren](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#let-users-approve-it-themselves) van geverifieerde uitgevers, klikt elke persoon de eerste keer dat hij of zij bewerkt op **Accepteren**. De beheerder van het bureau kan dan [zien wie de app heeft goedgekeurd](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#see-who-has-approved-the-app), wat laat zien wie hem gebruikt en wie een licentie nodig heeft die bewerken mogelijk maakt.
+
+**Specifieke gebruikers of groepen** De beheerder [beperkt de app tot specifieke gebruikers of een beveiligingsgroep](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#limit-to-specific-users-or-groups). Alleen die mensen bewerken, en een nieuwe persoon krijgt toegang door aan de groep te worden toegevoegd.
+
+Astrid stuurt Camille de koppeling naar [de stappen voor een IT-team](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda), om door te geven.
+
+### 2.6 **Het ontwerpbureau van Camille kiest de eigen instelling**
+
+Camille, de architect, stuurt de koppeling en Astrids uitleg door naar het IT-team van haar bureau. Slechts een deel van de mensen van het bureau heeft een licentie die bewerken in de Office-apps op het web omvat. Het IT-team laat gebruikers de app zelf goedkeuren. Na de eerste weken toont het tabblad **Gebruikerstoestemming** van de app welke mensen de app hebben goedgekeurd. Het IT-team gebruikt die lijst om te bepalen wie een licentie krijgt die bewerken mogelijk maakt.
+
+### 2.7 **Het projectteam bewerkt in Catenda Hub**
+
+Camille, de architect, opent het ruimteschema, een Excel-bestand, in het project in Catenda Hub en bewerkt het in de browser. Astrids collega's werken de notulen op dezelfde manier bij. De bestanden blijven in Catenda Hub, dus ze hoeven niet meer gedownload, bewerkt en opnieuw geüpload te worden.
+
+## 3. **Waarom het werkt met Microsoft Entra ID**
+
+Elke organisatie beslist voor de eigen mensen, op een plek die het eigen IT-team al beheert. Een bedrijf dat andere bedrijven uitnodigt voor zijn projecten, laat hun accounts aan hen over. De drie manieren om de app toe te staan laten een IT-team kiezen hoeveel het wil beheersen: één goedkeuring voor iedereen, een goedkeuring per gebruiker, of een lijst met gebruikers en groepen.
+
+## 4. **Het resultaat**
+
+Iedereen in Astrids bedrijf bewerkt Word-, Excel- en PowerPoint-bestanden in Catenda Hub zonder toegang aan te vragen. De test met één projectteam heeft de licenties geregeld voordat het hele bedrijf startte. Het ontwerpbureau van Camille heeft een eigen instelling, gekozen door het eigen IT-team, en weet wie de app gebruikt. Wanneer een nieuw bedrijf zich bij een project aansluit, stuurt Astrid het dezelfde uitleg en dezelfde koppeling.
 
 # Ontwerpcoördinatie en probleemoplossing - Ziekenhuis
 
@@ -23919,7 +24234,7 @@ Wanneer de goedkeuringen voor een Catenda-app zijn verwijderd, ziet de gebruiker
 
 **Catenda Hub Office Integration** Opnieuw goedgekeurd zoals beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
 
-**Catenda SharePoint** De SharePoint-beheerder keurt de API-toegang opnieuw goed, zoals beschreven in [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
+**Catenda SharePoint** Een Application Administrator of Global Administrator keurt de API-toegang opnieuw goed, zoals beschreven in [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
 
 **Gebruikers en groepen** Als een app toewijzing vereist en gebruikers daaruit zijn verwijderd, worden ze opnieuw toegevoegd zoals beschreven in [Gebruikers en groepen toevoegen](https://support.catenda.com/nl/articles/18706832-beperk-wie-de-catenda-sharepoint-app-kan-gebruiken#add-users-and-groups).
 
@@ -24359,15 +24674,15 @@ De instelling wordt gekozen wanneer de groep wordt gemaakt en blijft bij de groe
 
 ### 3.2 **SharePoint-beheerder**
 
-Leden van een groep die de rol **SharePoint Administrator** heeft, kunnen de Catenda SharePoint-app inschakelen en de API-toegang ervan goedkeuren. Het inschakelen van de app wordt beschreven in [De Catenda SharePoint-app inschakelen](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen).
+Leden van een groep met de rol **SharePoint Administrator** kunnen de Catenda SharePoint-app inschakelen. De [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access) van de app wordt goedgekeurd door een Application Administrator of Global Administrator. Het inschakelen van de app wordt beschreven in [Het inschakelen van de Catenda SharePoint-app](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen).
 
 ### 3.3 **Cloud-toepassingsbeheerder**
 
-Leden van een groep die de rol **Cloud Application Administrator** heeft, kunnen apps van geverifieerde uitgevers, zoals Catenda, goedkeuren en bepalen wie ze kan gebruiken. Dit geldt voor zowel de Catenda Hub Office Integration als de Catenda SharePoint-app in Entra ID. Het goedkeuren van de Office Integration wordt beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
+Leden van een groep met de rol **Cloud Application Administrator** kunnen apps van geverifieerde uitgevers, zoals Catenda, goedkeuren en bepalen wie ze mag gebruiken. Dit geldt voor zowel de Catenda Hub Office-integratie als de Catenda SharePoint-app in Entra ID. Het goedkeuren van de Office-integratie wordt beschreven in [Goedkeuren voor de hele organisatie](https://support.catenda.com/nl/articles/18706833-office-365-bewerking-toestaan-in-catenda#approve-for-the-whole-organization).
 
 ### 3.4 **KI Administrator**
 
-Leden van een groep die de rol **KI Administrator** heeft, kunnen een Catenda-agent in de bedrijfswinkel publiceren en updates ervan goedkeuren. De rol wordt beschreven in [Publiceren naar de bedrijfswinkel](https://support.catenda.com/nl/articles/18706831-rollen-en-groepen-voor-een-catenda-agent-in-copilot#publish-to-the-company-store).
+Leden van een groep met de rol **KI-administrator** kunnen een Catenda-agent publiceren in de bedrijfsstore en updates ervan goedkeuren. De rol wordt beschreven in [Publiceren in de bedrijfsstore](https://support.catenda.com/nl/articles/18706831-rollen-en-groepen-voor-een-catenda-agent-in-copilot#publish-to-the-company-store).
 
 # Gebruikersfeedback @ Catenda
 
@@ -24750,6 +25065,7 @@ Gebruikers die toegang hebben tot Catenda Hub achter een firewall, proxy of ande
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Dit subdomein moet in de firewall worden toegestaan om de preview van documenten op de documentpreviewpagina weer te geven.
+    - `apps.catenda.com`<br>Dit subdomein moet in de firewall zijn toegestaan om het [Catenda app-platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) te kunnen gebruiken, dat apps host die naast Catenda Hub werken.
   - `*.*.catenda.com`
 
 We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten ondervinden met meer subdomeinen zoals `*.*.*.catenda.com`, maar als dat wel het geval is, kan het gemakkelijker zijn om alles van `catenda.com` toe te staan
@@ -24796,17 +25112,17 @@ We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten 
   - Tekla-plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Voor Solibri, dat topics en documenten synchroniseert<br>Andere [plug-ins en integraties die topics of documenten synchroniseren](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties) kunnen deze ook nodig hebben.
-  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Topics via BCF en documenten via OpenCDE.
+- Voor Solibri, dat Topics en Documenten synchroniseert<br>Andere [plug-ins en integraties die Topics of Documenten synchroniseren](https://support.catenda.com/nl/articles/8396532-catenda-invoegtoepassingen-integraties) kunnen deze ook nodig hebben.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Topics via BCF, en Documenten via OpenCDE.
   - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Documenten kiezen, waarmee Catenda Hub in de browser wordt geopend.
-  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Topics, voor verbindingen die met het oudere adres zijn ingesteld.
-  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documenten, voor verbindingen die met het oudere adres zijn ingesteld.
+  - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Topics, voor verbindingen die zijn ingesteld met het oudere adres.
+  - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documenten, voor verbindingen die zijn ingesteld met het oudere adres.
 
 ## 3. **Poortconfiguratie**
 
 ### 3.1 **Poort 80**
 
-Deze poort is optioneel, maar wordt aanbevolen voor de beste gebruikerservaring in de browser. Protocol: TCP (alleen voor hub.catenda.com en [www.hub.catenda.com](http://www.hub.catenda.com)) Clients die een verzoek op poort 80 doen, worden doorgestuurd naar de equivalente versleutelde aanvraag op poort 443.
+Deze poort is optioneel maar wordt aanbevolen voor de beste gebruikerservaring in de browser. Protocol: TCP (alleen voor hub.catenda.com en [www.hub.catenda.com](http://www.hub.catenda.com)) Clients die een verzoek op poort 80 doen, worden doorgestuurd naar de gelijkwaardige versleutelde aanvraag op poort 443.
 
 ### 3.2 **Poort 443**
 
@@ -24822,7 +25138,7 @@ Catenda Hub heeft verschillende manieren om projectgegevens te downloaden, besch
 
 ## 1. **Wat het is**
 
-Catenda Data Export houdt een kopie van de Documenten, modellen en Topics van een project in opslag die de organisatie controleert. Het wordt uitgevoerd volgens een schema of eenmalig, zonder dat iemand handmatig bestanden downloadt.
+Catenda Data Export bewaart een kopie van de documenten, modellen en Topics van een project in opslag die de organisatie beheert. Het draait op een schema of eenmalig, zonder dat iemand bestanden handmatig downloadt. Het wordt gebruikt in de eigen app op het [Catenda app-platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md).
 
 ## 2. **Projecteigenaren en deelnemers**
 
@@ -24838,9 +25154,9 @@ Een organisatie die deelneemt aan projecten die door anderen worden beheerd, kan
 
 ## 3. **Aan de slag**
 
-Neem contact op met Catenda-verkoop om aan de slag te gaan met een eerste project: [https://catenda.com/get-started](https://catenda.com/get-started) of [sales@catenda.com](mailto:sales@catenda.com).
+Om het te gebruiken, neem contact op met de verkoop van Catenda over het starten met een eerste project: [https://catenda.com/get-started](https://catenda.com/get-started) of [sales@catenda.com](mailto:sales@catenda.com).
 
-> **Note:** Catenda Data Export wordt op drie niveaus beschreven. Over: dit artikel, voor lezers die niet zijn ingelogd. [Introductie](https://support.catenda.com/nl/articles/17779027) _(voor ingelogde klanten die Data Export verkennen)_: waarvoor het dient. [Details](https://support.catenda.com/nl/articles/17779052) _(voor Data Export-klanten)_: hoe je het instelt en gebruikt. Om de Introductie te openen, log je in bij Catenda op [https://hub.catenda.com](https://hub.catenda.com) en open of herlaad je een pagina van het Help Center.
+> **Let op:** Catenda Data Export wordt op drie niveaus beschreven. Over: dit artikel, voor niet-ingelogde lezers. [Introductie](https://support.catenda.com/nl/articles/17779027) _(voor ingelogde klanten die Data Export verkennen)_: waarvoor het dient. [Details](https://support.catenda.com/nl/articles/17779052) _(voor Data Export-klanten)_: hoe je het instelt en gebruikt. Om de Introductie te openen, log je in op Catenda via [https://hub.catenda.com](https://hub.catenda.com) en open of herlaad je vervolgens een pagina van het Help Center.
 
 # Projectbeveiliging
 
@@ -29798,7 +30114,7 @@ Actieve documentstatussen moeten uniek zijn in elke lijst. Als u bijvoorbeeld ee
 
 > Wat u moet controleren wanneer Publish to Catenda in SharePoint ontbreekt, niets doet of eindigt met AADSTS50105, en een tekst om naar het IT-team van de organisatie te sturen.
 
-**Publish to Catenda** werkt zodra aan vier voorwaarden is voldaan. De SharePoint-beheerder heeft de app ingeschakeld en de API-toegang goedgekeurd. Een sitebeheerder heeft de app aan de site toegevoegd. In Microsoft Entra ID mag de gebruiker de app gebruiken. De eerste keer koppelt elke gebruiker ook zijn of haar eigen Catenda-account.
+**Publish to Catenda** werkt zodra aan vier voorwaarden is voldaan. De SharePoint-beheerder heeft de app ingeschakeld en de API-toegang goedgekeurd. Een sitebeheerder heeft de app aan de site toegevoegd. In Microsoft Entra ID is de gebruiker toegestaan de app te gebruiken. De eerste keer koppelt elke gebruiker ook zijn of haar eigen Catenda-account.
 
 ## 1. **Problemen**
 
@@ -29808,7 +30124,7 @@ De app is nog niet aan de site toegevoegd, of wordt nog geïnstalleerd. Een site
 
 ### 1.2 **Publish to Catenda wordt getoond maar verbindt niet**
 
-De API-toegang voor de app is niet goedgekeurd. De knop en het webonderdeel worden dan wel getoond, maar er kunnen geen gegevens met Catenda worden uitgewisseld. Een SharePoint-beheerder keurt deze goed zoals beschreven in [API access](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
+De API-toegang voor de app is niet goedgekeurd. De knop en het webonderdeel worden dan weergegeven, maar er kunnen geen gegevens met Catenda worden uitgewisseld. Een Application Administrator of Global Administrator keurt deze goed zoals beschreven in [API-toegang](https://support.catenda.com/nl/articles/9419749-de-catenda-sharepoint-app-inschakelen#api-access).
 
 ### 1.3 **AADSTS50105**
 

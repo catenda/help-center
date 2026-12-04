@@ -26,13 +26,16 @@ Configurez les paramètres de votre projet ou de votre compte
 - [Créer un compte](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8412895-créer-un-compte.md)
 - [Créer un nouveau projet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670245-créer-un-nouveau-projet.md)
 - [Créer une équipe](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670264-creer-une-equipe.md)
+- [Domaines de l'organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18730929-akxkbshr.md)
 - [Filtrage sur la page des Membres et Équipes](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/11744242-filtrage-sur-la-page-des-membres-et-équipes.md)
 - [Filtrage sur la page des notifications](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8304417-filtrage-sur-la-page-des-notifications.md)
 - [Inviter de nouveaux membres au projet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670247-inviter-de-nouveaux-membres-au-projet.md)
 - [Menu de navigation - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/7338516-menu-de-navigation-catenda-site.md)
 - [Menu droit sur la page Membres](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/11768610-menu-droit-sur-la-page-membres.md)
 - [Modification de la langue préférée](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670248-modification-de-la-langue-préférée.md)
+- [Option de titre de téléchargement du document](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18730928-bz0rm16f.md)
 - [Options d'organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8224886-options-d-organisation.md)
+- [Options MFA pour une organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18730931-x2swj1kp.md)
 - [Organisation et configuration des projets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13653804-organisation-et-configuration-des-projets.md)
 - [Page d'équipe](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/7891755-page-d-équipe.md)
 - [Page de connexion](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/7891486-page-de-connexion.md)
@@ -54,6 +57,7 @@ Configurez les paramètres de votre projet ou de votre compte
 - [Prendre la relève d'un autre membre](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9520447-prendre-la-relève-d-un-autre-membre.md)
 - [Qui peut inviter des membres](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670272-qui-peut-inviter-des-membres.md)
 - [Rejoindre un projet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670276-rejoindre-un-projet.md)
+- [Rôles de l'organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18730930-46kfzsrv.md)
 - [Types d'organisation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13653807-types-d-organisation.md)
 
 ## Fonctionnalités
@@ -243,6 +247,7 @@ Les fonctionnalités de base de Catenda Hub. Si vous cherchez de l'aide pour une
 - [Paramètres de sujet page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/14183429-paramètres-de-sujet-page.md)
 - [Plan de mesure](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8360838-plan-de-mesure.md)
 - [Plans de coupe](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670253-plans-de-coupe.md)
+- [Plateforme d'applications Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/new-4hx8vfem-4hx8vfem.md): La plateforme d'applications Catenda héberge des applications qui fonctionnent avec Catenda Hub. Cet article décrit la page d'accueil, la barre supérieure, la liste des applications et la reconnexion après une période d'inactivité.
 - [Plugin Catenda Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5519276-plugin-catenda-hub-archicad.md)
 - [Plugin Catenda Navisworks](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5085987-catenda-hub-navisworks-plugin-description-lien-telechargement.md)
 - [Plugin Catenda Tekla](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/6549656-plugin-catenda-tekla.md): Connecter Catenda Hub et Tekla
@@ -328,8 +333,10 @@ Problèmes de connexion, problèmes de performances, support, etc.
 - [Gestion de la coordination des clashs à grande échelle](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13845605-gestion-de-la-coordination-des-clashs-à-grande-échelle.md)
 - [Gestion des approbations en tant qu'administrateur](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/12620829-gestion-des-approbations-en-tant-qu-administrateur.md)
 - [Les décisions de validation finales simplifiées](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/12629484-les-décisions-de-validation-finales-simplifiées.md)
+- [Obtenir l'application Catenda SharePoint après un examen de sécurité](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18730184-05g5trwc.md): Secteur : projets de bâtiments publics. Profil : Maren, conseillère numérique dans une entreprise municipale de construction de bâtiments.
 - [Rapports de détection des interférences hebdomadaires](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/13847707-rapports-de-détection-des-interférences-hebdomadaires.md)
 - [Soumettre et gérer les validations : Guide pour les rédacteurs](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/12627979-soumettre-et-gérer-les-validations-guide-pour-les-rédacteurs.md)
+- [Édition Office 365 pour une entreprise et ses partenaires de projet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18730183-j3hv27fe.md): Secteur : projets de construction publics. Persona : Astrid, responsable numérique d'un maître d'ouvrage public.
 
 ## FAQ
 

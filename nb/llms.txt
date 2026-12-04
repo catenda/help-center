@@ -17,6 +17,7 @@ Blir invitert til Catenda eller har laget en konto for første gang er denne sam
 
 Konfigurer innstillinger for ditt prosjekt eller din konto
 
+- [Alternativet «Document download title»](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18730928-bz0rm16f.md)
 - [Bli med i prosjektet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670276-bli-med-i-prosjektet.md)
 - [Brukersiden - Organisasjonsverktøy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8508311-brukersiden-organisasjonsverktøy.md)
 - [Endre foretrukket språk](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670248-endre-foretrukket-språk.md)
@@ -36,12 +37,15 @@ Konfigurer innstillinger for ditt prosjekt eller din konto
 - [Legge til brukere uten e-postinvitasjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8434846-legge-til-brukere-uten-e-postinvitasjon.md)
 - [Medlemmer og teams-side](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670291-medlemmer-og-teams-side.md)
 - [Medlemsside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8228836-medlemsside.md)
+- [MFA-alternativer for en organisasjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18730931-x2swj1kp.md)
 - [Navigasjonsmeny - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7338516-navigasjonsmeny-catenda-site.md)
 - [Opprette en konto](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8412895-opprette-en-konto.md)
 - [Opprette et nytt prosjekt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670245-opprette-et-nytt-prosjekt.md)
 - [Opprette et team](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670264-opprette-et-team.md)
 - [Organisasjonsalternativer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8224886-organisasjonsalternativer.md)
+- [Organisasjonsdomener](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18730929-akxkbshr.md)
 - [Organisasjonsprofil](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8497478-organisasjonsprofil.md)
+- [Organisasjonsroller](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18730930-46kfzsrv.md)
 - [Organisasjonssiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8281910-organisasjonssiden.md)
 - [Organisasjonstyper](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13653807-organisasjonstyper.md)
 - [Organisering og prosjektoppsett](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13653804-organisering-og-prosjektoppsett.md)
@@ -90,6 +94,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Bruk av tilgangskontroll – brukstilfeller](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/15644249-bruk-av-tilgangskontroll-brukstilfeller.md)
 - [Bruke saksmaler med gjennomganger](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/14078683-bruke-saksmaler-med-gjennomganger.md): Bruk en gjennomgangssaksmal på en gjennomgangarbeidsflytmal
 - [Catenda AI Connect og prosjekttilgang](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/17778745-q7kwqj4b.md): Catenda AI Connect fungerer bare med det hver bruker allerede kan åpne i Catenda Hub. Organisasjonen som kjører et prosjekt, bestemmer om Catenda AI Connect kan brukes på det prosjektet, og kan be om en grense for noen eller alle prosjektene.
+- [Catenda app-plattform](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/new-4hx8vfem-4hx8vfem.md): Catenda app-plattformen er vert for apper som fungerer sammen med Catenda Hub. Denne artikkelen beskriver startsiden, topplinjen, listen over apper og det å logge inn igjen etter inaktivitet.
 - [Catenda Archicad-plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/5519276-catenda-hub-archicad-plugin.md)
 - [Catenda Desktop Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8358861-skrivebordstilkoblingen-desktop-connector.md)
 - [Catenda Navisworks-plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/5085987-catenda-hub-navisworks-plugin.md)
@@ -330,6 +335,8 @@ Typiske brukstilfeller fra industrien og hvordan Catenda Hub kan støtte dine pr
 - [Designvurdering og endringsordrer på en høyhus](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12323690-designvurdering-og-endringsordrer-i-et-høyhus-byggeprosjekt.md): Bransje: Kommersielt byggearbeid. Persona: Maria, en prosjektarkitekt i et stort firma.
 - [Dokumentvurdering i gjennomgangsprosess](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12628468-dokumentvurdering-i-gjennomgangsprosess.md)
 - [Endelige gjennomgangsbeslutninger gjort enkelt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12629484-endelige-gjennomgangsbeslutninger-gjort-enkelt.md)
+- [Få Catenda SharePoint-appen godkjent gjennom en sikkerhetsvurdering](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18730184-05g5trwc.md): Bransje: Offentlige byggeprosjekter. Persona: Maren, digitalrådgiver i et kommunalt byggeselskap.
+- [Office 365-redigering for et selskap og dets prosjektpartnere](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18730183-j3hv27fe.md): Bransje: Offentlige byggeprosjekter. Persona: Astrid, digital leder hos en offentlig byggherre.
 - [Send inn og håndter gjennomganger: Veiledning for utarbeidere](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12627979-send-inn-og-håndter-gjennomganger-veiledning-for-utarbeidere.md)
 - [Ukentlige clash-rapporter](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13847707-ukentlige-clash-rapporter.md)
 

@@ -12,25 +12,7 @@ Die Benutzerseite kann so aussehen:
 
 ## 1. **Benutzertypen**
 
-Es gibt zwei Arten von Organisationsbenutzern.
-
-### 1.1 **Organisationseigentümer**
-
-Eigentümer sind Personen, die die Organisation verwalten. Die Gruppe der Eigentümer sollte klein gehalten werden, oft nur ein oder zwei Eigentümer, da möglicherweise Kosten für die Anzahl der aktiven Projekte in der Organisation anfallen.
-
-Organisationseigentümer haben Zugriff auf Folgendes:
-
-- Das Organisationsverwaltungstool
-- Erstellen von Projekten, solange Ihr Plan dies zulässt.
-- Verschieben von Projekten zu anderen Organisationen, die sie besitzen. <br>Dies gibt einen Platz frei, um neue Projekte zu erstellen.
-
-> **Hinweis:** Organisationseigentümer werden von Catenda konfiguriert. Wenn Sie einen Organisationseigentümer hinzufügen oder entfernen möchten, wenden Sie sich bitte an Ihren Ansprechpartner, damit dieser unseren Support kontaktiert, und wir helfen Ihnen gerne weiter.
-
-### 1.2 **Organisationsmitglied**
-
-Mitglieder sind Konten von Personen, die Eigentümer häufig in und aus Projekten in dieser Organisation verschieben. Um ein Mitglied hinzuzufügen, verwenden Sie die Schaltfläche „Aus Domäne hinzufügen" oben rechts auf dieser Seite. Organisationseigentümer können mit Organisationsmitgliedern Folgendes tun:
-
-- Ein Organisationsmitglied zu einem Projekt hinzufügen, ohne es per E-Mail einzuladen
+Es gibt zwei Arten von Organisationsbenutzern: Organisationsinhaber und Organisationsmitglieder. Weitere Informationen dazu, was jede Organisationsrolle tun kann, finden Sie unter [Organisationsrollen](https://support.catenda.com/de/articles/18730930-organisationsrollen).
 
 ## 2. **Schaltflächen oben**
 
@@ -84,7 +66,7 @@ Entfernen Sie die ausgewählten Mitglieder aus der Organisation
 
 Hier sehen Sie eine Liste der Benutzer, die Teil Ihrer Organisation sind.
 
-> **Hinweis:** Dies sind nicht alle Benutzer, die Teil von Projekten Ihrer Organisation sind. Benutzer, die Teil von Projekten sind, finden Sie auf der [Projektmitgliedschaftsseite](https://support.catenda.com/de/articles/9003642-projektmitgliedschaften-organisationswerkzeug).
+> **Hinweis:** Dies sind nicht alle Benutzer, die Teil von Projekten Ihrer Organisation sind. Benutzer, die Teil von Projekten sind, finden Sie auf der [Seite „Projektmitgliedschaft“](https://support.catenda.com/de/articles/9003642-projektmitgliedschaften-organisationswerkzeug).
 
 ### 5.1 **Kontrollkästchen**
 

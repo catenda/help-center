@@ -22,6 +22,7 @@ Benutzer, die auf Catenda Hub hinter einer Firewall, einem Proxy oder einem ande
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
+    - `apps.catenda.com`<br>Diese Subdomain muss in der Firewall freigegeben werden, damit die [Catenda-App-Plattform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) genutzt werden kann, die Apps hostet, die zusammen mit Catenda Hub funktionieren.
   - `*.*.catenda.com`
 
 Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine Probleme mit weiteren Subdomänen wie `*.*.*.catenda.com` haben, aber falls doch, könnte es einfacher sein, alles von `catenda.com` zuzulassen
@@ -68,7 +69,7 @@ Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine 
   - Tekla-Plugin
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Für Solibri, das Themen und Dokumente synchronisiert<br>Andere [Plugins und Integrationen, die Themen oder Dokumente synchronisieren](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen) können diese ebenfalls benötigen.
+- Für Solibri, das Themen und Dokumente synchronisiert<br>Andere [Plugins und Integrationen, die Themen oder Dokumente synchronisieren](https://support.catenda.com/de/articles/8396532-catenda-plugins-integrationen), können diese ebenfalls benötigen.
   - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Themen über BCF und Dokumente über OpenCDE.
   - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Auswahl von Dokumenten, wodurch Catenda Hub im Browser geöffnet wird.
   - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Themen, für Verbindungen, die mit der älteren Adresse eingerichtet wurden.
@@ -78,7 +79,7 @@ Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine 
 
 ### 3.1 **Port 80**
 
-Dieser Port ist optional, wird aber für das beste Benutzererlebnis im Browser empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die eine Anfrage an Port 80 senden, werden auf die entsprechende verschlüsselte Anfrage an Port 443 umgeleitet.
+Dieser Port ist optional, wird aber für das beste Nutzungserlebnis im Browser empfohlen. Protokoll: TCP (nur für hub.catenda.com und [www.hub.catenda.com](http://www.hub.catenda.com)) Clients, die eine Anfrage an Port 80 senden, werden auf die entsprechende verschlüsselte Anfrage an Port 443 umgeleitet.
 
 ### 3.2 **Port 443**
 

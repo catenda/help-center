@@ -22,6 +22,7 @@ Brukere som får tilgang til Catenda Hub bak en brannmur, mellomtjeneste eller a
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Dette underdomenet må tillates i brannmuren for å se forhåndsvisningen av dokumenter på forhåndsvisningssiden for dokumenter.
+    - `apps.catenda.com`<br>Dette underdomenet må tillates i brannmuren for å bruke [Catenda-appplattformen](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), som er vert for apper som fungerer sammen med Catenda Hub.
   - `*.*.catenda.com`
 
 Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problemer med flere underdomener som `*.*.*.catenda.com`, men hvis du gjør det, kan det være lettere å tillate alt fra `catenda.com`
@@ -70,7 +71,7 @@ Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problem
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
 - For Solibri, som synkroniserer saker og dokumenter<br>Andre [plugins og integrasjoner som synkroniserer saker eller dokumenter](https://support.catenda.com/nb/articles/8396532-catenda-plugins-og-integrasjoner) kan også trenge disse.
   - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Saker via BCF, og dokumenter via OpenCDE.
-  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Velge dokumenter, som åpner Catenda Hub i nettleseren.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Valg av dokumenter, som åpner Catenda Hub i nettleseren.
   - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Saker, for tilkoblinger satt opp med den eldre adressen.
   - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Dokumenter, for tilkoblinger satt opp med den eldre adressen.
 
@@ -78,7 +79,7 @@ Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problem
 
 ### 3.1 **Port 80**
 
-Denne porten er valgfri, men anbefales for best mulig brukeropplevelse i nettleseren. Protokoll: TCP (kun for hub.catenda.com og [www.hub.catenda.com](http://www.hub.catenda.com)) Klienter som forsøker å sende en forespørsel på port 80, blir omdirigert til å gjøre det tilsvarende krypterte kallet på port 443.
+Denne porten er valgfri, men anbefales for best mulig brukeropplevelse i nettleseren. Protokoll: TCP (Kun for hub.catenda.com og [www.hub.catenda.com](http://www.hub.catenda.com)) Klienter som forsøker å sende en forespørsel på port 80, blir omdirigert til å gjøre det tilsvarende krypterte kallet på port 443.
 
 ### 3.2 **Port 443**
 

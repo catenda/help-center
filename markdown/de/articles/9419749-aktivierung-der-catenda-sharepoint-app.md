@@ -28,7 +28,7 @@ Normale SharePoint-Benutzer können die Aktivierung der Catenda SharePoint-App a
 
 ## 2. **SharePoint-Administratoren**
 
-Als Administrator in einer SharePoint-Umgebung können Sie die App aktivieren, indem Sie auf Zur Apps-Website hinzufügen klicken. Dabei werden Sie aufgefordert, den Datenzugriff zu bestätigen. _Erforderlicher Zugriff:_ [SharePoint-Administrator](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#sharepoint-administrator) oder Globaler Administrator
+Als Administrator in einer SharePoint-Umgebung können Sie die App aktivieren, indem Sie auf Zur Apps-Website hinzufügen klicken. Dabei werden Sie aufgefordert, den Datenzugriff zu bestätigen. _Erforderlicher Zugriff:_ [SharePoint-Administrator](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#sharepoint-administrator) oder Globaler Administrator
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/kzzzd495/06-sharepoint-administrators.png)
 
@@ -66,7 +66,7 @@ Klicken Sie im nächsten Menü auf "Entfernen"
 
 Obwohl die Catenda-Anwendung möglicherweise aktiviert ist, können Benutzer sich nach dem Entfernen dieses Zugriffs nicht mit Catenda verbinden.
 
-Wer in der Organisation die App verwenden darf, wird in Microsoft Entra ID festgelegt, wie unter [Einschränken, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben. Eine der App zugewiesene Sicherheitsgruppe gewährt einem ganzen Team gleichzeitig Zugriff, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/en/articles/18706836-use-entra-id-security-groups-with-catenda#catenda-sharepoint) beschrieben.
+Wer in der Organisation die App verwenden darf, wird in Microsoft Entra ID festgelegt, wie unter [Einschränken, wer die Catenda SharePoint-App verwenden kann](https://support.catenda.com/de/articles/18706832-einschranken-wer-die-catenda-sharepoint-app-verwenden-kann) beschrieben. Eine der App zugewiesene Sicherheitsgruppe gewährt einem ganzen Team gleichzeitig Zugriff, wie unter [Gruppen für die Catenda SharePoint-App](https://support.catenda.com/de/articles/18706836-entra-id-sicherheitsgruppen-mit-catenda-verwenden#catenda-sharepoint) beschrieben.
 
 ## 3. **App-Verfügbarkeit**
 

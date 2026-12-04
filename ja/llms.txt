@@ -26,6 +26,7 @@ Catendaに招待された場合、または初めて登録する場合は、こ�
 - [シングルサインオン (SSO)](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706830-v0v0kkw4.md): ユーザーが企業のアイデンティティプロバイダーを通じてCatenda Hubにサインインする方法、SSOの設定方法、およびCatenda組織のプロジェクトにおけるSSOとMFAの連携について説明します。
 - [チームの作成](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670264-チームの作成.md)
 - [チームページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7891755-チームページ.md)
+- [ドキュメントのダウンロードタイトルオプション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18730928-bz0rm16f.md)
 - [ナビゲーションメニュー - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7338516-ナビゲーションメニュー-catenda-site.md)
 - [プロジェクトに参加](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670276-プロジェクトに参加.md)
 - [プロジェクトに新しいメンバーを招待する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670247-プロジェクトに新しいメンバーを招待する.md)
@@ -49,6 +50,9 @@ Catendaに招待された場合、または初めて登録する場合は、こ�
 - [推奨言語の変更](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670248-推奨言語の変更.md)
 - [新しいプロジェクトを作成する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670245-新しいプロジェクトを作成する.md)
 - [組織とプロジェクトのセットアップ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13653804-組織とプロジェクトのセットアップ.md)
+- [組織のMFAオプション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18730931-x2swj1kp.md)
+- [組織のドメイン](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18730929-akxkbshr.md)
+- [組織の役割](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18730930-46kfzsrv.md)
 - [組織オプション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8224886-組織オプション.md)
 - [組織タイプ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13653807-組織タイプ.md)
 - [組織プロフィールページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8497478-組織プロフィールページ.md)
@@ -98,6 +102,7 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [Catenda から Power BI にサインインする](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17778878-8jvrzkes.md): Catenda コネクタが Power BI から Catenda にサインインする方法と、サインインが失敗または期限切れになった場合の対処方法。
 - [Catenda での Office 365 編集を許可する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706833-ph4b6g8g.md): IT チームが Microsoft Entra ID で Catenda Hub Office Integration を承認し、そのユーザーが Catenda で Word、Excel、PowerPoint ファイルを編集できるようにする方法と、その対象を一部のユーザーに制限する方法について説明します。
 - [Catenda の PDF 上の QR コード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9360508-catenda-の-pdf-上の-qr-コード.md)
+- [Catenda アプリプラットフォーム](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/new-4hx8vfem-4hx8vfem.md): Catenda アプリプラットフォームでは、Catenda Hub と連携して動作するアプリをホストしています。この記事では、ランディングページ、トップバー、アプリの一覧、非アクティブ後の再サインインについて説明します。
 - [Catenda アーカイビング ポータルについて](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17778812-p8xcwvy0.md): Catenda アーカイビング ポータルを使用すると、Catenda Hub から組織のアーカイブ システムに選択したドキュメントとトピックを転送できます。
 - [Catenda プラグイン & 統合](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8396532-catendaプラグインと連携.md): Catenda をお気に入りのツールに接続
 - [CatendaSP アプリの追加と削除](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9453368-catendasp-アプリの追加と削除.md)
@@ -322,7 +327,9 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 ## ユーザーストーリー
 
 - [スケール規模でのClash調整の管理](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13845605-スケール規模でのclash調整の管理.md)
+- [セキュリティレビューを経て Catenda SharePoint アプリを入手する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18730184-05g5trwc.md): 業種：公共建築プロジェクト。ペルソナ：自治体建設会社のデジタルアドバイザー、Maren。
 - [リビジョン命名ユースケース](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/15886912-リビジョン命名ユースケース.md): 実世界のリビジョン命名例を探索します。バージョンシーケンス、ステータスマッピング、およびコンパクトなYYMMDDまたは明確なYYYYMMDD接頭辞を使用してスペースと読みやすさのバランスを取る方法を学び、年代順のドキュメントソート用に最適化されています。
+- [会社とそのプロジェクトパートナーのための Office 365 編集](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18730183-j3hv27fe.md): 業界: 公共建築プロジェクト。ペルソナ: 公共建築発注者のデジタルリードであるAstrid。
 - [承認の提出と管理: ドラッフターズガイド](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12627979-承認の提出と管理-ドラッフターズガイド.md)
 - [承認ワークフローにおけるドキュメントレビュー](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12628468-承認ワークフローにおけるドキュメントレビュー.md)
 - [最終承認決定を簡単に](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12629484-最終承認決定を簡単に.md)

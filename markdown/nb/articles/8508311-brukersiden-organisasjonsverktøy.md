@@ -12,25 +12,7 @@ Brukersiden kan se slik ut:
 
 ## 1. **Brukertyper**
 
-Det finnes to typer organisasjonsbrukere.
-
-### 1.1 **Organisasjonseier**
-
-Eiere er personer som administrerer organisasjonen. Gruppen av eiere bør holdes liten, ofte en eller to eiere, siden det kan være kostnad knyttet til antallet aktive prosjekter i organisasjonen.
-
-Organisasjonseiere vil ha tilgang til følgende:
-
-- Organisasjonsverktøyet
-- Opprette prosjekter så lenge planen tillater det.
-- Flytte prosjekter til andre organisasjoner de eier. <br>Dette vil frigjøre en plass som tillater nye prosjekter å bli opprettet.
-
-> **Merk:** Organisasjonseiere konfigureres av Catenda. Hvis du ønsker å legge til/fjerne en organisasjonseier, vennligst be din kontaktperson kontakte oss på support og vi vil gjerne assistere.
-
-### 1.2 **Organisasjonmedlem**
-
-Medlemmer er kontoer til personer som eiere ofte flytter inn og ut av prosjekter i denne organisasjonen. For å legge til et medlem, bruk knappen "Legg til fra domene" øverst til høyre på denne siden. Organisasjonseiere vil være i stand til å gjøre følgende med organisasjonsmedlemmer:
-
-- Legge til et organisasjonmedlem til et prosjekt uten en e-postinvitasjon
+Det finnes to typer organisasjonsbrukere: organisasjonseiere og organisasjonsmedlemmer. Les mer om [hva hver organisasjonsrolle kan gjøre](https://support.catenda.com/nb/articles/18730930-organisasjonsroller).
 
 ## 2. **Toppknapper**
 
@@ -40,7 +22,7 @@ Hvis du har registrert domenet ditt med Catenda, vil du kunne se denne knappen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/03-add-from-domain.png)
 
-Du kan forespørre å registrere domenet ditt ved å kontakte support via den svarte chat-knappen ved siden av profilbildet ditt øverst til høyre eller ved å sende en e-post til [support@catenda.com](mailto:support@catenda.com). Hvis du klikker på denne knappen, åpnes dialogboksen "Legg til fra domene"
+Du kan be om å registrere domenet ditt ved å kontakte support via den svarte chatknappen ved siden av profilbildet ditt øverst til høyre, eller ved å sende en e-post til [support@catenda.com](mailto:support@catenda.com). Ved å klikke på denne knappen åpnes dialogen Legg til fra domene
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/04-add-from-domain.png)
 
@@ -84,7 +66,7 @@ Fjern de valgte medlemmene fra organisasjonen
 
 Her vil du se en liste over brukere som er en del av organisasjonen din.
 
-> **Merk:** Dette er ikke alle brukere som er en del av prosjekter som tilhører organisasjonen din. Brukere som er en del av prosjekter kan finnes på [prosjektmedlemssiden](https://support.catenda.com/nb/articles/9003642-prosjektmedlemskap-organisasjonsverktoy).
+> **Merk:** dette er ikke alle brukerne som er med i prosjekter som tilhører organisasjonen din. Brukere som er med i prosjekter, finnes på [siden for prosjektmedlemskap](https://support.catenda.com/nb/articles/9003642-prosjektmedlemskap-organisasjonsverktoy).
 
 ### 5.1 **Avmerkingsboks**
 

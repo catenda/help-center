@@ -12,25 +12,7 @@ De gebruikerspagina kan er als volgt uitzien:
 
 ## 1. **Gebruikerstypen**
 
-Er zijn twee soorten organisatiegebruikers.
-
-### 1.1 **Organisatieeigenaar**
-
-Eigenaren zijn mensen die de organisatie organiseren. De groep eigenaren moet klein blijven, vaak één of twee eigenaren, omdat er kosten aan het aantal actieve projecten in de organisatie kunnen zijn verbonden.
-
-Organisatieeigenaren hebben toegang tot het volgende:
-
-- De organisatietool
-- Projecten maken zolang uw plan dit toestaat.
-- Projecten verplaatsen naar andere organisaties die zij bezitten. <br>Dit maakt ruimte vrij voor het aanmaken van nieuwe projecten.
-
-> **Opmerking:** Organisatieeigenaren worden geconfigureerd door Catenda. Als u een organisatieeigenaar wilt toevoegen/verwijderen, laat uw contactpersoon ons ondersteuningsteam bereiken en wij helpen u graag.
-
-### 1.2 **Organisatielid**
-
-Leden zijn accounts van mensen die eigenaren vaak in en uit projecten in deze organisatie verplaatsen. Om een lid toe te voegen, klikt u op de knop 'Toevoegen vanaf domein' in de rechterbovenhoek van deze pagina. Organisatieeigenaren kunnen het volgende doen met organisatieleden:
-
-- Voeg een organisatielid toe aan een project zonder een e-mailuitnodiging
+Er zijn twee soorten organisatiegebruikers: organisatie-eigenaren en organisatieleden. Lees meer over [wat elke organisatierol kan doen](https://support.catenda.com/nl/articles/18730930-organisatierollen).
 
 ## 2. **Bovenste knoppen**
 
@@ -40,7 +22,7 @@ Als u uw domein bij Catenda hebt geregistreerd, ziet u deze knop.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/03-add-from-domain.png)
 
-U kunt uw domein registreren door ondersteuning in te schakelen via de zwarte chatknop naast uw profielfoto in de rechterbovenhoek of door een e-mail naar [support@catenda.com](mailto:support@catenda.com) te sturen. Als u op deze knop klikt, wordt het dialoogvenster 'Toevoegen vanaf domein' geopend
+U kunt registratie van uw domein aanvragen door contact op te nemen met support via de zwarte chatknop naast uw profielfoto rechtsboven of door een e-mail te sturen naar [support@catenda.com](mailto:support@catenda.com). Door op deze knop te klikken opent u het dialoogvenster Toevoegen vanuit domein
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/2q7t2036/04-add-from-domain.png)
 
@@ -84,7 +66,7 @@ Verwijder de geselecteerde leden uit de organisatie
 
 Hier ziet u een lijst met gebruikers die deel uitmaken van uw organisatie.
 
-> **Opmerking:** dit zijn niet alle gebruikers die deel uitmaken van projecten die tot uw organisatie behoren. Gebruikers die deel uitmaken van projecten vindt u op de [pagina voor projectlidmaatschap](https://support.catenda.com/nl/articles/9003642-projectleden-organisatietool).
+> **Opmerking:** dit zijn niet alle gebruikers die deel uitmaken van projecten die eigendom zijn van uw organisatie. Gebruikers die deel uitmaken van projecten zijn te vinden op de [projectledenpagina](https://support.catenda.com/nl/articles/9003642-projectleden-organisatietool).
 
 ### 5.1 **Selectievakje**
 

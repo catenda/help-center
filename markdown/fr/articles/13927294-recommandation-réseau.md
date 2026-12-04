@@ -22,6 +22,7 @@ Les utilisateurs accédant à Catenda Hub derrière un pare-feu, un proxy ou un 
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour afficher l'aperçu des documents sur la page d'aperçu des documents.
+    - `apps.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour utiliser la [plateforme d'applications Catenda](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), qui héberge des applications fonctionnant avec Catenda Hub.
   - `*.*.catenda.com`
 
 Nous vous encourageons à utiliser ce nouveau nom de domaine. Vous ne devriez pas rencontrer de problèmes avec des sous-domaines supplémentaires comme `*.*.*.catenda.com`, mais si c'est le cas, il pourrait être plus facile d'autoriser tout depuis `catenda.com`
@@ -68,9 +69,9 @@ Nous vous encourageons à utiliser ce nouveau nom de domaine. Vous ne devriez pa
   - Plugin Tekla
     - [`https://tekla.plugins.catenda.com`](https://tekla.plugins.catenda.com)
     - [`https://tekla.plugins.bimsync.com`](https://tekla.plugins.bimsync.com)
-- Pour Solibri, qui synchronise les sujets et les documents<br>D'autres [plugins et intégrations qui synchronisent des sujets ou des documents](https://support.catenda.com/fr/articles/8396532-plugins-et-integrations-catenda) peuvent également nécessiter ces domaines.
-  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Sujets via BCF, et documents via OpenCDE.
-  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Choix des documents, ce qui ouvre Catenda Hub dans le navigateur.
+- Pour Solibri, qui synchronise les sujets et les Documents<br>D'autres [plugins et intégrations qui synchronisent des sujets ou des Documents](https://support.catenda.com/fr/articles/8396532-plugins-et-integrations-catenda) peuvent également nécessiter ces domaines.
+  - [`https://api.catenda.com/`](https://api.catenda.com/)<br>Sujets via BCF, et Documents via OpenCDE.
+  - [`https://hub.catenda.com/`](https://hub.catenda.com/)<br>Choix des Documents, ce qui ouvre Catenda Hub dans le navigateur.
   - [`https://bcf.bimsync.com/`](https://bcf.bimsync.com/)<br>Sujets, pour les connexions configurées avec l'ancienne adresse.
   - [`https://opencde.bimsync.com/`](https://opencde.bimsync.com/)<br>Documents, pour les connexions configurées avec l'ancienne adresse.
 
@@ -78,7 +79,7 @@ Nous vous encourageons à utiliser ce nouveau nom de domaine. Vous ne devriez pa
 
 ### 3.1 **Port 80**
 
-Ce port est facultatif mais recommandé pour une meilleure expérience utilisateur dans le navigateur. Protocole : TCP (pour hub.catenda.com et [www.hub.catenda.com](http://www.hub.catenda.com) uniquement). Les clients qui tentent d'effectuer une requête sur le port 80 sont redirigés vers l'appel chiffré équivalent sur le port 443.
+Ce port est facultatif mais recommandé pour une meilleure expérience utilisateur dans le navigateur. Protocole : TCP (pour hub.catenda.com et [www.hub.catenda.com](http://www.hub.catenda.com) uniquement) Les clients qui tentent d'effectuer une requête sur le port 80 sont redirigés pour effectuer l'appel chiffré équivalent sur le port 443.
 
 ### 3.2 **Port 443**
 
