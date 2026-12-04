@@ -95,7 +95,7 @@ Click [here](https://support.catenda.com/en/articles/6941099-table-view-in-a-top
 
 A view that displays topics with a preview of the images in the comments.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![The view buttons with the list view active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 This is what an topic board looks like in list view.
 
@@ -107,13 +107,25 @@ Click [here](https://support.catenda.com/en/articles/6941232-list-view-in-a-topi
 
 A table of topics showing only the most necessary information.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![The view buttons with the table view active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 This is what a topic board looks like in table view.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
 Here you can see many topics at a time. By clicking on any information in the topic window, you will be directed to a sub page with the full information. Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read general information about tables on Catenda.
+
+### 5.5 **Kanban view**
+
+A view that shows the topics as cards in several narrow columns, and each column scrolls on its own.
+
+![The view buttons with the kanban view active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+This is what a topic board looks like in kanban view.
+
+![A topic board in kanban view, with one column per status and the kanban view button highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Which columns the board has is decided by the kanban filter, and that filter is set to status by default. Topics can be organized, filtered and updated directly on the board, which makes this view useful for task management and for following progress together in a meeting. It is available when a single topic board is open, because it shows the topics of one topic board at a time. Read more about [the kanban view and its filter](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
 
 ## 6. **Sub pages**
 

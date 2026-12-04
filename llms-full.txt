@@ -108,7 +108,7 @@ Topics is where you have your communication channels in the form of topic boards
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Further reading:_ [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), [Table view](https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board), [Topic board actions](https://support.catenda.com/en/articles/4670284-topics-table-actions), [Topic board settings](https://support.catenda.com/en/articles/4670277-topic-board-settings-page)
+_Further reading:_ [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), [Table view](https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board), Kanban view, [Topic board actions](https://support.catenda.com/en/articles/4670284-topics-table-actions), [Topic board settings](https://support.catenda.com/en/articles/4670277-topic-board-settings-page)
 
 > **Note:** Find [step 6](https://support.catenda.com/en/articles/10576187-step-6-plugins-and-integrations) in [getting started](https://support.catenda.com/en/collections/2657208-getting-started) on the help center or in the help menu.
 
@@ -13053,7 +13053,7 @@ _Checkbox_ - lets you select the link which will make the right information pane
 
 # List View in a topic board
 
-The list view in the topics table on the [topics page ](https://support.catenda.com/en/articles/4670271-topics-page)topic board is enabled by default. If table view has been enabled, list view can be enabled again [towards the top](https://support.catenda.com/en/articles/4670271-topics-page#h_6a5895256b) of the topic board. The list view in the topics table of the topics page can often be good to use when more than one person is following along with what is happening on the screen. While less topics than in the table view are displayed at once the information is spaced out more which makes the view easy to understand at a glance, even for someone who has never seen a topic board before. Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read general information about lists on Catenda.
+The list view in the topics table on the [topics page ](https://support.catenda.com/en/articles/4670271-topics-page)topic board is enabled by default. If the table view or the kanban view has been enabled, list view can be enabled again [towards the top](https://support.catenda.com/en/articles/4670271-topics-page#h_6a5895256b) of the topic board. The three view buttons sit next to each other and the one that is active stays highlighted. The list view in the topics table of the topics page can often be good to use when more than one person is following along with what is happening on the screen. While less topics than in the table view are displayed at once the information is spaced out more which makes the view easy to understand at a glance, even for someone who has never seen a topic board before. The list view shows the topics in one column of larger cards, which also show a topic's images. The kanban view splits the same topics into several narrower columns that each scroll on their own. Read more about [the kanban view](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read general information about lists on Catenda.
 
 ## 1. **Sort dropdown**
 
@@ -19474,7 +19474,7 @@ _Chrome_ [https://support.google.com/chrome/answer/157179?hl=en&sjid=78951287671
 
 # Table View in a topic board
 
-Click on Table view (**4**) towards the top right of the topics table on the [topics page](https://support.catenda.com/en/articles/4670271-topics-page). By default the list view is displayed in the table. The topics table view preference is a global preference. Once the preferred view is selected topic tables in any topic board of any project are displayed in that view for the user.
+Click on Table view (**4**) towards the top right of the topics table on the [topics page](https://support.catenda.com/en/articles/4670271-topics-page). It is one of three views of the topics table, next to the list view and the kanban view. By default the list view is displayed in the table. The topics table view preference is a global preference. Once the preferred view is selected topic tables in any topic board of any project are displayed in that view for the user.
 
 ## 1. **Topics table**
 
@@ -19554,15 +19554,15 @@ _Cursor change_ You will know you are hovering over the right place when your cu
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. List view**
+## 5. **4. View buttons**
 
-Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) or Table view
+Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), Table view and the kanban view. There are three view buttons next to each other, and the one that is active stays highlighted. The kanban view shows the topics as cards in several narrow columns that each scroll on their own. Read more about [the kanban view](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="The view buttons with the list view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="The view buttons with the table view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="The view buttons with the kanban view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Compact view**
 
-Compact view can be useful for screens with lower resolutions
+Compact view works in the table view and in the kanban view. Compact view can be useful for screens with lower resolutions
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -20858,7 +20858,7 @@ Click [here](https://support.catenda.com/en/articles/6941099-table-view-in-a-top
 
 A view that displays topics with a preview of the images in the comments.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![The view buttons with the list view active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 This is what an topic board looks like in list view.
 
@@ -20870,13 +20870,25 @@ Click [here](https://support.catenda.com/en/articles/6941232-list-view-in-a-topi
 
 A table of topics showing only the most necessary information.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![The view buttons with the table view active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 This is what a topic board looks like in table view.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
 Here you can see many topics at a time. By clicking on any information in the topic window, you will be directed to a sub page with the full information. Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read general information about tables on Catenda.
+
+### 5.5 **Kanban view**
+
+A view that shows the topics as cards in several narrow columns, and each column scrolls on its own.
+
+![The view buttons with the kanban view active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+This is what a topic board looks like in kanban view.
+
+![A topic board in kanban view, with one column per status and the kanban view button highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Which columns the board has is decided by the kanban filter, and that filter is set to status by default. Topics can be organized, filtered and updated directly on the board, which makes this view useful for task management and for following progress together in a meeting. It is available when a single topic board is open, because it shows the topics of one topic board at a time. Read more about [the kanban view and its filter](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
 
 ## 6. **Sub pages**
 

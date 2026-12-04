@@ -1,6 +1,6 @@
 # Table View in a topic board
 
-Click on Table view (**4**) towards the top right of the topics table on the [topics page](https://support.catenda.com/en/articles/4670271-topics-page). By default the list view is displayed in the table. The topics table view preference is a global preference. Once the preferred view is selected topic tables in any topic board of any project are displayed in that view for the user.
+Click on Table view (**4**) towards the top right of the topics table on the [topics page](https://support.catenda.com/en/articles/4670271-topics-page). It is one of three views of the topics table, next to the list view and the kanban view. By default the list view is displayed in the table. The topics table view preference is a global preference. Once the preferred view is selected topic tables in any topic board of any project are displayed in that view for the user.
 
 ## 1. **Topics table**
 
@@ -80,15 +80,15 @@ _Cursor change_ You will know you are hovering over the right place when your cu
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. List view**
+## 5. **4. View buttons**
 
-Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) or Table view
+Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), Table view and the kanban view. There are three view buttons next to each other, and the one that is active stays highlighted. The kanban view shows the topics as cards in several narrow columns that each scroll on their own. Read more about [the kanban view](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="The view buttons with the list view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="The view buttons with the table view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="The view buttons with the kanban view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Compact view**
 
-Compact view can be useful for screens with lower resolutions
+Compact view works in the table view and in the kanban view. Compact view can be useful for screens with lower resolutions
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
