@@ -82,7 +82,7 @@ _Cursor change_ You will know you are hovering over the right place when your cu
 
 ## 5. **4. View buttons**
 
-Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), Table view and the kanban view. There are three view buttons next to each other, and the one that is active stays highlighted. The kanban view shows the topics as cards in several narrow columns that each scroll on their own. Read more about [the kanban view](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
+Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), Table view and the kanban view. There are three view buttons next to each other, and the one that is active stays highlighted. The kanban view shows the topics as cards in several narrow columns that each scroll on their own. Read more about [the kanban view](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
 
 <img alt="The view buttons with the list view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="The view buttons with the table view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="The view buttons with the kanban view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 

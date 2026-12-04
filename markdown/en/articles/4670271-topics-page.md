@@ -125,7 +125,7 @@ This is what a topic board looks like in kanban view.
 
 ![A topic board in kanban view, with one column per status and the kanban view button highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
 
-Which columns the board has is decided by the kanban filter, and that filter is set to status by default. Topics can be organized, filtered and updated directly on the board, which makes this view useful for task management and for following progress together in a meeting. It is available when a single topic board is open, because it shows the topics of one topic board at a time. Read more about [the kanban view and its filter](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
+Which columns the board has is decided by the kanban filter, and that filter is set to status by default. Topics can be organized, filtered and updated directly on the board, which makes this view useful for task management and for following progress together in a meeting. It is available when a single topic board is open, because it shows the topics of one topic board at a time. Read more about [the kanban view and its filter](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
 
 ## 6. **Sub pages**
 

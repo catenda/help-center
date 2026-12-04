@@ -105,6 +105,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Approval Workflows: Admin Rules](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/16238073-approval-workflows-admin-rules.md): Guide for administrators detailing setup rules, flexible configuration options, post-submission parameter locks, and how project configuration changes impact active approval requests.
 - [Approvals page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495047-approvals-page.md)
 - [Approvals page - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8349340-approvals-page-legacy.md)
+- [Assignee filters in kanban view](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776379-3r3pb1gp.md): The two kanban filters that divide a board up by who is doing the work, one per person or one per team.
 - [BCF workflow using markup tool in Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670335-bcf-workflow-using-markup-tool-in-archicad.md)
 - [BCF Workflow using Naviate for Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670337-bcf-workflow-using-naviate-for-revit.md)
 - [BCF Workflow using NTI Tools for Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670336-bcf-workflow-using-nti-tools-for-revit.md)
@@ -164,6 +165,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Download your mobile app Catenda Site 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6530821-download-your-mobile-app-catenda-site.md)
 - [Download your mobile app Catenda 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17601630-download-your-mobile-app-catenda.md): Download the Catenda mobile app, available in early access, and sign in with your Catenda account.
 - [Draft approval request page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495175-draft-approval-request-page.md)
+- [Due date and milestone filters in kanban view](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776381-v8vs0vhg.md): The two kanban filters built on time, one grouping topics by how soon they are due and one by the milestone they belong to.
 - [Edit a topic comment](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6175852-edit-a-topic-comment.md): How to edit a comment in a topic
 - [Enabling the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9419749-enabling-the-catenda-sharepoint-app.md)
 - [Exchange topics](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670289-exchange-topics.md)
@@ -185,8 +187,11 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [IFC Export Archicad Manual](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670338-ifc-export-archicad-manual.md)
 - [Information Panel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8238584-information-panel.md)
 - [Inspect menu](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670285-inspect-menu.md)
+- [Interacting with the kanban view](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776384-fk13zwgb.md): Select one or several topic cards, open a topic in a new tab and filter the board by a label straight from a card.
+- [Kanban view in a topic board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776382-r31ps2f3.md): See the topics of a topic board as cards in columns, where the kanban filter decides what each column stands for.
 - [Keep track of annotations with markups](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/10210710-keep-track-of-annotations-with-markups.md)
 - [Label filter - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7854138-label-filter-catenda-site.md)
+- [Label filter in kanban view](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776383-n1w77vyp.md): The one kanban filter where a topic can appear in more than one column, because a topic can carry more than one label.
 - [Labels page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670265-labels-page.md)
 - [Libraries page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8065645-libraries-page.md)
 - [Limit who can use the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706832-mvypnmta.md): How a Microsoft Entra ID administrator limits the Catenda SharePoint app to specific users and groups, and what the error AADSTS50105 on Publish to Catenda means.
@@ -259,6 +264,7 @@ See how files stack as sequential revisions, where to view results, and how to u
 - [Solibri Models and Documents Integration](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6988148-solibri-models-and-documents-integration.md)
 - [Solibri Topics Integration](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670340-solibri-topics-integration.md)
 - [Statistics page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7575491-statistics-page.md)
+- [Status and type filters in kanban view](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776380-ga3c5x9x.md): The two kanban filters that divide a board up by a field every topic holds exactly one of.
 - [Status workflow - Document settings](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495583-status-workflow-document-settings.md)
 - [Status workflow - Document settings - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12310173-status-workflow-document-settings-legacy.md)
 - [Step ribbon in an approval request](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495212-step-ribbon-in-an-approval-request.md)

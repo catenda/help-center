@@ -6097,6 +6097,44 @@ Only fields that have been configured in the approval will be displayed in its c
 
 [This](https://support.catenda.com/en/articles/5784717-document-approval-legacy) article contains more information about how the approval process works.
 
+# Assignee filters in kanban view
+
+> The two kanban filters that divide a board up by who is doing the work, one per person or one per team.
+
+The kanban filter is the dropdown to the left of the view buttons, at the top right of the topic board. Read more about [the kanban view and its filter](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
+
+Assigned to person and assigned to team are the two kanban filters that divide the board up by who the work belongs to rather than by what state it is in. In a coordination meeting, for example, the participants' columns sit side by side. Everyone can see what each person has on their plate, and the work can be shared out between them on the spot.
+
+Read more about [who a topic can be assigned to](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_c5f88e747d).
+
+Read more about [selecting cards and clicking the parts of a card](https://support.catenda.com/en/articles/18776384-interacting-with-the-kanban-view).
+
+## 1. **Reading a person or team board**
+
+### 1.1 **Balancing work**
+
+Each column holds the topics assigned to one person or team. The further a column scrolls down, the more work is assigned to them. A long column can mean someone is overloaded, or that topics are piling up without a response. A short column shows who has room for more, which helps when dividing new work among people.
+
+### 1.2 **Combining with the filter menu**
+
+The kanban filter decides the columns and the filter menu decides which topics reach the board at all, so the two are often used together. Narrowing the filter menu to a single milestone and then setting the kanban filter to assigned to person gives one column per person for that milestone alone. Click [here](https://support.catenda.com/en/articles/8370693-filtering-on-the-topics-page) to read more about the filter menu.
+
+## 2. **Assigned to person**
+
+With this filter the board has one column per person who is the assignee of at least one topic on the board. Topics that are not assigned to anyone gather in a column called Not assigned.
+
+The column header carries the name of the person, and the count after it is that person's workload on this board. Because the columns are built from the topics that are actually on the board, a project member who has nothing assigned to them does not get an empty column.
+
+## 3. **Assigned to team**
+
+With this filter the board has one column per team that is the assignee of at least one topic on the board.
+
+> **Note:** Assigning a team to a topic does not make the members of that team followers of it. A one-time notification is sent to say that a team they are part of has been assigned. Click [here](https://support.catenda.com/en/articles/4670284-topics-table-actions) to read more about following topics.
+
+## 4. **Topics assigned to person@team**
+
+A topic can also be assigned to a person within a team, written as person@team. Such a topic appears in the person's column with the assigned to person filter, and in the team's column with the assigned to team filter. This helps a person with several roles in the project keep the topics of each role apart. Read more about [assigning person@team](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_8c27f2303d).
+
 # BCF workflow using markup tool in Archicad
 
 **BCF from Archicad to Bimsync** In Archicad select the markup tool to create a BCF. Here you can highlight the related element and attach different views to the BCF etc. Export the selected markup entries as a bcfzip file.
@@ -10791,6 +10829,51 @@ Click [here](https://support.catenda.com/en/articles/12495212-step-ribbon-in-an-
 
 In the documents tab of an approval an overview of each of the documents that is part of the approval is displayed. Click here to read more about the documents tab in an approval
 
+# Due date and milestone filters in kanban view
+
+> The two kanban filters built on time, one grouping topics by how soon they are due and one by the milestone they belong to.
+
+The kanban filter is the dropdown to the left of the view buttons, at the top right of the topic board. Read more about [the kanban view and its filter](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
+
+Due date and milestone are the two kanban filters built on time. They answer two different questions about it. Due date asks how soon a topic needs attention, and milestone asks which part of the project plan it belongs to.
+
+Read more about [the due date and milestone of a topic](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_fefd51af42). The due date columns run from due in more than a week on the left to overdue on the right, so how far left or right a card sits shows whether its topic is further ahead in time or due soon. On a milestone board, each column gathers the work that belongs to one point in the project plan.
+
+Read more about [selecting cards and clicking the parts of a card](https://support.catenda.com/en/articles/18776384-interacting-with-the-kanban-view).
+
+## 1. **Due date**
+
+The due date filter is the one kanban filter whose columns are not values that somebody set on a topic. There is no field on a topic that reads due today, so the board works out the columns from the due date and the date today.
+
+The columns are, from left to right:
+
+1. No due date
+1. Due in more than a week
+1. Due within a week
+1. Due today
+1. Overdue by up to a week
+1. Overdue by more than a week
+
+Because the columns are worked out rather than stored, the same board read a week later is a different board. A topic moves from one column to the next on its own as its due date comes closer, without anybody editing it.
+
+**Column colors** The colored bar along the top of each column shows how close its due dates are, from far ahead to overdue. The colors follow the due date icon of a topic, shown below. Read more about [the colors of the due date icon](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_fefd51af42).
+
+![The color of the due date icon from more than a week before the due date to more than two days after it](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/02-due-date.png)
+
+> **Note:** The due date board shows what is slipping at a glance, because the overdue topics have two columns of their own.
+
+![The kanban board divided up by due date, with the two overdue columns highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/01-due-date.png)
+
+## 2. **Milestone**
+
+With the milestone filter the board has one column per [milestone](https://support.catenda.com/en/articles/4670266-milestones-page) that is set on at least one topic on the board. Topics without a milestone gather in a column called None.
+
+A milestone is a named date in the project, so a milestone board reads as the project plan with the work hanging underneath each point in it. Milestones are managed on the milestones page, which is a sub page of the topics page.
+
+**Milestone and due date are not the same field** A topic can carry a milestone, a due date, both or neither. The milestone is the point in the project plan the topic belongs to, and the due date is when that one topic has to be finished. The two filters therefore divide the same board up in two genuinely different ways.
+
+![A topic board divided up by milestone, with the columns None, Schematic Design, Design Development, Construction Documentation and Handover](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/03-milestone.png)
+
 # Edit a topic comment
 
 > How to edit a comment in a topic
@@ -12680,6 +12763,180 @@ If there is information about the owner history of the revision in its IFC file,
 
 **The authoring tool that was used** _When the model was exported _You might also be able to see if someone edited the model between export from authoring tool and import in Catenda Hub.
 
+# Interacting with the kanban view
+
+> Select one or several topic cards, open a topic in a new tab and filter the board by a label straight from a card.
+
+Topic cards in the kanban view react to a click in different ways, depending on where the card is clicked. Most of the card selects the topic, while the open in new tab button and the labels on a card each have an action of their own.
+
+Read more about [the kanban view](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
+
+## 1. **Selecting a card**
+
+Click anywhere on a topic card to select the topic on it. This works on every part of the card apart from the open in new tab button and the labels, which are described further down. The selected card is highlighted in green, and the topic opens for editing on the right of the board. The selected item actions then appear towards the top of the board, next to a count of how many topics are selected, such as 1 of 19 selected. Click [here](https://support.catenda.com/en/articles/4670284-topics-table-actions) to read more about what each of those actions does.
+
+![A selected topic card highlighted in green, with a pointer on the card and the topic opened for editing on the right of the board](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/01-selecting-a-card.png)
+
+## 2. **Selecting several cards**
+
+Hold **Ctrl** and click other cards to select several topics at once. The count next to the selected item actions shows how many topics are selected.
+
+> **Note:** In [tables on Catenda](https://support.catenda.com/en/articles/11748020-tables-on-catenda), holding **Shift** and clicking selects every row between two rows. Range selection with **Shift** is not available in the kanban view at the moment, so every card is added to the selection with its own **Ctrl** click.
+
+## 3. **Moving a card to another column**
+
+A card can be moved to another column, which changes the value that column stands for. On a board with the status filter, for example, moving a card from Open to Closed closes the topic. There are two ways to move a card.
+
+**Drag the card** Click and hold the card, drag it onto the other column and let go. This is the quickest way when the column is in view.
+
+![A topic card being dragged from the Open column onto the Closed column](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/02-moving-a-card-to-another-column.png)
+
+**Use the arrow on the card** The arrow appears on the right of a card, below the open in new tab button, when the pointer is over the card. Click it and select the column to move the card to. This is the way to use when the column is out of view, for example on a board with more columns than fit on the screen.
+
+Read more about [moving cards on a status or type board](https://support.catenda.com/en/articles/18776380-status-and-type-filters-in-kanban-view).
+
+## 4. **Open in new tab button**
+
+The open in new tab button appears in the top right corner of a topic card when the pointer is over the card. Click it to open the topic in a new browser tab, while the board stays open in the current tab.
+
+![A topic card with the open in new tab button in its top right corner](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/03-open-in-new-tab-button.png)
+
+## 5. **Labels on a card**
+
+The labels of a topic are shown in the expanded part of its card, each in a box with a label icon in the color of that label. Click the arrow at the bottom of a card to expand it.
+
+![An expanded topic card with the Columns label highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/04-labels-on-a-card.png)
+
+Click a label to add that label to the filter bar at the top of the board. The board then shows the topics that carry that label. Click the cross on the label in the filter bar to remove it from the filter again. Click [here](https://support.catenda.com/en/articles/8370693-filtering-on-the-topics-page) to read more about filtering on the topics page.
+
+## 6. **Sub pages**
+
+The sub pages to the topics page can be found in the left navigation menu.
+
+### 6.1 **Boards**
+
+[Boards](https://support.catenda.com/en/articles/9413644-boards-page) - An overview of all topic boards
+
+### 6.2 **Milestones**
+
+[Milestones](https://support.catenda.com/en/articles/4670266-milestones-page) - Important dates in the project
+
+### 6.3 **Statistics**
+
+[Statistics](https://support.catenda.com/en/articles/7575491-statistics-page) - See the statistics of the current topic board
+
+### 6.4 **Settings**
+
+Clicking on the [settings page](https://support.catenda.com/en/articles/4670277-topic-board-settings-page) opens the settings page for the current topic board. _Access required:_ Full access to the topic board
+
+# Kanban view in a topic board
+
+> See the topics of a topic board as cards in columns, where the kanban filter decides what each column stands for.
+
+The kanban view shows the topics of a topic board as cards in several narrow columns, and each column scrolls on its own. The list view shows the same topics in one column of larger cards, which also show a topic's images when it has them. Topics can be organized, filtered and updated directly on the board, which makes it a useful view for task management and for following progress together in a meeting. Which columns the board has is decided by the kanban filter, and that filter is set to Status by default. The board therefore opens with one column per topic status.
+
+## 1. **Switching to the kanban view**
+
+The three view buttons sit towards the top right of the topics table on the [topics page](https://support.catenda.com/en/articles/4670271-topics-page). Click the third button, the one showing a grid of squares, to switch to the kanban view. The button stays highlighted for as long as the view is active. The other two buttons are the [list view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) and the [table view](https://support.catenda.com/en/articles/6941099-table-view-in-a-topic-board).
+
+The kanban view is available when a single topic board is open, because it shows the topics of one topic board at a time.
+
+![The kanban view of a topic board with the kanban view button highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/01-switching-to-the-kanban-view.png)
+
+## 2. **Kanban filter**
+
+The kanban filter is the dropdown directly to the left of the three view buttons. It decides what each column on the board stands for. The filter that is currently in use is named on the dropdown.
+
+![The kanban filter dropdown open on the kanban view, with Milestone selected](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/02-kanban-filter.png)
+
+Click the dropdown to open the list of filters.
+
+Seven filters are available:
+
+1. Status
+2. Type
+3. Assigned to person
+4. Assigned to team
+5. Milestone
+6. Label
+7. Due date
+
+The filters do not all behave in the same way, and several of them change how the board looks. Each of them is described in its own article.
+
+**[Status and type](https://support.catenda.com/en/articles/18776380-status-and-type-filters-in-kanban-view)** One column per status, or one column per type.
+
+**[Assigned to person and assigned to team](https://support.catenda.com/en/articles/18776379-assignee-filters-in-kanban-view)** One column per person, or one column per team.
+
+**[Due date and milestone](https://support.catenda.com/en/articles/18776381-due-date-and-milestone-filters-in-kanban-view)** Columns built from time rather than from a field that is set on the topic.
+
+**[Label](https://support.catenda.com/en/articles/18776383-label-filter-in-kanban-view)** One column per label, for the one field a topic can hold more than one of.
+
+> **Note:** The kanban filter is not the same thing as the filter menu on the left of the topic board. The filter menu narrows down which topics are shown at all, while the kanban filter decides how the topics that are shown are divided into columns. The two work together. Click [here](https://support.catenda.com/en/articles/8370693-filtering-on-the-topics-page) to read more about the filter menu.
+
+![The filter menu with Passed due date selected, narrowing the kanban board down to five topics](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/03-kanban-filter.png)
+
+## 3. **Columns**
+
+The board has one column per value of the selected filter.
+
+### 3.1 **Column header**
+
+The header of a column names the value it stands for, followed by the number of topics in it in brackets. A column for the open status holding 38 topics therefore reads Open (38).
+
+**Column color** A colored bar runs along the top of each column. Where the value has a color configured on it, such as a status or a type, the bar takes that color.
+
+**Column action menu** The button with three lines at the right of a column header opens the menu for that column.
+
+![The column action menu of the Open column, with New topic, Move column right, Sort, About and Remove](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/04-column-header.png)
+
+### 3.2 **Scrolling**
+
+Each column scrolls on its own, so a long column can be read through without moving the rest of the board. The board itself scrolls sideways when there are more columns than fit on the screen.
+
+![Two columns of the kanban board, each with its own scroll bar](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/05-scrolling.png)
+
+## 4. **Topic cards**
+
+Every topic on the board is shown as a card in the column it belongs to. Only fields that have been configured in the topic are displayed on its card. The card is a shorter version of the one used in the [list view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) and it can show:
+
+**Title** The title of the topic.
+
+**Status and type** Each is shown in a box with a colored circle in front of it.
+
+**Assigned to** The assignee of the topic, next to their avatar.
+
+**Topic number** The number of the topic on Catenda, at the bottom right of the card.
+
+**Expand** The arrow at the bottom of a card opens the rest of the card.
+
+![A topic card with the open in new tab button and the arrow that opens the rest of the card](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/06-topic-cards.png)
+
+## 5. **Selecting topics**
+
+Click anywhere on a topic card to select the topic on it. The selected card is highlighted in green, and the topic opens for editing on the right of the board. The selected item actions then appear towards the top of the board, next to a count of how many topics are selected, such as 1 of 39 selected. Click [here](https://support.catenda.com/en/articles/4670284-topics-table-actions) to read more about what each of those actions does. Read more about [selecting several cards and the other parts of a card that can be clicked](https://support.catenda.com/en/articles/18776384-interacting-with-the-kanban-view).
+
+![A selected topic card highlighted in green, with the topic opened for editing on the right of the board](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/07-selecting-topics.png)
+
+## 6. **Sub pages**
+
+The sub pages to the topics page can be found in the left navigation menu.
+
+### 6.1 **Boards**
+
+[Boards](https://support.catenda.com/en/articles/9413644-boards-page) - An overview of all topic boards
+
+### 6.2 **Milestones**
+
+[Milestones](https://support.catenda.com/en/articles/4670266-milestones-page) - Important dates in the project
+
+### 6.3 **Statistics**
+
+[Statistics](https://support.catenda.com/en/articles/7575491-statistics-page) - See the statistics of the current topic board
+
+### 6.4 **Settings**
+
+Clicking on the [settings page](https://support.catenda.com/en/articles/4670277-topic-board-settings-page) opens the settings page for the current topic board. _Access required:_ Full access to the topic board
+
 # Keep track of annotations with markups
 
 The new Markup feature allows to regroup annotations which might be placed across different pages of a document and across multiple revisions. Sets of annotations can be found as [comments on topics](https://support.catenda.com/en/articles/8053352-topic-body-the-content-of-a-topic#h_f76b44d3ca). In the [markups tab](https://support.catenda.com/en/articles/10205725-right-menu-of-a-revision-markups) of the right information menu of a document you will find the sets of annotations that are grouped together in a markup. When activated, the annotations in a markup can be [previewed on a document](https://support.catenda.com/en/articles/5001165-document-preview-and-annotations).
@@ -12785,6 +13042,40 @@ To see changes of labels in this filter menu that were made on another device go
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/ge4vaaph/02-reset-label-icon.png)
 
 You can click on the reset button on the top left to deselect all selected labels. (P.S. If you want cool emojis in your filters you can easily do this by changing label names in the mobile browser version of Catenda Hub)
+
+# Label filter in kanban view
+
+> The one kanban filter where a topic can appear in more than one column, because a topic can carry more than one label.
+
+The kanban filter is the dropdown to the left of the view buttons, at the top right of the topic board. Read more about [the kanban view and its filter](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
+
+The label filter divides the board up by the [labels](https://support.catenda.com/en/articles/4670265-labels-page) that are set on the topics. It is worth its own article because it is the one kanban filter where a topic is not limited to a single column.
+
+Read more about [labels on a topic](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_d772ebb459). A label board gathers the topics on one subject in a column of their own, such as every topic about one discipline or one part of the building.
+
+Read more about [selecting cards and clicking the parts of a card](https://support.catenda.com/en/articles/18776384-interacting-with-the-kanban-view).
+
+## 1. **One topic in several columns**
+
+A topic carries one status, one type and one assignee, but it can carry as many labels as are useful. On a label board a topic therefore appears once in the column of every label set on it.
+
+A topic labelled both electrical and urgent appears in the electrical column and in the urgent column. It is one topic shown twice, not two topics.
+
+**Counting topics** This is the consequence to keep in mind. Adding up the counts in the column headers of a label board gives a number larger than the number of topics on the board, because a topic with three labels has been counted three times. On every other kanban filter those counts do add up.
+
+## 2. **Topics with no label**
+
+Labels are optional, and many topics never get one. A topic with no labels at all has no column to sit in on a label board, so a label board does not show the whole topic board the way a status board does. Switch to another filter, or use the filter menu, when the question is about every topic rather than about labelled ones.
+
+## 3. **Working with a label board**
+
+### 3.1 **Labels as themes**
+
+Labels are the free-form field on a topic, so a label board is the view that follows however the project chose to organize itself. Fire safety, a discipline, a building, a contractor: whatever the project labels topics with becomes a column.
+
+### 3.2 **Combining with the filter menu**
+
+Narrowing the filter menu to a label and then dividing the board up by label is not useful, because that leaves one column. Narrowing the filter menu to a label and dividing the board up by assignee, or by status, is the more usual pairing. Click [here](https://support.catenda.com/en/articles/8370693-filtering-on-the-topics-page) to read more about the filter menu.
 
 # Labels page
 
@@ -13053,7 +13344,7 @@ _Checkbox_ - lets you select the link which will make the right information pane
 
 # List View in a topic board
 
-The list view in the topics table on the [topics page ](https://support.catenda.com/en/articles/4670271-topics-page)topic board is enabled by default. If the table view or the kanban view has been enabled, list view can be enabled again [towards the top](https://support.catenda.com/en/articles/4670271-topics-page#h_6a5895256b) of the topic board. The three view buttons sit next to each other and the one that is active stays highlighted. The list view in the topics table of the topics page can often be good to use when more than one person is following along with what is happening on the screen. While less topics than in the table view are displayed at once the information is spaced out more which makes the view easy to understand at a glance, even for someone who has never seen a topic board before. The list view shows the topics in one column of larger cards, which also show a topic's images. The kanban view splits the same topics into several narrower columns that each scroll on their own. Read more about [the kanban view](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read general information about lists on Catenda.
+The list view in the topics table on the [topics page ](https://support.catenda.com/en/articles/4670271-topics-page)topic board is enabled by default. If the table view or the kanban view has been enabled, list view can be enabled again [towards the top](https://support.catenda.com/en/articles/4670271-topics-page#h_6a5895256b) of the topic board. The three view buttons sit next to each other and the one that is active stays highlighted. The list view in the topics table of the topics page can often be good to use when more than one person is following along with what is happening on the screen. While less topics than in the table view are displayed at once the information is spaced out more which makes the view easy to understand at a glance, even for someone who has never seen a topic board before. The list view shows the topics in one column of larger cards, which also show a topic's images. The kanban view splits the same topics into several narrower columns that each scroll on their own. Read more about [the kanban view](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read general information about lists on Catenda.
 
 ## 1. **Sort dropdown**
 
@@ -19034,6 +19325,44 @@ Plan reliability measures your ability to close topics before it's due date.
 
 Here you will see milestones and due dates over time.
 
+# Status and type filters in kanban view
+
+> The two kanban filters that divide a board up by a field every topic holds exactly one of.
+
+The kanban filter is the dropdown to the left of the view buttons, at the top right of the topic board. Read more about [the kanban view and its filter](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
+
+Status and type each give the board one column per value. Every topic has exactly one status and one type, so it sits in exactly one column. The board opens with the status filter.
+
+Read more about [selecting and clicking cards](https://support.catenda.com/en/articles/18776384-interacting-with-the-kanban-view).
+
+## 1. **Status**
+
+With the status filter the board has one column per status in the topic board. The statuses are set up per topic board. Read more about [what a status is used for](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_073c1634c4).
+
+A status is either open, closed or candidate underneath, although a project can name its statuses whatever suits it. The color configured on a status is used for the bar along the top of its column, which makes the shape of the work visible at a glance.
+
+**Moving work along** Statuses often run from the start of a process to its end, so a card further to the right is further along. A card can be moved to another column to change its status or type, either by dragging it or with the arrow on the card. Read more about [both ways of moving a card](https://support.catenda.com/en/articles/18776384-interacting-with-the-kanban-view#moving-a-card-to-another-column).
+
+![A topic card being dragged from the Open column onto the Closed column](https://raw.githubusercontent.com/catenda/help-center/main/images/ga3c5x9x/01-status.png)
+
+> **Note:** By default the topic board only shows topics with an open meta-status, so a board opened without changing anything may show no closed topics at all. That is the filter menu at work, not the kanban filter. Click [here](https://support.catenda.com/en/articles/8370693-filtering-on-the-topics-page) to read more about it.
+
+## 2. **Type**
+
+With the type filter the board has one column per topic type in the topic board. The types are set up per topic board. Read more about [what a type is used for](https://support.catenda.com/en/articles/8400566-topic-header-the-subject-of-a-topic#h_1303c06b0b).
+
+A type board shows the mix of work, such as how many clashes and how many requests for information there are. As with status, the color configured on a type is used for the bar along the top of its column.
+
+## 3. **What the two have in common**
+
+### 3.1 **One topic, one column**
+
+Every topic carries exactly one status and one type, so a topic appears once on the board. Adding up the counts in the column headers gives the number of topics on the board.
+
+### 3.2 **Unlinked fields**
+
+If the topic board has statuses or types that are not linked to a project value, an orange warning about unlinked fields appears on the topics page. Those fields are worth resolving before relying on a status or type board, because an unlinked value is not the same value as the one it looks like. _Access required:_ Project administrator
+
 # Status workflow - Document settings
 
 This is what the status workflow menu on the [document settings page](https://support.catenda.com/en/articles/7831371-document-settings-page) can look like for projects that enabled shared revisions after 2 October 2025. In new projects, the status workflow is disabled by default. This is what the status workflow menu can look like:
@@ -19556,7 +19885,7 @@ _Cursor change_ You will know you are hovering over the right place when your cu
 
 ## 5. **4. View buttons**
 
-Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), Table view and the kanban view. There are three view buttons next to each other, and the one that is active stays highlighted. The kanban view shows the topics as cards in several narrow columns that each scroll on their own. Read more about [the kanban view](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
+Swap between [List view](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board), Table view and the kanban view. There are three view buttons next to each other, and the one that is active stays highlighted. The kanban view shows the topics as cards in several narrow columns that each scroll on their own. Read more about [the kanban view](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
 
 <img alt="The view buttons with the list view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="The view buttons with the table view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="The view buttons with the kanban view active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
@@ -20888,7 +21217,7 @@ This is what a topic board looks like in kanban view.
 
 ![A topic board in kanban view, with one column per status and the kanban view button highlighted](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
 
-Which columns the board has is decided by the kanban filter, and that filter is set to status by default. Topics can be organized, filtered and updated directly on the board, which makes this view useful for task management and for following progress together in a meeting. It is available when a single topic board is open, because it shows the topics of one topic board at a time. Read more about [the kanban view and its filter](https://github.com/catenda/help-center-ops/blob/article/kanban-view-for-topics/content/203-product-features/203-topics/202-topic-board/108-kanban-view-in-a-topic-board/EN_DRAFT_kanban-view-in-a-topic-board-r31ps2f3.md).
+Which columns the board has is decided by the kanban filter, and that filter is set to status by default. Topics can be organized, filtered and updated directly on the board, which makes this view useful for task management and for following progress together in a meeting. It is available when a single topic board is open, because it shows the topics of one topic board at a time. Read more about [the kanban view and its filter](https://support.catenda.com/en/articles/18776382-kanban-view-in-a-topic-board).
 
 ## 6. **Sub pages**
 
