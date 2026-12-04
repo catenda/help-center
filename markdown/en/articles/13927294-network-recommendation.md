@@ -22,7 +22,7 @@ Users accessing Catenda Hub behind a firewall, proxy or other intermediary need 
     - `catenda.com`
     - `*.catenda.com`
         - `webviewer.catenda.com`<br>This subdomain is required to be permitted in the firewall to view the preview of documents on the document preview page.
-        - `apps.catenda.com`<br>This subdomain is required to be permitted in the firewall to use the [Catenda app platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), which hosts apps that work alongside Catenda Hub.
+        - `apps.catenda.com`<br>This subdomain is required to be permitted in the firewall to use the [Catenda app platform](https://support.catenda.com/en/articles/18758224-catenda-app-platform), which hosts apps that work alongside Catenda Hub.
     - `*.*.catenda.com`
 
 We encourage you to use this new domain name. You should not run into problems with more sub-domains like `*.*.*.catenda.com` but if you do it might be easier to allow everything from `catenda.com`
