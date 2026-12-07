@@ -247,7 +247,7 @@ Les fonctionnalités de base de Catenda Hub. Si vous cherchez de l'aide pour une
 - [Paramètres de sujet page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/14183429-paramètres-de-sujet-page.md)
 - [Plan de mesure](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8360838-plan-de-mesure.md)
 - [Plans de coupe](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670253-plans-de-coupe.md)
-- [Plateforme d'applications Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/new-4hx8vfem-4hx8vfem.md): La plateforme d'applications Catenda héberge des applications qui fonctionnent avec Catenda Hub. Cet article décrit la page d'accueil, la barre supérieure, la liste des applications et la reconnexion après une période d'inactivité.
+- [Plateforme d'applications Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18758224-4hx8vfem.md): La plateforme d'applications Catenda héberge des applications qui fonctionnent avec Catenda Hub. Cet article décrit la page d'accueil, la barre supérieure, la liste des applications et la reconnexion après une période d'inactivité.
 - [Plugin Catenda Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5519276-plugin-catenda-hub-archicad.md)
 - [Plugin Catenda Navisworks](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/5085987-catenda-hub-navisworks-plugin-description-lien-telechargement.md)
 - [Plugin Catenda Tekla](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/6549656-plugin-catenda-tekla.md): Connecter Catenda Hub et Tekla

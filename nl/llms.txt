@@ -108,7 +108,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Catenda SharePoint Application - Webpart](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/10538168-catenda-sharepoint-application-webpart.md)
 - [Catenda SharePoint-toepassing](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8396496-catenda-sharepoint-toepassing.md)
 - [Catenda Tekla Plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/6549656-catenda-tekla-plugin.md): Verbind Catenda Hub en Tekla
-- [Catenda-appplatform](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/new-4hx8vfem-4hx8vfem.md): Het Catenda-appplatform biedt apps die samenwerken met Catenda Hub. Dit artikel beschrijft de startpagina, de bovenbalk, de lijst met apps en opnieuw inloggen na inactiviteit.
+- [Catenda-appplatform](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18758224-4hx8vfem.md): Het Catenda-appplatform biedt apps die samenwerken met Catenda Hub. Dit artikel beschrijft de startpagina, de bovenbalk, de lijst met apps en opnieuw inloggen na inactiviteit.
 - [Catenda-invoegtoepassingen & integraties](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8396532-catenda-plugins-en-integraties.md): Verbind Catenda met uw favoriete hulpmiddel
 - [Checklists binnen Issues](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/5036461-controlelijsten-binnen-problemen.md): Een gemakkelijke manier om de voortgang op de site bij te houden.
 - [Classificatiebibliotheek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670255-classificatiebibliotheek.md)

@@ -102,7 +102,7 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [Catenda から Power BI にサインインする](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17778878-8jvrzkes.md): Catenda コネクタが Power BI から Catenda にサインインする方法と、サインインが失敗または期限切れになった場合の対処方法。
 - [Catenda での Office 365 編集を許可する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18706833-ph4b6g8g.md): IT チームが Microsoft Entra ID で Catenda Hub Office Integration を承認し、そのユーザーが Catenda で Word、Excel、PowerPoint ファイルを編集できるようにする方法と、その対象を一部のユーザーに制限する方法について説明します。
 - [Catenda の PDF 上の QR コード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9360508-catenda-の-pdf-上の-qr-コード.md)
-- [Catenda アプリプラットフォーム](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/new-4hx8vfem-4hx8vfem.md): Catenda アプリプラットフォームでは、Catenda Hub と連携して動作するアプリをホストしています。この記事では、ランディングページ、トップバー、アプリの一覧、非アクティブ後の再サインインについて説明します。
+- [Catenda アプリプラットフォーム](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18758224-4hx8vfem.md): Catenda アプリプラットフォームでは、Catenda Hub と連携して動作するアプリをホストしています。この記事では、ランディングページ、トップバー、アプリの一覧、非アクティブ後の再サインインについて説明します。
 - [Catenda アーカイビング ポータルについて](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17778812-p8xcwvy0.md): Catenda アーカイビング ポータルを使用すると、Catenda Hub から組織のアーカイブ システムに選択したドキュメントとトピックを転送できます。
 - [Catenda プラグイン & 統合](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8396532-catendaプラグインと連携.md): Catenda をお気に入りのツールに接続
 - [CatendaSP アプリの追加と削除](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9453368-catendasp-アプリの追加と削除.md)
