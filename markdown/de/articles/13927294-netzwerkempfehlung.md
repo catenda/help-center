@@ -22,7 +22,7 @@ Benutzer, die auf Catenda Hub hinter einer Firewall, einem Proxy oder einem ande
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
-    - `apps.catenda.com`<br>Diese Subdomain muss in der Firewall freigegeben werden, damit die [Catenda-App-Plattform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) genutzt werden kann, die Apps hostet, die zusammen mit Catenda Hub funktionieren.
+    - `apps.catenda.com`<br>Diese Subdomain muss in der Firewall freigegeben werden, damit die [Catenda-App-Plattform](https://support.catenda.com/de/articles/18758224-catenda-app-plattform) genutzt werden kann, die Apps hostet, die zusammen mit Catenda Hub funktionieren.
   - `*.*.catenda.com`
 
 Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine Probleme mit weiteren Subdomänen wie `*.*.*.catenda.com` haben, aber falls doch, könnte es einfacher sein, alles von `catenda.com` zuzulassen

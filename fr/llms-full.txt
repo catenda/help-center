@@ -108,7 +108,7 @@ Les Sujets c'est l'endroit où vous avez vos canaux de communication sous la for
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Pour en savoir plus :_ [Affichage liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), [Affichage tableau](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board), [Actions sur les Listes de sujets](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets), [Paramètres des Listes de sujets](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets)
+_Pour aller plus loin :_ [Vue Liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), [Vue Tableau](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board), Vue Kanban, [Actions de la liste de sujets](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets), [Paramètres de la liste de sujets](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets)
 
 > **Remarque :** Trouvez [l'étape 6](https://support.catenda.com/fr/articles/10576187-etape-6-plugins-et-integrations) dans [mise en route](https://support.catenda.com/fr/collections/2657208-pour-commencer) sur le centre d'aide ou dans le menu d'aide.
 
@@ -3481,7 +3481,7 @@ Consultez [ici](https://support.catenda.com/fr/articles/8396496-application-cate
 
 # Affichage en liste dans une liste de sujets
 
-L'affichage en liste dans le tableau des sujets sur la [page des sujets](https://support.catenda.com/fr/articles/4670271-page-sujets) est activé par défaut. Si l'affichage en tableau a été activé, l'affichage en liste peut être réactivé [vers le haut](https://support.catenda.com/fr/articles/4670271-page-sujets#h_6a5895256b) de la liste de sujets. L'affichage en liste dans le tableau des sujets de la page des sujets peut souvent être utile lorsque plusieurs personnes suivent ce qui se passe à l'écran. Bien que moins de sujets qu'en affichage en tableau soient affichés à la fois, les informations sont mieux espacées, ce qui rend la vue facile à comprendre en un coup d'œil, même pour quelqu'un qui n'a jamais vu une liste de sujets auparavant. Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire des informations générales sur les listes sur Catenda.
+La vue liste du tableau des sujets de la page [Sujets](https://support.catenda.com/fr/articles/4670271-page-sujets) de la Liste de sujets est activée par défaut. Si la vue tableau ou la vue kanban a été activée, la vue liste peut être réactivée [en haut](https://support.catenda.com/fr/articles/4670271-page-sujets#h_6a5895256b) de la Liste de sujets. Les trois boutons d'affichage sont placés côte à côte et celui qui est actif reste en surbrillance. La vue liste du tableau des sujets de la page Sujets peut souvent être utile lorsque plusieurs personnes suivent ce qui se passe à l'écran. Bien que moins de sujets que dans la vue tableau soient affichés à la fois, les informations sont plus espacées, ce qui rend la vue facile à comprendre d'un coup d'œil, même pour une personne qui n'a jamais vu de Liste de sujets auparavant. La vue liste affiche les sujets dans une seule colonne de cartes plus grandes, qui montrent également les images d'un sujet. La vue kanban répartit les mêmes sujets en plusieurs colonnes plus étroites qui défilent chacune indépendamment. Pour en savoir plus sur [la vue kanban](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets). Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire des informations générales sur les listes dans Catenda.
 
 ## 1. **Trier la liste déroulante**
 
@@ -3502,7 +3502,7 @@ Dans l'affichage en liste d'une liste de sujets, il est possible de trier les su
 
 ### 2.1 **Contenu des lignes**
 
-**Ligne de sujet** L'ouverture du contenu d'une ligne de sujet ouvre la page du sujet correspondant. Cliquez [ici](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet) pour en savoir plus sur la page du sujet.
+**Ligne de sujet** L'ouverture du contenu d'une ligne de sujet ouvre la page de ce sujet. Cliquez [ici](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet) pour en savoir plus sur la page du sujet.
 
 ### 2.2 **Cartes**
 
@@ -3516,7 +3516,7 @@ Titre Titre du sujet
 
 **Statuts** Le statut du sujet est affiché dans une boîte avec un cercle de couleur.
 
-**Étiquettes** Les [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) (tags) du sujet sont affichées dans des boîtes avec une icône d'étiquette.
+**Étiquettes** Les [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) (tags) des sujets sont affichées dans des cases avec une icône de tag.
 
 **Assigné à** Personne assignée au sujet.
 
@@ -3534,9 +3534,117 @@ Titre Titre du sujet
 
 **Icônes en bas** Nombre de cases cochées. Nombre de commentaires. Nombre de documents liés.
 
+# Affichage Kanban dans une liste de sujets
+
+> Voir les sujets d'une liste de sujets sous forme de cartes dans des colonnes, où le filtre Kanban détermine ce que représente chaque colonne.
+
+L'affichage Kanban présente les sujets d'une liste de sujets sous forme de cartes dans plusieurs colonnes étroites, et chaque colonne défile indépendamment. L'affichage en liste présente les mêmes sujets dans une seule colonne de cartes plus grandes, qui affichent également les images d'un sujet lorsqu'il en possède. Les sujets peuvent être organisés, filtrés et mis à jour directement sur la liste, ce qui en fait un affichage utile pour la gestion des tâches et pour suivre l'avancement ensemble lors d'une réunion. Les colonnes de la liste sont déterminées par le filtre Kanban, qui est défini sur Statut par défaut. La liste s'ouvre donc avec une colonne par statut de sujet.
+
+## 1. **Passer à l'affichage Kanban**
+
+Les trois boutons d'affichage se trouvent en haut à droite du tableau des sujets, sur la [page des sujets](https://support.catenda.com/fr/articles/4670271-page-sujets). Cliquez sur le troisième bouton, celui représentant une grille de carrés, pour passer à l'affichage Kanban. Le bouton reste en surbrillance tant que cet affichage est actif. Les deux autres boutons correspondent à l'[affichage en liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets) et à l'[affichage en tableau](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board).
+
+L'affichage Kanban n'est disponible que lorsqu'une seule liste de sujets est ouverte, car il présente les sujets d'une seule liste à la fois.
+
+![L'affichage Kanban d'une liste de sujets avec le bouton d'affichage Kanban en surbrillance](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/01-switching-to-the-kanban-view.png)
+
+## 2. **Filtre Kanban**
+
+Le filtre Kanban est la liste déroulante située directement à gauche des trois boutons d'affichage. Il détermine ce que représente chaque colonne de la liste. Le filtre actuellement utilisé est indiqué sur la liste déroulante.
+
+![La liste déroulante du filtre Kanban ouverte sur l'affichage Kanban, avec Milestone sélectionné](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/02-kanban-filter.png)
+
+Cliquez sur la liste déroulante pour ouvrir la liste des filtres.
+
+Sept filtres sont disponibles :
+
+1. Statut
+1. Type
+1. Membre assigné
+1. Équipe assignée
+1. Jalon
+1. Intitulé du champ
+1. Date d'échéance
+
+Les filtres ne se comportent pas tous de la même manière, et plusieurs d'entre eux modifient l'apparence de la liste. Chacun d'eux est décrit dans son propre article.
+
+**[Statut et type](https://support.catenda.com/fr/articles/18776380-filtres-de-statut-et-de-type-dans-la-vue-kanban)** Une colonne par statut, ou une colonne par type.
+
+**[Assigné à une personne et assigné à une équipe](https://support.catenda.com/fr/articles/18776379-filtres-d-assignation-dans-la-vue-kanban)** Une colonne par personne, ou une colonne par équipe.
+
+**[Echéance et milestone](https://support.catenda.com/fr/articles/18776381-filtres-d-echeance-et-milestone-dans-la-vue-kanban)** Colonnes construites à partir du temps plutôt qu'à partir d'un champ défini sur le sujet.
+
+**[Étiquette](https://support.catenda.com/fr/articles/18776383-filtre-par-etiquette-dans-la-vue-kanban)** Une colonne par étiquette, pour le seul champ qu'un sujet peut contenir plusieurs fois.
+
+> **Remarque :** Le filtre Kanban n'est pas la même chose que le menu des filtres situé à gauche de la liste de sujets. Le menu des filtres détermine quels sujets sont affichés, tandis que le filtre Kanban détermine comment les sujets affichés sont répartis en colonnes. Les deux fonctionnent ensemble. Cliquez sur [ici](https://support.catenda.com/fr/articles/8370693-filtrage-sur-la-page-des-sujets) pour en savoir plus sur le menu des filtres.
+
+![Le menu des filtres avec Passed due date sélectionné, réduisant la liste Kanban à cinq sujets](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/03-kanban-filter.png)
+
+## 3. **Colonnes**
+
+La liste comporte une colonne par valeur du filtre sélectionné.
+
+### 3.1 **En-tête de colonne**
+
+L'en-tête d'une colonne indique la valeur qu'elle représente, suivie du nombre de sujets qu'elle contient entre parenthèses. Une colonne pour le statut Ouvert contenant 38 sujets affiche donc « Ouvert (38) ».
+
+**Couleur de colonne** Une barre colorée longe le haut de chaque colonne. Lorsque la valeur possède une couleur configurée, comme un statut ou un type, la barre prend cette couleur.
+
+**Menu d'action de colonne** Le bouton à trois lignes situé à droite de l'en-tête d'une colonne ouvre le menu de cette colonne.
+
+![Le menu d'action de colonne de la colonne Ouvert, avec Nouveau sujet, Déplacer la colonne vers la droite, Trier, À propos et Supprimer](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/04-column-header.png)
+
+### 3.2 **Défilement**
+
+Chaque colonne défile indépendamment, ce qui permet de parcourir une colonne longue sans déplacer le reste de la liste. La liste elle-même défile horizontalement lorsqu'il y a plus de colonnes que la largeur de l'écran.
+
+![Deux colonnes de la liste Kanban, chacune avec sa propre barre de défilement](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/05-scrolling.png)
+
+## 4. **Cartes de sujets**
+
+Chaque sujet de la liste est affiché sous forme de carte dans la colonne à laquelle il appartient. Seuls les champs configurés dans le sujet sont affichés sur sa carte. La carte est une version plus courte de celle utilisée dans l'[affichage en liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), et elle peut afficher :
+
+**Titre** Le titre du sujet.
+
+**Statut et type** Chacun est affiché dans un encadré précédé d'un cercle coloré.
+
+**Assigné à** La personne assignée au sujet, à côté de son avatar.
+
+**Numéro de sujet** Le numéro du sujet sur Catenda, en bas à droite de la carte.
+
+**Développer** La flèche en bas d'une carte ouvre le reste de la carte.
+
+![Une carte de sujet avec le bouton d'ouverture dans un nouvel onglet et la flèche qui ouvre le reste de la carte](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/06-topic-cards.png)
+
+## 5. **Sélection de sujets**
+
+Cliquez n'importe où sur une carte de sujet pour sélectionner le sujet qui s'y trouve. La carte sélectionnée est mise en surbrillance en vert, et le sujet s'ouvre pour modification à droite de la liste. Les actions sur les éléments sélectionnés apparaissent ensuite en haut de la liste, à côté du nombre de sujets sélectionnés, par exemple 1 sur 39 sélectionné. Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour en savoir plus sur chacune de ces actions. Pour en savoir plus sur la [sélection de plusieurs cartes et sur les autres parties cliquables d'une carte](https://support.catenda.com/fr/articles/18776384-interagir-avec-la-vue-kanban).
+
+![Une carte de sujet sélectionnée en surbrillance verte, avec le sujet ouvert pour modification à droite de la liste](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/07-selecting-topics.png)
+
+## 6. **Sous-pages**
+
+Les sous-pages de la page des sujets se trouvent dans le menu de navigation de gauche.
+
+### 6.1 **Listes de sujets**
+
+[Listes de sujets](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Une vue d'ensemble de toutes les listes de sujets
+
+### 6.2 **Jalons**
+
+[Jalons](https://support.catenda.com/fr/articles/4670266-page-des-milestones) - Dates importantes du projet
+
+### 6.3 **Statistiques**
+
+[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Consulter les statistiques de la liste de sujets actuelle
+
+### 6.4 **Paramètres**
+
+Cliquer sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ Accès complet à la liste de sujets
+
 # Affichage Tableau dans un topic board
 
-Cliquez sur Affichage Tableau (**4**) en haut à droite du tableau des topics sur la [page des topics](https://support.catenda.com/fr/articles/4670271-page-sujets). Par défaut, l'affichage en liste est affiché dans le tableau. La préférence d'affichage du tableau des topics est une préférence globale. Une fois l'affichage préféré sélectionné, les tableaux de topics dans n'importe quel topic board de n'importe quel projet sont affichés dans cet affichage pour l'utilisateur.
+Cliquez sur Vue tableau (**4**) en haut à droite du tableau des sujets sur la page [Sujets](https://support.catenda.com/fr/articles/4670271-page-sujets). Il s'agit de l'une des trois vues du tableau des sujets, à côté de la vue liste et de la vue kanban. Par défaut, la vue liste est affichée dans le tableau. La préférence de vue du tableau des sujets est globale. Une fois la vue souhaitée sélectionnée, les tableaux de sujets de n'importe quelle liste de sujets de n'importe quel projet s'affichent dans cette vue pour l'utilisateur.
 
 ## 1. **Tableau de topics**
 
@@ -3616,15 +3724,15 @@ _Changement de curseur_ Vous saurez que vous survolez le bon endroit lorsque vot
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Affichage en liste**
+## 5. **4. Boutons de vue**
 
-Basculez entre [Affichage en liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets) ou Affichage Tableau
+Basculez entre la [vue Liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), la vue Tableau et la vue kanban. Trois boutons de vue sont placés les uns à côté des autres, et celui qui est actif reste en surbrillance. La vue kanban affiche les sujets sous forme de cartes dans plusieurs colonnes étroites qui défilent chacune indépendamment. En savoir plus sur [la vue kanban](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="Les boutons de vue avec la vue liste active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="Les boutons de vue avec la vue tableau active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="Les boutons de vue avec la vue kanban active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Affichage compact**
 
-L'affichage compact peut être utile pour les écrans avec des résolutions plus faibles
+La vue compacte fonctionne dans la vue tableau et dans la vue kanban. Elle peut être utile pour les écrans à faible résolution
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -3644,19 +3752,19 @@ Les pages suivantes peuvent être trouvées comme sous-pages de la page des topi
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Un aperçu de tous les topic boards
+[Listes de sujets](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Vue d'ensemble de toutes les listes de sujets
 
 ### 8.2 **Étapes**
 
-[Étapes](https://support.catenda.com/fr/articles/4670266-page-des-milestones) - Dates importantes du projet
+[Jalons](https://support.catenda.com/fr/articles/4670266-page-des-milestones) - Dates importantes du projet
 
 ### 8.3 **Statistiques**
 
-[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Voir les statistiques du topic board actuel
+[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Consulter les statistiques de la liste de sujets actuelle
 
 ### 8.4 **Paramètres**
 
-Cliquez sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) pour ouvrir la page des paramètres du topic board actuel. _Accès requis :_ Accès complet au topic board
+Cliquer sur la [page Paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ accès complet à la liste de sujets
 
 # Ajout et suppression de l'application CatendaSP
 
@@ -9543,6 +9651,161 @@ Pour voir les modifications d'étiquettes dans ce menu de filtre qui ont été e
 
 Vous pouvez cliquer sur le bouton de réinitialisation en haut à gauche pour désélectionner toutes les étiquettes sélectionnées. (N.B. Si vous voulez des emojis sympas dans vos filtres, vous pouvez facilement le faire en changeant les noms d'étiquettes dans la version navigateur mobile de Catenda Hub)
 
+# Filtre par étiquette dans la vue kanban
+
+> Le seul filtre kanban où un sujet peut apparaître dans plusieurs colonnes, car un sujet peut porter plusieurs étiquettes.
+
+Le filtre kanban est la liste déroulante située à gauche des boutons de vue, en haut à droite de la liste de sujets. Pour en savoir plus, consultez [la vue kanban et son filtre](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
+
+Le filtre par étiquette répartit la liste par [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) définies sur les sujets. Il mérite son propre article, car c'est le seul filtre kanban où un sujet n'est pas limité à une seule colonne.
+
+Pour en savoir plus, consultez [étiquettes d'un sujet](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_d772ebb459). Un tableau par étiquettes regroupe les sujets portant sur un même thème dans une colonne distincte, par exemple tous les sujets concernant une discipline ou une partie du bâtiment.
+
+Pour en savoir plus, consultez [sélection des cartes et clic sur les parties d'une carte](https://support.catenda.com/fr/articles/18776384-interagir-avec-la-vue-kanban).
+
+## 1. **Un sujet dans plusieurs colonnes**
+
+Un sujet porte un seul statut, un seul type et un seul responsable, mais il peut porter autant d'étiquettes que nécessaire. Sur un tableau par étiquettes, un sujet apparaît donc une fois dans la colonne de chaque étiquette qui lui est associée.
+
+Un sujet portant à la fois les étiquettes électrique et urgent apparaît dans la colonne électrique et dans la colonne urgent. Il s'agit d'un seul sujet affiché deux fois, et non de deux sujets.
+
+**Comptage des sujets** C'est la conséquence à garder en tête. Additionner les compteurs figurant dans les en-têtes de colonnes d'un tableau par étiquettes donne un nombre supérieur au nombre de sujets du tableau, car un sujet porteur de trois étiquettes a été compté trois fois. Pour tous les autres filtres kanban, ces compteurs s'additionnent bien.
+
+## 2. **Sujets sans étiquette**
+
+Les étiquettes sont facultatives, et de nombreux sujets n'en reçoivent jamais. Un sujet sans aucune étiquette n'a pas de colonne dans un tableau par étiquettes ; ce tableau n'affiche donc pas l'ensemble de la liste de sujets, contrairement à un tableau par statut. Changez de filtre, ou utilisez le menu des filtres, lorsque la question porte sur tous les sujets plutôt que sur ceux qui sont étiquetés.
+
+## 3. **Utilisation d'un tableau par étiquettes**
+
+### 3.1 **Étiquettes comme thèmes**
+
+Les étiquettes sont un champ libre sur un sujet ; un tableau par étiquettes est donc la vue qui suit l'organisation choisie par le projet. Sécurité incendie, une discipline, un bâtiment, un entrepreneur : tout ce avec quoi le projet étiquette ses sujets devient une colonne.
+
+### 3.2 **Combinaison avec le menu des filtres**
+
+Restreindre le menu des filtres à une étiquette, puis répartir le tableau par étiquette, n'est pas utile, car cela ne donne qu'une seule colonne. Restreindre le menu des filtres à une étiquette et répartir le tableau par responsable ou par statut est l'association la plus courante. Cliquez [ici](https://support.catenda.com/fr/articles/8370693-filtrage-sur-la-page-des-sujets) pour en savoir plus sur le menu des filtres.
+
+# Filtres d'assignation dans la vue kanban
+
+> Les deux filtres kanban qui répartissent la liste de sujets selon la personne ou l'équipe chargée du travail, une colonne par personne ou par équipe.
+
+Le filtre kanban est la liste déroulante située à gauche des boutons de vue, en haut à droite de la liste de sujets. Pour en savoir plus, consultez [la vue kanban et son filtre](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
+
+Assigné à une personne et Assigné à une équipe sont les deux filtres kanban qui répartissent la liste de sujets selon la personne ou l'équipe responsable du travail, plutôt que selon son état. Lors d'une réunion de coordination, par exemple, les colonnes des participants sont placées côte à côte. Chacun peut voir ce que chaque personne a à traiter, et le travail peut être réparti entre eux sur-le-champ.
+
+Pour en savoir plus, consultez [à qui un sujet peut être assigné](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_c5f88e747d).
+
+Pour en savoir plus, consultez [la sélection des cartes et le clic sur les différentes parties d'une carte](https://support.catenda.com/fr/articles/18776384-interagir-avec-la-vue-kanban).
+
+## 1. **Lire un tableau par personne ou par équipe**
+
+### 1.1 **Équilibrer la charge de travail**
+
+Chaque colonne contient les sujets assignés à une personne ou à une équipe. Plus une colonne descend bas, plus le travail qui leur est attribué est important. Une colonne longue peut signifier qu'une personne est surchargée, ou que des sujets s'accumulent sans réponse. Une colonne courte indique qui a encore de la disponibilité, ce qui est utile pour répartir de nouveaux travaux entre les personnes.
+
+### 1.2 **Combiner avec le menu des filtres**
+
+Le filtre kanban détermine les colonnes et le menu des filtres détermine les sujets qui apparaissent sur la liste, c'est pourquoi les deux sont souvent utilisés ensemble. Par exemple, en restreignant le menu des filtres à un seul milestone, puis en choisissant Assigné à une personne dans le filtre kanban, on obtient une colonne par personne pour ce milestone uniquement. Cliquez [ici](https://support.catenda.com/fr/articles/8370693-filtrage-sur-la-page-des-sujets) pour en savoir plus sur le menu des filtres.
+
+## 2. **Membre assigné**
+
+Avec ce filtre, le tableau comporte une colonne par personne assignée à au moins un sujet du tableau. Les sujets qui ne sont assignés à personne sont regroupés dans une colonne intitulée Non assigné.
+
+L'en-tête de colonne affiche le nom de la personne, et le nombre qui suit correspond à la charge de travail de cette personne sur ce tableau. Les colonnes étant construites à partir des sujets réellement présents sur le tableau, un membre du projet à qui rien n'est assigné n'obtient pas de colonne vide.
+
+## 3. **Équipe assignée**
+
+Avec ce filtre, le tableau comporte une colonne par équipe assignée à au moins un sujet du tableau.
+
+> **Note :** Assigner une équipe à un sujet ne fait pas des membres de cette équipe des abonnés de ce sujet. Une notification ponctuelle est envoyée pour indiquer qu'une équipe dont ils font partie a été assignée. Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour en savoir plus sur le suivi des sujets.
+
+## 4. **Sujets assignés à person@team**
+
+Un sujet peut également être assigné à une personne au sein d'une équipe, écrit person@team. Un tel sujet apparaît dans la colonne de la personne avec le filtre « Assigné à personne », et dans la colonne de l'équipe avec le filtre « Assigné à équipe ». Cela aide une personne ayant plusieurs rôles dans le projet à séparer les sujets de chaque rôle. Pour en savoir plus, consultez [l'assignation de person@team](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_8c27f2303d).
+
+# Filtres d'Echéance et milestone dans la vue kanban
+
+> Les deux filtres kanban basés sur le temps : l'un regroupe les sujets selon leur Echéance, l'autre selon le milestone auquel ils appartiennent.
+
+Le filtre kanban est la liste déroulante située à gauche des boutons de vue, en haut à droite de la liste de sujets. En savoir plus sur [la vue kanban et son filtre](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
+
+L'Echéance et le milestone sont les deux filtres kanban basés sur le temps. Ils répondent à deux questions différentes. L'Echéance indique dans quel délai un sujet nécessite une attention, et le milestone indique à quelle partie du plan de projet il appartient.
+
+En savoir plus sur [l'Echéance et le milestone d'un sujet](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_fefd51af42). Les colonnes d'Echéance vont de Echéance dans plus d'une semaine à gauche jusqu'à En retard à droite. Ainsi, la position d'une carte à gauche ou à droite indique si son sujet est encore loin dans le temps ou arrive bientôt à Echéance. Sur une liste de sujets par milestone, chaque colonne regroupe les travaux qui appartiennent à un point du plan de projet.
+
+En savoir plus sur [la sélection des cartes et le clic sur les différentes parties d'une carte](https://support.catenda.com/fr/articles/18776384-interagir-avec-la-vue-kanban).
+
+## 1. **Echéance**
+
+Le filtre d'Echéance est le seul filtre kanban dont les colonnes ne correspondent pas à des valeurs définies sur un sujet. Aucun champ d'un sujet n'indique qu'il est dû aujourd'hui, donc le tableau calcule les colonnes à partir de l'Echéance et de la date du jour.
+
+Les colonnes sont, de gauche à droite :
+
+1. Aucune échéance
+1. Dû dans plus d'une semaine
+1. Dû dans une semaine
+1. Dû aujourd'hui
+1. Échéance dépassée depuis une semaine
+1. Échéance dépassée depuis plus d'une semaine
+
+Les colonnes étant calculées et non stockées, le même tableau consulté une semaine plus tard est différent. Un sujet passe seul d'une colonne à la suivante à mesure que son Echéance approche, sans que personne ne le modifie.
+
+**Couleurs des colonnes** La barre colorée en haut de chaque colonne indique à quel point les Echéances sont proches, de très éloignées à en retard. Les couleurs correspondent à l'icône d'Echéance d'un sujet, présentée ci-dessous. En savoir plus sur [les couleurs de l'icône d'Echéance](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_fefd51af42).
+
+![La couleur de l'icône d'Echéance, de plus d'une semaine avant l'Echéance à plus de deux jours après celle-ci](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/02-due-date.png)
+
+> **Remarque :** Le tableau par Echéance permet de repérer d'un coup d'œil ce qui glisse, car les sujets en retard disposent de deux colonnes qui leur sont propres.
+
+![La vue kanban répartie par Echéance, avec les deux colonnes en retard mises en évidence](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/01-due-date.png)
+
+## 2. **Milestone**
+
+Avec le filtre milestone, le tableau comporte une colonne par [milestone](https://support.catenda.com/fr/articles/4670266-page-des-milestones) défini sur au moins un sujet de la liste. Les sujets sans milestone sont regroupés dans une colonne nommée None.
+
+Un milestone est une date nommée dans le projet. Une liste de sujets par milestone se lit donc comme le plan de projet, les travaux se regroupant sous chaque point. Les milestones se gèrent sur la page des milestones, qui est une sous-page de la page des sujets.
+
+**Milestone et Echéance ne sont pas le même champ** Un sujet peut avoir un milestone, une Echéance, les deux ou aucun. Le milestone est le point du plan de projet auquel appartient le sujet, et l'Echéance est la date à laquelle ce sujet doit être terminé. Les deux filtres répartissent donc le même tableau de deux façons réellement différentes.
+
+![Une liste de sujets répartie par milestone, avec les colonnes None, Schematic Design, Design Development, Construction Documentation et Handover](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/03-milestone.png)
+
+# Filtres de statut et de type dans la vue kanban
+
+> Les deux filtres kanban qui répartissent une liste par un champ dont chaque sujet possède exactement une valeur.
+
+Le filtre kanban est la liste déroulante située à gauche des boutons de vue, en haut à droite de la liste de sujets. En savoir plus sur [la vue kanban et son filtre](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
+
+Le statut et le type attribuent chacun à la liste une colonne par valeur. Chaque sujet possède exactement un statut et un type, il se trouve donc dans exactement une colonne. La liste s'ouvre avec le filtre de statut.
+
+En savoir plus sur [la sélection et le clic sur les cartes](https://support.catenda.com/fr/articles/18776384-interagir-avec-la-vue-kanban).
+
+## 1. **Statut**
+
+Avec le filtre de statut, la liste de sujets comporte une colonne par statut. Les statuts sont configurés pour chaque liste de sujets. En savoir plus sur [l'usage d'un statut](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_073c1634c4).
+
+Un statut est en fait soit ouvert, soit fermé, soit candidat, même si un projet peut nommer ses statuts comme il le souhaite. La couleur configurée pour un statut est utilisée pour la barre en haut de sa colonne, ce qui permet de voir d'un coup d'œil la répartition du travail.
+
+**Faire avancer le travail** Les statuts suivent souvent le déroulement d'un processus, du début à la fin, de sorte qu'une carte placée plus à droite est plus avancée. Une carte peut être déplacée vers une autre colonne pour changer son statut ou son type, soit en la faisant glisser, soit à l'aide de la flèche sur la carte. En savoir plus sur [les deux façons de déplacer une carte](https://support.catenda.com/fr/articles/18776384-interagir-avec-la-vue-kanban#moving-a-card-to-another-column).
+
+![Une carte de sujet glissée de la colonne Ouvert vers la colonne Fermé](https://raw.githubusercontent.com/catenda/help-center/main/images/ga3c5x9x/01-status.png)
+
+> **Remarque :** Par défaut, la liste de sujets n'affiche que les sujets dont le méta-statut est ouvert, de sorte qu'une liste ouverte sans modification peut ne montrer aucun sujet fermé. Cela vient du menu des filtres, et non du filtre kanban. Cliquez [ici](https://support.catenda.com/fr/articles/8370693-filtrage-sur-la-page-des-sujets) pour en savoir plus.
+
+## 2. **Type**
+
+Avec le filtre de type, la liste de sujets comporte une colonne par type de sujet. Les types sont configurés pour chaque liste de sujets. En savoir plus sur [l'usage d'un type](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet#h_1303c06b0b).
+
+Une liste par type montre la répartition du travail, par exemple le nombre de clash et le nombre de demandes d'informations. Comme pour le statut, la couleur configurée pour un type est utilisée pour la barre en haut de sa colonne.
+
+## 3. **Ce que les deux ont en commun**
+
+### 3.1 **Un sujet, une colonne**
+
+Chaque sujet possède exactement un statut et un type, il apparaît donc une seule fois sur la liste. Additionner les nombres indiqués dans les en-têtes de colonnes donne le nombre de sujets sur la liste.
+
+### 3.2 **Champs non liés**
+
+Si la liste de sujets contient des statuts ou des types qui ne sont pas liés à une valeur du projet, un avertissement orange concernant les champs non liés apparaît sur la page des sujets. Il est conseillé de résoudre ces champs avant de s'appuyer sur une liste de statuts ou de types, car une valeur non liée n'est pas la même que la valeur à laquelle elle ressemble. _Accès requis :_ Administrateur de projet
+
 # Flux d'approbation : Règles d'administration
 
 > Guide destiné aux administrateurs détaillant les règles de configuration, les options de configuration flexible, les verrous de paramètres post-soumission et l'impact des modifications de configuration du projet sur les demandes d'approbation actives.
@@ -10237,6 +10500,72 @@ Avec le bouton de calque, vous pourrez basculer différents calques dans la Visi
 **Plans** Vous verrez ce bouton si un plan a été aligné en sous-couche pour un étage de bâtiment dans le [configurateur d'étages](https://support.catenda.com/fr/articles/6921756-page-configurateur-d-etage). Avec ce bouton, les plans alignés peuvent être activés ou désactivés.
 
 **Carte** Vous verrez ce bouton si un emplacement a été configuré dans les [paramètres du projet](https://support.catenda.com/fr/articles/4670273-page-des-parametres-du-projet). Avec ce bouton, la carte peut être activée ou désactivée.
+
+# Interagir avec la vue kanban
+
+> Sélectionnez une ou plusieurs cartes de sujets, ouvrez un sujet dans un nouvel onglet et filtrez la liste de sujets par étiquette directement depuis une carte.
+
+Les cartes de sujets dans la vue kanban réagissent différemment à un clic, selon l'endroit où la carte est cliquée. La majeure partie de la carte sélectionne le sujet, tandis que le bouton Ouvrir dans un nouvel onglet et les étiquettes sur une carte ont chacun leur propre action.
+
+En savoir plus sur [la vue kanban](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
+
+## 1. **Sélectionner une carte**
+
+Cliquez n'importe où sur une carte de sujet pour sélectionner le sujet qu'elle représente. Cela fonctionne sur chaque partie de la carte, à l'exception du bouton Ouvrir dans un nouvel onglet et des étiquettes, décrits plus bas. La carte sélectionnée est mise en surbrillance en vert et le sujet s'ouvre pour modification à droite de la liste de sujets. Les actions sur les éléments sélectionnés apparaissent alors en haut de la liste, à côté d'un compteur indiquant le nombre de sujets sélectionnés, par exemple 1 sur 19 sélectionnés. Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour en savoir plus sur chacune de ces actions.
+
+![Une carte de sujet sélectionnée et mise en surbrillance en vert, avec un pointeur sur la carte et le sujet ouvert pour modification à droite de la liste de sujets](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/01-selecting-a-card.png)
+
+## 2. **Sélectionner plusieurs cartes**
+
+Maintenez la touche **Ctrl** enfoncée et cliquez sur d'autres cartes pour sélectionner plusieurs sujets à la fois. Le compteur situé à côté des actions sur les éléments sélectionnés indique le nombre de sujets sélectionnés.
+
+> **Remarque :** Dans [les tableaux de Catenda](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda), maintenir la touche **Maj** enfoncée et cliquer sélectionne toutes les lignes comprises entre deux lignes. La sélection par plage avec **Maj** n'est pas disponible actuellement dans la vue kanban ; chaque carte est donc ajoutée à la sélection par son propre clic avec **Ctrl**.
+
+## 3. **Déplacer une carte vers une autre colonne**
+
+Une carte peut être déplacée vers une autre colonne, ce qui modifie la valeur que représente cette colonne. Sur une liste avec le filtre de statut, par exemple, déplacer une carte de Ouvert vers Fermé ferme le sujet. Il existe deux façons de déplacer une carte.
+
+**Glisser la carte** Cliquez et maintenez la carte, faites-la glisser sur l'autre colonne, puis relâchez. C'est la méthode la plus rapide lorsque la colonne est visible.
+
+![Une carte de sujet glissée de la colonne Ouvert vers la colonne Fermé](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/02-moving-a-card-to-another-column.png)
+
+**Utiliser la flèche sur la carte** La flèche apparaît à droite d'une carte, sous le bouton Ouvrir dans un nouvel onglet, lorsque le pointeur survole la carte. Cliquez dessus, puis sélectionnez la colonne vers laquelle déplacer la carte. C'est la méthode à utiliser lorsque la colonne est hors de vue, par exemple sur une liste comportant plus de colonnes qu'il n'en tient à l'écran.
+
+En savoir plus sur le [déplacement des cartes sur une liste par statut ou par type](https://support.catenda.com/fr/articles/18776380-filtres-de-statut-et-de-type-dans-la-vue-kanban).
+
+## 4. **Bouton Ouvrir dans un nouvel onglet**
+
+Le bouton Ouvrir dans un nouvel onglet apparaît dans le coin supérieur droit d'une carte de sujet lorsque le pointeur survole la carte. Cliquez dessus pour ouvrir le sujet dans un nouvel onglet du navigateur, tandis que la liste reste ouverte dans l'onglet actuel.
+
+![Une carte de sujet avec le bouton Ouvrir dans un nouvel onglet dans son coin supérieur droit](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/03-open-in-new-tab-button.png)
+
+## 5. **Étiquettes sur une carte**
+
+Les étiquettes d'un sujet apparaissent dans la partie développée de sa carte, chacune dans un encadré avec une icône d'étiquette de la couleur de cette étiquette. Cliquez sur la flèche au bas d'une carte pour la développer.
+
+![Une carte de sujet développée avec l'étiquette Colonnes mise en surbrillance](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/04-labels-on-a-card.png)
+
+Cliquez sur une étiquette pour l'ajouter à la barre de filtres en haut de la liste. La liste affiche alors les sujets portant cette étiquette. Cliquez sur la croix de l'étiquette dans la barre de filtres pour la retirer du filtre. Cliquez [ici](https://support.catenda.com/fr/articles/8370693-filtrage-sur-la-page-des-sujets) pour en savoir plus sur le filtrage sur la page des sujets.
+
+## 6. **Sous-pages**
+
+Les sous-pages de la page des sujets se trouvent dans le menu de navigation de gauche.
+
+### 6.1 **Listes de sujets**
+
+[Listes de sujets](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Vue d'ensemble de toutes les listes de sujets
+
+### 6.2 **Jalons**
+
+[Jalons](https://support.catenda.com/fr/articles/4670266-page-des-milestones) - Dates importantes du projet
+
+### 6.3 **Statistiques**
+
+[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Consulter les statistiques de la liste de sujets actuelle
+
+### 6.4 **Paramètres**
+
+Cliquer sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ accès complet à la liste de sujets
 
 # Intégration des modèles et documents Solibri
 
@@ -17506,7 +17835,7 @@ Après la sélection d'un Sujet, les actions d'élément sélectionné apparaiss
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/07-selected-item-actions.png)
 
-Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour voir comment chaque action peut être utilisée :
+Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour voir comment utiliser chaque action :
 
 ### 5.2 **Colonnes**
 
@@ -17530,13 +17859,13 @@ Certaines colonnes du tableau des Sujets sont activées par défaut tandis que d
 - Nombre de documents
 - Champs personnalisés - Par défaut
 
-Cliquez [ici](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board) pour en savoir plus sur les colonnes disponibles sur la page Sujets.
+Cliquez [ici](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board) pour en savoir plus sur les colonnes disponibles sur la page des sujets.
 
 ### 5.3 **Vue liste - Par défaut**
 
 Une vue qui affiche les Sujets avec un aperçu des images dans les commentaires.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![La barre des boutons de vue avec la vue liste active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 Voici ce que la liste de sujets ressemble en vue liste.
 
@@ -17548,13 +17877,25 @@ Cliquez [ici](https://support.catenda.com/fr/articles/6941232-affichage-en-liste
 
 Un tableau de Sujets affichant uniquement les informations les plus nécessaires.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![La barre des boutons de vue avec la vue tableau active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 Voici ce que la liste de sujets ressemble en vue tableau.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
-Ici, vous pouvez voir de nombreux Sujets à la fois. En cliquant sur toute information dans la fenêtre Sujets, vous serez dirigé vers une sous-page avec l'ensemble des informations. Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire les informations générales sur les tableaux sur Catenda.
+Ici, vous pouvez voir de nombreux sujets à la fois. En cliquant sur n'importe quelle information de la fenêtre du sujet, vous serez dirigé vers une sous-page contenant toutes les informations. Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire les informations générales sur les tableaux sur Catenda.
+
+### 5.5 **Vue kanban**
+
+Une vue qui affiche les sujets sous forme de cartes dans plusieurs colonnes étroites, chaque colonne défilant indépendamment.
+
+![La barre des boutons de vue avec la vue kanban active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+Voici à quoi ressemble une liste de sujets en vue kanban.
+
+![Une liste de sujets en vue kanban, avec une colonne par statut et le bouton de vue kanban en surbrillance](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Les colonnes de la liste sont déterminées par le filtre kanban, qui est défini sur le statut par défaut. Les sujets peuvent être organisés, filtrés et mis à jour directement sur la liste, ce qui rend cette vue utile pour la gestion des tâches et pour le suivi de l'avancement en réunion. Elle est disponible lorsqu'une seule liste de sujets est ouverte, car elle affiche les sujets d'une seule liste à la fois. En savoir plus sur [la vue kanban et son filtre](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
 
 ## 6. **Sous-pages**
 
@@ -17562,7 +17903,7 @@ Les sous-pages de la page Sujets se trouvent dans le menu de navigation de gauch
 
 ### 6.1 **Listes de sujets**
 
-[Listes de sujets](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Un aperçu de toutes les listes de sujets
+[Listes](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Vue d'ensemble de toutes les listes de sujets
 
 ### 6.2 **Jalons**
 
@@ -17570,11 +17911,11 @@ Les sous-pages de la page Sujets se trouvent dans le menu de navigation de gauch
 
 ### 6.3 **Statistiques**
 
-[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Voir les statistiques de la liste de sujets actuelle
+[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Consulter les statistiques de la liste de sujets actuelle
 
 ### 6.4 **Paramètres**
 
-En cliquant sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets), ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ Accès complet à la liste de sujets
+Cliquer sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ accès complet à la liste de sujets
 
 # Page Sujets - Catenda Mobile
 
@@ -25034,7 +25375,7 @@ Les utilisateurs accédant à Catenda Hub derrière un pare-feu, un proxy ou un 
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour afficher l'aperçu des documents sur la page d'aperçu des documents.
-    - `apps.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour utiliser la [plateforme d'applications Catenda](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), qui héberge des applications fonctionnant avec Catenda Hub.
+    - `apps.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour utiliser la [plateforme d'applications Catenda](https://support.catenda.com/fr/articles/18758224-plateforme-d-applications-catenda), qui héberge des applications fonctionnant avec Catenda Hub.
   - `*.*.catenda.com`
 
 Nous vous encourageons à utiliser ce nouveau nom de domaine. Vous ne devriez pas rencontrer de problèmes avec des sous-domaines supplémentaires comme `*.*.*.catenda.com`, mais si c'est le cas, il pourrait être plus facile d'autoriser tout depuis `catenda.com`
@@ -25892,7 +26233,7 @@ Catenda Hub propose plusieurs moyens de télécharger les données de projet, d�
 
 ## 1. **Ce qu'il est**
 
-Catenda Data Export conserve une copie des documents, modèles et Sujets d'un projet dans un stockage contrôlé par l'organisation. Il s'exécute selon un calendrier ou une seule fois, sans que quiconque télécharge des fichiers manuellement. Il est utilisé dans sa propre application sur la [plateforme d'applications Catenda](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md).
+Catenda Data Export conserve une copie des documents, modèles et Sujets d'un projet dans un stockage contrôlé par l'organisation. Il s'exécute selon un calendrier ou une seule fois, sans que quiconque télécharge des fichiers manuellement. Il est utilisé dans sa propre application sur la [plateforme d'applications Catenda](https://support.catenda.com/fr/articles/18758224-plateforme-d-applications-catenda).
 
 ## 2. **Propriétaires et participants de projets**
 

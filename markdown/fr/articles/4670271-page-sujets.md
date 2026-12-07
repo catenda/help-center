@@ -65,7 +65,7 @@ Après la sélection d'un Sujet, les actions d'élément sélectionné apparaiss
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/07-selected-item-actions.png)
 
-Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour voir comment chaque action peut être utilisée :
+Cliquez [ici](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets) pour voir comment utiliser chaque action :
 
 ### 5.2 **Colonnes**
 
@@ -89,13 +89,13 @@ Certaines colonnes du tableau des Sujets sont activées par défaut tandis que d
 - Nombre de documents
 - Champs personnalisés - Par défaut
 
-Cliquez [ici](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board) pour en savoir plus sur les colonnes disponibles sur la page Sujets.
+Cliquez [ici](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board) pour en savoir plus sur les colonnes disponibles sur la page des sujets.
 
 ### 5.3 **Vue liste - Par défaut**
 
 Une vue qui affiche les Sujets avec un aperçu des images dans les commentaires.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![La barre des boutons de vue avec la vue liste active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 Voici ce que la liste de sujets ressemble en vue liste.
 
@@ -107,13 +107,25 @@ Cliquez [ici](https://support.catenda.com/fr/articles/6941232-affichage-en-liste
 
 Un tableau de Sujets affichant uniquement les informations les plus nécessaires.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![La barre des boutons de vue avec la vue tableau active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 Voici ce que la liste de sujets ressemble en vue tableau.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
-Ici, vous pouvez voir de nombreux Sujets à la fois. En cliquant sur toute information dans la fenêtre Sujets, vous serez dirigé vers une sous-page avec l'ensemble des informations. Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire les informations générales sur les tableaux sur Catenda.
+Ici, vous pouvez voir de nombreux sujets à la fois. En cliquant sur n'importe quelle information de la fenêtre du sujet, vous serez dirigé vers une sous-page contenant toutes les informations. Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire les informations générales sur les tableaux sur Catenda.
+
+### 5.5 **Vue kanban**
+
+Une vue qui affiche les sujets sous forme de cartes dans plusieurs colonnes étroites, chaque colonne défilant indépendamment.
+
+![La barre des boutons de vue avec la vue kanban active](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+Voici à quoi ressemble une liste de sujets en vue kanban.
+
+![Une liste de sujets en vue kanban, avec une colonne par statut et le bouton de vue kanban en surbrillance](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Les colonnes de la liste sont déterminées par le filtre kanban, qui est défini sur le statut par défaut. Les sujets peuvent être organisés, filtrés et mis à jour directement sur la liste, ce qui rend cette vue utile pour la gestion des tâches et pour le suivi de l'avancement en réunion. Elle est disponible lorsqu'une seule liste de sujets est ouverte, car elle affiche les sujets d'une seule liste à la fois. En savoir plus sur [la vue kanban et son filtre](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
 
 ## 6. **Sous-pages**
 
@@ -121,7 +133,7 @@ Les sous-pages de la page Sujets se trouvent dans le menu de navigation de gauch
 
 ### 6.1 **Listes de sujets**
 
-[Listes de sujets](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Un aperçu de toutes les listes de sujets
+[Listes](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Vue d'ensemble de toutes les listes de sujets
 
 ### 6.2 **Jalons**
 
@@ -129,8 +141,8 @@ Les sous-pages de la page Sujets se trouvent dans le menu de navigation de gauch
 
 ### 6.3 **Statistiques**
 
-[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Voir les statistiques de la liste de sujets actuelle
+[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Consulter les statistiques de la liste de sujets actuelle
 
 ### 6.4 **Paramètres**
 
-En cliquant sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets), ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ Accès complet à la liste de sujets
+Cliquer sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ accès complet à la liste de sujets

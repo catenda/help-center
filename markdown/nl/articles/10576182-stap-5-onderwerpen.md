@@ -8,6 +8,6 @@ Onderwerpen is waar u uw communicatiekanalen in de vorm van onderwerpenboards he
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Verder lezen:_ [Lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board), [Tabelweergave](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board), [Onderwerpenboardacties](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen), [Instellingen voor onderwerpenboard](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board)
+_Meer lezen:_ [Lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board), [Tabelweergave](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board), Kanbanweergave, [Topic board-acties](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen), [Topic board-instellingen](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board)
 
 > **Opmerking:** Zoek [stap 6](https://support.catenda.com/nl/articles/10576187-stap-6-plugins-en-integraties) in [aan de slag](https://support.catenda.com/nl/collections/2657208-aan-de-slag) in het helpcenter of in het helpmenu.

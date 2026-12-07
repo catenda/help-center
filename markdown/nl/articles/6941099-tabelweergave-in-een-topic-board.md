@@ -1,6 +1,6 @@
 # Tabelweergave in een topic board
 
-Klik op Tabelweergave (**4**) in de rechterbovenhoek van de tabel met topics op de [pagina met topics](https://support.catenda.com/nl/articles/4670271-pagina-topics). Standaard wordt de lijstweergave in de tabel weergegeven. De voorkeur voor tabelweergave van topics is een algemene voorkeur. Zodra de gewenste weergave is geselecteerd, worden tabellen met topics in elk topic board van elk project in die weergave voor de gebruiker weergegeven.
+Klik op Tabelweergave (**4**) rechtsboven in de topicstabel op de [Topics-pagina](https://support.catenda.com/nl/articles/4670271-pagina-topics). Het is een van de drie weergaven van de topicstabel, naast de lijstweergave en de kanbanweergave. Standaard wordt de lijstweergave in de tabel getoond. De voorkeur voor de weergave van de topicstabel is een algemene voorkeur. Zodra de voorkeursweergave is geselecteerd, worden topicstabellen in elk Topic board van elk project voor de gebruiker in die weergave getoond.
 
 ## 1. **Tabel met topics**
 
@@ -80,15 +80,15 @@ _Cursorverlaging_ U weet dat u op de juiste plaats beweegt wanneer uw cursor ver
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Lijstweergave**
+## 5. **4. Weergaveknoppen**
 
-Wissel tussen [Lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) of Tabelweergave
+Schakel tussen [lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board), tabelweergave en kanbanweergave. Er zijn drie weergaveknoppen naast elkaar, en de actieve knop blijft gemarkeerd. De kanbanweergave toont de Topics als kaarten in meerdere smalle kolommen die elk onafhankelijk scrollen. Lees meer over [de kanbanweergave](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="De weergaveknoppen met de lijstweergave actief" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="De weergaveknoppen met de tabelweergave actief" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="De weergaveknoppen met de kanbanweergave actief" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Compacte weergave**
 
-Compacte weergave kan nuttig zijn voor schermen met lagere resoluties
+Compactweergave werkt in de tabelweergave en in de kanbanweergave. Compactweergave kan handig zijn voor schermen met een lagere resolutie
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -108,16 +108,16 @@ De volgende pagina's kunnen als subpagina's op de topicpagina worden gevonden: D
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/nl/articles/9413644-bordenpagina) - Een overzicht van alle topic boards
+[Boards](https://support.catenda.com/nl/articles/9413644-bordenpagina) - Een overzicht van alle Topic boards
 
 ### 8.2 **Milestones**
 
-[Milestones](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke data in het project
+[Milestones](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke datums in het project
 
 ### 8.3 **Statistieken**
 
-[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige topic board
+[Statistics](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige Topic board
 
 ### 8.4 **Instellingen**
 
-Als u op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) klikt, wordt de instellingenpagina voor het huidige topic board geopend. _Vereiste toegang:_ Volledige toegang tot het topic board
+Klikken op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) opent de instellingenpagina voor het huidige Topic board. _Vereiste toegang:_ Volledige toegang tot het Topic board

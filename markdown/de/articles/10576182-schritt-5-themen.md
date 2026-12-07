@@ -8,6 +8,6 @@ Themen ist der Ort, wo Sie Ihre Kommunikationskanäle in Form von Themen-Boards 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Weitere Informationen:_ [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), [Tabellenansicht](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), [Themen-Board-Aktionen](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), [Themen-Board-Einstellungen](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board)
+_Weiterführende Literatur:_ [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), [Tabellenansicht](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), Kanban-Ansicht, [Themen-Board-Aktionen](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), [Themen-Board-Einstellungen](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board)
 
 > **Hinweis:** Finden Sie [Schritt 6](https://support.catenda.com/de/articles/10576187-schritt-6-plugins-und-integrationen) in [Erste Schritte](https://support.catenda.com/de/collections/2657208-erste-schritte) im Hilfecenter oder im Hilfemenü.

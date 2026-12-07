@@ -149,6 +149,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Een topiccommentaar bewerken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/6175852-een-topiccommentaar-bewerken.md): Een commentaar in een topic bewerken
 - [Een zip / bestandsstructuur uploaden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7945410-upload-een-zip-bestandsstructuur.md)
 - [Eenvoudigste naamgevingsafspraak](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7845360-eenvoudigste-naamgevingsafspraak.md)
+- [Einddatum- en milestonefilters in kanbanweergave](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776381-v8vs0vhg.md): De twee kanbanfilters op basis van tijd: één die Topics groepeert op hoe snel ze aandacht nodig hebben en één die ze groepeert op de milestone waartoe ze behoren.
 - [Filteren op de documentenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670283-filteren-op-de-documentenpagina.md)
 - [Filteren op de goedkeuringspagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12495060-filteren-op-de-goedkeuringspagina.md)
 - [Filteren op de modellenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12129622-filteren-op-de-modellenpagina.md)
@@ -156,6 +157,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Filteren op de onderwerppagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8370693-filteren-op-de-onderwerpen-pagina.md)
 - [Filteren op de pagina goedkeuringen - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8551740-filteren-op-de-pagina-goedkeuringen-legacy.md)
 - [Filteren op de verzamelingenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8999945-filteren-op-de-verzamelingenpagina.md)
+- [Filters voor toegewezen personen in kanbanweergave](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776379-3r3pb1gp.md): De twee kanbanfilters die een board indelen op wie het werk uitvoert, één per persoon of één per team.
 - [Formulierenpagina - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/17601640-formulierenpagina-catenda-mobile.md): Vul formulieren ter plaatse in Catenda Mobile in, één vraag tegelijk.
 - [Geavanceerde naamgevingsconventie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7936947-geavanceerde-naamgevingsconventie.md)
 - [Gerelateerde problemen gebruiken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/5036456-gerelateerde-problemen-gebruiken.md): Gerelateerde problemen helpen gebruikers om de voortgang bij te houden en in de gaten te houden.
@@ -176,10 +178,12 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Informatie bijhouden via koppelingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8294909-informatie-bijhouden-via-koppelingen.md)
 - [Informatiepaneel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8238584-informatiepaneel.md)
 - [Inspectmenu](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670285-inspectmenu.md)
+- [Kanban-weergave in een topic board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776382-r31ps2f3.md): Bekijk de topics van een topic board als kaarten in kolommen, waarbij het kanbanfilter bepaalt wat elke kolom voorstelt.
 - [Kolommen op de documentenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8466850-kolommen-op-de-documentenpagina.md)
 - [Koppelingen actie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/14323982-koppelingen-actie.md)
 - [Koppelingen bibliotheek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670254-koppelingen-bibliotheek.md)
 - [Labelfilter - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7854138-labelfilter-catenda-site.md)
+- [Labelfilter in kanbanweergave](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776383-n1w77vyp.md): Het enige kanbanfilter waarbij een topic in meer dan één kolom kan verschijnen, omdat een topic meer dan één label kan hebben.
 - [Lijstweergave in een topic board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/6941232-lijstweergave-in-een-topic-board.md)
 - [Locatiepagina - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/17601635-locatiepagina-catenda-mobile.md): Navigeer door uw project op gebouw, verdieping en ruimte in Catenda Mobile.
 - [Maken van Topic board ACL](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670299-maken-van-topic-board-acl.md)
@@ -274,6 +278,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Staplint in een beoordelingsverzoek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12495212-staplint-in-een-beoordelingsverzoek.md)
 - [Statistiekenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7575491-statistiekenpagina.md)
 - [Status werkstroom - Documentinstellingen - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12310173-status-werkstroom-documentinstellingen-legacy.md)
+- [Status- en typefilters in kanbanweergave](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776380-ga3c5x9x.md): De twee kanbanfilters die een topic board opdelen op basis van een veld waarvan elke topic precies één waarde heeft.
 - [Statuswerkstroom - Documenten instellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12495583-statuswerkstroom-documenten-instellingen.md)
 - [Tabblad Documenten in een beoordelingsverzoek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12495130-tabblad-documenten-in-een-beoordelingsverzoek.md)
 - [Tabel acties onderwerpen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670284-tabel-acties-onderwerpen.md)
@@ -292,6 +297,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Verzamelinhoud pagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8999764-verzamelinhoud-pagina.md)
 - [Wat is een topic in Catenda?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8979789-wat-is-een-topic-in-catenda.md)
 - [Werkbalk voor berichtopmaak](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8430847-opmaak-van-berichten.md): Hoe velden waar berichten kunnen worden geplaatst, kunnen worden opgemaakt
+- [Werken met de kanbanweergave](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776384-fk13zwgb.md): Selecteer één of meerdere Topics-kaarten, open een Topics in een nieuw tabblad en filter het bord op Labels rechtstreeks vanaf een kaart.
 - [Werkstroom Catenda Hub - Solibri](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670339-werkstroom-catenda-hub-solibri.md)
 - [Wissel topics uit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670289-wissel-topics-uit.md)
 - [Workflowpagina - Documentinstellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12309903-workflowpagina-documentinstellingen.md)

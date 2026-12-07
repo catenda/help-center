@@ -1,6 +1,6 @@
 # Tabellenansicht in einem topic board
 
-Klicken Sie auf die Tabellenansicht (**4**) oben rechts in der Thementabelle auf der [Themen-Seite](https://support.catenda.com/de/articles/4670271-themen-seite). Standardmäßig wird in der Tabelle die Listenansicht angezeigt. Die Einstellung der Tabellenansicht für Themen ist eine globale Benutzereinstellung. Sobald die bevorzugte Ansicht ausgewählt ist, werden Thementabellen in allen Themen-Boards aller Projekte für den Benutzer in dieser Ansicht angezeigt.
+Klicken Sie oben rechts in der [Themen-Seite](https://support.catenda.com/de/articles/4670271-themen-seite) auf die Tabellenansicht (**4**) der Themenliste. Sie ist eine von drei Ansichten der Themenliste neben der Listenansicht und der Kanban-Ansicht. Standardmäßig wird in der Tabelle die Listenansicht angezeigt. Die Einstellung der Tabellenansicht ist global. Sobald die bevorzugte Ansicht ausgewählt ist, werden Themenlisten in allen Themen-Boards aller Projekte für den Benutzer in dieser Ansicht angezeigt.
 
 ## 1. **Topics-Tabelle**
 
@@ -80,15 +80,15 @@ _Cursor-Änderung_ Sie werden wissen, dass Sie über der richtigen Stelle schweb
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Listenansicht**
+## 5. **4. Ansichtsschaltflächen**
 
-Wechseln Sie zwischen [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board) oder Tabellenansicht
+Wechseln Sie zwischen [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), Tabellenansicht und Kanban-Ansicht. Es gibt drei nebeneinanderliegende Ansichtsschaltflächen, wobei die aktive Schaltfläche hervorgehoben bleibt. Die Kanban-Ansicht zeigt die Themen als Karten in mehreren schmalen Spalten, die jeweils unabhängig voneinander scrollen. Weitere Informationen zu [der Kanban-Ansicht](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="Die Ansichtsschaltflächen mit aktiver Listenansicht" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="Die Ansichtsschaltflächen mit aktiver Tabellenansicht" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="Die Ansichtsschaltflächen mit aktiver Kanban-Ansicht" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Kompakte Ansicht**
 
-Die kompakte Ansicht kann für Bildschirme mit niedrigeren Auflösungen hilfreich sein
+Die kompakte Ansicht funktioniert in der Tabellenansicht und in der Kanban-Ansicht. Die kompakte Ansicht kann bei Bildschirmen mit niedrigeren Auflösungen nützlich sein
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -108,7 +108,7 @@ Die folgenden Seiten können als Unterseiten der topics page gefunden werden: Di
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Ein Überblick über alle topic boards
+[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Eine Übersicht aller Themen-Boards
 
 ### 8.2 **Meilensteine**
 
@@ -116,8 +116,8 @@ Die folgenden Seiten können als Unterseiten der topics page gefunden werden: Di
 
 ### 8.3 **Statistiken**
 
-[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Sehen Sie die Statistiken des aktuellen topic boards
+[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Statistiken des aktuellen Themen-Boards anzeigen
 
 ### 8.4 **Einstellungen**
 
-Durch Klicken auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) wird die Einstellungsseite für das aktuelle topic board geöffnet. _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das topic board
+Ein Klick auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) öffnet die Einstellungsseite des aktuellen Themen-Boards. _Erforderliche Berechtigung:_ Vollzugriff auf das Themen-Board

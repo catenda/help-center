@@ -1,6 +1,6 @@
 # Lijstweergave in een topic board
 
-De lijstweergave in de topicstabel op de [topicspagina](https://support.catenda.com/nl/articles/4670271-pagina-topics) topic board is standaard ingeschakeld. Als de tabelweergave is ingeschakeld, kan de lijstweergave opnieuw worden ingeschakeld [aan de bovenkant](https://support.catenda.com/nl/articles/4670271-pagina-topics#h_6a5895256b) van de topic board. De lijstweergave in de topicstabel van de topicspagina kan vaak goed worden gebruikt wanneer meer dan één persoon volgt wat er op het scherm gebeurt. Hoewel er tegelijk minder topics worden weergegeven dan in de tabelweergave, is de informatie beter verdeeld, waardoor de weergave gemakkelijk in één oogopslag te begrijpen is, zelfs voor iemand die nog nooit een topic board heeft gezien. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor algemene informatie over lijsten op Catenda.
+De lijstweergave in de tabel met Topics op de [Topics](https://support.catenda.com/nl/articles/4670271-pagina-topics)-pagina van het Topic board is standaard ingeschakeld. Als de tabelweergave of de kanbanweergave is ingeschakeld, kan de lijstweergave opnieuw worden ingeschakeld [bovenaan](https://support.catenda.com/nl/articles/4670271-pagina-topics#h_6a5895256b) het Topic board. De drie weergaveknoppen staan naast elkaar en de actieve knop blijft gemarkeerd. De lijstweergave in de tabel met Topics op de Topics-pagina kan vaak handig zijn wanneer meerdere personen meekijken met wat er op het scherm gebeurt. Terwijl er minder Topics tegelijk worden weergegeven dan in de tabelweergave, is de informatie ruimer opgemaakt, waardoor de weergave in één oogopslag begrijpelijk is, zelfs voor iemand die nog nooit een Topic board heeft gezien. De lijstweergave toont de Topics in één kolom met grotere kaarten, die ook de afbeeldingen van een Topic tonen. De kanbanweergave verdeelt dezelfde Topics over meerdere smallere kolommen die elk onafhankelijk scrollen. Lees meer over [de kanbanweergave](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board). Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om algemene informatie over lijsten in Catenda te lezen.
 
 ## 1. **Sorteren dropdown**
 
@@ -9,19 +9,19 @@ De lijstweergave in de topicstabel op de [topicspagina](https://support.catenda.
 In de lijstweergave van een topic board is het mogelijk om topics te sorteren op:
 
 1. Nieuwste
-2. Oudste
-3. Recent bijgewerkt
-4. Laatst recent bijgewerkt
-5. Vervaldatum, nieuwste eerst
-6. Vervaldatum, oudste eerst
-7. Aangepast veld, aflopend
-8. Aangepast veld, oplopend
+1. Oudste
+1. Recent bijgewerkt
+1. Laatst recent bijgewerkt
+1. Vervaldatum, nieuwste eerst
+1. Vervaldatum, oudste eerst
+1. Aangepast veld, aflopend
+1. Aangepast veld, oplopend
 
 ## 2. **Topics-lijst**
 
 ### 2.1 **Rijinhoud**
 
-**Topic-rij** Het openen van de inhoud van een topic-rij opent de topicpagina voor dat topic. Klik [hier](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp) voor meer informatie over de topicpagina.
+**Topic-rij** Het openen van de inhoud van een Topic-rij opent de Topicpagina voor dat Topic. Klik [hier](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp) om meer te lezen over de Topicpagina.
 
 ### 2.2 **Kaarten**
 
@@ -35,7 +35,7 @@ Titel Topic-titel
 
 **Statussen** Topicstatus wordt weergegeven in een vak met een gekleurde cirkel.
 
-**Labels** Topic [labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) (tags) worden weergegeven in vakken met een labelicoon.
+**Labels** [Labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) van Topics (tags) worden weergegeven in vakjes met een tagpictogram.
 
 **Toegewezen aan** Toegewezene van het topic.
 

@@ -8,6 +8,6 @@ Les Sujets c'est l'endroit où vous avez vos canaux de communication sous la for
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Pour en savoir plus :_ [Affichage liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), [Affichage tableau](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board), [Actions sur les Listes de sujets](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets), [Paramètres des Listes de sujets](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets)
+_Pour aller plus loin :_ [Vue Liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), [Vue Tableau](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board), Vue Kanban, [Actions de la liste de sujets](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets), [Paramètres de la liste de sujets](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets)
 
 > **Remarque :** Trouvez [l'étape 6](https://support.catenda.com/fr/articles/10576187-etape-6-plugins-et-integrations) dans [mise en route](https://support.catenda.com/fr/collections/2657208-pour-commencer) sur le centre d'aide ou dans le menu d'aide.

@@ -1,6 +1,6 @@
 # Affichage Tableau dans un topic board
 
-Cliquez sur Affichage Tableau (**4**) en haut à droite du tableau des topics sur la [page des topics](https://support.catenda.com/fr/articles/4670271-page-sujets). Par défaut, l'affichage en liste est affiché dans le tableau. La préférence d'affichage du tableau des topics est une préférence globale. Une fois l'affichage préféré sélectionné, les tableaux de topics dans n'importe quel topic board de n'importe quel projet sont affichés dans cet affichage pour l'utilisateur.
+Cliquez sur Vue tableau (**4**) en haut à droite du tableau des sujets sur la page [Sujets](https://support.catenda.com/fr/articles/4670271-page-sujets). Il s'agit de l'une des trois vues du tableau des sujets, à côté de la vue liste et de la vue kanban. Par défaut, la vue liste est affichée dans le tableau. La préférence de vue du tableau des sujets est globale. Une fois la vue souhaitée sélectionnée, les tableaux de sujets de n'importe quelle liste de sujets de n'importe quel projet s'affichent dans cette vue pour l'utilisateur.
 
 ## 1. **Tableau de topics**
 
@@ -80,15 +80,15 @@ _Changement de curseur_ Vous saurez que vous survolez le bon endroit lorsque vot
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Affichage en liste**
+## 5. **4. Boutons de vue**
 
-Basculez entre [Affichage en liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets) ou Affichage Tableau
+Basculez entre la [vue Liste](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets), la vue Tableau et la vue kanban. Trois boutons de vue sont placés les uns à côté des autres, et celui qui est actif reste en surbrillance. La vue kanban affiche les sujets sous forme de cartes dans plusieurs colonnes étroites qui défilent chacune indépendamment. En savoir plus sur [la vue kanban](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="Les boutons de vue avec la vue liste active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="Les boutons de vue avec la vue tableau active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="Les boutons de vue avec la vue kanban active" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Affichage compact**
 
-L'affichage compact peut être utile pour les écrans avec des résolutions plus faibles
+La vue compacte fonctionne dans la vue tableau et dans la vue kanban. Elle peut être utile pour les écrans à faible résolution
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -108,16 +108,16 @@ Les pages suivantes peuvent être trouvées comme sous-pages de la page des topi
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Un aperçu de tous les topic boards
+[Listes de sujets](https://support.catenda.com/fr/articles/9413644-page-des-tableaux) - Vue d'ensemble de toutes les listes de sujets
 
 ### 8.2 **Étapes**
 
-[Étapes](https://support.catenda.com/fr/articles/4670266-page-des-milestones) - Dates importantes du projet
+[Jalons](https://support.catenda.com/fr/articles/4670266-page-des-milestones) - Dates importantes du projet
 
 ### 8.3 **Statistiques**
 
-[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Voir les statistiques du topic board actuel
+[Statistiques](https://support.catenda.com/fr/articles/7575491-page-statistiques) - Consulter les statistiques de la liste de sujets actuelle
 
 ### 8.4 **Paramètres**
 
-Cliquez sur la [page des paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) pour ouvrir la page des paramètres du topic board actuel. _Accès requis :_ Accès complet au topic board
+Cliquer sur la [page Paramètres](https://support.catenda.com/fr/articles/4670277-page-des-parametres-du-tableau-de-bord-des-sujets) ouvre la page des paramètres de la liste de sujets actuelle. _Accès requis :_ accès complet à la liste de sujets

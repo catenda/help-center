@@ -1,6 +1,6 @@
 # Tabellvisning i et emn
 
-Klikk på Tabelvisning (**4**) øverst til høyre i sakstabellen på [sakssiden](https://support.catenda.com/nb/articles/4670271-sakside). Listevising vises som standard i tabellen. Preferansen for tabelvisning av saker er en global preferanse. Når den foretrukne visningen er valgt, vises sakstabeller i en hvilken som helst saksliste i et hvilket som helst prosjekt i den visningen for brukeren.
+Klikk på Tabellvisning (**4**) øverst til høyre i sakstabellen på [saksiden](https://support.catenda.com/nb/articles/4670271-sakside). Den er en av tre visninger av sakstabellen, sammen med listevisning og kanban-visning. Som standard vises listevisning i tabellen. Innstillingen for tabellvisning er global. Når den foretrukne visningen er valgt, vises sakstabeller i alle sakslister i alle prosjekter i denne visningen for brukeren.
 
 ## 1. **Sakstabeller**
 
@@ -26,7 +26,7 @@ Klikk [her](https://support.catenda.com/nb/articles/4670284-handlinger-i-saksrel
 
 Når tabellen først lastes inn, vises opptil 100 rader. Hvis det er mer enn 100 rader i tabellen, ruller du ned til bunnen for å laste inn de neste 100 radene.
 
-**Sakrad** Åpning av innholdet i en sakrad endrer tabellen til å vise innholdet i den saken på sakssiden.
+_Sakrad_ Åpning av innholdet i en sakrad endrer tabellen til å vise innholdet i den saken på sakssiden.
 
 ### 1.4 **Kolonner**
 
@@ -42,9 +42,9 @@ Velg en avmerkingsboks for å velge en sak fra listen. Du kan også klikke hvor 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/03-1-selecting-topics-with-selection-box.png)
 
-**Radvalg** Etter å ha valgt en sak kan du `shift + klikk` for å velge alle saker mellom.
+_Radvalg_ Etter å ha valgt en sak kan du `shift + klikk` for å velge alle saker mellom.
 
-**Rediger utvalg** Du kan også `ctrl + klikk` for å legge til/fjerne sak fra utvalget
+_Rediger utvalg_ Du kan også `ctrl + klikk` for å legge til/fjerne sak fra utvalget
 
 ### 2.2 **2. Velg alle**
 
@@ -80,15 +80,15 @@ _Markørchanging_ Du vil vite at du holder musen over riktig sted når markøren
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Listevisning**
+## 5. **4. Visningsknapper**
 
-Bytt mellom [Listevisning](https://support.catenda.com/nb/articles/6941232-listevisning-i-en-saksliste) eller Tabellvisning
+Bytt mellom [listevisning](https://support.catenda.com/nb/articles/6941232-listevisning-i-en-saksliste), tabellvisning og kanban-visning. Det er tre visningsknapper ved siden av hverandre, og den aktive forblir uthevet. Kanban-visningen viser saker som kort i flere smale kolonner som hver ruller uavhengig. Les mer om [kanban-visningen](https://support.catenda.com/nb/articles/18776382-kanban-visning-i-en-saksliste).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="Visningsknappene med listevisning aktiv" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="Visningsknappene med tabellvisning aktiv" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="Visningsknappene med kanban-visning aktiv" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Kompakt visning**
 
-Kompakt visning kan være nyttig for skjermer med lavere oppløsning
+Kompakt visning fungerer i tabellvisning og i kanban-visning. Kompakt visning kan være nyttig for skjermer med lavere oppløsning
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -108,7 +108,7 @@ Følgende sider kan finnes som undersider på sakssiden: Undersidene på sakssid
 
 ### 8.1 **Lister**
 
-[Lister](https://support.catenda.com/nb/articles/9413644-tavler-side) - En oversikt over alle sakslistener
+[Sakslister](https://support.catenda.com/nb/articles/9413644-tavler-side) - En oversikt over alle sakslister
 
 ### 8.2 **Milepæler**
 
@@ -120,4 +120,4 @@ Følgende sider kan finnes som undersider på sakssiden: Undersidene på sakssid
 
 ### 8.4 **Innstillinger**
 
-Klikk på [innstillingssiden](https://support.catenda.com/nb/articles/4670277-innstillinger-for-saksliste) for å åpne innstillingssiden for gjeldende saksliste. _Tilgang påkrevd:_ Full tilgang til sakslisten
+Å klikke på [innstillingssiden](https://support.catenda.com/nb/articles/4670277-innstillinger-for-saksliste) åpner innstillingssiden for gjeldende saksliste. _Tilgang kreves:_ Full tilgang til saksliste

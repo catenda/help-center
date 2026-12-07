@@ -89,31 +89,43 @@ Einige Spalten in der Themen-Tabelle sind standardmäßig aktiviert, während an
 - Anzahl der Dokumente
 - Benutzerdefinierte Felder - Standard
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), um mehr darüber zu erfahren, welche Spalten auf der Themen-Seite verfügbar sind.
+Klicken Sie [hier](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), um mehr darüber zu erfahren, welche Spalten auf der Themenseite verfügbar sind.
 
 ### 5.3 **Listenansicht - Standard**
 
 Eine Ansicht, die Themen mit einer Vorschau der Bilder in den Kommentaren anzeigt.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![Die Ansichtsschaltflächen mit aktiver Listenansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 So sieht ein Themen-Board in der Listenansicht aus.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/09-list-view-default.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr über die Listenansicht in einem Themen-Board zu erfahren. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Listen in Catenda zu erhalten.
+Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr über die Listenansicht in einem Themen-Board zu erfahren. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Listen in Catenda zu lesen.
 
 ### 5.4 **Tabellenansicht**
 
 Eine Tabelle von Themen, die nur die notwendigsten Informationen anzeigt.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![Die Ansichtsschaltflächen mit aktiver Tabellenansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 So sieht ein Themen-Board in der Tabellenansicht aus.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
-Hier können Sie viele Themen auf einmal sehen. Durch Klicken auf eine beliebige Information im Themen-Fenster gelangen Sie zu einer Unterseite mit vollständigen Informationen. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Tabellen in Catenda zu erhalten.
+Hier sehen Sie viele Themen auf einmal. Wenn Sie auf eine beliebige Information im Themenfenster klicken, gelangen Sie zu einer Unterseite mit den vollständigen Informationen. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Tabellen in Catenda zu lesen.
+
+### 5.5 **Kanban-Ansicht**
+
+Eine Ansicht, die Themen als Karten in mehreren schmalen Spalten anzeigt. Jede Spalte lässt sich unabhängig scrollen.
+
+![Die Ansichtsschaltflächen mit aktiver Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+So sieht ein Themen-Board in der Kanban-Ansicht aus.
+
+![Ein Themen-Board in der Kanban-Ansicht mit einer Spalte pro Status und hervorgehobener Schaltfläche der Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Welche Spalten das Board hat, wird durch den Kanban-Filter bestimmt, der standardmäßig auf Status eingestellt ist. Themen können direkt auf dem Board organisiert, gefiltert und aktualisiert werden. Dadurch eignet sich diese Ansicht für die Aufgabenverwaltung und für die gemeinsame Verfolgung des Fortschritts in einer Besprechung. Sie ist verfügbar, wenn ein einzelnes Themen-Board geöffnet ist, da sie die Themen jeweils nur eines Themen-Boards anzeigt. Weitere Informationen zur [Kanban-Ansicht und ihrem Filter](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
 
 ## 6. **Unterseiten**
 
@@ -121,16 +133,16 @@ Die Unterseiten zur Themen-Seite finden Sie im linken Navigationsmenü.
 
 ### 6.1 **Boards**
 
-[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Ein Überblick über alle Themen-Boards
+[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Eine Übersicht aller Themen-Boards
 
 ### 6.2 **Meilensteine**
 
-[Meilensteine](https://support.catenda.com/de/articles/4670266-seite-milestones) - Wichtige Daten im Projekt
+[Meilensteine](https://support.catenda.com/de/articles/4670266-seite-milestones) - Wichtige Termine im Projekt
 
 ### 6.3 **Statistiken**
 
-[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Siehe die Statistiken des aktuellen Themen-Boards
+[Statistik](https://support.catenda.com/de/articles/7575491-statistikseite) - Statistiken des aktuellen Themen-Boards anzeigen
 
 ### 6.4 **Einstellungen**
 
-Wenn Sie auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) klicken, wird die Einstellungsseite für das aktuelle Themen-Board geöffnet. _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Themen-Board
+Wenn Sie auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) klicken, wird die Einstellungsseite für das aktuelle Themen-Board geöffnet. _Erforderliche Berechtigung:_ Vollzugriff auf das Themen-Board

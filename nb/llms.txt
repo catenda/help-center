@@ -125,6 +125,8 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Endring av prosjektnavn](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670256-endring-av-prosjektnavn.md)
 - [Enkleste navnekonvensjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7845360-enkleste-navnekonvensjon.md)
 - [Etasjekonfikgurator-handlinger](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12291366-etasjekonfikgurator-handlinger.md)
+- [Filtre for frist og milestone i kanbanvisning](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18776381-v8vs0vhg.md): De to kanbanfiltrene som er basert på tid, ett som grupperer saker etter hvor snart de forfaller, og ett etter milestone de tilhører.
+- [Filtre for tildelt til i kanban-visning](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18776379-3r3pb1gp.md): De to kanban-filtrene som deler opp tavlen etter hvem som gjør arbeidet, én per person eller én per team.
 - [Filtrering på dokumentsiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670283-filtrering-på-dokumentsiden.md)
 - [Filtrering på godkjenningssiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12495060-filtrering-på-godkjenningssiden.md)
 - [Filtrering på godkjenningssiden - Eldre versjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8551740-filtrering-på-godkjenningssiden-eldre-versjon.md)
@@ -164,6 +166,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Innstillinger for saksliste](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670277-innstillinger-for-sakstavle.md)
 - [Innstillinger for saksmal](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/14076010-innstillinger-for-saksmal.md): Administrer innstillingene for saksmal
 - [Inspeksjonsmeny](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670285-inspeksjonsmeny.md)
+- [Kanban-visning i en saksliste](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18776382-r31ps2f3.md): Se sakene i en saksliste som kort i kolonner, der kanban-filteret bestemmer hva hver kolonne står for.
 - [Klassifikasjonsbibliotek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670255-klassifikasjonsbibliotek.md)
 - [Klippeplaner](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670253-klippeplaner.md)
 - [Kollisjonsprøving i Navisworks](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7120422-kollisjonsprøving-i-navisworks.md)
@@ -194,6 +197,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Menysiden - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/17601655-menysiden-catenda-mobile.md): Endre appinnstillingene, bytt prosjekt eller logg ut i Catenda Mobile.
 - [Merkelappersiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670265-merkelappersiden.md)
 - [Merkelappfilter - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7854138-merkelappfilter-catenda-site.md)
+- [Merkelappfilter i kanbanvisningen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18776383-n1w77vyp.md): Det eneste kanbanfilteret der en sak kan vises i mer enn én kolonne, fordi en sak kan ha mer enn én merkelapp.
 - [Microsoft Teams-varsel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9167392-microsoft-teams-varsel.md): Bli oppdatert uten å bytte faner. Koble Catenda Hub til Microsoft Teams for å motta sanntidsvarsel direkte i dine foretrukne kanaler.
 - [Milepælinnholdsside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11376858-milepælinnholdsside.md)
 - [Milepælside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670266-milepælside.md)
@@ -260,6 +264,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Saksliste-opprettelse ACL](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670299-saksliste-opprettelse-acl.md)
 - [Saksmeny - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7734073-saksmeny-catenda-site.md)
 - [Sakssiden - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/17601633-sakssiden-catenda-mobile.md): Bla gjennom, filtrer og opprett saker i Catenda Mobile.
+- [Samhandling i kanbanvisningen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18776384-fk13zwgb.md): Velg ett eller flere sakskort, åpne en sak i en ny fane og filtrer listen etter en merkelapp direkte fra et kort.
 - [Samlinginnholdside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8999764-samlinginnholdside.md)
 - [Samlingside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/6344318-samlingside.md): Del dokumenter, last ned dokumenter som ZIP-fil
 - [Sammendrag av de viktigste snarveiene og grunnleggende kontroller](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670267-sammendrag-av-de-viktigste-snarveiene-og-grunnleggende-kontroller.md): Snarveier og tastetilordninger
@@ -277,6 +282,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Spore informasjon ved lenking](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8294909-spore-informasjon-ved-lenking.md)
 - [Spørringer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4854514-spørringer.md): En forklaring på spørringsfunksjonen i 2D-verktøylinjen
 - [Statistikkside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7575491-statistikkside.md)
+- [Status- og typefiltre i kanbanvisning](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18776380-ga3c5x9x.md): De to kanbanfiltrene som deler opp en tavle etter et felt som hver sak har nøyaktig én verdi av.
 - [Statusarbeidsflyt - Dokumentinnstillinger](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12495583-statusarbeidsflyt-dokumentinnstillinger.md)
 - [Statusarbeidsflyt - Dokumentinnstillinger - Eldre versjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12310173-statusarbeidsflyt-dokumentinnstillinger-eldre-versjon.md)
 - [Stegbånd i en gjennomgangsforespørsel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12495212-stegbånd-i-en-gjennomgangsforespørsel.md)

@@ -108,7 +108,7 @@ Themen ist der Ort, wo Sie Ihre Kommunikationskanäle in Form von Themen-Boards 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Weitere Informationen:_ [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), [Tabellenansicht](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), [Themen-Board-Aktionen](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), [Themen-Board-Einstellungen](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board)
+_Weiterführende Literatur:_ [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), [Tabellenansicht](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), Kanban-Ansicht, [Themen-Board-Aktionen](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), [Themen-Board-Einstellungen](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board)
 
 > **Hinweis:** Finden Sie [Schritt 6](https://support.catenda.com/de/articles/10576187-schritt-6-plugins-und-integrationen) in [Erste Schritte](https://support.catenda.com/de/collections/2657208-erste-schritte) im Hilfecenter oder im Hilfemenü.
 
@@ -9793,6 +9793,44 @@ Wählen Sie ein oder mehrere Etiketten aus, um ihre Einstellungen zu überschrei
 
 Wenn ein Etikett nicht mit einem Thema oder Dokument verbunden ist, können Sie in der Spalte ganz rechts auf "Löschen" klicken.
 
+# Filter für Zuweisungen in der Kanban-Ansicht
+
+> Die beiden Kanban-Filter, die ein Board danach aufteilen, wer die Arbeit erledigt: eine Spalte pro Person oder eine Spalte pro Team.
+
+Der Kanban-Filter ist das Dropdown-Menü links neben den Ansichtsschaltflächen oben rechts am Themen-Board. Weitere Informationen finden Sie unter [der Kanban-Ansicht und ihrem Filter](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
+
+Zugewiesen an Person und Zugewiesen an Team sind die beiden Kanban-Filter, die das Board danach aufteilen, wem die Arbeit gehört, und nicht danach, in welchem Status sie sich befindet. In einer Koordinationsbesprechung zum Beispiel stehen die Spalten der Teilnehmenden nebeneinander. Alle können sehen, was jede Person zu tun hat, und die Arbeit kann so direkt zwischen ihnen verteilt werden.
+
+Weitere Informationen finden Sie unter [wem ein Thema zugewiesen werden kann](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_c5f88e747d).
+
+Weitere Informationen finden Sie unter [Auswählen von Karten und Anklicken der Kartenteile](https://support.catenda.com/de/articles/18776384-interaktion-mit-der-kanban-ansicht).
+
+## 1. **Ein Personen- oder Team-Board lesen**
+
+### 1.1 **Arbeit ausbalancieren**
+
+Jede Spalte enthält die Themen, die einer Person oder einem Team zugewiesen sind. Je weiter eine Spalte nach unten reicht, desto mehr Arbeit ist ihr zugewiesen. Eine lange Spalte kann bedeuten, dass jemand überlastet ist oder dass Themen ohne Reaktion liegen bleiben. Eine kurze Spalte zeigt, wer noch Kapazität hat, was beim Verteilen neuer Arbeit zwischen den Personen hilft.
+
+### 1.2 **Kombination mit dem Filtermenü**
+
+Der Kanban-Filter bestimmt die Spalten, das Filtermenü bestimmt, welche Themen überhaupt auf das Board gelangen, daher werden beide häufig zusammen verwendet. Wenn Sie das Filtermenü auf einen einzelnen Meilenstein eingrenzen und dann den Kanban-Filter auf Zugewiesen an Person setzen, erhalten Sie eine Spalte pro Person nur für diesen Meilenstein. Klicken Sie [hier](https://support.catenda.com/de/articles/8370693-filterung-auf-der-seite-themen), um mehr über das Filtermenü zu erfahren.
+
+## 2. **Einer Person zugewiesen**
+
+Mit diesem Filter enthält das Board eine Spalte pro Person, der mindestens ein Thema auf dem Board zugewiesen ist. Themen, die niemandem zugewiesen sind, werden in einer Spalte mit dem Namen Nicht zugewiesen gesammelt.
+
+Der Spaltenkopf zeigt den Namen der Person, und die Zahl dahinter gibt die Arbeitslast dieser Person auf diesem Board an. Da die Spalten aus den Themen aufgebaut werden, die tatsächlich auf dem Board liegen, erhält ein Projektmitglied, dem nichts zugewiesen ist, keine leere Spalte.
+
+## 3. **Dem Team zugewiesen**
+
+Mit diesem Filter enthält das Board eine Spalte pro Team, dem mindestens ein Thema auf dem Board zugewiesen ist.
+
+> **Hinweis:** Wenn einem Thema ein Team zugewiesen wird, werden die Mitglieder dieses Teams dadurch nicht zu Followern des Themas. Ihnen wird lediglich einmalig eine Benachrichtigung gesendet, dass ein Team, dem sie angehören, zugewiesen wurde. Klicken Sie [hier](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), um mehr über das Folgen von Themen zu erfahren.
+
+## 4. **Themen, die person@team zugewiesen sind**
+
+Ein Thema kann auch einer Person innerhalb eines Teams zugewiesen werden, geschrieben als person@team. Ein solches Thema erscheint in der Spalte der Person beim Filter Zugewiesen an Person und in der Spalte des Teams beim Filter Zugewiesen an Team. Dies hilft einer Person mit mehreren Rollen im Projekt, die Themen der einzelnen Rollen voneinander getrennt zu halten. Lesen Sie mehr über [das Zuweisen von person@team](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_8c27f2303d).
+
 # Filterung auf der Dokumentseite
 
 Die Such- oder Filteroption ist oben im Fenster zu sehen. Durch Eingabe des Dokumentnamens oder des Namens einer Etikett, die an ein Dokument angeheftet ist, können die Zeilen in der Dokumenttabelle eingegrenzt werden. So kann das Such- oder Filtermenü auf der Dokumentseite aussehen:
@@ -10487,6 +10525,51 @@ Jede Frage eines Formulars ist ein Feld, und der Feldtyp in der Formularvorlage 
 Ein Thema, Foto, Notiz oder Dokument kann mit den Schaltflächen darunter an ein beliebiges Feld angehängt werden. **Zurück** und **Weiter** bewegen sich zwischen den Feldern, und **Übersicht** oben kehrt zur Formularübersicht zurück.
 
 ![Ein Ja/Nein-Feld mit den Schaltflächen „Thema", "Foto", "Notiz" und "Dokument" sowie "Zurück" und "Weiter"](https://raw.githubusercontent.com/catenda/help-center/main/images/b679p300/03-fields.png)
+
+# Fälligkeits- und milestone-Filter in der Kanban-Ansicht
+
+> Die beiden zeitbasierten Kanban-Filter: Der eine gruppiert die Themen danach, wie bald sie fällig sind, der andere nach dem milestone, zu dem sie gehören.
+
+Der Kanban-Filter ist das Dropdown-Menü links neben den Ansichtsschaltflächen oben rechts im Themen-Board. Weitere Informationen finden Sie unter [die Kanban-Ansicht und ihren Filter](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
+
+Fälligkeit und milestone sind die beiden zeitbasierten Kanban-Filter. Sie beantworten zwei verschiedene Fragen: Der Filter Fälligkeit zeigt, wie bald ein Thema Aufmerksamkeit benötigt, und der Filter milestone zeigt, zu welchem Abschnitt des Projektplans es gehört.
+
+Weitere Informationen finden Sie unter [der Fälligkeit und dem milestone eines Themas](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_fefd51af42). Die Spalten der Fälligkeit reichen von „Fällig in mehr als einer Woche“ links bis „Überfällig“ rechts. Somit zeigt die Position einer Karte nach links oder rechts, ob ihr Thema zeitlich weiter in der Zukunft liegt oder bald fällig ist. Auf einem milestone-Board fasst jede Spalte die Arbeiten zusammen, die zu einem Punkt im Projektplan gehören.
+
+Weitere Informationen finden Sie unter [Auswählen von Karten und Klicken auf Teile einer Karte](https://support.catenda.com/de/articles/18776384-interaktion-mit-der-kanban-ansicht).
+
+## 1. **Fälligkeit**
+
+Der Filter Fälligkeit ist der einzige Kanban-Filter, dessen Spalten keine Werte sind, die jemand für ein Thema festgelegt hat. Es gibt kein Feld an einem Thema, das „Heute fällig“ lautet. Daher ermittelt das Board die Spalten aus dem Fälligkeitsdatum und dem heutigen Datum.
+
+Die Spalten lauten von links nach rechts:
+
+1. Kein Fälligkeitsdatum
+1. Fällig in mehr als einer Woche
+1. Fällig innerhalb einer Woche
+1. Heute fällig
+1. Überfällig um bis zu einer Woche
+1. Überfällig um mehr als eine Woche
+
+Da die Spalten berechnet und nicht gespeichert werden, ist dasselbe Board eine Woche später ein anderes Board. Ein Thema wechselt automatisch von einer Spalte zur nächsten, wenn sein Fälligkeitsdatum näher rückt, ohne dass es jemand bearbeiten muss.
+
+**Spaltenfarben** Der farbige Balken oben an jeder Spalte zeigt, wie nah die Fälligkeitsdaten sind, von weit in der Zukunft bis überfällig. Die Farben entsprechen dem Fälligkeitssymbol eines Themas, das unten gezeigt wird. Weitere Informationen finden Sie unter [den Farben des Fälligkeitssymbols](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_fefd51af42).
+
+![Die Farbe des Fälligkeitssymbols von mehr als einer Woche vor dem Fälligkeitsdatum bis mehr als zwei Tage danach](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/02-due-date.png)
+
+> **Hinweis:** Das Fälligkeits-Board zeigt auf einen Blick, was in Verzug gerät, da überfällige Themen zwei eigene Spalten haben.
+
+![Das Kanban-Board nach Fälligkeit aufgeteilt, mit den beiden hervorgehobenen überfälligen Spalten](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/01-due-date.png)
+
+## 2. **milestone**
+
+Mit dem milestone-Filter hat das Board eine Spalte pro [milestone](https://support.catenda.com/de/articles/4670266-seite-milestones), der mindestens einem Thema auf dem Board zugewiesen ist. Themen ohne milestone sammeln sich in einer Spalte namens None.
+
+Ein milestone ist ein benanntes Datum im Projekt. Daher liest sich ein milestone-Board wie der Projektplan, wobei die Arbeiten unter jedem Punkt angeordnet sind. milestones werden auf der milestones-Seite verwaltet, einer Unterseite der Themen-Seite.
+
+**milestone und Fälligkeit sind nicht dasselbe Feld** Ein Thema kann einen milestone, eine Fälligkeit, beides oder keines von beidem haben. Der milestone ist der Punkt im Projektplan, dem das Thema zugeordnet ist, und die Fälligkeit ist der Zeitpunkt, bis zu dem dieses eine Thema abgeschlossen sein muss. Die beiden Filter teilen dasselbe Board daher auf zwei grundlegend verschiedene Arten auf.
+
+![Ein Themen-Board, nach milestone aufgeteilt, mit den Spalten None, Schematic Design, Design Development, Construction Documentation und Handover](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/03-milestone.png)
 
 # Genehmigung offen, veröffentlicht oder verworfen - Veraltet
 
@@ -11879,6 +11962,180 @@ Wenn in der IFC-Datei der Revision Informationen zur Besitzerhistorie vorhanden 
 
 **Das verwendete Autorenwerkzeug** _Zeitpunkt des Modellexports_ Sie können auch sehen, ob jemand das Modell zwischen dem Export aus dem Autorenwerkzeug und dem Import in Catenda Hub bearbeitet hat.
 
+# Interaktion mit der Kanban-Ansicht
+
+> Wählen Sie eine oder mehrere Themenkarten aus, öffnen Sie ein Thema in einem neuen Tab und filtern Sie das Board direkt über eine Karte nach einem Etikett.
+
+Themenkarten in der Kanban-Ansicht reagieren je nach Klickposition unterschiedlich. Der größte Teil der Karte wählt das Thema aus, während die Schaltfläche „In neuer Registerkarte öffnen“ und die Etiketten auf einer Karte jeweils eine eigene Aktion haben.
+
+Weitere Informationen finden Sie unter [der Kanban-Ansicht](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
+
+## 1. **Eine Karte auswählen**
+
+Klicken Sie irgendwo auf eine Themenkarte, um das Thema auszuwählen. Dies funktioniert auf jedem Teil der Karte außer der Schaltfläche „In neuer Registerkarte öffnen“ und den Etiketten, die weiter unten beschrieben werden. Die ausgewählte Karte wird grün hervorgehoben, und das Thema wird zur Bearbeitung auf der rechten Seite des Boards geöffnet. Die Aktionen für ausgewählte Elemente erscheinen dann oben im Board neben einer Anzahl ausgewählter Themen, z. B. 1 von 19 ausgewählt. Klicken Sie [hier](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), um mehr darüber zu erfahren, was die einzelnen Aktionen bewirken.
+
+![Eine ausgewählte Themenkarte, grün hervorgehoben, mit einem Mauszeiger auf der Karte und dem Thema, das zur Bearbeitung auf der rechten Seite des Boards geöffnet ist](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/01-selecting-a-card.png)
+
+## 2. **Mehrere Karten auswählen**
+
+Halten Sie **Strg** gedrückt und klicken Sie auf weitere Karten, um mehrere Themen gleichzeitig auszuwählen. Die Anzahl neben den Aktionen für ausgewählte Elemente zeigt, wie viele Themen ausgewählt sind.
+
+> **Hinweis:** In [Tabellen in Catenda](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda) wählt Halten von **Umschalt** und Klicken alle Zeilen zwischen zwei Zeilen aus. Bereichsauswahl mit **Umschalt** ist in der Kanban-Ansicht derzeit nicht verfügbar, daher wird jede Karte mit einem eigenen Klick mit **Strg** zur Auswahl hinzugefügt.
+
+## 3. **Eine Karte in eine andere Spalte verschieben**
+
+Eine Karte kann in eine andere Spalte verschoben werden, wodurch sich der Wert ändert, den diese Spalte darstellt. Bei einem Board mit dem Status-Filter schließt das Verschieben einer Karte von Offen nach Geschlossen zum Beispiel das Thema. Es gibt zwei Möglichkeiten, eine Karte zu verschieben.
+
+**Karte ziehen** Klicken Sie auf die Karte, halten Sie die Maustaste gedrückt, ziehen Sie sie auf die andere Spalte und lassen Sie los. Dies ist der schnellste Weg, wenn die Spalte sichtbar ist.
+
+![Eine Themenkarte wird von der Spalte Offen in die Spalte Geschlossen gezogen](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/02-moving-a-card-to-another-column.png)
+
+**Den Pfeil auf der Karte verwenden** Der Pfeil erscheint rechts auf einer Karte unterhalb der Schaltfläche „In neuer Registerkarte öffnen“, wenn sich der Mauszeiger über der Karte befindet. Klicken Sie darauf und wählen Sie die Spalte aus, in die die Karte verschoben werden soll. Dies ist der richtige Weg, wenn die Spalte außerhalb des sichtbaren Bereichs liegt, zum Beispiel bei einem Board mit mehr Spalten, als auf den Bildschirm passen.
+
+Weitere Informationen zum [Verschieben von Karten auf einem Status- oder Typ-Board](https://support.catenda.com/de/articles/18776380-status-und-typfilter-in-der-kanban-ansicht).
+
+## 4. **Schaltfläche „In neuer Registerkarte öffnen“**
+
+Die Schaltfläche „In neuer Registerkarte öffnen“ erscheint in der oberen rechten Ecke einer Themenkarte, wenn sich der Mauszeiger über der Karte befindet. Klicken Sie darauf, um das Thema in einer neuen Browser-Registerkarte zu öffnen, während das Board im aktuellen Tab geöffnet bleibt.
+
+![Eine Themenkarte mit der Schaltfläche „In neuer Registerkarte öffnen“ in der oberen rechten Ecke](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/03-open-in-new-tab-button.png)
+
+## 5. **Etiketten auf einer Karte**
+
+Die Etiketten eines Themas werden im erweiterten Bereich der Karte angezeigt, jeweils in einem Kasten mit einem Etikettensymbol in der Farbe des jeweiligen Etiketts. Klicken Sie auf den Pfeil am unteren Rand einer Karte, um sie zu erweitern.
+
+![Eine erweiterte Themenkarte mit hervorgehobenem Etikett „Columns“](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/04-labels-on-a-card.png)
+
+Klicken Sie auf ein Etikett, um es zur Filterleiste oben im Board hinzuzufügen. Das Board zeigt dann die Themen an, die dieses Etikett tragen. Klicken Sie auf das Kreuz am Etikett in der Filterleiste, um es wieder aus dem Filter zu entfernen. Klicken Sie [hier](https://support.catenda.com/de/articles/8370693-filterung-auf-der-seite-themen), um mehr über das Filtern auf der Themenseite zu erfahren.
+
+## 6. **Unterseiten**
+
+Die Unterseiten der Themenseite finden Sie im linken Navigationsmenü.
+
+### 6.1 **Themenboards**
+
+[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Eine Übersicht aller Themen-Boards
+
+### 6.2 **Meilensteine**
+
+[Meilensteine](https://support.catenda.com/de/articles/4670266-seite-milestones) - Wichtige Termine im Projekt
+
+### 6.3 **Statistiken**
+
+[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Die Statistiken des aktuellen Themen-Boards ansehen
+
+### 6.4 **Einstellungen**
+
+Ein Klick auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) öffnet die Einstellungsseite des aktuellen Themen-Boards. _Erforderlicher Zugriff:_ Vollzugriff auf das Themen-Board
+
+# Kanban-Ansicht in einem Themen-Board
+
+> Die Themen eines Themen-Boards als Karten in Spalten anzeigen, wobei der Kanban-Filter festlegt, was jede Spalte darstellt.
+
+Die Kanban-Ansicht zeigt die Themen eines Themen-Boards als Karten in mehreren schmalen Spalten, wobei jede Spalte für sich scrollt. Die Listenansicht zeigt dieselben Themen in einer Spalte mit größeren Karten, die auch die Bilder eines Themas anzeigen, sofern vorhanden. Themen können direkt auf dem Board organisiert, gefiltert und aktualisiert werden. Dadurch eignet sich diese Ansicht gut für das Aufgabenmanagement und um den Fortschritt gemeinsam in einer Besprechung nachzuverfolgen. Welche Spalten das Board hat, wird durch den Kanban-Filter bestimmt, der standardmäßig auf Status eingestellt ist. Das Board öffnet sich daher mit einer Spalte pro Themenstatus.
+
+## 1. **Wechseln zur Kanban-Ansicht**
+
+Die drei Ansichtsschaltflächen befinden sich oben rechts in der Thementabelle auf der [Themenseite](https://support.catenda.com/de/articles/4670271-themen-seite). Klicken Sie auf die dritte Schaltfläche mit dem Raster aus Quadraten, um zur Kanban-Ansicht zu wechseln. Die Schaltfläche bleibt hervorgehoben, solange die Ansicht aktiv ist. Die beiden anderen Schaltflächen sind die [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board) und die [Tabellenansicht](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board).
+
+Die Kanban-Ansicht ist verfügbar, wenn ein einzelnes Themen-Board geöffnet ist, da sie die Themen jeweils nur eines Themen-Boards anzeigt.
+
+![Die Kanban-Ansicht eines Themen-Boards mit hervorgehobener Schaltfläche für die Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/01-switching-to-the-kanban-view.png)
+
+## 2. **Kanban-Filter**
+
+Der Kanban-Filter ist das Dropdown-Menü direkt links neben den drei Ansichtsschaltflächen. Er legt fest, wofür jede Spalte auf dem Board steht. Der aktuell verwendete Filter wird im Dropdown-Menü angezeigt.
+
+![Das Kanban-Filter-Dropdown in der Kanban-Ansicht geöffnet, mit ausgewähltem milestone](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/02-kanban-filter.png)
+
+Klicken Sie auf das Dropdown-Menü, um die Liste der Filter zu öffnen.
+
+Es stehen sieben Filter zur Verfügung:
+
+1. Status
+1. Eingeben
+1. Einer Person zugewiesen
+1. Dem Team zugewiesen
+1. Meilenstein
+1. Etikette
+1. Fälligkeitsdatum
+
+Die Filter verhalten sich nicht alle gleich, und mehrere davon verändern die Darstellung des Boards. Jeder von ihnen wird in einem eigenen Artikel beschrieben.
+
+**[Status und Typ](https://support.catenda.com/de/articles/18776380-status-und-typfilter-in-der-kanban-ansicht)** Eine Spalte pro Status oder eine Spalte pro Typ.
+
+**[Zugewiesen an Person und Zugewiesen an Team](https://support.catenda.com/de/articles/18776379-filter-fur-zuweisungen-in-der-kanban-ansicht)** Eine Spalte pro Person oder eine Spalte pro Team.
+
+**[Fälligkeit und milestone](https://support.catenda.com/de/articles/18776381-falligkeits-und-milestone-filter-in-der-kanban-ansicht)** Spalten, die auf Basis von Zeit erstellt werden und nicht auf Basis eines Feldes, das am Thema festgelegt wird.
+
+**[Etikett](https://support.catenda.com/de/articles/18776383-label-filter-in-kanban-ansicht)** Eine Spalte pro Etikett, für das einzige Feld, dem ein Thema mehr als einen Wert zuweisen kann.
+
+> **Hinweis:** Der Kanban-Filter ist nicht dasselbe wie das Filtermenü auf der linken Seite des Themen-Boards. Das Filtermenü legt fest, welche Themen überhaupt angezeigt werden, während der Kanban-Filter festlegt, wie die angezeigten Themen auf Spalten verteilt werden. Beide arbeiten zusammen. Klicken Sie [hier](https://support.catenda.com/de/articles/8370693-filterung-auf-der-seite-themen), um mehr über das Filtermenü zu erfahren.
+
+![Das Filtermenü mit ausgewähltem Filter „Fälligkeit überschritten“, das das Kanban-Board auf fünf Themen eingrenzt](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/03-kanban-filter.png)
+
+## 3. **Spalten**
+
+Das Board hat eine Spalte pro Wert des ausgewählten Filters.
+
+### 3.1 **Spaltenkopf**
+
+Der Kopf einer Spalte nennt den Wert, für den sie steht, gefolgt von der Anzahl der Themen darin in Klammern. Eine Spalte für den Status „Offen“ mit 38 Themen lautet daher Offen (38).
+
+**Spaltenfarbe** Ein farbiger Balken verläuft oben über jeder Spalte. Wenn dem Wert eine Farbe zugewiesen ist, etwa einem Status oder einem Typ, übernimmt der Balken diese Farbe.
+
+**Spaltenaktionsmenü** Die Schaltfläche mit drei Linien rechts im Spaltenkopf öffnet das Menü für diese Spalte.
+
+![Das Spaltenaktionsmenü der Spalte Offen mit Neues Thema, Spalte nach rechts verschieben, Sortieren, Info und Entfernen](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/04-column-header.png)
+
+### 3.2 **Scrollen**
+
+Jede Spalte scrollt für sich, sodass eine lange Spalte durchgelesen werden kann, ohne dass sich die übrigen Spalten bewegen. Das gesamte Board scrollt seitlich, wenn mehr Spalten vorhanden sind, als auf den Bildschirm passen.
+
+![Zwei Spalten des Kanban-Boards, jede mit eigener Bildlaufleiste](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/05-scrolling.png)
+
+## 4. **Themenkarten**
+
+Jedes Thema auf dem Board wird als Karte in der Spalte angezeigt, zu der es gehört. Auf der Karte werden nur Felder angezeigt, die im Thema konfiguriert wurden. Die Karte ist eine kürzere Version der Karte aus der [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board) und kann Folgendes anzeigen:
+
+**Titel** Der Titel des Themas.
+
+**Status und Typ** Jedes wird in einem Kasten mit einem farbigen Kreis davor angezeigt.
+
+**Zugewiesen an** Die zugewiesene Person des Themas neben deren Avatar.
+
+**Themennummer** Die Nummer des Themas in Catenda, unten rechts auf der Karte.
+
+**Erweitern** Der Pfeil am unteren Rand einer Karte öffnet den übrigen Inhalt der Karte.
+
+![Eine Themenkarte mit der Schaltfläche zum Öffnen in einem neuen Tab und dem Pfeil, der den restlichen Inhalt der Karte öffnet](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/06-topic-cards.png)
+
+## 5. **Ausgewählte Themen**
+
+Klicken Sie irgendwo auf eine Themenkarte, um das Thema auszuwählen. Die ausgewählte Karte wird grün hervorgehoben, und das Thema wird rechts auf dem Board zur Bearbeitung geöffnet. Die Aktionen für ausgewählte Elemente erscheinen dann oben auf dem Board, neben einer Anzahl ausgewählter Themen, z. B. 1 von 39 ausgewählt. Klicken Sie [hier](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle), um mehr darüber zu erfahren, was jede dieser Aktionen bewirkt. Lesen Sie mehr über [die Auswahl mehrerer Karten und die weiteren anklickbaren Teile einer Karte](https://support.catenda.com/de/articles/18776384-interaktion-mit-der-kanban-ansicht).
+
+![Eine ausgewählte Themenkarte, grün hervorgehoben, wobei das Thema rechts auf dem Board zur Bearbeitung geöffnet ist](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/07-selecting-topics.png)
+
+## 6. **Unterseiten**
+
+Die Unterseiten der Themenseite finden Sie im linken Navigationsmenü.
+
+### 6.1 **Boards**
+
+[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Eine Übersicht aller Themen-Boards
+
+### 6.2 **Milestones**
+
+[Milestones](https://support.catenda.com/de/articles/4670266-seite-milestones) - Wichtige Termine im Projekt
+
+### 6.3 **Statistiken**
+
+[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Die Statistiken des aktuellen Themen-Boards anzeigen
+
+### 6.4 **Einstellungen**
+
+Ein Klick auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) öffnet die Einstellungsseite des aktuellen Themen-Boards. _Erforderlicher Zugriff:_ Voller Zugriff auf das Themen-Board
+
 # Klassifikationsbibliothek
 
 Klassifikationsbibliotheken sind eine einfache und praktische Möglichkeit, vorhandene Daten in das BIM einzubringen. Sie können verwendet werden, um Objekte mit Informationen zu taggen.
@@ -12043,6 +12300,40 @@ pdal translate "C:\\Users\\USERNAME\\Downloads\\LHD_FXX_0766_6282_PTS_LAMB93_IGN
 Nachdem die Transformation abgeschlossen ist (in Ihr Projekt-CRS und im `.las`- oder `.e57`-Format), müssen Sie nur noch Ihre Punktwolke in Ihr Catenda-Hub-Projekt hochladen! Wenn Sie alle Schritte korrekt befolgt haben, sollte sie perfekt mit Ihrem Projekt ausgerichtet sein :)
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/z22gv4e5/03-3-3-upload-your-point-cloud-to-your-catenda-hub-project.png)
+
+# Label-Filter in Kanban-Ansicht
+
+> Der einzige Kanban-Filter, bei dem ein Thema in mehr als einer Spalte erscheinen kann, weil ein Thema mehrere Etiketten haben kann.
+
+Der Kanban-Filter ist das Dropdown-Menü links neben den Ansichtsschaltflächen, oben rechts im Themen-Board. Weitere Informationen finden Sie unter [der Kanban-Ansicht und ihrem Filter](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
+
+Der Label-Filter gliedert das Board nach den [Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite), die für die Themen gesetzt sind. Er hat einen eigenen Artikel, weil er der einzige Kanban-Filter ist, bei dem ein Thema nicht auf eine einzige Spalte beschränkt ist.
+
+Weitere Informationen finden Sie unter [Etiketten für ein Thema](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_d772ebb459). Ein Label-Board fasst alle Themen zu einem bestimmten Sachverhalt in einer eigenen Spalte zusammen, etwa alle Themen zu einer Disziplin oder zu einem Gebäudeteil.
+
+Weitere Informationen finden Sie unter [Auswählen von Karten und Klicken auf die Teile einer Karte](https://support.catenda.com/de/articles/18776384-interaktion-mit-der-kanban-ansicht).
+
+## 1. **Ein Thema in mehreren Spalten**
+
+Ein Thema hat einen Status, einen Typ und einen Verantwortlichen, kann aber so viele Etiketten haben, wie sinnvoll sind. Auf einem Label-Board erscheint ein Thema daher einmal in der Spalte jedes Etiketts, das ihm zugewiesen ist.
+
+Ein Thema mit den Etiketten „elektrisch“ und „dringend“ erscheint in der Spalte „elektrisch“ und in der Spalte „dringend“. Es ist ein Thema, das zweimal angezeigt wird, nicht zwei Themen.
+
+**Themen zählen** Dies ist die Folge, die man im Hinterkopf behalten sollte. Die Summe der Zahlen in den Spaltenköpfen eines Label-Boards ergibt eine höhere Zahl als die Anzahl der Themen auf dem Board, weil ein Thema mit drei Etiketten dreimal gezählt wird. Bei allen anderen Kanban-Filtern gehen diese Zahlen auf.
+
+## 2. **Themen ohne Etikett**
+
+Etiketten sind optional, und viele Themen erhalten nie eines. Ein Thema ohne Etiketten hat auf einem Label-Board keine Spalte, in der es erscheinen kann. Daher zeigt ein Label-Board nicht das gesamte Themen-Board, wie es ein Status-Board tut. Wechseln Sie zu einem anderen Filter oder verwenden Sie das Filtermenü, wenn es um alle Themen statt nur um beschriftete Themen geht.
+
+## 3. **Arbeiten mit einem Label-Board**
+
+### 3.1 **Etiketten als Themenbereiche**
+
+Etiketten sind das frei gestaltbare Feld eines Themas, daher ist ein Label-Board die Ansicht, die jeder Organisationsstruktur des Projekts folgt. Brandschutz, eine Disziplin, ein Gebäude, ein Auftragnehmer: Alles, womit das Projekt Themen kennzeichnet, wird zu einer Spalte.
+
+### 3.2 **Kombination mit dem Filtermenü**
+
+Das Filtermenü auf ein Etikett einzugrenzen und das Board anschließend nach Etikett zu gliedern, ist nicht sinnvoll, da dies nur eine Spalte ergibt. Üblicher ist es, das Filtermenü auf ein Etikett einzugrenzen und das Board nach Verantwortlichem oder nach Status zu gliedern. Klicken Sie [hier](https://support.catenda.com/de/articles/8370693-filterung-auf-der-seite-themen), um mehr über das Filtermenü zu erfahren.
 
 # Laden Sie Ihre mobile App Catenda Site herunter 📲
 
@@ -12336,7 +12627,7 @@ _Kontrollkästchen_ - Ermöglicht es Ihnen, den Link auszuwählen, was dazu füh
 
 # Listenansicht in einem Themen-Board
 
-Die Listenansicht in der Thematabelle auf der [Themenseite ](https://support.catenda.com/de/articles/4670271-themen-seite)Themen-Board ist standardmäßig aktiviert. Wenn die Tabellenansicht aktiviert wurde, kann die Listenansicht [oben](https://support.catenda.com/de/articles/4670271-themen-seite#h_6a5895256b) im Themen-Board erneut aktiviert werden. Die Listenansicht in der Thematabelle der Themenseite kann oft sinnvoll sein, wenn mehr als eine Person verfolgt, was auf dem Bildschirm passiert. Obwohl in der Listenansicht weniger Themen auf einmal angezeigt werden, ist die Information besser verteilt, was die Ansicht auf einen Blick verständlich macht, auch für jemanden, der noch nie ein Themen-Board gesehen hat. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen zu Listen auf Catenda zu lesen.
+Die Listenansicht in der Themen-Tabelle auf der Seite [Themen](https://support.catenda.com/de/articles/4670271-themen-seite) des Themen-Boards ist standardmäßig aktiviert. Wenn die Tabellenansicht oder die Kanban-Ansicht aktiviert wurde, kann die Listenansicht erneut über [den oberen Bereich](https://support.catenda.com/de/articles/4670271-themen-seite#h_6a5895256b) des Themen-Boards aktiviert werden. Die drei Ansichtsschaltflächen stehen nebeneinander, und die aktive Schaltfläche bleibt hervorgehoben. Die Listenansicht der Themen-Tabelle auf der Themenseite eignet sich oft gut, wenn mehr als eine Person verfolgt, was auf dem Bildschirm passiert. Zwar werden gleichzeitig weniger Themen angezeigt als in der Tabellenansicht, dafür sind die Informationen weiter auseinandergezogen, sodass die Ansicht auf einen Blick leicht verständlich ist, selbst für Personen, die noch nie ein Themen-Board gesehen haben. Die Listenansicht zeigt die Themen in einer Spalte mit größeren Karten an, die auch die Bilder eines Themas anzeigen. Die Kanban-Ansicht teilt dieselben Themen in mehrere schmalere Spalten auf, die jeweils unabhängig voneinander scrollen. Weitere Informationen finden Sie unter [der Kanban-Ansicht](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board). Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen zu Listen in Catenda zu lesen.
 
 ## 1. **Sortierliste**
 
@@ -12357,7 +12648,7 @@ In der Listenansicht eines Themen-Boards ist es möglich, Themen nach folgenden 
 
 ### 2.1 **Zeileninhalt**
 
-**Themenzeile** Das Öffnen des Inhalts einer Themenzeile öffnet die Themenseite für dieses Thema. Klicken Sie [hier](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas), um mehr über die Themenseite zu erfahren.
+**Themenzeile** Durch Öffnen des Inhalts einer Themenzeile wird die Themenseite für dieses Thema geöffnet. Klicken Sie [hier](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas), um mehr über die Themenseite zu erfahren.
 
 ### 2.2 **Karten**
 
@@ -12371,7 +12662,7 @@ Titel Thementitel
 
 **Status** Der Themenstatus wird in einem Feld mit einem farbigen Kreis angezeigt.
 
-**Etiketten** Themen-[Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite) (Tags) werden in Feldern mit einem Tag-Symbol angezeigt.
+**Etiketten** Themen-[Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite) (Tags) werden in Kästchen mit einem Tag-Symbol angezeigt.
 
 **Zugewiesen an** Thema zugewiesen zu.
 
@@ -18529,6 +18820,44 @@ Die Planungszuverlässigkeit misst Ihre Fähigkeit, Themen vor ihrer Fälligkeit
 
 Hier können Sie Meilensteine und Fälligkeiten im Zeitverlauf anzeigen.
 
+# Status- und Typfilter in der Kanban-Ansicht
+
+> Die beiden Kanban-Filter, die ein Board nach einem Feld unterteilen, das jedes Thema genau einmal besitzt.
+
+Der Kanban-Filter ist das Dropdown-Menü links neben den Ansichtsschaltflächen oben rechts im Themen-Board. Weitere Informationen finden Sie unter [der Kanban-Ansicht und ihrem Filter](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
+
+Status und Typ ergeben jeweils eine Spalte pro Wert auf dem Board. Jedes Thema hat genau einen Status und einen Typ und befindet sich daher in genau einer Spalte. Das Board wird mit dem Statusfilter geöffnet.
+
+Weitere Informationen finden Sie unter [Auswählen und Anklicken von Karten](https://support.catenda.com/de/articles/18776384-interaktion-mit-der-kanban-ansicht).
+
+## 1. **Status**
+
+Mit dem Statusfilter hat das Board eine Spalte pro Status im Themen-Board. Die Status werden pro Themen-Board eingerichtet. Weitere Informationen finden Sie unter [wofür ein Status verwendet wird](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_073c1634c4).
+
+Ein Status ist im Grunde entweder offen, geschlossen oder Kandidat, wobei ein Projekt seine Status beliebig benennen kann. Die für einen Status konfigurierte Farbe wird für die Leiste am oberen Rand der jeweiligen Spalte verwendet, wodurch die Struktur der Arbeit auf einen Blick erkennbar wird.
+
+**Arbeit voranbringen** Status verlaufen oft vom Anfang bis zum Ende eines Prozesses, daher ist eine Karte weiter rechts weiter fortgeschritten. Eine Karte kann in eine andere Spalte verschoben werden, um ihren Status oder Typ zu ändern, entweder per Drag-and-Drop oder mit dem Pfeil auf der Karte. Weitere Informationen finden Sie unter [beide Möglichkeiten, eine Karte zu verschieben](https://support.catenda.com/de/articles/18776384-interaktion-mit-der-kanban-ansicht#moving-a-card-to-another-column).
+
+![Eine Themenkarte wird von der Spalte „Offen“ in die Spalte „Geschlossen“ gezogen](https://raw.githubusercontent.com/catenda/help-center/main/images/ga3c5x9x/01-status.png)
+
+> **Hinweis:** Standardmäßig zeigt das Themen-Board nur Themen mit einem offenen Meta-Status an, daher kann ein Board, das ohne Änderungen geöffnet wird, möglicherweise gar keine geschlossenen Themen anzeigen. Dafür ist das Filtermenü verantwortlich, nicht der Kanban-Filter. Klicken Sie [hier](https://support.catenda.com/de/articles/8370693-filterung-auf-der-seite-themen), um mehr darüber zu erfahren.
+
+## 2. **Typ**
+
+Mit dem Typfilter hat das Board eine Spalte pro Thementyp im Themen-Board. Die Typen werden pro Themen-Board eingerichtet. Weitere Informationen finden Sie unter [wofür ein Typ verwendet wird](https://support.catenda.com/de/articles/8400566-themen-header-das-thema-eines-themas#h_1303c06b0b).
+
+Ein Typ-Board zeigt den Arbeitsmix, etwa wie viele clashes und wie viele Informationsanfragen es gibt. Wie beim Status wird die für einen Typ konfigurierte Farbe für die Leiste am oberen Rand der jeweiligen Spalte verwendet.
+
+## 3. **Gemeinsamkeiten der beiden**
+
+### 3.1 **Ein Thema, eine Spalte**
+
+Jedes Thema hat genau einen Status und einen Typ, daher erscheint ein Thema genau einmal auf dem Board. Durch Addieren der Anzahl in den Spaltenköpfen erhält man die Anzahl der Themen auf dem Board.
+
+### 3.2 **Nicht verknüpfte Felder**
+
+Wenn das Themen-Board Status oder Typen enthält, die nicht mit einem Projektwert verknüpft sind, erscheint auf der Themenseite eine orangefarbene Warnung zu nicht verknüpften Feldern. Diese Felder sollten behoben werden, bevor man sich auf ein Status- oder Typ-Board verlässt, da ein nicht verknüpfter Wert nicht derselbe Wert ist wie der, dem er ähnelt. _Erforderlicher Zugriff:_ Projektadministrator
+
 # Status-Workflow - Dokumenteinstellungen
 
 So kann das Status-Workflow-Menü auf der Seite [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) für Projekte aussehen, die gemeinsame Überarbeitungen nach dem 2. Oktober 2025 aktiviert haben. In neuen Projekten ist der Status-Workflow standardmäßig deaktiviert. So kann das Status-Workflow-Menü aussehen:
@@ -18695,7 +19024,7 @@ Wenn das Kontrollkästchen "Als Entwurf hochladen" deaktiviert ist, werden Infor
 
 # Tabellenansicht in einem topic board
 
-Klicken Sie auf die Tabellenansicht (**4**) oben rechts in der Thementabelle auf der [Themen-Seite](https://support.catenda.com/de/articles/4670271-themen-seite). Standardmäßig wird in der Tabelle die Listenansicht angezeigt. Die Einstellung der Tabellenansicht für Themen ist eine globale Benutzereinstellung. Sobald die bevorzugte Ansicht ausgewählt ist, werden Thementabellen in allen Themen-Boards aller Projekte für den Benutzer in dieser Ansicht angezeigt.
+Klicken Sie oben rechts in der [Themen-Seite](https://support.catenda.com/de/articles/4670271-themen-seite) auf die Tabellenansicht (**4**) der Themenliste. Sie ist eine von drei Ansichten der Themenliste neben der Listenansicht und der Kanban-Ansicht. Standardmäßig wird in der Tabelle die Listenansicht angezeigt. Die Einstellung der Tabellenansicht ist global. Sobald die bevorzugte Ansicht ausgewählt ist, werden Themenlisten in allen Themen-Boards aller Projekte für den Benutzer in dieser Ansicht angezeigt.
 
 ## 1. **Topics-Tabelle**
 
@@ -18775,15 +19104,15 @@ _Cursor-Änderung_ Sie werden wissen, dass Sie über der richtigen Stelle schweb
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Listenansicht**
+## 5. **4. Ansichtsschaltflächen**
 
-Wechseln Sie zwischen [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board) oder Tabellenansicht
+Wechseln Sie zwischen [Listenansicht](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), Tabellenansicht und Kanban-Ansicht. Es gibt drei nebeneinanderliegende Ansichtsschaltflächen, wobei die aktive Schaltfläche hervorgehoben bleibt. Die Kanban-Ansicht zeigt die Themen als Karten in mehreren schmalen Spalten, die jeweils unabhängig voneinander scrollen. Weitere Informationen zu [der Kanban-Ansicht](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="Die Ansichtsschaltflächen mit aktiver Listenansicht" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="Die Ansichtsschaltflächen mit aktiver Tabellenansicht" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="Die Ansichtsschaltflächen mit aktiver Kanban-Ansicht" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Kompakte Ansicht**
 
-Die kompakte Ansicht kann für Bildschirme mit niedrigeren Auflösungen hilfreich sein
+Die kompakte Ansicht funktioniert in der Tabellenansicht und in der Kanban-Ansicht. Die kompakte Ansicht kann bei Bildschirmen mit niedrigeren Auflösungen nützlich sein
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -18803,7 +19132,7 @@ Die folgenden Seiten können als Unterseiten der topics page gefunden werden: Di
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Ein Überblick über alle topic boards
+[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Eine Übersicht aller Themen-Boards
 
 ### 8.2 **Meilensteine**
 
@@ -18811,11 +19140,11 @@ Die folgenden Seiten können als Unterseiten der topics page gefunden werden: Di
 
 ### 8.3 **Statistiken**
 
-[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Sehen Sie die Statistiken des aktuellen topic boards
+[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Statistiken des aktuellen Themen-Boards anzeigen
 
 ### 8.4 **Einstellungen**
 
-Durch Klicken auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) wird die Einstellungsseite für das aktuelle topic board geöffnet. _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das topic board
+Ein Klick auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) öffnet die Einstellungsseite des aktuellen Themen-Boards. _Erforderliche Berechtigung:_ Vollzugriff auf das Themen-Board
 
 # Themen in PDF exportieren
 
@@ -19345,31 +19674,43 @@ Einige Spalten in der Themen-Tabelle sind standardmäßig aktiviert, während an
 - Anzahl der Dokumente
 - Benutzerdefinierte Felder - Standard
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), um mehr darüber zu erfahren, welche Spalten auf der Themen-Seite verfügbar sind.
+Klicken Sie [hier](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board), um mehr darüber zu erfahren, welche Spalten auf der Themenseite verfügbar sind.
 
 ### 5.3 **Listenansicht - Standard**
 
 Eine Ansicht, die Themen mit einer Vorschau der Bilder in den Kommentaren anzeigt.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![Die Ansichtsschaltflächen mit aktiver Listenansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 So sieht ein Themen-Board in der Listenansicht aus.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/09-list-view-default.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr über die Listenansicht in einem Themen-Board zu erfahren. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Listen in Catenda zu erhalten.
+Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr über die Listenansicht in einem Themen-Board zu erfahren. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Listen in Catenda zu lesen.
 
 ### 5.4 **Tabellenansicht**
 
 Eine Tabelle von Themen, die nur die notwendigsten Informationen anzeigt.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![Die Ansichtsschaltflächen mit aktiver Tabellenansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 So sieht ein Themen-Board in der Tabellenansicht aus.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
-Hier können Sie viele Themen auf einmal sehen. Durch Klicken auf eine beliebige Information im Themen-Fenster gelangen Sie zu einer Unterseite mit vollständigen Informationen. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Tabellen in Catenda zu erhalten.
+Hier sehen Sie viele Themen auf einmal. Wenn Sie auf eine beliebige Information im Themenfenster klicken, gelangen Sie zu einer Unterseite mit den vollständigen Informationen. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um allgemeine Informationen über Tabellen in Catenda zu lesen.
+
+### 5.5 **Kanban-Ansicht**
+
+Eine Ansicht, die Themen als Karten in mehreren schmalen Spalten anzeigt. Jede Spalte lässt sich unabhängig scrollen.
+
+![Die Ansichtsschaltflächen mit aktiver Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+So sieht ein Themen-Board in der Kanban-Ansicht aus.
+
+![Ein Themen-Board in der Kanban-Ansicht mit einer Spalte pro Status und hervorgehobener Schaltfläche der Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Welche Spalten das Board hat, wird durch den Kanban-Filter bestimmt, der standardmäßig auf Status eingestellt ist. Themen können direkt auf dem Board organisiert, gefiltert und aktualisiert werden. Dadurch eignet sich diese Ansicht für die Aufgabenverwaltung und für die gemeinsame Verfolgung des Fortschritts in einer Besprechung. Sie ist verfügbar, wenn ein einzelnes Themen-Board geöffnet ist, da sie die Themen jeweils nur eines Themen-Boards anzeigt. Weitere Informationen zur [Kanban-Ansicht und ihrem Filter](https://support.catenda.com/de/articles/18776382-kanban-ansicht-in-einem-themen-board).
 
 ## 6. **Unterseiten**
 
@@ -19377,19 +19718,19 @@ Die Unterseiten zur Themen-Seite finden Sie im linken Navigationsmenü.
 
 ### 6.1 **Boards**
 
-[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Ein Überblick über alle Themen-Boards
+[Boards](https://support.catenda.com/de/articles/9413644-boards-seite) - Eine Übersicht aller Themen-Boards
 
 ### 6.2 **Meilensteine**
 
-[Meilensteine](https://support.catenda.com/de/articles/4670266-seite-milestones) - Wichtige Daten im Projekt
+[Meilensteine](https://support.catenda.com/de/articles/4670266-seite-milestones) - Wichtige Termine im Projekt
 
 ### 6.3 **Statistiken**
 
-[Statistiken](https://support.catenda.com/de/articles/7575491-statistikseite) - Siehe die Statistiken des aktuellen Themen-Boards
+[Statistik](https://support.catenda.com/de/articles/7575491-statistikseite) - Statistiken des aktuellen Themen-Boards anzeigen
 
 ### 6.4 **Einstellungen**
 
-Wenn Sie auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) klicken, wird die Einstellungsseite für das aktuelle Themen-Board geöffnet. _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Themen-Board
+Wenn Sie auf die [Einstellungsseite](https://support.catenda.com/de/articles/4670277-einstellungsseite-fur-topic-board) klicken, wird die Einstellungsseite für das aktuelle Themen-Board geöffnet. _Erforderliche Berechtigung:_ Vollzugriff auf das Themen-Board
 
 # Themen-Seite - Catenda Mobile
 
@@ -24734,7 +25075,7 @@ Benutzer, die auf Catenda Hub hinter einer Firewall, einem Proxy oder einem ande
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Diese Subdomain muss in der Firewall zugelassen werden, um die Vorschau von Dokumenten auf der Dokumentvorschauseite anzuzeigen.
-    - `apps.catenda.com`<br>Diese Subdomain muss in der Firewall freigegeben werden, damit die [Catenda-App-Plattform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) genutzt werden kann, die Apps hostet, die zusammen mit Catenda Hub funktionieren.
+    - `apps.catenda.com`<br>Diese Subdomain muss in der Firewall freigegeben werden, damit die [Catenda-App-Plattform](https://support.catenda.com/de/articles/18758224-catenda-app-plattform) genutzt werden kann, die Apps hostet, die zusammen mit Catenda Hub funktionieren.
   - `*.*.catenda.com`
 
 Wir empfehlen Ihnen, diesen neuen Domänennamen zu verwenden. Sie sollten keine Probleme mit weiteren Subdomänen wie `*.*.*.catenda.com` haben, aber falls doch, könnte es einfacher sein, alles von `catenda.com` zuzulassen
@@ -25892,7 +26233,7 @@ Catenda Hub bietet mehrere Möglichkeiten zum Herunterladen von Projektdaten, di
 
 ## 1. **Was es ist**
 
-Catenda Data Export speichert eine Kopie der Dokumente, Modelle und Themen eines Projekts in einem Speicher, den die Organisation kontrolliert. Es läuft nach einem Zeitplan oder einmalig, ohne dass jemand Dateien manuell herunterladen muss. Es wird in einer eigenen App auf der [Catenda-App-Plattform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) verwendet.
+Catenda Data Export speichert eine Kopie der Dokumente, Modelle und Themen eines Projekts in einem Speicher, den die Organisation kontrolliert. Es läuft nach einem Zeitplan oder einmalig, ohne dass jemand Dateien manuell herunterladen muss. Es wird in einer eigenen App auf der [Catenda-App-Plattform](https://support.catenda.com/de/articles/18758224-catenda-app-plattform) verwendet.
 
 ## 2. **Projektbesitzer und Teilnehmer**
 

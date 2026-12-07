@@ -22,7 +22,7 @@ Brukere som får tilgang til Catenda Hub bak en brannmur, mellomtjeneste eller a
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Dette underdomenet må tillates i brannmuren for å se forhåndsvisningen av dokumenter på forhåndsvisningssiden for dokumenter.
-    - `apps.catenda.com`<br>Dette underdomenet må tillates i brannmuren for å bruke [Catenda-appplattformen](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), som er vert for apper som fungerer sammen med Catenda Hub.
+    - `apps.catenda.com`<br>Dette underdomenet må tillates i brannmuren for å bruke [Catenda-appplattformen](https://support.catenda.com/nb/articles/18758224-catenda-app-plattform), som er vert for apper som fungerer sammen med Catenda Hub.
   - `*.*.catenda.com`
 
 Vi oppfordrer deg til å bruke dette nye domenenavnet. Du burde ikke få problemer med flere underdomener som `*.*.*.catenda.com`, men hvis du gjør det, kan det være lettere å tillate alt fra `catenda.com`

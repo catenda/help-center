@@ -108,7 +108,7 @@ Onderwerpen is waar u uw communicatiekanalen in de vorm van onderwerpenboards he
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/xq3fys5n/01-intro.png)
 
-_Verder lezen:_ [Lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board), [Tabelweergave](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board), [Onderwerpenboardacties](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen), [Instellingen voor onderwerpenboard](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board)
+_Meer lezen:_ [Lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board), [Tabelweergave](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board), Kanbanweergave, [Topic board-acties](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen), [Topic board-instellingen](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board)
 
 > **Opmerking:** Zoek [stap 6](https://support.catenda.com/nl/articles/10576187-stap-6-plugins-en-integraties) in [aan de slag](https://support.catenda.com/nl/collections/2657208-aan-de-slag) in het helpcenter of in het helpmenu.
 
@@ -9066,6 +9066,51 @@ Dit kan om twee redenen het geval zijn.
 
 Om meer te leren over [naamgevingsafspraken](https://support.catenda.com/nl/articles/7832559-pagina-naamgevingsafspraken) raadpleegt u deze artikelen: [Gemiddelde naamgevingsafspraak](https://support.catenda.com/nl/articles/7936943-naamgeving-middenniveau) [Geavanceerde naamgevingsafspraak](https://support.catenda.com/nl/articles/7936947-geavanceerde-naamgevingsconventie)
 
+# Einddatum- en milestonefilters in kanbanweergave
+
+> De twee kanbanfilters op basis van tijd: één die Topics groepeert op hoe snel ze aandacht nodig hebben en één die ze groepeert op de milestone waartoe ze behoren.
+
+Het kanbanfilter is het keuzemenu links van de weergaveknoppen, rechtsboven op het Topic board. Lees meer over [de kanbanweergave en het bijbehorende filter](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
+
+Einddatum en milestone zijn de twee kanbanfilters op basis van tijd. Ze beantwoorden twee verschillende vragen. Einddatum geeft aan hoe snel een Topic aandacht nodig heeft, en milestone geeft aan tot welk onderdeel van het projectplan het Topic behoort.
+
+Lees meer over [de einddatum en milestone van een Topic](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_fefd51af42). De einddatumkolommen lopen van links naar rechts van nog meer dan een week voor de einddatum tot verlopen, zodat de positie van een kaart laat zien of het Topic verder in de toekomst ligt of binnenkort vervalt. Op een milestoneboard bevat elke kolom het werk dat hoort bij één punt in het projectplan.
+
+Lees meer over [het selecteren van kaarten en het klikken op onderdelen van een kaart](https://support.catenda.com/nl/articles/18776384-werken-met-de-kanbanweergave).
+
+## 1. **Einddatum**
+
+Het filter Einddatum is het enige kanbanfilter waarvan de kolommen geen waarden zijn die iemand op een Topic heeft ingesteld. Er is geen veld op een Topic dat aangeeft dat het vandaag vervalt, dus het board berekent de kolommen op basis van de einddatum en de datum van vandaag.
+
+De kolommen zijn, van links naar rechts:
+
+1. Geen vervaldatum
+1. Vervaldatum over meer dan een week
+1. Vervaldatum binnen een week
+1. Vervaldatum vandaag
+1. Tot een week verlopen
+1. Meer dan een week verlopen
+
+Omdat de kolommen worden berekend en niet worden opgeslagen, is hetzelfde board een week later een ander board. Een Topic schuift automatisch van de ene kolom naar de volgende naarmate de einddatum dichterbij komt, zonder dat iemand het bewerkt.
+
+**Kolomkleuren** De gekleurde balk bovenaan elke kolom toont hoe dicht de einddatums zijn, van ver vooruit tot verlopen. De kleuren volgen het einddatumpictogram van een Topic, hieronder weergegeven. Lees meer over [de kleuren van het einddatumpictogram](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_fefd51af42).
+
+![De kleur van het einddatumpictogram van meer dan een week voor de einddatum tot meer dan twee dagen erna](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/02-due-date.png)
+
+> **Opmerking:** Het einddatumboard laat in één oogopslag zien wat achterloopt, omdat de verlopen Topics twee eigen kolommen hebben.
+
+![Het kanbanboard verdeeld op einddatum, met de twee verlopen kolommen gemarkeerd](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/01-due-date.png)
+
+## 2. **Milestone**
+
+Met het milestonefilter heeft het board één kolom per [milestone](https://support.catenda.com/nl/articles/4670266-pagina-milestones) die op minstens één Topic op het board is ingesteld. Topics zonder milestone worden verzameld in een kolom met de naam Geen.
+
+Een milestone is een benoemde datum in het project, dus een milestoneboard leest als het projectplan, met het werk onder elk punt. Milestones worden beheerd op de milestonepagina, een subpagina van de Topicspagina.
+
+**Milestone en einddatum zijn niet hetzelfde veld** Een Topic kan een milestone, een einddatum, beide of geen van beide hebben. De milestone is het punt in het projectplan waartoe het Topic behoort, en de einddatum is het moment waarop dat ene Topic klaar moet zijn. De twee filters verdelen hetzelfde board daarom op twee werkelijk verschillende manieren.
+
+![Een Topic board verdeeld op milestone, met de kolommen Geen, Schematic Design, Design Development, Construction Documentation en Handover](https://raw.githubusercontent.com/catenda/help-center/main/images/v8vs0vhg/03-milestone.png)
+
 # Filteren op de documentenpagina
 
 De zoek- of filteroptie is zichtbaar in het bovenste gedeelte van het venster. Door de naam van het document of de naam van een label dat aan een document is gekoppeld in te typen, kunnen de rijen in de documenttabel worden ingeperkt. Dit is hoe het zoek- of filtermenu op de documentenpagina eruit kan zien:
@@ -9708,6 +9753,44 @@ _Tekst zoeken_ - `search=test`
 **Aantal tekens** Een willekeurig aantal tekens. Inhoud die de gezochte woordgroep bevat, komt overeen.
 
 **Witruimte** Witruimtetekens aan het begin van een zoekopdracht worden verwijderd.
+
+# Filters voor toegewezen personen in kanbanweergave
+
+> De twee kanbanfilters die een board indelen op wie het werk uitvoert, één per persoon of één per team.
+
+Het kanbanfilter is de keuzelijst links van de weergaveknoppen, rechtsboven op het topic board. Lees meer over [de kanbanweergave en het filter ervan](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
+
+Toegewezen aan persoon en toegewezen aan team zijn de twee kanbanfilters die het board indelen op wie het werk toebehoort in plaats van in welke status het zich bevindt. Bijvoorbeeld in een coördinatievergadering staan de kolommen van de deelnemers naast elkaar. Iedereen kan zien wat elke persoon op zijn bord heeft, en het werk kan direct onderling worden verdeeld.
+
+Lees meer over [aan wie een topic kan worden toegewezen](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_c5f88e747d).
+
+Lees meer over [het selecteren van kaarten en het klikken op onderdelen van een kaart](https://support.catenda.com/nl/articles/18776384-werken-met-de-kanbanweergave).
+
+## 1. **Een persoon- of teamboard lezen**
+
+### 1.1 **Werk in balans brengen**
+
+Elke kolom bevat de topics die aan één persoon of team zijn toegewezen. Hoe verder een kolom naar beneden scrolt, hoe meer werk die persoon of dat team heeft. Een lange kolom kan betekenen dat iemand overbelast is, of dat topics blijven liggen zonder reactie. Een korte kolom laat zien wie ruimte heeft voor meer, wat handig is bij het verdelen van nieuw werk over mensen.
+
+### 1.2 **Combineren met het filtermenu**
+
+Het kanbanfilter bepaalt de kolommen en het filtermenu bepaalt welke topics het board überhaupt bereiken, dus die twee worden vaak samen gebruikt. Door het filtermenu te beperken tot één milestone en vervolgens het kanbanfilter in te stellen op toegewezen aan persoon, krijg je één kolom per persoon voor alleen die milestone. Klik [hier](https://support.catenda.com/nl/articles/8370693-filteren-op-de-onderwerppagina) om meer te lezen over het filtermenu.
+
+## 2. **Toegewezen aan persoon**
+
+Met dit filter heeft het bord één kolom per persoon die toegewezene is van minstens één Topic op het bord. Topics die aan niemand zijn toegewezen, komen samen in een kolom met de naam Niet toegewezen.
+
+De kolomkop bevat de naam van de persoon, en het getal erachter is de werklast van die persoon op dit bord. Omdat de kolommen worden opgebouwd uit de Topics die daadwerkelijk op het bord staan, krijgt een projectlid aan wie niets is toegewezen geen lege kolom.
+
+## 3. **Toegewezen aan team**
+
+Met dit filter heeft het bord één kolom per team dat toegewezene is van minstens één Topic op het bord.
+
+> **Let op:** Het toewijzen van een team aan een Topic maakt de Leden van dat team er niet volgers van. Er wordt één keer een notificatie verzonden om te melden dat een team waar ze deel van uitmaken is toegewezen. Klik [hier](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen) om meer te lezen over het volgen van Topics.
+
+## 4. **Topics toegewezen aan person@team**
+
+Een Topic kan ook worden toegewezen aan een persoon binnen een team, geschreven als person@team. Zo'n Topic verschijnt in de kolom van de persoon bij het filter Toegewezen aan persoon, en in de kolom van het team bij het filter Toegewezen aan team. Dit helpt een persoon met meerdere rollen in het project de Topics van elke rol gescheiden te houden. Lees meer over [het toewijzen van person@team](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_8c27f2303d).
 
 # Formulierenpagina - Catenda Mobile
 
@@ -11649,6 +11732,114 @@ Als er informatie over de eigenaargeschiedenis van de revisie in het IFC-bestand
 
 **Het gebruikte ontwerpgereedschap** _Wanneer het model is geëxporteerd_ U kunt ook zien of iemand het model tussen export van het ontwerpgereedschap en import in Catenda Hub heeft bewerkt.
 
+# Kanban-weergave in een topic board
+
+> Bekijk de topics van een topic board als kaarten in kolommen, waarbij het kanbanfilter bepaalt wat elke kolom voorstelt.
+
+De kanban-weergave toont de topics van een topic board als kaarten in meerdere smalle kolommen, en elke kolom scrolt op zichzelf. De lijstweergave toont dezelfde topics in één kolom met grotere kaarten, die ook de afbeeldingen van een topic tonen wanneer die er zijn. Topics kunnen direct op het board worden geordend, gefilterd en bijgewerkt, waardoor deze weergave nuttig is voor taakbeheer en voor het samen volgen van de voortgang in een vergadering. Welke kolommen het board heeft, wordt bepaald door het kanbanfilter, dat standaard op Status is ingesteld. Het board opent daarom met één kolom per topicstatus.
+
+## 1. **Overschakelen naar de kanban-weergave**
+
+De drie weergaveknoppen staan rechtsboven in de topictabel op de [Topics-pagina](https://support.catenda.com/nl/articles/4670271-pagina-topics). Klik op de derde knop, die een raster van vierkanten toont, om over te schakelen naar de kanban-weergave. De knop blijft gemarkeerd zolang de weergave actief is. De andere twee knoppen zijn de [lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) en de [tabelweergave](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board).
+
+De kanban-weergave is beschikbaar wanneer één topic board is geopend, omdat deze de topics van één topic board tegelijk toont.
+
+![De kanban-weergave van een topic board met de knop voor de kanban-weergave gemarkeerd](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/01-switching-to-the-kanban-view.png)
+
+## 2. **Kanbanfilter**
+
+Het kanbanfilter is de keuzelijst direct links van de drie weergaveknoppen. Het bepaalt wat elke kolom op het board voorstelt. Het huidige filter wordt op de keuzelijst weergegeven.
+
+![De keuzelijst van het kanbanfilter geopend in de kanban-weergave, met milestone geselecteerd](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/02-kanban-filter.png)
+
+Klik op de keuzelijst om de lijst met filters te openen.
+
+Er zijn zeven filters beschikbaar:
+
+1. Status
+1. Type
+1. Toegewezen aan persoon
+1. Toegewezen aan team
+1. Mijlpaal
+1. Label
+1. Vervaldatum
+
+De filters werken niet allemaal op dezelfde manier, en meerdere ervan veranderen de weergave van het board. Elk filter wordt in een eigen artikel beschreven.
+
+**[Status en type](https://support.catenda.com/nl/articles/18776380-status-en-typefilters-in-kanbanweergave)** Één kolom per status, of één kolom per type.
+
+**[Toegewezen aan persoon en toegewezen aan team](https://support.catenda.com/nl/articles/18776379-filters-voor-toegewezen-personen-in-kanbanweergave)** Één kolom per persoon, of één kolom per team.
+
+**[Einddatum en milestone](https://support.catenda.com/nl/articles/18776381-einddatum-en-milestonefilters-in-kanbanweergave)** Kolommen op basis van tijd in plaats van op basis van een veld dat op het topic is ingesteld.
+
+**[Label](https://support.catenda.com/nl/articles/18776383-labelfilter-in-kanbanweergave)** Één kolom per label, voor het enige veld waarin een topic meerdere waarden kan hebben.
+
+> **Opmerking:** Het kanbanfilter is niet hetzelfde als het filtermenu links op het topic board. Het filtermenu bepaalt welke topics überhaupt worden getoond, terwijl het kanbanfilter bepaalt hoe de getoonde topics over de kolommen worden verdeeld. De twee werken samen. Klik [hier](https://support.catenda.com/nl/articles/8370693-filteren-op-de-onderwerppagina) om meer te lezen over het filtermenu.
+
+![Het filtermenu met Verlopen einddatum geselecteerd, waardoor het kanbanboard wordt beperkt tot vijf topics](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/03-kanban-filter.png)
+
+## 3. **Kolommen**
+
+Het board heeft één kolom per waarde van het geselecteerde filter.
+
+### 3.1 **Kolomkop**
+
+De kop van een kolom geeft de waarde aan waarvoor de kolom staat, gevolgd door het aantal topics erin tussen haakjes. Een kolom voor de status Open met 38 topics leest daarom Open (38).
+
+**Kolomkleur** Langs de bovenkant van elke kolom loopt een gekleurde balk. Wanneer aan de waarde een kleur is toegekend, zoals bij een status of een type, heeft de balk die kleur.
+
+**Kolomactiemenu** De knop met drie lijntjes rechts van een kolomkop opent het menu voor die kolom.
+
+![Het kolomactiemenu van de kolom Open, met Nieuw topic, Kolom naar rechts verplaatsen, Sorteren, Info en Verwijderen](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/04-column-header.png)
+
+### 3.2 **Scrollen**
+
+Elke kolom scrolt op zichzelf, zodat een lange kolom kan worden doorgelezen zonder de rest van het board te verplaatsen. Het board zelf scrolt horizontaal wanneer er meer kolommen zijn dan op het scherm passen.
+
+![Twee kolommen van het kanbanboard, elk met een eigen scrollbalk](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/05-scrolling.png)
+
+## 4. **Topickaarten**
+
+Elk topic op het board wordt getoond als kaart in de kolom waartoe het behoort. Alleen velden die in het topic zijn ingesteld, worden op de kaart weergegeven. De kaart is een kortere versie van de kaart die in de [lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) wordt gebruikt en kan het volgende tonen:
+
+**Titel** De titel van het topic.
+
+**Status en type** Elk wordt getoond in een vak met een gekleurde cirkel ervoor.
+
+**Toegewezen aan** De persoon aan wie het topic is toegewezen, naast hun avatar.
+
+**Topicnummer** Het nummer van het topic in Catenda, rechtsonder op de kaart.
+
+**Uitklappen** De pijl onderaan een kaart opent de rest van de kaart.
+
+![Een topickaart met de knop om te openen in een nieuw tabblad en de pijl die de rest van de kaart opent](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/06-topic-cards.png)
+
+## 5. **Topics selecteren**
+
+Klik ergens op een topickaart om het topic erop te selecteren. De geselecteerde kaart wordt groen gemarkeerd en het topic wordt rechts op het board geopend om te bewerken. De acties voor geselecteerde items verschijnen dan bovenaan het board, naast een aantal geselecteerde topics, bijvoorbeeld 1 of 39 geselecteerd. Klik [hier](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen) om meer te lezen over wat elk van die acties doet. Lees meer over [het selecteren van meerdere kaarten en de andere onderdelen van een kaart die kunnen worden aangeklikt](https://support.catenda.com/nl/articles/18776384-werken-met-de-kanbanweergave).
+
+![Een geselecteerde topickaart groen gemarkeerd, met het topic geopend voor bewerking rechts op het board](https://raw.githubusercontent.com/catenda/help-center/main/images/r31ps2f3/07-selecting-topics.png)
+
+## 6. **Subpagina's**
+
+De subpagina's van de Topics-pagina vind je in het linker navigatiemenu.
+
+### 6.1 **Boards**
+
+[Boards](https://support.catenda.com/nl/articles/9413644-bordenpagina) - Een overzicht van alle topic boards
+
+### 6.2 **Mijlpalen**
+
+[Milestones](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke data in het project
+
+### 6.3 **Statistieken**
+
+[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige topic board
+
+### 6.4 **Instellingen**
+
+Klik op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) om de instellingenpagina voor het huidige topic board te openen. _Vereiste toegang:_ Volledige toegang tot het topic board
+
 # Kolommen op de documentenpagina
 
 In de [documententabel](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_54e8dfcac2) op de [documentenpagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) kunt u verschillende kolommen in de koppeelrij zien die u opnieuw kunt rangschikken en in-/uitschakelen met het [kolommenkeuzemenu](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_9022dce579).
@@ -11895,9 +12086,43 @@ Om wijzigingen van labels in dit filtermenu te zien die op een ander apparaat zi
 
 U kunt op de knop Herstellen in de linkerbovenhoek klikken om alle geselecteerde labels uit te schakelen. (P.S. Als u cool emojis in uw filters wilt, kunt u dit eenvoudig doen door labelnamen in de mobiele browserversie van Catenda Hub te wijzigen)
 
+# Labelfilter in kanbanweergave
+
+> Het enige kanbanfilter waarbij een topic in meer dan één kolom kan verschijnen, omdat een topic meer dan één label kan hebben.
+
+Het kanbanfilter is de keuzelijst links van de weergaveknoppen, rechtsboven op het Topic board. Lees meer over [de kanbanweergave en het filter](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
+
+Het labelfilter verdeelt het board op basis van de [labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) die op de topics zijn ingesteld. Dit filter heeft een eigen artikel, omdat het het enige kanbanfilter is waarbij een topic niet beperkt is tot één kolom.
+
+Lees meer over [labels op een topic](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_d772ebb459). Een label-board verzamelt de topics over één onderwerp in een eigen kolom, zoals alle topics over één discipline of over één onderdeel van het gebouw.
+
+Lees meer over [kaarten selecteren en op onderdelen van een kaart klikken](https://support.catenda.com/nl/articles/18776384-werken-met-de-kanbanweergave).
+
+## 1. **Een topic in meerdere kolommen**
+
+Een topic heeft één status, één type en één toegewezene, maar kan zoveel labels hebben als nuttig is. Op een label-board verschijnt een topic daarom één keer in de kolom van elk label dat erop is ingesteld.
+
+Een topic met zowel het label elektrisch als urgent verschijnt in de kolom elektrisch en in de kolom urgent. Het is één topic dat twee keer wordt getoond, niet twee topics.
+
+**Topics tellen** Hier moet je rekening mee houden. Wanneer je de aantallen in de kolomkoppen van een label-board optelt, krijg je een getal dat groter is dan het aantal topics op het board, omdat een topic met drie labels drie keer is geteld. Bij elk ander kanbanfilter tellen die aantallen wel precies op.
+
+## 2. **Topics zonder label**
+
+Labels zijn optioneel en veel topics krijgen er nooit een. Een topic zonder labels heeft op een label-board geen kolom waarin het kan staan, dus een label-board toont niet het hele Topic board zoals een statusboard dat doet. Schakel over naar een ander filter of gebruik het filtermenu wanneer de vraag gaat over alle topics in plaats van over topics met een label.
+
+## 3. **Werken met een label-board**
+
+### 3.1 **Labels als thema's**
+
+Labels zijn het vrije veld op een topic, dus een label-board is de weergave die volgt hoe het project zichzelf ook heeft ingedeeld. Brandveiligheid, een discipline, een gebouw, een aannemer: alles waarmee het project topics labelt, wordt een kolom.
+
+### 3.2 **Combineren met het filtermenu**
+
+Het filtermenu beperken tot één label en het board vervolgens verdelen op label is niet nuttig, omdat er dan maar één kolom overblijft. Het filtermenu beperken tot één label en het board verdelen op toegewezene of op Status is de gebruikelijkere combinatie. Klik [hier](https://support.catenda.com/nl/articles/8370693-filteren-op-de-onderwerppagina) om meer te lezen over het filtermenu.
+
 # Lijstweergave in een topic board
 
-De lijstweergave in de topicstabel op de [topicspagina](https://support.catenda.com/nl/articles/4670271-pagina-topics) topic board is standaard ingeschakeld. Als de tabelweergave is ingeschakeld, kan de lijstweergave opnieuw worden ingeschakeld [aan de bovenkant](https://support.catenda.com/nl/articles/4670271-pagina-topics#h_6a5895256b) van de topic board. De lijstweergave in de topicstabel van de topicspagina kan vaak goed worden gebruikt wanneer meer dan één persoon volgt wat er op het scherm gebeurt. Hoewel er tegelijk minder topics worden weergegeven dan in de tabelweergave, is de informatie beter verdeeld, waardoor de weergave gemakkelijk in één oogopslag te begrijpen is, zelfs voor iemand die nog nooit een topic board heeft gezien. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor algemene informatie over lijsten op Catenda.
+De lijstweergave in de tabel met Topics op de [Topics](https://support.catenda.com/nl/articles/4670271-pagina-topics)-pagina van het Topic board is standaard ingeschakeld. Als de tabelweergave of de kanbanweergave is ingeschakeld, kan de lijstweergave opnieuw worden ingeschakeld [bovenaan](https://support.catenda.com/nl/articles/4670271-pagina-topics#h_6a5895256b) het Topic board. De drie weergaveknoppen staan naast elkaar en de actieve knop blijft gemarkeerd. De lijstweergave in de tabel met Topics op de Topics-pagina kan vaak handig zijn wanneer meerdere personen meekijken met wat er op het scherm gebeurt. Terwijl er minder Topics tegelijk worden weergegeven dan in de tabelweergave, is de informatie ruimer opgemaakt, waardoor de weergave in één oogopslag begrijpelijk is, zelfs voor iemand die nog nooit een Topic board heeft gezien. De lijstweergave toont de Topics in één kolom met grotere kaarten, die ook de afbeeldingen van een Topic tonen. De kanbanweergave verdeelt dezelfde Topics over meerdere smallere kolommen die elk onafhankelijk scrollen. Lees meer over [de kanbanweergave](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board). Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om algemene informatie over lijsten in Catenda te lezen.
 
 ## 1. **Sorteren dropdown**
 
@@ -11906,19 +12131,19 @@ De lijstweergave in de topicstabel op de [topicspagina](https://support.catenda.
 In de lijstweergave van een topic board is het mogelijk om topics te sorteren op:
 
 1. Nieuwste
-2. Oudste
-3. Recent bijgewerkt
-4. Laatst recent bijgewerkt
-5. Vervaldatum, nieuwste eerst
-6. Vervaldatum, oudste eerst
-7. Aangepast veld, aflopend
-8. Aangepast veld, oplopend
+1. Oudste
+1. Recent bijgewerkt
+1. Laatst recent bijgewerkt
+1. Vervaldatum, nieuwste eerst
+1. Vervaldatum, oudste eerst
+1. Aangepast veld, aflopend
+1. Aangepast veld, oplopend
 
 ## 2. **Topics-lijst**
 
 ### 2.1 **Rijinhoud**
 
-**Topic-rij** Het openen van de inhoud van een topic-rij opent de topicpagina voor dat topic. Klik [hier](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp) voor meer informatie over de topicpagina.
+**Topic-rij** Het openen van de inhoud van een Topic-rij opent de Topicpagina voor dat Topic. Klik [hier](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp) om meer te lezen over de Topicpagina.
 
 ### 2.2 **Kaarten**
 
@@ -11932,7 +12157,7 @@ Titel Topic-titel
 
 **Statussen** Topicstatus wordt weergegeven in een vak met een gekleurde cirkel.
 
-**Labels** Topic [labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) (tags) worden weergegeven in vakken met een labelicoon.
+**Labels** [Labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) van Topics (tags) worden weergegeven in vakjes met een tagpictogram.
 
 **Toegewezen aan** Toegewezene van het topic.
 
@@ -16648,31 +16873,43 @@ Sommige kolommen in de Topics-tabel zijn standaard ingeschakeld, terwijl anderen
 - Aantal documenten
 - Aangepaste velden - Standaard
 
-Klik [hier](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board) voor meer informatie over welke kolommen beschikbaar zijn op de Topics-pagina.
+Klik [hier](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board) om meer te lezen over welke kolommen beschikbaar zijn op de Topics-pagina.
 
 ### 5.3 **Lijstweergave - Standaard**
 
 Een weergave die Topics weergeeft met een voorbeeld van de afbeeldingen in de opmerkingen.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![De weergaveknoppen met de lijstweergave actief](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 Dit is hoe een Topic board eruit ziet in de lijstweergave.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/09-list-view-default.png)
 
-Klik [hier](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) voor meer informatie over de lijstweergave in een Topic board. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor algemene informatie over lijsten op Catenda.
+Klik [hier](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) om meer te lezen over de lijstweergave in een Topic board. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om algemene informatie over lijsten op Catenda te lezen.
 
 ### 5.4 **Tabelweergave**
 
 Een tabel met Topics met alleen de meest noodzakelijke informatie.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![De weergaveknoppen met de tabelweergave actief](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 Dit is hoe een Topic board eruit ziet in de tabelweergave.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
-Hier kunt u veel Topics tegelijk zien. Door op informatie in het Topic venster te klikken, gaat u naar een subpagina met volledige informatie. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor algemene informatie over tabellen op Catenda.
+Hier ziet u veel Topics tegelijk. Door op informatie in het topicvenster te klikken, wordt u naar een subpagina met alle informatie geleid. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om algemene informatie over tabellen op Catenda te lezen.
+
+### 5.5 **Kanban-weergave**
+
+Een weergave die de Topics als kaarten in meerdere smalle kolommen toont, waarbij elke kolom afzonderlijk scrolt.
+
+![De weergaveknoppen met de kanban-weergave actief](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+Zo ziet een Topic board eruit in de kanban-weergave.
+
+![Een Topic board in kanban-weergave, met één kolom per Status en de knop voor kanban-weergave gemarkeerd](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Welke kolommen het board heeft, wordt bepaald door het kanban-filter, dat standaard op Status is ingesteld. Topics kunnen direct op het board worden geordend, gefilterd en bijgewerkt, waardoor deze weergave nuttig is voor taakbeheer en om de voortgang samen in een vergadering te volgen. Deze weergave is beschikbaar wanneer één Topic board is geopend, omdat deze de Topics van één Topic board tegelijk toont. Lees meer over [de kanban-weergave en het bijbehorende filter](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
 
 ## 6. **Subpagina's**
 
@@ -16684,15 +16921,15 @@ De subpagina's naar de Topics-pagina vindt u in het linkermenu van navigatie.
 
 ### 6.2 **Mijlpalen**
 
-[Mijlpalen](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke datums in het project
+[Mijlpalen](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke data in het project
 
 ### 6.3 **Statistieken**
 
-[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Zie de statistieken van het huidige Topic board
+[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige Topic board
 
 ### 6.4 **Instellingen**
 
-Klikken op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) opent de instellingenpagina voor het huidige Topic board. _Vereiste toegang:_ Volledige toegang tot het Topic board
+Door op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) te klikken, opent u de instellingenpagina voor het huidige Topic board. _Vereiste toegang:_ Volledige toegang tot het Topic board
 
 # Pagina voor conceptgoedkeuringsverzoe
 
@@ -19862,6 +20099,44 @@ Standaard is het selectievakje Upload als concept ingeschakeld. Dit selectievakj
 
 Wanneer het selectievakje Upload als concept is uitgeschakeld, wordt informatie als gepubliceerd geüpload. Standaard is de standaard gepubliceerde Status Geen Status. Een Status uit de lijst met gepubliceerde statussen kan worden geselecteerd vóór het uploaden.
 
+# Status- en typefilters in kanbanweergave
+
+> De twee kanbanfilters die een topic board opdelen op basis van een veld waarvan elke topic precies één waarde heeft.
+
+Het kanbanfilter is het dropdownmenu links van de weergaveknoppen, rechtsboven in de topic board. Lees meer over [de kanbanweergave en het filter ervan](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
+
+Status en type geven het bord elk één kolom per waarde. Elke topic heeft precies één status en één type, dus hoort in precies één kolom. Het bord opent met het statusfilter.
+
+Lees meer over [het selecteren en klikken op kaarten](https://support.catenda.com/nl/articles/18776384-werken-met-de-kanbanweergave).
+
+## 1. **Status**
+
+Met het statusfilter heeft het bord één kolom per status in de topic board. De statussen worden per topic board ingesteld. Lees meer over [waarvoor een status wordt gebruikt](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_073c1634c4).
+
+Een status is in essentie open, gesloten of kandidaat, hoewel een project zijn statussen een eigen naam kan geven. De kleur die aan een status is toegekend, wordt gebruikt voor de balk bovenaan de kolom, zodat de vorm van het werk in één oogopslag zichtbaar is.
+
+**Werk stap voor stap verplaatsen** Statussen lopen vaak van het begin van een proces tot het einde, dus een kaart verder rechts is verder gevorderd. Een kaart kan naar een andere kolom worden verplaatst om de status of het type te wijzigen, door hem te slepen of met de pijl op de kaart. Lees meer over [beide manieren om een kaart te verplaatsen](https://support.catenda.com/nl/articles/18776384-werken-met-de-kanbanweergave#moving-a-card-to-another-column).
+
+![Een topickaart die van de kolom Open naar de kolom Closed wordt gesleept](https://raw.githubusercontent.com/catenda/help-center/main/images/ga3c5x9x/01-status.png)
+
+> **Let op:** Standaard toont de topic board alleen topics met een open meta-status, dus een board die wordt geopend zonder iets te wijzigen, kan helemaal geen gesloten topics tonen. Dat komt door het filtermenu en niet door het kanbanfilter. Klik [hier](https://support.catenda.com/nl/articles/8370693-filteren-op-de-onderwerppagina) voor meer informatie hierover.
+
+## 2. **Type**
+
+Met het typefilter heeft het bord één kolom per topictype in de topic board. De typen worden per topic board ingesteld. Lees meer over [waarvoor een type wordt gebruikt](https://support.catenda.com/nl/articles/8400566-onderwerp-header-het-onderwerp-van-een-onderwerp#h_1303c06b0b).
+
+Een typeboard toont de verdeling van het werk, bijvoorbeeld hoeveel clashes en hoeveel informatieverzoeken er zijn. Net als bij status wordt de kleur die aan een type is toegekend, gebruikt voor de balk bovenaan de kolom.
+
+## 3. **Wat de twee gemeen hebben**
+
+### 3.1 **Eén topic, één kolom**
+
+Elke topic heeft precies één status en één type, dus een topic verschijnt één keer op het bord. Door de aantallen in de kolomkoppen op te tellen, krijg je het aantal topics op het bord.
+
+### 3.2 **Niet gekoppelde velden**
+
+Als de topic board statussen of typen bevat die niet zijn gekoppeld aan een projectwaarde, verschijnt op de topicspagina een oranje waarschuwing over niet-gekoppelde velden. Het is raadzaam deze velden op te lossen voordat je vertrouwt op een status- of typebord, omdat een niet-gekoppelde waarde niet dezelfde waarde is als die waar hij op lijkt. _Vereiste toegang:_ Projectbeheerder
+
 # Statuswerkstroom - Documenten instellingen
 
 Dit is hoe het statuswerkstroommenu op de [pagina met documenten instellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen) er kan uitzien voor projecten die gedeelde herzieningen na 2 oktober 2025 hebben ingeschakeld. In nieuwe projecten is de statuswerkstroom standaard uitgeschakeld. Dit is hoe het statuswerkstroommenu er kan uitzien:
@@ -20129,7 +20404,7 @@ _Bewerking of verwijdering voorkomen_ Maak een PDF-export van een onderwerp om e
 
 # Tabelweergave in een topic board
 
-Klik op Tabelweergave (**4**) in de rechterbovenhoek van de tabel met topics op de [pagina met topics](https://support.catenda.com/nl/articles/4670271-pagina-topics). Standaard wordt de lijstweergave in de tabel weergegeven. De voorkeur voor tabelweergave van topics is een algemene voorkeur. Zodra de gewenste weergave is geselecteerd, worden tabellen met topics in elk topic board van elk project in die weergave voor de gebruiker weergegeven.
+Klik op Tabelweergave (**4**) rechtsboven in de topicstabel op de [Topics-pagina](https://support.catenda.com/nl/articles/4670271-pagina-topics). Het is een van de drie weergaven van de topicstabel, naast de lijstweergave en de kanbanweergave. Standaard wordt de lijstweergave in de tabel getoond. De voorkeur voor de weergave van de topicstabel is een algemene voorkeur. Zodra de voorkeursweergave is geselecteerd, worden topicstabellen in elk Topic board van elk project voor de gebruiker in die weergave getoond.
 
 ## 1. **Tabel met topics**
 
@@ -20209,15 +20484,15 @@ _Cursorverlaging_ U weet dat u op de juiste plaats beweegt wanneer uw cursor ver
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. Lijstweergave**
+## 5. **4. Weergaveknoppen**
 
-Wissel tussen [Lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) of Tabelweergave
+Schakel tussen [lijstweergave](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board), tabelweergave en kanbanweergave. Er zijn drie weergaveknoppen naast elkaar, en de actieve knop blijft gemarkeerd. De kanbanweergave toont de Topics als kaarten in meerdere smalle kolommen die elk onafhankelijk scrollen. Lees meer over [de kanbanweergave](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="De weergaveknoppen met de lijstweergave actief" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="De weergaveknoppen met de tabelweergave actief" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="De weergaveknoppen met de kanbanweergave actief" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. Compacte weergave**
 
-Compacte weergave kan nuttig zijn voor schermen met lagere resoluties
+Compactweergave werkt in de tabelweergave en in de kanbanweergave. Compactweergave kan handig zijn voor schermen met een lagere resolutie
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -20237,19 +20512,19 @@ De volgende pagina's kunnen als subpagina's op de topicpagina worden gevonden: D
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/nl/articles/9413644-bordenpagina) - Een overzicht van alle topic boards
+[Boards](https://support.catenda.com/nl/articles/9413644-bordenpagina) - Een overzicht van alle Topic boards
 
 ### 8.2 **Milestones**
 
-[Milestones](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke data in het project
+[Milestones](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke datums in het project
 
 ### 8.3 **Statistieken**
 
-[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige topic board
+[Statistics](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige Topic board
 
 ### 8.4 **Instellingen**
 
-Als u op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) klikt, wordt de instellingenpagina voor het huidige topic board geopend. _Vereiste toegang:_ Volledige toegang tot het topic board
+Klikken op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) opent de instellingenpagina voor het huidige Topic board. _Vereiste toegang:_ Volledige toegang tot het Topic board
 
 # Toegang met beperkte schermruimte
 
@@ -21458,6 +21733,72 @@ Samen met de keuzevakjes tellen getagde topics die zijn gesloten mee naar de voo
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tt9y4c9z/16-tagged-topic-in-post.png)
 
 Getagde topics hebben een aanklikbare koppeling die het getagde topic in het topicbord ervan opent.
+
+# Werken met de kanbanweergave
+
+> Selecteer één of meerdere Topics-kaarten, open een Topics in een nieuw tabblad en filter het bord op Labels rechtstreeks vanaf een kaart.
+
+Topickaarten in de kanbanweergave reageren op verschillende manieren op een klik, afhankelijk van waar op de kaart wordt geklikt. Het grootste deel van de kaart selecteert de Topics, terwijl de knop Open in nieuwe pagina en de Labels op een kaart elk een eigen actie hebben.
+
+Lees meer over [de kanbanweergave](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
+
+## 1. **Een kaart selecteren**
+
+Klik ergens op een topickaart om het topic erop te selecteren. Dit werkt op elk onderdeel van de kaart, behalve op de knop Open in nieuwe pagina en de Labels, die verderop worden beschreven. De geselecteerde kaart wordt groen gemarkeerd en de Topics wordt aan de rechterkant van het bord geopend om te bewerken. De acties voor geselecteerde items verschijnen dan bovenaan het bord, naast een teller van het aantal geselecteerde Topics, bijvoorbeeld 1 van 19 geselecteerd. Klik [hier](https://support.catenda.com/nl/articles/4670284-tabel-acties-onderwerpen) om meer te lezen over wat elk van deze acties doet.
+
+![Een geselecteerde Topics-kaart groen gemarkeerd, met een aanwijzer op de kaart en de Topics geopend voor bewerking aan de rechterkant van het bord](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/01-selecting-a-card.png)
+
+## 2. **Meerdere kaarten selecteren**
+
+Houd **Ctrl** ingedrukt en klik op andere kaarten om meerdere Topics tegelijk te selecteren. De teller naast de acties voor geselecteerde items toont hoeveel Topics er zijn geselecteerd.
+
+> **Let op:** In [tabellen op Catenda](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) selecteert het ingedrukt houden van **Shift** en klikken alle rijen tussen twee rijen. Bereikselectie met **Shift** is op dit moment niet beschikbaar in de kanbanweergave, dus elke kaart wordt met een eigen **Ctrl**-klik aan de selectie toegevoegd.
+
+## 3. **Een kaart naar een andere kolom verplaatsen**
+
+Een kaart kan naar een andere kolom worden verplaatst, waarbij de waarde verandert die de kolom vertegenwoordigt. Bij een bord met een Filters op Status sluit het verplaatsen van een kaart van Open naar Gesloten bijvoorbeeld het topic. Er zijn twee manieren om een kaart te verplaatsen.
+
+**Sleep de kaart** Klik op de kaart, houd de muisknop ingedrukt, sleep deze naar de andere kolom en laat los. Dit is de snelste manier wanneer de kolom in beeld is.
+
+![Een Topics-kaart die van de kolom Open naar de kolom Gesloten wordt gesleept](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/02-moving-a-card-to-another-column.png)
+
+**Gebruik de pijl op de kaart** De pijl verschijnt aan de rechterkant van een kaart, onder de knop Open in nieuwe pagina, wanneer de aanwijzer over de kaart staat. Klik erop en selecteer de kolom waarnaar de kaart moet worden verplaatst. Dit is de manier om te gebruiken wanneer de kolom buiten beeld is, bijvoorbeeld bij een bord met meer kolommen dan er op het scherm passen.
+
+Lees meer over [het verplaatsen van kaarten op een statusbord of typebord](https://support.catenda.com/nl/articles/18776380-status-en-typefilters-in-kanbanweergave).
+
+## 4. **Knop Open in nieuwe pagina**
+
+De knop Open in nieuwe pagina verschijnt in de rechterbovenhoek van een Topics-kaart wanneer de aanwijzer over de kaart staat. Klik erop om het topic in een nieuw browsertabblad te openen, terwijl het bord in het huidige tabblad open blijft.
+
+![Een Topics-kaart met de knop Open in nieuwe pagina in de rechterbovenhoek](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/03-open-in-new-tab-button.png)
+
+## 5. **Labels op een kaart**
+
+De Labels van een topic worden getoond in het uitgeklapte deel van de kaart, elk in een vak met een labelicoon in de kleur van dat label. Klik op de pijl onderaan een kaart om deze uit te klappen.
+
+![Een uitgeklapte Topics-kaart met het label Columns gemarkeerd](https://raw.githubusercontent.com/catenda/help-center/main/images/fk13zwgb/04-labels-on-a-card.png)
+
+Klik op een label om het aan de filterbalk bovenaan het bord toe te voegen. Het bord toont dan de Topics die dat label hebben. Klik op het kruisje op het label in de filterbalk om het weer uit het filter te verwijderen. Klik [hier](https://support.catenda.com/nl/articles/8370693-filteren-op-de-onderwerppagina) om meer te lezen over filteren op de Topics-pagina.
+
+## 6. **Subpagina's**
+
+De subpagina's van de Topics-pagina zijn te vinden in het linker navigatiemenu.
+
+### 6.1 **Borden**
+
+[Boards](https://support.catenda.com/nl/articles/9413644-bordenpagina) - Een overzicht van alle Topic boards
+
+### 6.2 **Mijlpalen**
+
+[Mijlpalen](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke datums in het project
+
+### 6.3 **Statistieken**
+
+[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige Topic board
+
+### 6.4 **Instellingen**
+
+Klik op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) om de instellingenpagina voor het huidige Topic board te openen. _Vereiste toegang:_ Volledige toegang tot het Topic board
 
 # Werkstroom Catenda Hub - Solibri
 
@@ -25011,7 +25352,7 @@ Gebruikers die toegang hebben tot Catenda Hub achter een firewall, proxy of ande
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Dit subdomein moet in de firewall worden toegestaan om de preview van documenten op de documentpreviewpagina weer te geven.
-    - `apps.catenda.com`<br>Dit subdomein moet in de firewall zijn toegestaan om het [Catenda app-platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md) te kunnen gebruiken, dat apps host die naast Catenda Hub werken.
+    - `apps.catenda.com`<br>Dit subdomein moet in de firewall zijn toegestaan om het [Catenda app-platform](https://support.catenda.com/nl/articles/18758224-catenda-appplatform) te kunnen gebruiken, dat apps host die naast Catenda Hub werken.
   - `*.*.catenda.com`
 
 We raden u aan deze nieuwe domeinnaam te gebruiken. U zou geen problemen moeten ondervinden met meer subdomeinen zoals `*.*.*.catenda.com`, maar als dat wel het geval is, kan het gemakkelijker zijn om alles van `catenda.com` toe te staan
@@ -25084,7 +25425,7 @@ Catenda Hub heeft verschillende manieren om projectgegevens te downloaden, besch
 
 ## 1. **Wat het is**
 
-Catenda Data Export bewaart een kopie van de documenten, modellen en Topics van een project in opslag die de organisatie beheert. Het draait op een schema of eenmalig, zonder dat iemand bestanden handmatig downloadt. Het wordt gebruikt in de eigen app op het [Catenda app-platform](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md).
+Catenda Data Export bewaart een kopie van de documenten, modellen en Topics van een project in opslag die de organisatie beheert. Het draait op een schema of eenmalig, zonder dat iemand bestanden handmatig downloadt. Het wordt gebruikt in de eigen app op het [Catenda app-platform](https://support.catenda.com/nl/articles/18758224-catenda-appplatform).
 
 ## 2. **Projecteigenaren en deelnemers**
 

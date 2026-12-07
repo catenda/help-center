@@ -150,6 +150,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Erweiterte Namenskonvention](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7936947-erweiterte-namenskonvention.md)
 - [Etiketten-Filter - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7854138-etiketten-filter-catenda-site.md)
 - [Etikettenseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670265-etikettenseite.md)
+- [Filter für Zuweisungen in der Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18776379-3r3pb1gp.md): Die beiden Kanban-Filter, die ein Board danach aufteilen, wer die Arbeit erledigt: eine Spalte pro Person oder eine Spalte pro Team.
 - [Filterung auf der Dokumentseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670283-filterung-auf-der-dokumentseite.md)
 - [Filterung auf der Genehmigungsseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12495060-filterung-auf-der-genehmigungsseite.md)
 - [Filterung auf der Genehmigungsseite - Erbschaft](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8551740-filterung-auf-der-genehmigungsseite-erbschaft.md)
@@ -158,6 +159,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Filterung auf der Sammlungsseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8999945-filterung-auf-der-sammlungsseite.md)
 - [Filterung auf der Seite „Themen“](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8370693-filterung-auf-der-themaseite.md)
 - [Formularseite - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/17601640-seite-formulare.md): Füllen Sie Formulare vor Ort in Catenda Mobile aus, eine Frage nach der anderen.
+- [Fälligkeits- und milestone-Filter in der Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18776381-v8vs0vhg.md): Die beiden zeitbasierten Kanban-Filter: Der eine gruppiert die Themen danach, wie bald sie fällig sind, der andere nach dem milestone, zu dem sie gehören.
 - [Genehmigung offen, veröffentlicht oder verworfen - Veraltet](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8349418-genehmigung-offen-veröffentlicht-oder-verworfen-veraltet.md)
 - [Genehmigungsanfrage-Dateiüberprüfung rechtes Menü](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12507519-genehmigungsanfrage-dateiüberprüfung-rechtes-menü.md)
 - [Genehmigungsanfrage-Dateiüberprüfung rechtes Menü - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12507914-genehmigungsanfrage-dateiüberprüfung-rechtes-menü-legacy.md)
@@ -169,9 +171,12 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [IFC Export Archicad-Handbuch](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670338-ifc-export-aus-archicad-eine-anleitung.md)
 - [Informationsbereich](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8238584-informationsbereich.md)
 - [Inspect-Menü](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670285-inspect-menü.md)
+- [Interaktion mit der Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18776384-fk13zwgb.md): Wählen Sie eine oder mehrere Themenkarten aus, öffnen Sie ein Thema in einem neuen Tab und filtern Sie das Board direkt über eine Karte nach einem Etikett.
+- [Kanban-Ansicht in einem Themen-Board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18776382-r31ps2f3.md): Die Themen eines Themen-Boards als Karten in Spalten anzeigen, wobei der Kanban-Filter festlegt, was jede Spalte darstellt.
 - [Klassifikationsbibliothek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670255-klassifikationsbibliothek.md)
 - [Kollisionsprüfung in Navisworks](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7120422-kollisionsprüfung-in-navisworks.md)
 - [Kostenlose IGN-Punktwolken (HD LiDAR) zu einem Projekt hinzufügen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12498975-bereichern-sie-ihre-projekte-mit-frei-zugänglichen-ign-punktwolken-hd-lidar.md)
+- [Label-Filter in Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18776383-n1w77vyp.md): Der einzige Kanban-Filter, bei dem ein Thema in mehr als einer Spalte erscheinen kann, weil ein Thema mehrere Etiketten haben kann.
 - [Laden Sie Ihre mobile App Catenda Site herunter 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6530821-laden-sie-ihre-mobile-app-catenda-site-herunter.md)
 - [Lesezeichen-Inhaltsseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8471481-lesezeichen-inhaltsseite.md)
 - [Lesezeichen-Seite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670281-lesezeichen-seite.md)
@@ -249,6 +254,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Stammordner-ACL](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670292-stammordner-acl.md)
 - [Standortseite - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/17601635-standortseite-catenda-mobile.md): Navigieren Sie durch Ihr Projekt nach Gebäude, Etage und Raum in Catenda Mobile.
 - [Statistikseite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7575491-statistikseite.md)
+- [Status- und Typfilter in der Kanban-Ansicht](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18776380-ga3c5x9x.md): Die beiden Kanban-Filter, die ein Board nach einem Feld unterteilen, das jedes Thema genau einmal besitzt.
 - [Status-Workflow - Dokumenteinstellungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12495583-status-workflow-dokumenteinstellungen.md)
 - [Status-Workflow – Dokumenteinstellungen – Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12310173-status-workflow-dokumenteinstellungen-legacy.md)
 - [Tabellenansicht in einem topic board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6941099-tabellenansicht-in-einem-topic-board.md)

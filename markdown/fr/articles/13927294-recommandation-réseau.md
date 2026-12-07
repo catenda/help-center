@@ -22,7 +22,7 @@ Les utilisateurs accédant à Catenda Hub derrière un pare-feu, un proxy ou un 
   - `catenda.com`
   - `*.catenda.com`
     - `webviewer.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour afficher l'aperçu des documents sur la page d'aperçu des documents.
-    - `apps.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour utiliser la [plateforme d'applications Catenda](https://github.com/catenda/help-center-ops/blob/article/catenda-app-platform/content/203-product-features/214-catenda-plugins-and-integrations/207-catenda-app-platform-applications/101-catenda-app-platform/EN_DRAFT_catenda-app-platform-4hx8vfem.md), qui héberge des applications fonctionnant avec Catenda Hub.
+    - `apps.catenda.com`<br>Ce sous-domaine doit être autorisé dans le pare-feu pour utiliser la [plateforme d'applications Catenda](https://support.catenda.com/fr/articles/18758224-plateforme-d-applications-catenda), qui héberge des applications fonctionnant avec Catenda Hub.
   - `*.*.catenda.com`
 
 Nous vous encourageons à utiliser ce nouveau nom de domaine. Vous ne devriez pas rencontrer de problèmes avec des sous-domaines supplémentaires comme `*.*.*.catenda.com`, mais si c'est le cas, il pourrait être plus facile d'autoriser tout depuis `catenda.com`

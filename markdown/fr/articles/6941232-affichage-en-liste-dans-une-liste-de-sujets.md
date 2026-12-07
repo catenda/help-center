@@ -1,6 +1,6 @@
 # Affichage en liste dans une liste de sujets
 
-L'affichage en liste dans le tableau des sujets sur la [page des sujets](https://support.catenda.com/fr/articles/4670271-page-sujets) est activé par défaut. Si l'affichage en tableau a été activé, l'affichage en liste peut être réactivé [vers le haut](https://support.catenda.com/fr/articles/4670271-page-sujets#h_6a5895256b) de la liste de sujets. L'affichage en liste dans le tableau des sujets de la page des sujets peut souvent être utile lorsque plusieurs personnes suivent ce qui se passe à l'écran. Bien que moins de sujets qu'en affichage en tableau soient affichés à la fois, les informations sont mieux espacées, ce qui rend la vue facile à comprendre en un coup d'œil, même pour quelqu'un qui n'a jamais vu une liste de sujets auparavant. Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire des informations générales sur les listes sur Catenda.
+La vue liste du tableau des sujets de la page [Sujets](https://support.catenda.com/fr/articles/4670271-page-sujets) de la Liste de sujets est activée par défaut. Si la vue tableau ou la vue kanban a été activée, la vue liste peut être réactivée [en haut](https://support.catenda.com/fr/articles/4670271-page-sujets#h_6a5895256b) de la Liste de sujets. Les trois boutons d'affichage sont placés côte à côte et celui qui est actif reste en surbrillance. La vue liste du tableau des sujets de la page Sujets peut souvent être utile lorsque plusieurs personnes suivent ce qui se passe à l'écran. Bien que moins de sujets que dans la vue tableau soient affichés à la fois, les informations sont plus espacées, ce qui rend la vue facile à comprendre d'un coup d'œil, même pour une personne qui n'a jamais vu de Liste de sujets auparavant. La vue liste affiche les sujets dans une seule colonne de cartes plus grandes, qui montrent également les images d'un sujet. La vue kanban répartit les mêmes sujets en plusieurs colonnes plus étroites qui défilent chacune indépendamment. Pour en savoir plus sur [la vue kanban](https://support.catenda.com/fr/articles/18776382-affichage-kanban-dans-une-liste-de-sujets). Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour lire des informations générales sur les listes dans Catenda.
 
 ## 1. **Trier la liste déroulante**
 
@@ -21,7 +21,7 @@ Dans l'affichage en liste d'une liste de sujets, il est possible de trier les su
 
 ### 2.1 **Contenu des lignes**
 
-**Ligne de sujet** L'ouverture du contenu d'une ligne de sujet ouvre la page du sujet correspondant. Cliquez [ici](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet) pour en savoir plus sur la page du sujet.
+**Ligne de sujet** L'ouverture du contenu d'une ligne de sujet ouvre la page de ce sujet. Cliquez [ici](https://support.catenda.com/fr/articles/8400566-en-tete-de-sujet-l-objet-d-un-sujet) pour en savoir plus sur la page du sujet.
 
 ### 2.2 **Cartes**
 
@@ -35,7 +35,7 @@ Titre Titre du sujet
 
 **Statuts** Le statut du sujet est affiché dans une boîte avec un cercle de couleur.
 
-**Étiquettes** Les [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) (tags) du sujet sont affichées dans des boîtes avec une icône d'étiquette.
+**Étiquettes** Les [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) (tags) des sujets sont affichées dans des cases avec une icône de tag.
 
 **Assigné à** Personne assignée au sujet.
 

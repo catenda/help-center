@@ -89,31 +89,43 @@ Sommige kolommen in de Topics-tabel zijn standaard ingeschakeld, terwijl anderen
 - Aantal documenten
 - Aangepaste velden - Standaard
 
-Klik [hier](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board) voor meer informatie over welke kolommen beschikbaar zijn op de Topics-pagina.
+Klik [hier](https://support.catenda.com/nl/articles/6941099-tabelweergave-in-een-topic-board) om meer te lezen over welke kolommen beschikbaar zijn op de Topics-pagina.
 
 ### 5.3 **Lijstweergave - Standaard**
 
 Een weergave die Topics weergeeft met een voorbeeld van de afbeeldingen in de opmerkingen.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
+![De weergaveknoppen met de lijstweergave actief](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/08-list-view-default.png)
 
 Dit is hoe een Topic board eruit ziet in de lijstweergave.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/09-list-view-default.png)
 
-Klik [hier](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) voor meer informatie over de lijstweergave in een Topic board. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor algemene informatie over lijsten op Catenda.
+Klik [hier](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) om meer te lezen over de lijstweergave in een Topic board. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om algemene informatie over lijsten op Catenda te lezen.
 
 ### 5.4 **Tabelweergave**
 
 Een tabel met Topics met alleen de meest noodzakelijke informatie.
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
+![De weergaveknoppen met de tabelweergave actief](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/10-table-view.png)
 
 Dit is hoe een Topic board eruit ziet in de tabelweergave.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/11-table-view.png)
 
-Hier kunt u veel Topics tegelijk zien. Door op informatie in het Topic venster te klikken, gaat u naar een subpagina met volledige informatie. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor algemene informatie over tabellen op Catenda.
+Hier ziet u veel Topics tegelijk. Door op informatie in het topicvenster te klikken, wordt u naar een subpagina met alle informatie geleid. Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) om algemene informatie over tabellen op Catenda te lezen.
+
+### 5.5 **Kanban-weergave**
+
+Een weergave die de Topics als kaarten in meerdere smalle kolommen toont, waarbij elke kolom afzonderlijk scrolt.
+
+![De weergaveknoppen met de kanban-weergave actief](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/12-kanban-view.png)
+
+Zo ziet een Topic board eruit in de kanban-weergave.
+
+![Een Topic board in kanban-weergave, met één kolom per Status en de knop voor kanban-weergave gemarkeerd](https://raw.githubusercontent.com/catenda/help-center/main/images/tk5dvyr2/13-kanban-view.png)
+
+Welke kolommen het board heeft, wordt bepaald door het kanban-filter, dat standaard op Status is ingesteld. Topics kunnen direct op het board worden geordend, gefilterd en bijgewerkt, waardoor deze weergave nuttig is voor taakbeheer en om de voortgang samen in een vergadering te volgen. Deze weergave is beschikbaar wanneer één Topic board is geopend, omdat deze de Topics van één Topic board tegelijk toont. Lees meer over [de kanban-weergave en het bijbehorende filter](https://support.catenda.com/nl/articles/18776382-kanban-weergave-in-een-topic-board).
 
 ## 6. **Subpagina's**
 
@@ -125,12 +137,12 @@ De subpagina's naar de Topics-pagina vindt u in het linkermenu van navigatie.
 
 ### 6.2 **Mijlpalen**
 
-[Mijlpalen](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke datums in het project
+[Mijlpalen](https://support.catenda.com/nl/articles/4670266-pagina-milestones) - Belangrijke data in het project
 
 ### 6.3 **Statistieken**
 
-[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Zie de statistieken van het huidige Topic board
+[Statistieken](https://support.catenda.com/nl/articles/7575491-statistiekenpagina) - Bekijk de statistieken van het huidige Topic board
 
 ### 6.4 **Instellingen**
 
-Klikken op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) opent de instellingenpagina voor het huidige Topic board. _Vereiste toegang:_ Volledige toegang tot het Topic board
+Door op de [instellingenpagina](https://support.catenda.com/nl/articles/4670277-pagina-instellingen-topic-board) te klikken, opent u de instellingenpagina voor het huidige Topic board. _Vereiste toegang:_ Volledige toegang tot het Topic board

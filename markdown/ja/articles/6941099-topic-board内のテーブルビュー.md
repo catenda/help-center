@@ -1,6 +1,6 @@
 # topic board内のテーブルビュー
 
-topics tableの右上にあるテーブルビュー(**4**)をクリックします。デフォルトでは、リストビューがテーブルに表示されます。topics tableビュー設定はグローバル設定です。好みのビューが選択されると、任意のプロジェクト内の任意のtopic board内のtopics tableがそのビューで表示されます。
+[トピックページ](https://support.catenda.com/ja/articles/4670271-トピックページ)のトピックテーブル右上にある「テーブルビュー」(**4**)をクリックします。リストビューやカンバンビューと並ぶ、トピックテーブルのビューのひとつです。デフォルトでは、テーブルにはリストビューが表示されます。トピックテーブルのビュー設定はグローバル設定です。好みのビューを選択すると、そのユーザーにとって、どのプロジェクトのどのトピックリストのトピックテーブルも、そのビューで表示されます。
 
 ## 1. **Topics table**
 
@@ -80,15 +80,15 @@ _カーソルの変更_ 適切な場所の上に移動するとカーソルが�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/07-column-width.png)
 
-## 5. **4. リストビュー**
+## 5. **4. ビューボタン**
 
-[リストビュー](https://support.catenda.com/ja/articles/6941232-トピックリストのリストビュー)またはテーブルビューを切り替えます
+[リストビュー](https://support.catenda.com/ja/articles/6941232-トピックリストのリストビュー)、テーブルビュー、カンバンビューを切り替えます。ビューボタンが並んでおり、現在アクティブなものはハイライト表示されます。カンバンビューでは、トピックが幅の狭い複数の列にカードとして表示され、各列は個別にスクロールします。[カンバンビューの詳細](https://support.catenda.com/ja/articles/18776382-トピックリストのカンバン表示)をご覧ください。
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/08-4-list-view.png)
+<img alt="リストビューがアクティブな状態のビューボタン" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-1d47aee9e199.png" width="207"/> <img alt="テーブルビューがアクティブな状態のビューボタン" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-12b43ca04dc7.png" width="175"/> <img alt="カンバンビューがアクティブな状態のビューボタン" src="https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/inline-ca646c8834fa.png" width="228"/>
 
 ## 6. **5. コンパクトビュー**
 
-コンパクトビューは、解像度の低い画面に便利です
+コンパクトビューは、テーブルビューとカンバンビューで利用できます。解像度の低い画面で便利です
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/a4h2jb40/09-5-compact-view.png)
 
@@ -108,16 +108,16 @@ topicsページのサブページとして見つけることができるペー�
 
 ### 8.1 **Boards**
 
-[Boards](https://support.catenda.com/ja/articles/9413644-ボードページ) - すべてのtopic boardの概要
+[ボード](https://support.catenda.com/ja/articles/9413644-ボードページ) - すべてのトピックリストの概要
 
 ### 8.2 **Milestones**
 
-[Milestones](https://support.catenda.com/ja/articles/4670266-マイルストーンページ) - プロジェクトの重要な日付
+[マイルストーン](https://support.catenda.com/ja/articles/4670266-マイルストーンページ) - プロジェクトの重要な日付
 
 ### 8.3 **Statistics**
 
-[Statistics](https://support.catenda.com/ja/articles/7575491-統計ページ) - 現在のtopic boardの統計を表示します
+[統計](https://support.catenda.com/ja/articles/7575491-統計ページ) - 現在のトピックリストの統計を表示
 
 ### 8.4 **Settings**
 
-[設定ページ](https://support.catenda.com/ja/articles/4670277-トピックリスト設定ページ)をクリックすると、現在のtopic boardの設定ページが開きます。_必要なアクセス:_topic boardへのフルアクセス
+[設定ページ](https://support.catenda.com/ja/articles/4670277-トピックリスト設定ページ)をクリックすると、現在のトピックリストの設定ページが開きます。_必要なアクセス権:_ トピックリストへのフルアクセス権限
