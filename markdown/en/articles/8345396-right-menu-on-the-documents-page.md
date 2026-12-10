@@ -30,7 +30,7 @@ If your document is part of any [collections](https://support.catenda.com/en/art
 
 ### 1.4 **Related documents, folders and URLs**
 
-Documents, folders and URLs that are linked to the folder are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents, folders and URLs that are linked to the folder are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 2. **One document**
 
@@ -38,7 +38,7 @@ This is what the right menu can look like when one document is selected:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-When you have one document selected information about the latest public revision in that document is displayed. See [here](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) for which information is available. This includes the [documents, folders and URLs that are linked to the document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#related-documents-folders-and-urls). When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+When you have one document selected information about the latest public revision in that document is displayed. See [here](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) for which information is available. This includes the [documents, folders and URLs that are linked to the document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#related-documents-folders-and-urls). When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 3. **Multiple folder(s) and/or document(s)**
 

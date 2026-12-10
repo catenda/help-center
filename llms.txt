@@ -197,6 +197,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Limit who can use the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706832-mvypnmta.md): How a Microsoft Entra ID administrator limits the Catenda SharePoint app to specific users and groups, and what the error AADSTS50105 on Publish to Catenda means.
 - [Linking a document to a topic](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670250-linking-a-document-to-a-topic.md)
 - [Linking documents to objects](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670297-linking-documents-to-objects.md)
+- [Linking documents, folders and URLs](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18957197-6skg1j78.md): From the right menu on the documents page, link a document or folder to other documents, folders and URLs, including items from Dropbox, SharePoint and the Links library.
 - [Links library](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670254-links-library.md)
 - [List View in a topic board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6941232-list-view-in-a-topic-board.md)
 - [Locations page - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17601635-locations-page-catenda-mobile.md): Navigate your project by building, floor and room in Catenda Mobile.

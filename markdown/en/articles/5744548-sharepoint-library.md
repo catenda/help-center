@@ -116,7 +116,7 @@ After opening up a document you will be able to see the topics menu. Here you wi
 
 ### 6.3 **Documents**
 
-SharePoint documents and folders can also be linked to documents and folders on the documents page. This is done from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+SharePoint documents and folders can also be linked to documents and folders on the documents page. This is done from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 7. **Permissions**
 

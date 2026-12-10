@@ -53,7 +53,7 @@ In the step overview the history of the validation submissions for members in ea
 
 ### 1.5 Related documents, folders and URLs
 
-Documents, folders and URLs that are linked to the document under review are shown in the right menu, in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. Links can be added while the document is part of an approval. A link points to the document itself, not to the revision in this approval, so it shows up in every approval that the document is part of. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents, folders and URLs that are linked to the document under review are shown in the right menu, in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. Links can be added while the document is part of an approval. A link points to the document itself, not to the revision in this approval, so it shows up in every approval that the document is part of. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 2. Markups tab
 

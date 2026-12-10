@@ -5539,7 +5539,7 @@ In the step overview the history of the validation submissions for members in ea
 
 ### 1.5 Related documents, folders and URLs
 
-Documents, folders and URLs that are linked to the document under review are shown in the right menu, in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. Links can be added while the document is part of an approval. A link points to the document itself, not to the revision in this approval, so it shows up in every approval that the document is part of. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents, folders and URLs that are linked to the document under review are shown in the right menu, in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. Links can be added while the document is part of an approval. A link points to the document itself, not to the revision in this approval, so it shows up in every approval that the document is part of. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 2. Markups tab
 
@@ -13302,7 +13302,7 @@ There are two ways to add a document to a topic.
 
 ![71E8048C-9DFD-4DCC-A482-62DC812E7D11.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/8gk0dtb1/02-intro.gif)
 
-Documents, folders and URLs can also be linked to documents and folders, in the same way. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents, folders and URLs can also be linked to documents and folders, in the same way. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 # Linking documents to objects
 
@@ -13314,13 +13314,69 @@ To link a document to an object. Open the 3D viewer and pick the object(s) you w
 
 ![652EA749-905C-460F-A1F2-596E434270A5.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/z8dy6159/01-link.gif)
 
+# Linking documents, folders and URLs
+
+> From the right menu on the documents page, link a document or folder to other documents, folders and URLs, including items from Dropbox, SharePoint and the Links library.
+
+Select a document or a folder on the documents page and open the [right menu on the documents page](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page). There you can link documents and folders from the Documents page, Dropbox or SharePoint libraries, and URLs from the [Links library](https://support.catenda.com/en/articles/4670254-links-library) to it. While reviewing a document in an approval, you can also link them to that document in the [right menu of the file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu).
+
+People working with a document or folder then find the related material right next to it, without having to search for it.
+
+Some examples of what this is useful for:
+
+- A first-floor architectural drawing linked to the structural, installation and drainage drawings for the same floor.
+- A drawing linked to the guidelines, requirements and models it has to follow, even when those are not being reviewed themselves.
+- A folder of drawings linked to the requirements document that applies to all of them.
+
+Linking works the same way as [linking documents, folders and URLs to a topic](https://support.catenda.com/en/articles/4670250-linking-a-document-to-a-topic).
+
+📽️ **[Tutorial video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+
+## 1. **Linking and unlinking**
+
+Select a document or a folder on the documents page and open the right menu. Linking works on one document or folder at a time. When several are selected, the Related documents menu is not shown in the right menu. What is linked to it is shown in a menu labelled Related documents, which also holds the linked folders and URLs. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. The options are the same as when linking documents, folders and URLs to a topic. You need at least read access to a document or folder to see what is linked to it, and at least write access to link and unlink. In the add dialog you can pick any document or folder that you have at least read access to. A document that has no published revision yet only shows up there if you also have the View shared revisions checkbox checked for it. Read more in [Operations on document library items](https://support.catenda.com/en/articles/15647394-operations-on-document-library-items).
+
+### 1.1 **Link an existing document, folder or URL**
+
+Link a document, folder or URL that is already in Catenda Hub. It can come from the Documents page, or from the Dropbox, SharePoint or Links library.
+
+### 1.2 **Upload and link a new document**
+
+Upload a new document from the file explorer on your computer. It is uploaded and linked in one step.
+
+### 1.3 **Unlink**
+
+Unlink a document, folder or URL to remove the link. The document, folder or URL itself is not removed.
+
+## 2. **How links behave**
+
+### 2.1 **Links go both ways**
+
+When a document or folder is linked to another document or folder, the link can be seen from both of them. There is no need to link them in both directions.
+
+### 2.2 **Links belong to the document, not a revision**
+
+When you link from the right menu while looking at a revision, the link is made to the document that the revision belongs to. It is exactly the same as selecting the document on the documents page and linking it there. The same goes for a document you link: the whole document is linked, not one of its revisions, so the link shows on every revision.
+
+### 2.3 **Only what you have access to is shown**
+
+Members only see linked documents, folders and URLs that they have access to. Anything linked that a member does not have access to is not shown to that member. If a member has access to a linked document or folder but not to a folder above it, that folder is shown as a question mark in its path.
+
+### 2.4 **Deleting and restoring**
+
+When a linked document is deleted, it is no longer shown in the Related documents menu. The links are kept, so when the document is restored its links are back, on both sides.
+
+## 3. **Links in approvals**
+
+Documents, folders and URLs can be linked to a document that is already part of an approval. A link points to the document itself, not to a specific revision of it in an approval. That means the link shows up in every approval that the document is part of.
+
 # Links library
 
 You will be able to find the links library in as the second library on the [libraries page](https://support.catenda.com/en/articles/8065645-libraries-page). Here you will be able to click on the star to the left to always show the links library in your left navigation menu in the project.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
 
-URLs in the links library can also be linked to documents and folders, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+URLs in the links library can also be linked to documents and folders, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 1. **Top buttons**
 
@@ -17369,7 +17425,7 @@ Click on unlink next to the document, folder or link to unlink it from the topic
 
 For the Documents, SharePoint and Dropbox libaries folders and documents can be linked. Click on the name of a folder to open the documents tabel on that folder in the library structure. Click on the icon of a document to open a preview of that document in a preview dialogue box on top of the topic without having to go to the document page of that document. Click on the name of a document to open the document preview page of the latest published revision of that document.
 
-Documents and folders can also be linked to other documents, folders and URLs, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents and folders can also be linked to other documents, folders and URLs, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 > **Note:** The only way to specify which revision should be previewed is by making a markup on that revision and saving it to the comment of the topic. when a markup from a topic is played the revision that that markup is on is loaded instead of the latest published revision.
 
@@ -17992,7 +18048,7 @@ Click [here](https://support.catenda.com/en/articles/8349340-approvals-page-lega
 
 ## 9. **Related documents, folders and URLs**
 
-Documents, folders and URLs that are linked to this document are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. A link belongs to the document, not to the revision you are looking at. It works exactly the same as selecting the document on the documents page and linking it there, and the link shows on every revision of the document. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents, folders and URLs that are linked to this document are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. A link belongs to the document, not to the revision you are looking at. It works exactly the same as selecting the document on the documents page and linking it there, and the link shows on every revision of the document. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 10. **Access control**
 
@@ -18246,7 +18302,7 @@ If your document is part of any [collections](https://support.catenda.com/en/art
 
 ### 1.4 **Related documents, folders and URLs**
 
-Documents, folders and URLs that are linked to the folder are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+Documents, folders and URLs that are linked to the folder are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 2. **One document**
 
@@ -18254,7 +18310,7 @@ This is what the right menu can look like when one document is selected:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-When you have one document selected information about the latest public revision in that document is displayed. See [here](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) for which information is available. This includes the [documents, folders and URLs that are linked to the document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#related-documents-folders-and-urls). When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+When you have one document selected information about the latest public revision in that document is displayed. See [here](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) for which information is available. This includes the [documents, folders and URLs that are linked to the document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#related-documents-folders-and-urls). When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 3. **Multiple folder(s) and/or document(s)**
 
@@ -18789,7 +18845,7 @@ After opening up a document you will be able to see the topics menu. Here you wi
 
 ### 6.3 **Documents**
 
-SharePoint documents and folders can also be linked to documents and folders on the documents page. This is done from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+SharePoint documents and folders can also be linked to documents and folders on the documents page. This is done from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 7. **Permissions**
 
@@ -21462,7 +21518,7 @@ You can find out what a topic is linked to in the [right panel](https://support.
 
 ### 2.3 **Linking documents, folders and URLs**
 
-**Manual** Open the right menu on the documents page for a document or a folder, or the right menu in the file review of an approval, and link other documents, folders and URLs to it. Links go both ways, so the link can be seen from both sides. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+**Manual** Open the right menu on the documents page for a document or a folder, or the right menu in the file review of an approval, and link other documents, folders and URLs to it. Links go both ways, so the link can be seen from both sides. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls).
 
 ## 3. **Linking objects**
 
