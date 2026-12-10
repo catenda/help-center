@@ -64,7 +64,7 @@ Après avoir sélectionné une ou plusieurs lignes, les actions sur l'élément 
 
 | Action                     | Fonction                                                                                                                       |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| [Télécharger](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_68ff63fb82)       | Télécharge le document sélectionné, ou un fichier ZIP lorsqu'un dossier ou plusieurs lignes sont sélectionnés. |
+| [Télécharger](https://support.catenda.com/fr/articles/4670258-telecharger-une-structure-de-dossier)       | Télécharge le document sélectionné, ou un fichier ZIP lorsqu'un dossier ou plusieurs lignes sont sélectionnés. |
 | [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_683a62ce15)          | Déplace les documents et dossiers sélectionnés vers un autre dossier.                                          |
 | [Créer un rapport](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_845e918313)  | Crée un rapport des documents sélectionnés sur les projets dont la page des rapports est activée.              |
 | [Lier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)              | Lie les documents sélectionnés aux objets sélectionnés dans la visionneuse 3D.                                 |

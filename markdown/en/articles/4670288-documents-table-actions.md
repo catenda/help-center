@@ -14,29 +14,11 @@ Which actions the menu shows depends on what is selected, your access to the sel
 
 ### 1.1 **Download**
 
-With the download action selected items and their contents can be downloaded by clicking on the download icon on top or by opening the action menu and clicking on the download action in the dropdown menu.
+The download action downloads the latest revision of each selected document. One document arrives as the file itself, and several documents or folders arrive as one zip file that keeps the folder structure. The names of the downloaded files follow the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#document-download-title-option) in the organization options. Read more about [downloading documents and folders](https://support.catenda.com/en/articles/4670258-downloading-documents-and-folders).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Receive a single document with one document row selected. Receive a zip file that contains the content of the selection when a folder row or multiple rows are selected. The names of the downloaded files can be affected by the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#h_5564d6602f). The project owner configures this option for their whole organization, so project members cannot request or change it themselves. _Access required:_ full access to your selected document(s) and/or folder(s)
-
-**Discovering documents** Once the download button is pressed a dialogue opens up towards the bottom left of the page. First the system will start discovering the different files in the download. This is what the preparing download dialogue can look like:
-
-![Preparing download zipping files](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
-
-At this point it is safe to move to a different page on Catenda. The files will start downloading to the local system as soon as the download is prepared. When multiple downloads are started at the same time they will be added to the same dialogue. It is even safe to completely power off your system and come back later when the download is prepared. It is always possible to download the prepared documents from the notification that is created when the download is prepared.
-
-_Zipping files_ As soon as the total amount of files has been discovered the amount of files listed in the dialogue. Draft or withdrawn revisions are not included in this number. Catenda will then start putting the files together in a zipped file that can be downloaded once it is prepared:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
-
-_Ready for download_ Once the zip file has finished preparing the file navigator of the system will open up. The navigator asks to save the zipped file somewhere on the local machine.
-
-![Preparing download files zipped](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
-
-When the zip has finished preparing a notification is sent that the zip download is ready. Click on the text in the notification that says "Click to download (...MB)" In order to download the document.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
+_Access required:_ read access to your selected document(s) and/or folder(s)
 
 ### 1.2 **Move**
 
@@ -44,7 +26,7 @@ With the move action you will be able to move your documents to another location
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-After pressing the move button you will get a window that asks you where you want to move the document(s) and/or folder(s) to. _Access required:_ full access to your selected document(s) and/or folder(s) and write access to the location you are moving to.
+After pressing the move button you will get a window that asks you where you want to move the document(s) and/or folder(s) to. Read more about [moving a document, and what moves with it](https://support.catenda.com/en/articles/4670251-moving-a-document). _Access required:_ full access to your selected document(s) and/or folder(s) and write access to the location you are moving to.
 
 ### 1.3 **Link and unlink**
 

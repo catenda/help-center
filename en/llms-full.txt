@@ -749,7 +749,7 @@ Click the "Continue" button to be taken to the [projects page](https://support.c
 
 The document download title option decides which file name a downloaded file gets. You can let the file keep its [revision name](https://support.catenda.com/en/articles/8466850-columns-on-the-documents-page#h_01e7f2d654), or you can use the name of the document in Catenda. This can be useful in combination with the naming convention, and for overwriting documents that have the same name instead of with a different revision number every time.
 
-The option is one of the defaults for new projects. When the organization changes it, the change only applies to projects created afterwards. Existing projects keep the setting they already have.
+The option is one of the defaults for new projects. Catenda support usually changes the option for every project the organization owns, the existing projects as well as new ones. That keeps downloads named the same way in all of them. A change can also apply only to the existing projects, or only to projects created afterwards.
 
 ## 1. **Options**
 
@@ -10495,7 +10495,7 @@ After selecting one or more rows, the selected item actions appear towards the t
 
 | Action | What it does |
 |---|---|
-| [Download](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_68ff63fb82) | Downloads the selected document, or a zip file when a folder or several rows are selected. |
+| [Download](https://support.catenda.com/en/articles/4670258-downloading-documents-and-folders) | Downloads the selected document, or a zip file when a folder or several rows are selected. |
 | [Move](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_683a62ce15) | Moves the selected documents and folders to another folder. |
 | [Create report](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_845e918313) | Creates a report of the selected documents on projects with the reports page enabled. |
 | [Link](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b) | Links the selected documents to the objects selected in the 3D viewer. |
@@ -10673,18 +10673,6 @@ When the final approval has not been given yet this column will say 'upcoming' A
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/svn39yd6/05-final-approval.png)
 
-# Download a folder structure
-
-You can download folders and its content on the documents page.
-
-Go to documents and use the check boxes on the left hand side to choose which folders to download.
-
-When a folder is checked, a new window on the right hand side of the page will appear, press download.
-
-A zipped file of the folder structure and files will be downloaded.
-
-![Snag_27e0945c.png](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
-
 # Download your mobile app Catenda Site 📲
 
 > **Note:** The install file for the application can be found in [this article](https://support.catenda.com/en/articles/8396532-catenda-plugins-integrations). If Google Play reports that Catenda Site is not available for your device, see [Catenda Site - Troubleshooting](https://support.catenda.com/en/articles/11926914-catenda-site-troubleshooting#not-available-for-your-device-in-google-play).
@@ -10786,6 +10774,68 @@ After signing in, the projects page opens. The article about the [projects page]
 While the permission screen is shown, the phone may offer to save the sign-in information. **Remember** lets the phone fill in the email address and password next time, and **Never** does not save them.
 
 ![The permission screen with the phone asking to save sign-in information](https://raw.githubusercontent.com/catenda/help-center/main/images/nxat4mfq/04-save-sign-in-information.jpg)
+
+# Downloading documents and folders
+
+> Export documents and folders from Catenda. A download holds the latest revision of each document, as the file itself or in one zip file that keeps the folder structure.
+
+The **Download** action is one of the [selected item actions](https://support.catenda.com/en/articles/4670288-selected-item-actions#download) on the documents page. It downloads the latest revision of each selected document, as the file itself or in one zip file. A zip file keeps the folder structure, with every subfolder and document in its place.
+
+1. Open **Documents**.
+1. Select the rows to download with the checkboxes on the left of the table. Read more about [selecting rows](https://support.catenda.com/en/articles/11748020-tables-on-catenda#selected-item-actions).
+1. Click the download icon above the table, or **Download** in the action menu.
+
+_Access required:_ read access to the selected documents and folders
+
+![Documents opened, a folder selected with its checkbox, and Download in the action menu above the table](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
+
+What the download contains depends on what is selected.
+
+**A single document** The file of its latest revision, without a zip file.
+
+**More than one document** A zip file with the latest revision of each document.
+
+**One or more folders** A zip file with the folders and all of their subfolders, holding the latest revision of every document.
+
+## 1. **File names in the download**
+
+A downloaded file keeps its revision name, which is the default. It gets the name of the document in Catenda instead when the organization that owns the project has chosen that in the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#document-download-title-option).
+
+## 2. **Preparing the download**
+
+Catenda prepares a zip file before it downloads. A dialog at the bottom left of the page shows the progress.
+
+![The Preparing download dialog while Catenda finds the files](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/02-preparing-the-download.png)
+
+While the download is being prepared, it is safe to go to another page in Catenda. It is even safe to switch off the computer and come back later. Downloads started at the same time are added to the same dialog.
+
+### 2.1 **Zipping files**
+
+Once all files are found, the dialog shows how many files the download holds. Draft and withdrawn revisions are left out of this number. Catenda then puts the files together in one zip file.
+
+![The Preparing download dialog while the files are zipped](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/03-zipping-files.png)
+
+### 2.2 **Ready for download**
+
+When the zip file is ready, the computer's save dialog opens to store it.
+
+![The Preparing download dialog once the files are zipped](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/04-ready-for-download.png)
+
+Catenda also sends a notification when the zip file is ready. Click **Click to download** in the notification to download the zip file at any later time.
+
+![The notification that the zip download is ready, with Click to download](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/05-ready-for-download.png)
+
+## 3. **Copying a folder with its subfolders**
+
+To have the same folder structure in another folder or another project, download the folder first. Then open the destination and upload the zip file there with [Upload zip](https://support.catenda.com/en/articles/7945410-upload-a-zip-file-structure#copying-a-folder-structure). Catenda creates the folders, subfolders and documents again in the new location.
+
+## 4. **Changing the file names**
+
+The document download title option is one of the defaults for new projects in the [organization options](https://support.catenda.com/en/articles/8224886-organization-options#document-download-title-option). Catenda support sets it on request of the organization that owns the project. The organization's contact person with Catenda decides on that request for the whole organization.
+
+A project member who would like a different setting, including a member invited from another organization, asks a project administrator. The project administrator passes the wish on to the organization's contact person with Catenda.
+
+Catenda support usually changes the option for every project the organization owns, the existing projects as well as new ones. That keeps downloads named the same way in all of them. A change can also apply only to the existing projects, or only to projects created afterwards.
 
 # Draft approval request page
 
@@ -14462,6 +14512,10 @@ _Access required:_ Creating and deleting models in project settings and write ac
 
 # Moving a document
 
+> Move a document to another folder with its revisions, comments, links and approvals. Copying a document means downloading it and uploading it in the other folder.
+
+The **Move** action is one of the [selected item actions](https://support.catenda.com/en/articles/4670288-selected-item-actions#move) on the documents page. It takes a document to another folder with its revisions, comments and links. The history of who uploaded each revision and when, and the approvals on those revisions, go with it too. The document keeps its own access settings in the new folder.
+
 ## 1. How to move a document
 
 1. Select the document using the checkboxes to the left of the document
@@ -14475,6 +14529,12 @@ _Access required:_ Creating and deleting models in project settings and write ac
 To move a document you need full access to the folder, not just write access.
 
 ![8A5AADBB-8C11-43B0-9F86-A6D53EA19D32.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/zbj2n73j/01-access-for-moving-documents.gif)
+
+## 2. Copying a document to another folder
+
+To have the same file in a second folder, download the document and upload the file in that folder. The upload creates a new document, with a revision history of its own that starts at that upload.
+
+Keeping one document is the recommended way to work. Two copies are two separate documents, each with its own latest revision. A new revision uploaded to one copy reaches only that copy, so the other one stays on the older version. To have the document at hand wherever it is needed, [link it to the other documents or folders](https://support.catenda.com/en/articles/18957197-linking-documents-folders-and-urls) instead. Every link leads to the one document and its latest revision.
 
 # Naming conventions page
 
@@ -15850,7 +15910,7 @@ In order for the image to properly show up, Catenda has to have access the link 
 
 > **Note:** \+ The image can be added to a description \+ The image can be mixed with text so you can have text both before, and after the image in the same comments or description. \+ Images like these can be combined with tables and lists. For example you could add a checkmark image in the middle of a sentence/table instead of the formatting checkbox which only works at the beginning of a sentence \- You cannot guarantee that the link to the image stays available in the future.
 
-_Getting a Catenda image document link_ If you right click the [download action button after selecting a document](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_68ff63fb82) or right click the [download latest revision action button after having opened a document](https://support.catenda.com/en/articles/9323521-document-revision-actions) you can copy the download link of the document. If you use this link in your topic like above, you will be able to use Catenda documents in topics.
+_Getting a Catenda image document link_ If you right click the [download action button after selecting a document](https://support.catenda.com/en/articles/4670258-downloading-documents-and-folders) or right click the [download latest revision action button after having opened a document](https://support.catenda.com/en/articles/9323521-document-revision-actions) you can copy the download link of the document. If you use this link in your topic like above, you will be able to use Catenda documents in topics.
 
 > **Note:** \+ If you add a link to a Catenda image document you can add images that only show on Catenda and are not available in other platforms that the topic may be exchanged with. \+ By adding links to a Catenda image document only people with access to the document will see the image. \- If you add a link to a Catenda image document it will not be visible in other platforms that the topic may have been synchronized with and to people that do not have access to the document.
 
@@ -18603,29 +18663,11 @@ Which actions the menu shows depends on what is selected, your access to the sel
 
 ### 1.1 **Download**
 
-With the download action selected items and their contents can be downloaded by clicking on the download icon on top or by opening the action menu and clicking on the download action in the dropdown menu.
+The download action downloads the latest revision of each selected document. One document arrives as the file itself, and several documents or folders arrive as one zip file that keeps the folder structure. The names of the downloaded files follow the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#document-download-title-option) in the organization options. Read more about [downloading documents and folders](https://support.catenda.com/en/articles/4670258-downloading-documents-and-folders).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Receive a single document with one document row selected. Receive a zip file that contains the content of the selection when a folder row or multiple rows are selected. The names of the downloaded files can be affected by the [document download title option](https://support.catenda.com/en/articles/8224886-organization-options#h_5564d6602f). The project owner configures this option for their whole organization, so project members cannot request or change it themselves. _Access required:_ full access to your selected document(s) and/or folder(s)
-
-**Discovering documents** Once the download button is pressed a dialogue opens up towards the bottom left of the page. First the system will start discovering the different files in the download. This is what the preparing download dialogue can look like:
-
-![Preparing download zipping files](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
-
-At this point it is safe to move to a different page on Catenda. The files will start downloading to the local system as soon as the download is prepared. When multiple downloads are started at the same time they will be added to the same dialogue. It is even safe to completely power off your system and come back later when the download is prepared. It is always possible to download the prepared documents from the notification that is created when the download is prepared.
-
-_Zipping files_ As soon as the total amount of files has been discovered the amount of files listed in the dialogue. Draft or withdrawn revisions are not included in this number. Catenda will then start putting the files together in a zipped file that can be downloaded once it is prepared:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
-
-_Ready for download_ Once the zip file has finished preparing the file navigator of the system will open up. The navigator asks to save the zipped file somewhere on the local machine.
-
-![Preparing download files zipped](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
-
-When the zip has finished preparing a notification is sent that the zip download is ready. Click on the text in the notification that says "Click to download (...MB)" In order to download the document.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
+_Access required:_ read access to your selected document(s) and/or folder(s)
 
 ### 1.2 **Move**
 
@@ -18633,7 +18675,7 @@ With the move action you will be able to move your documents to another location
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-After pressing the move button you will get a window that asks you where you want to move the document(s) and/or folder(s) to. _Access required:_ full access to your selected document(s) and/or folder(s) and write access to the location you are moving to.
+After pressing the move button you will get a window that asks you where you want to move the document(s) and/or folder(s) to. Read more about [moving a document, and what moves with it](https://support.catenda.com/en/articles/4670251-moving-a-document). _Access required:_ full access to your selected document(s) and/or folder(s) and write access to the location you are moving to.
 
 ### 1.3 **Link and unlink**
 
@@ -21570,13 +21612,19 @@ To unlink an object click the unlink button as indicated in the bottom image.
 
 # Upload a zip / file structure
 
-Compared to uploading a regular zip file, the upload a zip function will unpack a zip. This way you can import a file structure into the [documents page](https://support.catenda.com/en/articles/8204673-documents-page#h_28610e1d21) without having to manually make folders.
+> Import a whole folder structure in one go by uploading a zip file. A structure prepared once, on a computer or downloaded from Catenda, can be created again in every new project.
 
-The Upload zip function can be found in the action menu to the right of the green + button on the top right of the documents page.
+Upload zip creates a whole folder structure in one go from a zip file. A structure prepared once can be created again in every new project or folder. Upload zip is in the action menu to the right of the green + button on the [documents page](https://support.catenda.com/en/articles/8204673-documents-page).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/01-intro.png)
 
-## 1. **Selecting a zip file**
+Catenda unpacks the zip file and recreates its folders, subfolders and documents in the folder that is open.
+
+## 1. **Preparing a zip file**
+
+A zip file for Upload zip can be made on a computer by zipping the folders, with every subfolder and document in place. A structure that is already set up in Catenda can also be downloaded as a zip file, as described in [Copying a folder structure](#copying-a-folder-structure). The same zip file can be uploaded as often as needed, so every new project starts with the same folder structure.
+
+## 2. **Selecting a zip file**
 
 After clicking the Upload zip menu item, the following dialogue will open up:
 
@@ -21592,15 +21640,15 @@ After successfully selecting a zip file on your local system you should see the 
 
 If you did not enter a folder in the document section, it will say that the contents will be extracted to the Root folder. This means that you will see the contents right when you enter the documents section. It is also possible to navigate to a folder in Catenda and upload your zip there if you want the file structure to appear there.
 
-## 2. **Upload configuration**
+## 3. **Upload configuration**
 
 Settings can be configured for elements with names in the zip file already exist at the location the zip extraction attempts to place them in the Catenda project.
 
-### 2.1 **Folders**
+### 3.1 **Folders**
 
 New folders will only be created if a folder with that name does not exist at the location that the zip is trying to extract a folder to yet. Any elements within folder where a folder with that same name already exists will be placed in the existing folder with that same name in the Catenda project.
 
-### 2.2 **Documents**
+### 3.2 **Documents**
 
 Different behaviors can be configured for how the extraction of the zip file behaves when a document with the same name as the file in the zip file already exists at the same location as where the zip file is trying to extact it to in the Catenda project.
 
@@ -21610,7 +21658,7 @@ Different behaviors can be configured for how the extraction of the zip file beh
 
 **Skip and continue** If a document with the same name exists in the same location as the zip attempts to extract a file to, the file will be skipped and no new revision will be created in the document.
 
-### 2.3 **Apply status**
+### 3.3 **Apply status**
 
 If the status workflow has been enabled in your project, you will be able to configure what the status of new documents will be. If you chose the create new revision option, the status of documents that receive new revision will automatically be changed.
 
@@ -21618,7 +21666,7 @@ If the status workflow has been enabled in your project, you will be able to con
 
 It is only possible to choose between shared revision statuses. After upload the shared revisions can be found in the workspace tab and can later be published.
 
-## 3. **Uploading**
+## 4. **Uploading**
 
 After clicking on upload zip your zip will start uploading
 
@@ -21628,7 +21676,7 @@ You can continue working with Catenda on another tab while you wait for the uplo
 
 **Access required:** Write access to each of the locations where folders and documents will be created Write access to documents revisions will be added to.
 
-## 4. **Extracting**
+## 5. **Extracting**
 
 After your zip has uploaded Catenda will start extracting your zip. During the extraction, you will see the following menu on the bottom left:
 
@@ -21636,7 +21684,7 @@ After your zip has uploaded Catenda will start extracting your zip. During the e
 
 You can keep this menu open while browsing Catenda, or close it if you want. You could even close the browser completely during the extaction process. The zip will continue extracting in the background. If you used Catenda in a different tab while the zip is extracting, you will see the folders, documents and revisions start to appear in the location you extracted to by refreshing the page.
 
-### 4.1 **Extraction completed**
+### 5.1 **Extraction completed**
 
 When the zip is done extracting it will say completed in the dialogue.
 
@@ -21644,19 +21692,25 @@ When the zip is done extracting it will say completed in the dialogue.
 
 Click on view details to see which files were extracted. You will later be able to find these details in "My zip uploads" as explained below. Refresh the page to see all the files that have been uploaded.
 
-### 4.2 **Zip import completed notification**
+### 5.2 **Zip import completed notification**
 
 If you have closed the dialogue, the browser or refreshed the page, you will no longer see the dialogue. You will also get a notification that you zip extraction has completed. This way you will know when your zip upload is completed, even if you no longer see the extraction dialogue.
 
-## 5. **Bypassing the file size limit**
+## 6. **Copying a folder structure**
+
+Upload zip also copies a folder structure that is already in Catenda to another folder or another project. First [download the folder](https://support.catenda.com/en/articles/4670258-downloading-documents-and-folders): it arrives as a zip file with all of its subfolders and documents. Then open the destination and upload that zip file with Upload zip. Catenda creates the folders and documents again in the new location. Where a folder or document with the same name is already there, the [upload configuration](#upload-configuration) decides what happens.
+
+Each copied document starts a revision history of its own in the new location.
+
+## 7. **Bypassing the file size limit**
 
 Uploading a zip will let you upload files that are larger than 7gb as the zip compresses the file.
 
-## 6. **My zip uploads**
+## 8. **My zip uploads**
 
 The option under the zip upload in the action menu will let you see an overview of your previous zip uploads. This is what zip imports with the different possible statuses can look like:
 
-### 6.1 **Extracting**
+### 8.1 **Extracting**
 
 While the zip is extracting the extracted files start to appear as rows in the documents table.
 
@@ -21666,7 +21720,7 @@ While the zip is extracting the extracted files start to appear as rows in the d
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/11-extracting.png)
 
-### 6.2 **Zip import page**
+### 8.2 **Zip import page**
 
 Click on a zip import to see more information about the import process. This is what the zip import page of a completed zip import can look like:
 
@@ -21676,7 +21730,7 @@ This is what right menu of the zip import page of a completed zip import can loo
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/13-zip-import-page.png)
 
-## 7. **Desktop connector**
+## 9. **Desktop connector**
 
 With the [Catenda Desktop Connector](https://support.catenda.com/en/articles/8358861-catenda-desktop-connector) you can automatically, periodically, upload the latest versions of documents from your local system to Catenda Hub. The Desktop Connector is both faster at doing so than the regular upload process and minimizes the risk of failure as it uploads documents file-by-file instead of in one big drag and drop or zip upload batch.
 

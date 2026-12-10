@@ -64,7 +64,7 @@ After selecting one or more rows, the selected item actions appear towards the t
 
 | Action | What it does |
 |---|---|
-| [Download](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_68ff63fb82) | Downloads the selected document, or a zip file when a folder or several rows are selected. |
+| [Download](https://support.catenda.com/en/articles/4670258-downloading-documents-and-folders) | Downloads the selected document, or a zip file when a folder or several rows are selected. |
 | [Move](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_683a62ce15) | Moves the selected documents and folders to another folder. |
 | [Create report](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_845e918313) | Creates a report of the selected documents on projects with the reports page enabled. |
 | [Link](https://support.catenda.com/en/articles/4670288-selected-item-actions#h_d33bc8042b) | Links the selected documents to the objects selected in the 3D viewer. |

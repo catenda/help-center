@@ -4341,7 +4341,7 @@ Met de downloadactie kunnen geselecteerde items en hun inhoud worden gedownload 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Je ontvangt één document wanneer één documentrij is geselecteerd. Je ontvangt een zipbestand met de inhoud van de selectie wanneer een maprij of meerdere rijen zijn geselecteerd. De namen van de gedownloade bestanden kunnen worden beïnvloed door de [optie documenttitel voor download](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze zelf niet aanvragen of wijzigen. _Vereiste toegang:_ volledige toegang tot je geselecteerde document(en) en/of map(pen)
+Je ontvangt één document wanneer één documentrij is geselecteerd. Je ontvangt een zipbestand met de inhoud van de selectie wanneer een maprij of meerdere rijen zijn geselecteerd. De namen van de gedownloade bestanden kunnen worden beïnvloed door de [optie documenttitel voor download](https://support.catenda.com/nl/articles/8224886-organisatieopties#document-download-title-option). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze zelf niet aanvragen of wijzigen. _Vereiste toegang:_ volledige toegang tot je geselecteerde document(en) en/of map(pen)
 
 **Documenten ontdekken** Zodra de downloadknop is ingedrukt, wordt een dialoog geopend in de linkeronderhoek van de pagina. Eerst zal het systeem beginnen de verschillende bestanden in de download te ontdekken. Dit is hoe de dialoog voor downloadvoorbereiding eruit kan zien:
 
@@ -7387,7 +7387,7 @@ Nadat u een of meer rijen heeft geselecteerd, verschijnen de acties voor geselec
 
 | Actie                      | Wat het doet                                                                                                                     |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Downloaden](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_68ff63fb82)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
+| [Downloaden](https://support.catenda.com/nl/articles/4670258-een-mapstructuur-downloaden)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
 | [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)       | Verplaatst de geselecteerde documenten en mappen naar een andere map.                                            |
 | [Rapport maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_845e918313)     | Maakt een rapport van de geselecteerde documenten op projecten met ingeschakelde rapportagepagina.               |
 | [Koppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)          | Koppelt de geselecteerde documenten aan de objecten die zijn geselecteerd in de <b>3</b>D Viewer.                |
@@ -8889,7 +8889,7 @@ U kunt het/de commentaar(en) van een topic dat u al heeft becommentarieerd bewer
 
 # Een zip / bestandsstructuur uploaden
 
-In vergelijking met het uploaden van een regulier zipbestand, zal de functie een zip uploaden en uitpakken. Op deze manier kunt u een bestandsstructuur in de [Documenten pagina](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_28610e1d21) importeren zonder handmatig mappen te hoeven maken.
+In vergelijking met het uploaden van een regulier zipbestand, zal de functie een zip uploaden en uitpakken. Op deze manier kunt u een bestandsstructuur in de [Documenten pagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) importeren zonder handmatig mappen te hoeven maken.
 
 De functie voor het uploaden van een zip bestand is te vinden in het actiemenu aan de rechterkant van de groene + knop in de rechterbovenhoek van de Documenten pagina.
 
@@ -21520,7 +21520,7 @@ Om ervoor te zorgen dat de afbeelding correct wordt weergegeven, moet Catenda to
 
 > **Opmerking:** \+ De afbeelding kan aan een beschrijving worden toegevoegd \+ De afbeelding kan met tekst worden gemengd zodat u tekst zowel voor als na de afbeelding in dezelfde opmerkingen of beschrijving kunt hebben. \+ Afbeeldingen kunnen met tabellen en lijsten worden gecombineerd. U kunt bijvoorbeeld een vinkje in het midden van een zin/tabel toevoegen in plaats van het opmaakkeuzevakje, dat alleen aan het begin van een zin werkt \- U kunt niet garanderen dat de koppeling naar de afbeelding in de toekomst beschikbaar blijft.
 
-_Een Catenda-afbeeldingsdocumentkoppeling ophalen_ Als u met de rechtermuisknop op de [downloadactieknop klikt nadat u een document hebt geselecteerd](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_68ff63fb82) of met de rechtermuisknop op de [downloadactie voor de nieuwste versie klikt nadat u een document hebt geopend](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision), kunt u de downloadkoppeling van het document kopiëren. Als u deze koppeling in uw topic gebruikt zoals hierboven, kunt u Catenda-documenten in topics gebruiken.
+_Een Catenda-afbeeldingsdocumentkoppeling ophalen_ Als u met de rechtermuisknop op de [downloadactieknop klikt nadat u een document hebt geselecteerd](https://support.catenda.com/nl/articles/4670258-een-mapstructuur-downloaden) of met de rechtermuisknop op de [downloadactie voor de nieuwste versie klikt nadat u een document hebt geopend](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision), kunt u de downloadkoppeling van het document kopiëren. Als u deze koppeling in uw topic gebruikt zoals hierboven, kunt u Catenda-documenten in topics gebruiken.
 
 > **Opmerking:** \+ Als u een koppeling naar een Catenda-afbeeldingsdocument toevoegt, kunt u afbeeldingen toevoegen die alleen in Catenda worden weergegeven en niet beschikbaar zijn op andere platforms waar het topic mee kan worden uitgewisseld. \+ Door koppelingen naar een Catenda-afbeeldingsdocument toe te voegen, zien alleen mensen met toegang tot het document de afbeelding. \- Als u een koppeling naar een Catenda-afbeeldingsdocument toevoegt, is het niet zichtbaar op andere platforms waarmee het topic is gesynchroniseerd en voor mensen die geen toegang tot het document hebben.
 

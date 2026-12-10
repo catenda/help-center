@@ -1,6 +1,6 @@
 # Télécharger un fichier zip / structure de fichiers
 
-Comparé à la télécharge d'un fichier zip standard, la fonction de télécharge de fichier zip va décompresser un fichier zip. De cette façon, vous pouvez importer une structure de fichiers dans la [page Documents](https://support.catenda.com/fr/articles/8204673-page-documents#h_28610e1d21) sans avoir à créer manuellement des dossiers.
+Comparé à la télécharge d'un fichier zip standard, la fonction de télécharge de fichier zip va décompresser un fichier zip. De cette façon, vous pouvez importer une structure de fichiers dans la [page Documents](https://support.catenda.com/fr/articles/8204673-page-documents) sans avoir à créer manuellement des dossiers.
 
 La fonction Télécharger un fichier zip se trouve dans le menu d'action à droite du bouton vert + en haut à droite de la page Documents.
 

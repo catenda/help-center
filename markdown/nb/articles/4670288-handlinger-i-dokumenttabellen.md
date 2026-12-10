@@ -14,7 +14,7 @@ Med Last ned-handlingen kan valgte elementer og deres innhold lastes ned ved å 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Du laster ned et enkelt dokument når én dokumentrad er valgt. Du laster ned en zip-fil som inneholder innholdet i utvalget når en mapperad eller flere rader er valgt. Navnene på de nedlastede filene kan påvirkes av alternativet [dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan verken be om eller endre det selv. _Tilgang kreves:_ full tilgang til valgte dokument(er) og/eller mappe(r)
+Du laster ned et enkelt dokument når én dokumentrad er valgt. Du laster ned en zip-fil som inneholder innholdet i utvalget når en mapperad eller flere rader er valgt. Navnene på de nedlastede filene kan påvirkes av alternativet [dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#document-download-title-option). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan verken be om eller endre det selv. _Tilgang kreves:_ full tilgang til valgte dokument(er) og/eller mappe(r)
 
 _Oppdage dokumenter_ Når du trykker på Last ned-knappen, åpnes en dialogboks nedover til venstre på siden. Først vil systemet begynne å oppdage de ulike filene for nedlasting. Slik kan dialogboksen for Klargjør nedlasting se ut:
 

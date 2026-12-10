@@ -64,7 +64,7 @@ Etter at en eller flere rader er valgt, vises handlingene for valgte elementer �
 
 | Handling                 | Hva den gjør                                                                                                |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------- |
-| [Last ned](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_68ff63fb82)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
+| [Last ned](https://support.catenda.com/nb/articles/4670258-last-ned-en-mappestruktur)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
 | [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
 | [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
 | [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |

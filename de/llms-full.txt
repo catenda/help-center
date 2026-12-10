@@ -7236,7 +7236,7 @@ Nach der Auswahl einer oder mehrerer Zeilen erscheinen die Aktionen für ausgew�
 
 | Aktion                        | Funktion                                                                                                                         |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Herunterladen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_68ff63fb82)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
+| [Herunterladen](https://support.catenda.com/de/articles/4670258-eine-ordnerstruktur-herunterladen)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
 | [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
 | [Bericht erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
 | [Verknüpfen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
@@ -7508,7 +7508,7 @@ Mit der Aktion "Herunterladen" können ausgewählte Elemente und deren Inhalte h
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Bei Auswahl einer einzelnen Dokumentzeile wird ein einzelnes Dokument heruntergeladen. Bei Auswahl einer Ordnerzeile oder mehrerer Zeilen wird eine ZIP-Datei mit dem Inhalt der Auswahl heruntergeladen. Die Namen der heruntergeladenen Dateien können durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. _Erforderlicher Zugriff:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner
+Bei Auswahl einer einzelnen Dokumentzeile wird ein einzelnes Dokument heruntergeladen. Bei Auswahl einer Ordnerzeile oder mehrerer Zeilen wird eine ZIP-Datei mit dem Inhalt der Auswahl heruntergeladen. Die Namen der heruntergeladenen Dateien können durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#document-download-title-option) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. _Erforderlicher Zugriff:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner
 
 **Dokumente erkennen** Wenn die Download-Schaltfläche gedrückt wird, öffnet sich ein Dialogfeld unten links auf der Seite. Zunächst beginnt das System, die verschiedenen Dateien im Download zu erkennen. Das Dialogfeld "Herunterladen vorbereiten" kann etwa so aussehen:
 
@@ -20171,7 +20171,7 @@ Damit das Bild ordnungsgemäß angezeigt wird, muss Catenda auf den bereitgestel
 
 > **Hinweis:** \+ Das Bild kann einer Beschreibung hinzugefügt werden \+ Das Bild kann mit Text gemischt werden, sodass Sie Text sowohl vor als auch nach dem Bild in denselben Kommentaren oder Beschreibungen haben können. \+ Bilder wie diese können mit Tabellen und Listen kombiniert werden. Sie können beispielsweise ein Häkchenbild in der Mitte eines Satzes/einer Tabelle hinzufügen, anstatt das Formatierungskontrollkästchen zu verwenden, das nur am Anfang eines Satzes funktioniert \- Sie können nicht garantieren, dass der Link zum Bild in Zukunft verfügbar bleibt.
 
-_Catenda-Bild-Dokumentenlink abrufen_ Wenn Sie mit der rechten Maustaste auf die [Download-Aktionsschaltfläche nach Auswahl eines Dokuments](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_68ff63fb82) oder mit der rechten Maustaste auf die [Download-Schaltfläche für die neueste Überarbeitung klicken, nachdem Sie ein Dokument geöffnet haben](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen), können Sie den Download-Link des Dokuments kopieren. Wenn Sie diesen Link in Ihrem Thema wie oben verwenden, können Sie Catenda-Dokumente in Themen verwenden.
+_Catenda-Bild-Dokumentenlink abrufen_ Wenn Sie mit der rechten Maustaste auf die [Download-Aktionsschaltfläche nach Auswahl eines Dokuments](https://support.catenda.com/de/articles/4670258-eine-ordnerstruktur-herunterladen) oder mit der rechten Maustaste auf die [Download-Schaltfläche für die neueste Überarbeitung klicken, nachdem Sie ein Dokument geöffnet haben](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen), können Sie den Download-Link des Dokuments kopieren. Wenn Sie diesen Link in Ihrem Thema wie oben verwenden, können Sie Catenda-Dokumente in Themen verwenden.
 
 > **Hinweis:** \+ Wenn Sie einen Link zu einem Catenda-Bilddokument hinzufügen, können Sie Bilder hinzufügen, die nur auf Catenda angezeigt werden und nicht auf anderen Plattformen verfügbar sind, mit denen das Thema möglicherweise ausgetauscht wird. \+ Durch das Hinzufügen von Links zu einem Catenda-Bilddokument können nur Personen mit Zugriff auf das Dokument das Bild sehen. \- Wenn Sie einen Link zu einem Catenda-Bilddokument hinzufügen, ist es auf anderen Plattformen, mit denen das Thema möglicherweise synchronisiert wurde, und für Personen ohne Zugriff auf das Dokument nicht sichtbar.
 
@@ -20912,7 +20912,7 @@ Projekte, die auf einem Template-Projekt basieren, enthalten die Genehmigungs-Wo
 
 # Zip-Datei / Dateistruktur hochladen
 
-Im Gegensatz zum Hochladen einer regulären Zip-Datei entpackt die Funktion "Zip hochladen" eine Zip-Datei. Auf diese Weise können Sie eine Dateistruktur in die [Seite "Dokumente"](https://support.catenda.com/de/articles/8204673-dokumentenseite#h_28610e1d21) importieren, ohne Ordner manuell erstellen zu müssen.
+Im Gegensatz zum Hochladen einer regulären Zip-Datei entpackt die Funktion "Zip hochladen" eine Zip-Datei. Auf diese Weise können Sie eine Dateistruktur in die [Seite "Dokumente"](https://support.catenda.com/de/articles/8204673-dokumentenseite) importieren, ohne Ordner manuell erstellen zu müssen.
 
 Die Funktion "Zip hochladen" finden Sie im Aktionsmenü rechts neben der grünen Schaltfläche + oben rechts auf der Seite "Dokumente".
 

@@ -161,9 +161,9 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Documents page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8204673-documents-page.md)
 - [Documents page - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17601649-documents-page-catenda-mobile.md): Browse and open the documents of your project in Catenda Mobile.
 - [Documents tab in an approval request](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495130-documents-tab-in-an-approval-request.md)
-- [Download a folder structure](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670258-download-a-folder-structure.md)
 - [Download your mobile app Catenda Site 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6530821-download-your-mobile-app-catenda-site.md)
 - [Download your mobile app Catenda 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/17601630-download-your-mobile-app-catenda.md): Download the Catenda mobile app, available in early access, and sign in with your Catenda account.
+- [Downloading documents and folders](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670258-download-a-folder-structure.md): Export documents and folders from Catenda. A download holds the latest revision of each document, as the file itself or in one zip file that keeps the folder structure.
 - [Draft approval request page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/12495175-draft-approval-request-page.md)
 - [Due date and milestone filters in kanban view](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18776381-v8vs0vhg.md): The two kanban filters built on time, one grouping topics by how soon they are due and one by the milestone they belong to.
 - [Edit a topic comment](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6175852-edit-a-topic-comment.md): How to edit a comment in a topic
@@ -218,7 +218,7 @@ The basic features of Catenda Hub. Look here if you are looking for help for a s
 - [Model tree panel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670290-model-tree-panel.md)
 - [Models page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670286-models-page.md)
 - [Models page actions](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9431936-models-page-actions.md)
-- [Moving a document](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670251-moving-a-document.md)
+- [Moving a document](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670251-moving-a-document.md): Move a document to another folder with its revisions, comments, links and approvals. Copying a document means downloading it and uploading it in the other folder.
 - [Naming conventions page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7832559-naming-conventions-page.md)
 - [New item actions](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18666755-ves4pqz8.md): The actions in the new item menu on the documents page that create new documents, folders and zip uploads
 - [New status workflow - ISO 19650](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/9874698-new-status-workflow-iso-19650.md)
@@ -292,7 +292,7 @@ See how files stack as sequential revisions, where to view results, and how to u
 - [Tracking information by linking](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8294909-tracking-information-by-linking.md)
 - [Undeleting / Restoring documents or folders](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670249-undeleting-restoring-documents-or-folders.md)
 - [Unlinking document from object](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670301-unlinking-document-from-object.md)
-- [Upload a zip / file structure](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7945410-upload-a-zip-file-structure.md)
+- [Upload a zip / file structure](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7945410-upload-a-zip-file-structure.md): Import a whole folder structure in one go by uploading a zip file. A structure prepared once, on a computer or downloaded from Catenda, can be created again in every new project.
 - [Uploading a document](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670278-uploading-a-document.md)
 - [Uploading new document revision](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670293-uploading-new-document-revision.md)
 - [Using Related Issues](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/5036456-using-related-issues.md): Related issues help users to follow up and keep track of progress.

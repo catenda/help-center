@@ -64,7 +64,7 @@ Nadat u een of meer rijen heeft geselecteerd, verschijnen de acties voor geselec
 
 | Actie                      | Wat het doet                                                                                                                     |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Downloaden](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_68ff63fb82)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
+| [Downloaden](https://support.catenda.com/nl/articles/4670258-een-mapstructuur-downloaden)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
 | [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)       | Verplaatst de geselecteerde documenten en mappen naar een andere map.                                            |
 | [Rapport maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_845e918313)     | Maakt een rapport van de geselecteerde documenten op projecten met ingeschakelde rapportagepagina.               |
 | [Koppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)          | Koppelt de geselecteerde documenten aan de objecten die zijn geselecteerd in de <b>3</b>D Viewer.                |

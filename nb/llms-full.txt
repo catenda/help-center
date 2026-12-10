@@ -6617,7 +6617,7 @@ Etter at en eller flere rader er valgt, vises handlingene for valgte elementer �
 
 | Handling                 | Hva den gjør                                                                                                |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------- |
-| [Last ned](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_68ff63fb82)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
+| [Last ned](https://support.catenda.com/nb/articles/4670258-last-ned-en-mappestruktur)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
 | [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
 | [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
 | [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |
@@ -9427,7 +9427,7 @@ Med Last ned-handlingen kan valgte elementer og deres innhold lastes ned ved å 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Du laster ned et enkelt dokument når én dokumentrad er valgt. Du laster ned en zip-fil som inneholder innholdet i utvalget når en mapperad eller flere rader er valgt. Navnene på de nedlastede filene kan påvirkes av alternativet [dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan verken be om eller endre det selv. _Tilgang kreves:_ full tilgang til valgte dokument(er) og/eller mappe(r)
+Du laster ned et enkelt dokument når én dokumentrad er valgt. Du laster ned en zip-fil som inneholder innholdet i utvalget når en mapperad eller flere rader er valgt. Navnene på de nedlastede filene kan påvirkes av alternativet [dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#document-download-title-option). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan verken be om eller endre det selv. _Tilgang kreves:_ full tilgang til valgte dokument(er) og/eller mappe(r)
 
 _Oppdage dokumenter_ Når du trykker på Last ned-knappen, åpnes en dialogboks nedover til venstre på siden. Først vil systemet begynne å oppdage de ulike filene for nedlasting. Slik kan dialogboksen for Klargjør nedlasting se ut:
 
@@ -12280,7 +12280,7 @@ Du er koblet til! 🎉 Etter innlogging blir du tatt til [prosjekt­siden](https
 
 # Last opp en zip / filstruktur
 
-Sammenlignet med å laste opp en vanlig zip-fil, vil funksjonen for opplasting av zip pakke ut en zip. På denne måten kan du importere en filstruktur til [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side#h_28610e1d21) uten å måtte opprette mapper manuelt.
+Sammenlignet med å laste opp en vanlig zip-fil, vil funksjonen for opplasting av zip pakke ut en zip. På denne måten kan du importere en filstruktur til [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) uten å måtte opprette mapper manuelt.
 
 Funksjonen Last opp zip finnes i handlingsmenyen til høyre for den grønne + knappen øverst til høyre på Dokumenter-siden.
 
@@ -21501,7 +21501,7 @@ For at bildet skal vises riktig, må Catenda ha tilgang til lenken som er gitt.
 
 > **Merk:** \+ Bildet kan legges til en beskrivelse \+ Bildet kan blandes med tekst slik at du kan ha tekst både før og etter bildet i samme kommentarer eller beskrivelse. \+ Bilder som disse kan kombineres med tabeller og lister. Du kan for eksempel legge til et hakemerke-bilde midt i en setning/tabell i stedet for avkryssingsboksen som bare fungerer på starten av en setning \- Du kan ikke garantere at lenken til bildet forblir tilgjengelig i fremtiden.
 
-_Få en Catenda-bildedokumentlenke_ Hvis du høyreklikker på [nedlastingsknappen etter å ha valgt et dokument](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_68ff63fb82) eller høyreklikker på [nedlast siste revisjonsknapp etter å ha åpnet et dokument](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger), kan du kopiere nedlastingslenken til dokumentet. Hvis du bruker denne lenken i saken din som ovenfor, vil du kunne bruke Catenda-dokumenter i saker.
+_Få en Catenda-bildedokumentlenke_ Hvis du høyreklikker på [nedlastingsknappen etter å ha valgt et dokument](https://support.catenda.com/nb/articles/4670258-last-ned-en-mappestruktur) eller høyreklikker på [nedlast siste revisjonsknapp etter å ha åpnet et dokument](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger), kan du kopiere nedlastingslenken til dokumentet. Hvis du bruker denne lenken i saken din som ovenfor, vil du kunne bruke Catenda-dokumenter i saker.
 
 > **Merk:** \+ Hvis du legger til en lenke til et Catenda-bildedokument, kan du legge til bilder som bare vises på Catenda og som ikke er tilgjengelige på andre plattformer som saken kan utveksles med. \+ Ved å legge til lenker til et Catenda-bildedokument kan bare personer med tilgang til dokumentet se bildet. \- Hvis du legger til en lenke til et Catenda-bildedokument, vil det ikke være synlig på andre plattformer som saken kan ha blitt synkronisert med, og for personer som ikke har tilgang til dokumentet.
 
