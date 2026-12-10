@@ -138,7 +138,7 @@ Velg ett dokument eller åpne dokumentforhåndsvisningen ved å klikke på dokum
 - Endre en publisert revisjonsstatus til en annen publisert revisjonsstatus.
   _Tilgang kreves:_ Skrivetilgang og publiserte revisjoner
 
-**Revisjonsinformasjonsdialog** Klikk på revisjonsboksen for å se en oversikt over alle revisjonene i dokumentet i [revisjonsinformasjonsdialogen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_6838c6ad71). En grønn lenke mellom en publisert og en delt revidert indikerer hvilken delt revidert som ble publisert.
+**Revisjonsinformasjonsdialog** Klikk på revisjonsboksen for å se en oversikt over alle revisjonene i dokumentet i [revisjonsinformasjonsdialogen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#revisions). En grønn lenke mellom en publisert og en delt revidert indikerer hvilken delt revidert som ble publisert.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 

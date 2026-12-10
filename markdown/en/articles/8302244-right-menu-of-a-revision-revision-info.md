@@ -264,7 +264,11 @@ Click [here](https://support.catenda.com/en/articles/8349340-approvals-page-lega
 
 **Status** The status that is displayed is the status of the current draft revision. Click on the status dropdown to change the status to a different status in the list of draft statuses configured in document settings. _Access required:_ write access to the document.
 
-## 9. **Access control**
+## 9. **Related documents, folders and URLs**
+
+Documents, folders and URLs that are linked to this document are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. A link belongs to the document, not to the revision you are looking at. It works exactly the same as selecting the document on the documents page and linking it there, and the link shows on every revision of the document. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
+## 10. **Access control**
 
 This is what the access control menu can look like:
 
@@ -280,15 +284,15 @@ Above that any members that have different access from the Others access are lis
 
 Towards the right their current access to the document is displayed. This access is either the highest access they have gotten through one of their teams or specific access that is given to their account.
 
-### 9.1 **Edit access**
+### 10.1 **Edit access**
 
 Click [here](https://support.catenda.com/en/articles/4670287-folders-and-documents-access-control) to read more about access control in the documents section.
 
-## 10. **Approvals**
+## 11. **Approvals**
 
 The approvals menu is visible for projects where the [status workflow](https://support.catenda.com/en/articles/9662473-status-workflow-shared-published) is enabled in [document settings](https://support.catenda.com/en/articles/7831371-document-settings-page).
 
-### 10.1 **No open approval requests**
+### 11.1 **No open approval requests**
 
 This is what the approvals menu can look like for a published revision where either no approval requests have been made or all approval requests have been closed:
 
@@ -296,7 +300,7 @@ This is what the approvals menu can look like for a published revision where eit
 
 Upload a shared revision to get started with approval requests.
 
-### 10.2 **Shared revisions**
+### 11.2 **Shared revisions**
 
 The approvals menu is visible for all new projects that have requested to start out with the new status workflow as shared statuses are enabled by default. If no approval workflows have been started and shared statuses are disabled in document settings the approval menu will be hidden.
 
@@ -336,7 +340,7 @@ With the new validation workflow closed approval requests are also displayed. Th
 
 _Access required:_ Checkbox for being able to publish the document checked.
 
-### 10.3 **New draft revision but no approval request yet - Legacy**
+### 11.3 **New draft revision but no approval request yet - Legacy**
 
 Note that it is only possible to upload draft revisions and thereby create approvals when not all draft statuses are archived in document settings. This is what the approvals menu can look like for documents where the latest revision is a draft revision and either no approval requests have been made or all approval requests have been closed:
 
@@ -344,7 +348,7 @@ Note that it is only possible to upload draft revisions and thereby create appro
 
 **New approval request** Click [here](https://support.catenda.com/en/articles/12360159-creating-a-new-approval-request-legacy) to read more about creating a new approval request
 
-### 10.4 **Approval request overview - Legacy**
+### 11.4 **Approval request overview - Legacy**
 
 In the approvals menu an overview over the requests that have not yet been validated can be seen. This is what an open approval request can look like when one of the revisions in the document is part of an approval request and the latest revision is still being validated:
 
@@ -362,11 +366,11 @@ If the revision was published as a result of an approval, that approval request 
 
 Whether the latest revision is published or not, a card for each document revision that is part of an approval request that is still open is displayed. This way the approvals that have not been closed can be reviewed. Click [here](https://support.catenda.com/en/articles/8349340-approvals-page-legacy) to see what is described in an approval card.
 
-### 10.5 **Archiving all draft statuses - Legacy**
+### 11.5 **Archiving all draft statuses - Legacy**
 
 If all draft statuses have been archived the approvals menu will still be visible. It is then still possible to submit new approval requests for drafts that were uploaded prior to the archival of the draft statuses. Draft revisions that remain in the project can still be published through an approval request but no new draft revisions can be uploaded to be approved. Even after all approvals are closed this menu will be visible as long as the status workflow is activated.
 
-## 11. **Revisions**
+## 12. **Revisions**
 
 Here you will see the different revisions in the document. The revision menu can look something like this:
 
@@ -378,18 +382,18 @@ With the download button on the right you will be able to download each revision
 
 **Recreating the document** To completely remove the revision download each revision. Next create a new document and upload each revision in order. Go to each of the linked topics in the old document and link the new document. Select the 3D objects linked to the old document and link them to the new document. Finally delete the old document. Any connections the document may have had to for example markups will be lost as well as the information about who uploaded the file and when it got uploaded.
 
-## 12. **History**
+## 13. **History**
 
 Here you can see the history of the document
 
-## 13. **Collections**
+## 14. **Collections**
 
 If your document is part of any [collections](https://support.catenda.com/en/articles/6344318-collections-page), they will be listed here.
 
-## 14. **Linked objects**
+## 15. **Linked objects**
 
 Here you can see what objects that are linked to the document
 
-## 15. **Topics**
+## 16. **Topics**
 
 A topic card for each topic that the document has been related to is displayed here. Click [here](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) to read more about what is displayed in a topic card.

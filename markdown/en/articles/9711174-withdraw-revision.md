@@ -2,7 +2,7 @@
 
 > In this article, we discripe you, how to withdraw an revision.
 
-Revisions can be withdrawn with the withdraw action in action menu of a revision. Select a single document in the [documents table](https://support.catenda.com/en/articles/8204673-documents-page#h_54e8dfcac2) or enter the [document preview](https://support.catenda.com/en/articles/5001165-document-preview-and-annotations) of a revision to find the revision action menu in the [right menu of the revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_508f911117).
+Revisions can be withdrawn with the withdraw action in action menu of a revision. Select a single document in the [documents table](https://support.catenda.com/en/articles/8204673-documents-page#h_54e8dfcac2) or enter the [document preview](https://support.catenda.com/en/articles/5001165-document-preview-and-annotations) of a revision to find the revision action menu in the [right menu of the revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#withdraw-revision).
 
 In the heat of data transfer, simple mistakes are sometimes made by uploading the wrong file or updating an existing document with the wrong revision. There is a new solution for this in Catenda HUB. _Access required:_ Full access to the document
 

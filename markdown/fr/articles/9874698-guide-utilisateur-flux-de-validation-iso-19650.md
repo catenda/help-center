@@ -138,7 +138,7 @@ Sélectionnez un seul document ou ouvrez l'aperçu du document en cliquant sur l
 - Modifiez le statut d'une révision publiée en un statut de révision publiée différent.
   _Accès requis :_ Accès en écriture et révisions publiées
 
-**Boîte de dialogue des informations de révision** Cliquez sur la zone de révision pour voir un aperçu de toutes les révisions du document dans la [boîte de dialogue des informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_6838c6ad71). Un lien vert entre une révision publiée et une révision partagée indique quelle révision partagée a été publiée.
+**Boîte de dialogue des informations de révision** Cliquez sur la zone de révision pour voir un aperçu de toutes les révisions du document dans la [boîte de dialogue des informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#revisions). Un lien vert entre une révision publiée et une révision partagée indique quelle révision partagée a été publiée.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 

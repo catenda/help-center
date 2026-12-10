@@ -2,7 +2,7 @@
 
 > Access Control Levels for Documents
 
-Select document(s) and/or folder(s) in the documents area to find the access control menu in the [right information menu](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page#h_cad792004b). Here the project members that have access to the document can be seen. Follow these steps to edit the access of the selected items.
+Select document(s) and/or folder(s) in the documents area to find the access control menu in the [right information menu](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page#one-folder). Here the project members that have access to the document can be seen. Follow these steps to edit the access of the selected items.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 

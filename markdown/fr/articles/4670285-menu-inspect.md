@@ -124,7 +124,7 @@ Vous pouvez trouver ici les matériaux que les objets sélectionnés ont en comm
 
 ## 5. **Bibliothèques**
 
-Si votre objet sélectionné ou vos objets sélectionnés sont [liés à des documents](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_d0769e55eb) ou des éléments de bibliothèque, vous pourrez les voir ici. Le menu Bibliothèques peut ressembler à ceci :
+Si votre objet sélectionné ou vos objets sélectionnés sont [liés à des documents](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#linked-objects) ou des éléments de bibliothèque, vous pourrez les voir ici. Le menu Bibliothèques peut ressembler à ceci :
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 

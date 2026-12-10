@@ -14,6 +14,8 @@ These are the different operations that can be performed on a folder according t
 
 **Share folder** Members with read access can share links to folders with sharelink or by linking the URL. Sharelink recipient may have different access and might not see the same contents of the folder. A public link to a collection can be made with the contents of the folder so anyone can download the content of the collection regardless of access settings.
 
+**View related documents** Members with read access to a folder can open it and see its linked documents, folders and URLs in the Related documents menu of the right menu.
+
 ### 1.2 **1.2 Access required: Write**
 
 **Default behavior** All members have at least write access by default.
@@ -23,6 +25,8 @@ These are the different operations that can be performed on a folder according t
 **Add folder in folder** Members with write access to a folder can create new folders in that folder.
 
 **Rename folder** Members with write access to a folder can rename the folder.
+
+**Link/Unlink documents, folders and URLs** Members with at least write access to a folder can link and unlink documents, folders and URLs to it.
 
 ### 1.3 **1.3 Access required: Full access**
 
@@ -48,11 +52,15 @@ These are the different operations that can be performed on a document according
 
 **Share document** Documents can be shared with sharelink or by linking the URL. Sharelink recipient may have different access and might not see the same document revisions. A public link to a collection can be made with a specific document revision so anyone can download the content of the collection regardless of access settings.
 
+**View related documents** Members with read access to a document can open it and see its linked documents, folders and URLs in the Related documents menu of the right menu.
+
 ### 2.2 **2.2 Access required: Write**
 
 **Default behavior** All members have at least write access by default.
 
 **Link/Unlink objects** Members with at least write access can link and unlink objects to a document.
+
+**Link/Unlink documents, folders and URLs** Members with at least write access can link and unlink documents, folders and URLs to a document.
 
 **Edit Labels** Members with at least write access can add and remove labels from a document.
 

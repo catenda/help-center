@@ -124,7 +124,7 @@ Hier finden Sie die Materialien, die die ausgewählten Objekte gemeinsam haben
 
 ## 5. **Bibliotheken**
 
-Wenn Ihre ausgewählten Objekte [mit Dokumenten verknüpft](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_d0769e55eb) sind oder Bibliothekselemente vorhanden sind, können Sie diese hier sehen. Das Menü "Bibliotheken" kann so aussehen:
+Wenn Ihre ausgewählten Objekte [mit Dokumenten verknüpft](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#linked-objects) sind oder Bibliothekselemente vorhanden sind, können Sie diese hier sehen. Das Menü "Bibliotheken" kann so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 

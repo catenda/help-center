@@ -14,7 +14,7 @@ When you select multiple documents you get the possibility to direct review your
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Single selection opens a overview in the right menu. It is the same menu as opens in the document-review in de 2D viewer, but without showing the document visual. It gives reviewers the possibility to approve / reject or submit the document without opening it.
+Single selection opens a overview in the right menu. It is the same menu as opens in the document-review in de 2D viewer, but without showing the document visual. It gives reviewers the possibility to approve / reject or submit the document without opening it. Linking documents, folders and URLs to a document is done in the right menu of the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu).
 
 ### Steps overview
 

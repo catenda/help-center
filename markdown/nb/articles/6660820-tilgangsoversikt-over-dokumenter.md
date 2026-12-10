@@ -50,7 +50,7 @@ Klikk på handlingen Regenerer tilgangsoversikt for å få den siste versjonen a
 
 ## 3. **Tilgangsoversikt-tabell**
 
-Det er bare mulig å se tilgangen for mapper i dokumenttreet. For å se tilgangen for et bestemt dokument, velger du dokumentet og viser [tilgangsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_8525de97c2) i [høyre meny for en dokumentrevisjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon). Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller på Catenda.
+Det er bare mulig å se tilgangen for mapper i dokumenttreet. For å se tilgangen for et bestemt dokument, velger du dokumentet og viser [tilgangsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#access-control) i [høyre meny for en dokumentrevisjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon). Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller på Catenda.
 
 ### 3.1 **Filtrering i tilgangsoversikt-tabellen**
 

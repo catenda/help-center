@@ -38,6 +38,8 @@ Click on unlink next to the document, folder or link to unlink it from the topic
 
 For the Documents, SharePoint and Dropbox libaries folders and documents can be linked. Click on the name of a folder to open the documents tabel on that folder in the library structure. Click on the icon of a document to open a preview of that document in a preview dialogue box on top of the topic without having to go to the document page of that document. Click on the name of a document to open the document preview page of the latest published revision of that document.
 
+Documents and folders can also be linked to other documents, folders and URLs, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 > **Note:** The only way to specify which revision should be previewed is by making a markup on that revision and saving it to the comment of the topic. when a markup from a topic is played the revision that that markup is on is loaded instead of the latest published revision.
 
 When the browser is zoomed all the way out the most information about library items can be seen in this menu.

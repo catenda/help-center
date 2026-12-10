@@ -2,7 +2,7 @@
 
 > Zugriffskontrollebenen für Dokumente
 
-Wählen Sie Dokument(e) und/oder Ordner im Dokumentenbereich aus, um das Zugriffskontrollmenü im [rechten Informationsmenü](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite#h_cad792004b) zu finden. Hier können Sie die Projektmitglieder sehen, die Zugriff auf das Dokument haben. Befolgen Sie diese Schritte, um den Zugriff auf die ausgewählten Elemente zu bearbeiten.
+Wählen Sie Dokument(e) und/oder Ordner im Dokumentenbereich aus, um das Zugriffskontrollmenü im [rechten Informationsmenü](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite#one-folder) zu finden. Hier können Sie die Projektmitglieder sehen, die Zugriff auf das Dokument haben. Befolgen Sie diese Schritte, um den Zugriff auf die ausgewählten Elemente zu bearbeiten.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 

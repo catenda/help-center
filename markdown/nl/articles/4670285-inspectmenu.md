@@ -124,7 +124,7 @@ Hier kunt u de materialen vinden die de geselecteerde objecten gemeen hebben
 
 ## 5. **Bibliotheek**
 
-Als uw geselecteerde object(en) zijn [gekoppeld aan documenten](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_d0769e55eb) of bibliotheekitems, kunt u deze hier zien. Het bibliotheekmenu kan er als volgt uitzien:
+Als uw geselecteerde object(en) zijn [gekoppeld aan documenten](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#linked-objects) of bibliotheekitems, kunt u deze hier zien. Het bibliotheekmenu kan er als volgt uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 

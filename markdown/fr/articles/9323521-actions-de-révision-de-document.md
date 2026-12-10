@@ -12,7 +12,7 @@ Le menu d'action à droite des icônes peut ressembler à ceci :
 
 L'icône de téléchargement et l'action du menu hamburger sur une page de document téléchargent la dernière révision du document. Même si vous consultez une révision antérieure, vous obtiendrez la dernière révision avec cette action.
 
-Si vous souhaitez télécharger les révisions antérieures d'un document, vous pouvez le faire dans le [menu des révisions](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_d0769e55eb) du [menu d'information de droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision).
+Si vous souhaitez télécharger les révisions antérieures d'un document, vous pouvez le faire dans le [menu des révisions](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#revisions) du [menu d'information de droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision).
 
 ### 1.2 Même action que dans la liste des documents
 

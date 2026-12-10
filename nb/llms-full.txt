@@ -6989,7 +6989,7 @@ Handlingsmenyen til høyre for ikonene kan se slik ut:
 
 Nedlastingsikonet og hamburgermenyhandlingen på en dokumentside laster ned den nyeste revisjonen av dokumentet. Selv om du ser på en tidligere revisjon, får du den nyeste revisjonen med denne handlingen.
 
-Hvis du vil laste ned tidligere revisjoner av et dokument, kan du gjøre det i [revisjonsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_d0769e55eb) til [høyre informasjonsmeny](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon).
+Hvis du vil laste ned tidligere revisjoner av et dokument, kan du gjøre det i [revisjonsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#revisions) til [høyre informasjonsmeny](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon).
 
 ### 1.2 Samme handling som i dokumentlisten
 
@@ -11654,7 +11654,7 @@ Her finner du materialene som de valgte objektene har felles
 
 ## 5. **Bibliotek**
 
-Hvis de valgte objektene er [koblet til noen dokumenter](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_d0769e55eb) eller bibliotekelementer, vil du kunne se dem her. Biblioteksmenyen kan se slik ut:
+Hvis de valgte objektene er [koblet til noen dokumenter](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#linked-objects) eller bibliotekelementer, vil du kunne se dem her. Biblioteksmenyen kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 
@@ -13203,7 +13203,7 @@ Med [QR-kodestamping](https://support.catenda.com/nb/articles/9360508-qr-kode-pa
 
 > Tilgangskontrollnivåer for Dokumenter
 
-Velg dokument(er) og/eller mappe(r) i dokumentområdet for å finne tilgangskontrollmenyen i [høyremeny](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden#h_cad792004b). Her kan du se hvilke prosjektmedlemmer som har tilgang til dokumentet. Følg disse trinnene for å redigere tilgangen for de valgte elementene.
+Velg dokument(er) og/eller mappe(r) i dokumentområdet for å finne tilgangskontrollmenyen i [høyremeny](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden#one-folder). Her kan du se hvilke prosjektmedlemmer som har tilgang til dokumentet. Følg disse trinnene for å redigere tilgangen for de valgte elementene.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 
@@ -14674,7 +14674,7 @@ Velg ett dokument eller åpne dokumentforhåndsvisningen ved å klikke på dokum
 - Endre en publisert revisjonsstatus til en annen publisert revisjonsstatus.
   _Tilgang kreves:_ Skrivetilgang og publiserte revisjoner
 
-**Revisjonsinformasjonsdialog** Klikk på revisjonsboksen for å se en oversikt over alle revisjonene i dokumentet i [revisjonsinformasjonsdialogen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_6838c6ad71). En grønn lenke mellom en publisert og en delt revidert indikerer hvilken delt revidert som ble publisert.
+**Revisjonsinformasjonsdialog** Klikk på revisjonsboksen for å se en oversikt over alle revisjonene i dokumentet i [revisjonsinformasjonsdialogen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#revisions). En grønn lenke mellom en publisert og en delt revidert indikerer hvilken delt revidert som ble publisert.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 
@@ -20726,7 +20726,7 @@ Klikk på handlingen Regenerer tilgangsoversikt for å få den siste versjonen a
 
 ## 3. **Tilgangsoversikt-tabell**
 
-Det er bare mulig å se tilgangen for mapper i dokumenttreet. For å se tilgangen for et bestemt dokument, velger du dokumentet og viser [tilgangsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_8525de97c2) i [høyre meny for en dokumentrevisjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon). Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller på Catenda.
+Det er bare mulig å se tilgangen for mapper i dokumenttreet. For å se tilgangen for et bestemt dokument, velger du dokumentet og viser [tilgangsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#access-control) i [høyre meny for en dokumentrevisjon](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon). Klikk [her](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda) for å lese mer om hvordan du arbeider med tabeller på Catenda.
 
 ### 3.1 **Filtrering i tilgangsoversikt-tabellen**
 
@@ -20989,7 +20989,7 @@ _User.Read_ Logg på og les brukerens profil for å bekrefte brukeren og lisense
 
 > I denne artikkelen beskriver vi hvordan du trekker tilbake en revisjon.
 
-Revisjoner kan trekkes tilbake med trekk tilbake-handlingen i handlingsmenyen for en revisjon. Velg et enkelt dokument i [dokumenttabellen](https://support.catenda.com/nb/articles/8204673-dokumenter-side#h_54e8dfcac2) eller åpne [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av en revisjon for å finne revisjonshandlingsmenyen i [høyre meny for revisjonen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_508f911117).
+Revisjoner kan trekkes tilbake med trekk tilbake-handlingen i handlingsmenyen for en revisjon. Velg et enkelt dokument i [dokumenttabellen](https://support.catenda.com/nb/articles/8204673-dokumenter-side#h_54e8dfcac2) eller åpne [dokumentforhåndsvisningen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) av en revisjon for å finne revisjonshandlingsmenyen i [høyre meny for revisjonen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#withdraw-revision).
 
 Under dataoverføring gjøres det noen ganger enkle feil ved å laste opp feil fil eller oppdatere et eksisterende dokument med feil revisjon. Det er en ny løsning for dette i Catenda HUB. _Tilgang påkrevd:_ Full tilgang til dokumentet
 

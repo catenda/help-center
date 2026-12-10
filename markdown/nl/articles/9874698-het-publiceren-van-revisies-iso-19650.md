@@ -138,7 +138,7 @@ Selecteer een enkel document of open de documentvoorvertoning door op het docume
 - Wijzig een gepubliceerde revisiestatus in een andere gepubliceerde revisiestatus.
   _Vereiste toegang:_ Schrijftoegang en gepubliceerde revisies
 
-**Dialoogvenster revisie-informatie** Klik op het revisievak om een overzicht van alle revisies in het document in het [dialoogvenster revisie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_6838c6ad71) te zien. Een groene verbinding tussen een gepubliceerde en een gedeelde revisie geeft aan welke gedeelde revisie is gepubliceerd.
+**Dialoogvenster revisie-informatie** Klik op het revisievak om een overzicht van alle revisies in het document in het [dialoogvenster revisie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#revisions) te zien. Een groene verbinding tussen een gepubliceerde en een gedeelde revisie geeft aan welke gedeelde revisie is gepubliceerd.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 

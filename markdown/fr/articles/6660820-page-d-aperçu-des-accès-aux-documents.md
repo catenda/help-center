@@ -50,7 +50,7 @@ Cliquez sur l'action de régénération de l'aperçu des accès pour obtenir la 
 
 ## 3. **Tableau d'aperçu des accès**
 
-Il n'est possible de voir l'accès que pour les dossiers dans l'arborescence des documents. Pour voir l'accès à un document spécifique, sélectionnez le document et consultez le [menu d'accès](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_8525de97c2) dans le [menu droit d'une révision de document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision). Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour en savoir plus sur la façon de travailler avec les tableaux sur Catenda.
+Il n'est possible de voir l'accès que pour les dossiers dans l'arborescence des documents. Pour voir l'accès à un document spécifique, sélectionnez le document et consultez le [menu d'accès](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#access-control) dans le [menu droit d'une révision de document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision). Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour en savoir plus sur la façon de travailler avec les tableaux sur Catenda.
 
 ### 3.1 **Filtrage dans le tableau d'aperçu des accès**
 

@@ -138,7 +138,7 @@ Wählen Sie ein einzelnes Dokument aus oder öffnen Sie die Dokumentvorschau, in
 - Ändern Sie einen veröffentlichten Revisionsstatus in einen anderen veröffentlichten Revisionsstatus.
   _Zugriff erforderlich:_ Schreibzugriff und veröffentlichte Revisionen
 
-**Revisionsinformations-Dialogfeld** Klicken Sie auf das Revisionsfeld, um eine Übersicht aller Revisionen des Dokuments in der [Revisionsinformations-Dialogfeld](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_6838c6ad71) anzuzeigen. Ein grüner Link zwischen einer veröffentlichten und einer freigegebenen Revision zeigt an, welche freigegebene Revision veröffentlicht wurde.
+**Revisionsinformations-Dialogfeld** Klicken Sie auf das Revisionsfeld, um eine Übersicht aller Revisionen des Dokuments in der [Revisionsinformations-Dialogfeld](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#revisions) anzuzeigen. Ein grüner Link zwischen einer veröffentlichten und einer freigegebenen Revision zeigt an, welche freigegebene Revision veröffentlicht wurde.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 

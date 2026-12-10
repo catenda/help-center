@@ -40,7 +40,7 @@ A link to a Figma, FigJam or Miro whiteboard can be placed in a topic descriptio
 
 ### 1.8 **Document to document linking**
 
-Related documents can now be linked to each other, both in the document area and in approvals. When reviewing an architectural drawing, the linked structural, installation and drainage drawings are right there, so there is no need to hunt for them across folders. 📽️ **[Tutorial video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Related documents can now be linked to each other, both in the document area and in approvals. When reviewing an architectural drawing, the linked structural, installation and drainage drawings are right there, so there is no need to hunt for them across folders. Folders can be linked too, and so can documents and folders from the Dropbox and SharePoint libraries and URLs from the Links library. Links go both ways. Links can be added to documents that are already part of an approval, and they show up in every approval that the document is part of. Available to everyone since 3 September 2026. 📽️ **[Tutorial video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Updated features**
 

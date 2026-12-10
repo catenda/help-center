@@ -124,7 +124,7 @@ Her finner du materialene som de valgte objektene har felles
 
 ## 5. **Bibliotek**
 
-Hvis de valgte objektene er [koblet til noen dokumenter](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_d0769e55eb) eller bibliotekelementer, vil du kunne se dem her. Biblioteksmenyen kan se slik ut:
+Hvis de valgte objektene er [koblet til noen dokumenter](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#linked-objects) eller bibliotekelementer, vil du kunne se dem her. Biblioteksmenyen kan se slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 

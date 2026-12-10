@@ -7453,7 +7453,7 @@ Das Aktionsmenü rechts neben den Symbolen kann etwa so aussehen:
 
 Das Downloadsymbol und die Hamburger-Menü-Aktion auf einer Dokumentseite laden die neueste Revision des Dokuments herunter. Auch wenn Sie sich eine frühere Revision ansehen, erhalten Sie mit dieser Aktion die neueste Revision.
 
-Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie dies im [Revisionsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_d0769e55eb) des [rechten Informationsmenüs](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) tun.
+Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie dies im [Revisionsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#revisions) des [rechten Informationsmenüs](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) tun.
 
 ### 1.2 Gleiche Aktion wie in der Dokumentliste
 
@@ -11934,7 +11934,7 @@ Hier finden Sie die Materialien, die die ausgewählten Objekte gemeinsam haben
 
 ## 5. **Bibliotheken**
 
-Wenn Ihre ausgewählten Objekte [mit Dokumenten verknüpft](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_d0769e55eb) sind oder Bibliothekselemente vorhanden sind, können Sie diese hier sehen. Das Menü "Bibliotheken" kann so aussehen:
+Wenn Ihre ausgewählten Objekte [mit Dokumenten verknüpft](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#linked-objects) sind oder Bibliothekselemente vorhanden sind, können Sie diese hier sehen. Das Menü "Bibliotheken" kann so aussehen:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 
@@ -13721,7 +13721,7 @@ Wählen Sie ein einzelnes Dokument aus oder öffnen Sie die Dokumentvorschau, in
 - Ändern Sie einen veröffentlichten Revisionsstatus in einen anderen veröffentlichten Revisionsstatus.
   _Zugriff erforderlich:_ Schreibzugriff und veröffentlichte Revisionen
 
-**Revisionsinformations-Dialogfeld** Klicken Sie auf das Revisionsfeld, um eine Übersicht aller Revisionen des Dokuments in der [Revisionsinformations-Dialogfeld](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_6838c6ad71) anzuzeigen. Ein grüner Link zwischen einer veröffentlichten und einer freigegebenen Revision zeigt an, welche freigegebene Revision veröffentlicht wurde.
+**Revisionsinformations-Dialogfeld** Klicken Sie auf das Revisionsfeld, um eine Übersicht aller Revisionen des Dokuments in der [Revisionsinformations-Dialogfeld](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#revisions) anzuzeigen. Ein grüner Link zwischen einer veröffentlichten und einer freigegebenen Revision zeigt an, welche freigegebene Revision veröffentlicht wurde.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 
@@ -14353,7 +14353,7 @@ Mit [QR-Code-Stempelung](https://support.catenda.com/de/articles/9360508-qr-code
 
 > Zugriffskontrollebenen für Dokumente
 
-Wählen Sie Dokument(e) und/oder Ordner im Dokumentenbereich aus, um das Zugriffskontrollmenü im [rechten Informationsmenü](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite#h_cad792004b) zu finden. Hier können Sie die Projektmitglieder sehen, die Zugriff auf das Dokument haben. Befolgen Sie diese Schritte, um den Zugriff auf die ausgewählten Elemente zu bearbeiten.
+Wählen Sie Dokument(e) und/oder Ordner im Dokumentenbereich aus, um das Zugriffskontrollmenü im [rechten Informationsmenü](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite#one-folder) zu finden. Hier können Sie die Projektmitglieder sehen, die Zugriff auf das Dokument haben. Befolgen Sie diese Schritte, um den Zugriff auf die ausgewählten Elemente zu bearbeiten.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 
@@ -16186,7 +16186,7 @@ Nach dem Absenden der Genehmigungsanfrage über den Dialog "Genehmigungsanfrage 
 
 > In diesem Artikel beschreiben wir Ihnen, wie Sie eine Revision zurückziehen.
 
-Revisionen können mit der Aktion "Revision zurückziehen" im Aktionsmenü einer Revision zurückgezogen werden. Wählen Sie ein einzelnes Dokument in der [Dokumenttabelle](https://support.catenda.com/de/articles/8204673-dokumentenseite#h_54e8dfcac2) aus oder öffnen Sie die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) einer Revision, um das Aktionsmenü der Revision im [rechten Menü der Revision](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_508f911117) zu finden.
+Revisionen können mit der Aktion "Revision zurückziehen" im Aktionsmenü einer Revision zurückgezogen werden. Wählen Sie ein einzelnes Dokument in der [Dokumenttabelle](https://support.catenda.com/de/articles/8204673-dokumentenseite#h_54e8dfcac2) aus oder öffnen Sie die [Dokumentvorschau](https://support.catenda.com/de/articles/5001165-dokumentvorschau-und-anmerkungen) einer Revision, um das Aktionsmenü der Revision im [rechten Menü der Revision](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#withdraw-revision) zu finden.
 
 Bei der Datenübertragung passieren manchmal einfache Fehler, z. B. wenn die falsche Datei hochgeladen oder ein vorhandenes Dokument mit der falschen Revision aktualisiert wird. Es gibt eine neue Lösung dafür in Catenda HUB. _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Dokument
 
@@ -18020,7 +18020,7 @@ Klicken Sie auf die Aktion "Zugriffsübersicht neu generieren", um die neueste V
 
 ## 3. **Zugriffsübersichtstabelle**
 
-Es ist nur möglich, den Zugriff auf Ordner in der Dokumentstruktur anzuzeigen. Um den Zugriff auf ein bestimmtes Dokument anzuzeigen, wählen Sie das Dokument aus und rufen Sie das [Zugriffsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_8525de97c2) im [rechten Menü einer Dokumentrevision](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) auf. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um mehr darüber zu erfahren, wie Sie mit Tabellen in Catenda arbeiten.
+Es ist nur möglich, den Zugriff auf Ordner in der Dokumentstruktur anzuzeigen. Um den Zugriff auf ein bestimmtes Dokument anzuzeigen, wählen Sie das Dokument aus und rufen Sie das [Zugriffsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#access-control) im [rechten Menü einer Dokumentrevision](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) auf. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um mehr darüber zu erfahren, wie Sie mit Tabellen in Catenda arbeiten.
 
 ### 3.1 **Filterung in der Zugriffsübersichtstabelle**
 

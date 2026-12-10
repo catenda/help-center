@@ -74,10 +74,12 @@ Documents can be empty but will usually have at least one revision. A revision c
 
 A document can be linked to many different places around Catenda Hub.
 
-**Approvals** If document statuses have been enabled in document settings a draft revision of a document can be part of an approval
+**Related documents, folders and URLs** A document can be linked to documents and folders from the Documents page, Dropbox or SharePoint libraries, and to URLs from the Links library. In the right information menu they are shown in a menu labelled Related documents, which you click on to expand.
 
-Collections - A document can be part of a collection which might be private, shared with the project or shared externally.
+**Approvals** If document statuses have been enabled in document settings a draft revision of a document can be part of an approval.
 
-**Linked objects** It is possible to link objects from models in the models section to a document
+**Collections** A document can be part of a collection which might be private, shared with the project or shared externally.
 
-_Related issues_ - Documents can be linked to issues
+**Linked objects** It is possible to link objects from models in the models section to a document.
+
+**Related topics** Documents can be linked to topics.

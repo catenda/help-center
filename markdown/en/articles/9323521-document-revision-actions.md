@@ -12,7 +12,7 @@ The action menu to the right of the icons can look something like this:
 
 The download icon and hamburger menu action on a document page download the latest revision of the document, even if you are looking at a previous revision you will get the latest revision with this action.
 
-If you want to download previous revisions of a document you can do so in the [revisions menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_d0769e55eb) of the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info).
+If you want to download previous revisions of a document you can do so in the [revisions menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#revisions) of the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info).
 
 ### 1.2 Same action as in the documents list
 

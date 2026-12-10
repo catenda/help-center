@@ -138,7 +138,7 @@ _Access required:_ Read access and shared revisions
 - Change a published revision status to a different published revision status.
 _Access required:_ Write access and published revisions
 
-**Revision information dialogue** Click on the revision box to see an overview of all the revisions in the document in the [revision information dialogue](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_6838c6ad71). A green link between a published and a shared revision indicates which shared revision was published.
+**Revision information dialogue** Click on the revision box to see an overview of all the revisions in the document in the [revision information dialogue](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#revisions). A green link between a published and a shared revision indicates which shared revision was published.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 

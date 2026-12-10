@@ -114,6 +114,10 @@ Here you will be able to link objects to your SharePoint documents.
 
 After opening up a document you will be able to see the topics menu. Here you will be able to attach your SharePoint documents to topics.
 
+### 6.3 **Documents**
+
+SharePoint documents and folders can also be linked to documents and folders on the documents page. This is done from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 ## 7. **Permissions**
 
 When documents are uploaded from a SharePoint document-library to Catenda the sharepoint rest-api is used (via the [pnpjs](https://pnp.github.io/pnpjs/) library). Since these permissions are granted to spfx-solutions OOTB no additional grant needs to be made. The following grants will be needed for the app to access the Catenda backend. Only delegated permissions are used with the following scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ The access above is only used to approve the sharing of documents to the users Catenda project. With [restricted SharePoint access](#restricted-sharepoint-access), _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ is used instead of _Sites.Read.All_.

@@ -50,7 +50,7 @@ Klicken Sie auf die Aktion "Zugriffsübersicht neu generieren", um die neueste V
 
 ## 3. **Zugriffsübersichtstabelle**
 
-Es ist nur möglich, den Zugriff auf Ordner in der Dokumentstruktur anzuzeigen. Um den Zugriff auf ein bestimmtes Dokument anzuzeigen, wählen Sie das Dokument aus und rufen Sie das [Zugriffsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_8525de97c2) im [rechten Menü einer Dokumentrevision](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) auf. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um mehr darüber zu erfahren, wie Sie mit Tabellen in Catenda arbeiten.
+Es ist nur möglich, den Zugriff auf Ordner in der Dokumentstruktur anzuzeigen. Um den Zugriff auf ein bestimmtes Dokument anzuzeigen, wählen Sie das Dokument aus und rufen Sie das [Zugriffsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#access-control) im [rechten Menü einer Dokumentrevision](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) auf. Klicken Sie [hier](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda), um mehr darüber zu erfahren, wie Sie mit Tabellen in Catenda arbeiten.
 
 ### 3.1 **Filterung in der Zugriffsübersichtstabelle**
 

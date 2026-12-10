@@ -34,6 +34,10 @@ You can find out what a topic is linked to in the [right panel](https://support.
 
 **Manual** Click [here](https://support.catenda.com/en/articles/4670297-linking-documents-to-objects) to find out how to link documents to objects.
 
+### 2.3 **Linking documents, folders and URLs**
+
+**Manual** Open the right menu on the documents page for a document or a folder, or the right menu in the file review of an approval, and link other documents, folders and URLs to it. Links go both ways, so the link can be seen from both sides. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 ## 3. **Linking objects**
 
 ### 3.1 **Linking topic to objects**

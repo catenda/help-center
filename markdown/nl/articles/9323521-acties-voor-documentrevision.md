@@ -12,7 +12,7 @@ Het actiemenu rechts van de pictogrammen kan er ongeveer als volgt uitzien:
 
 Het downloadpictogram en de hamburgermenu-actie op een documentpagina downloaden de nieuwste revision van het document. Zelfs als u een vorige revision bekijkt, krijgt u de nieuwste revision met deze actie.
 
-Als u eerdere revisies van een document wilt downloaden, kunt u dit doen in het [revisiesmenu](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_d0769e55eb) van het [menu met rechtsinformatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie).
+Als u eerdere revisies van een document wilt downloaden, kunt u dit doen in het [revisiesmenu](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#revisions) van het [menu met rechtsinformatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie).
 
 ### 1.2 Dezelfde actie als in de documentlijst
 

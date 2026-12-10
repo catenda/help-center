@@ -12,7 +12,7 @@ By clicking on the the new item button you will be able to add a new library.
 
 ### 1.1 **Document libraries**
 
-[Documents](https://support.catenda.com/en/articles/8204673-documents-page) - The document library in the documents section [Links library](https://support.catenda.com/en/articles/4670254-links-library) - Connect links to objects and issues _Dropbox_ - Link files from Dropbox to objects in the BIM
+[Documents](https://support.catenda.com/en/articles/8204673-documents-page) - The document library in the documents section [Links library](https://support.catenda.com/en/articles/4670254-links-library) - Connect links to objects, issues, documents and folders _Dropbox_ - Link files from Dropbox to objects in the BIM and to documents and folders
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 

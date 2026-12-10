@@ -12,7 +12,7 @@ Handlingsmenyen til høyre for ikonene kan se slik ut:
 
 Nedlastingsikonet og hamburgermenyhandlingen på en dokumentside laster ned den nyeste revisjonen av dokumentet. Selv om du ser på en tidligere revisjon, får du den nyeste revisjonen med denne handlingen.
 
-Hvis du vil laste ned tidligere revisjoner av et dokument, kan du gjøre det i [revisjonsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#h_d0769e55eb) til [høyre informasjonsmeny](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon).
+Hvis du vil laste ned tidligere revisjoner av et dokument, kan du gjøre det i [revisjonsmenyen](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#revisions) til [høyre informasjonsmeny](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon).
 
 ### 1.2 Samme handling som i dokumentlisten
 

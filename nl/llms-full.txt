@@ -4613,7 +4613,7 @@ Het actiemenu rechts van de pictogrammen kan er ongeveer als volgt uitzien:
 
 Het downloadpictogram en de hamburgermenu-actie op een documentpagina downloaden de nieuwste revision van het document. Zelfs als u een vorige revision bekijkt, krijgt u de nieuwste revision met deze actie.
 
-Als u eerdere revisies van een document wilt downloaden, kunt u dit doen in het [revisiesmenu](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_d0769e55eb) van het [menu met rechtsinformatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie).
+Als u eerdere revisies van een document wilt downloaden, kunt u dit doen in het [revisiesmenu](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#revisions) van het [menu met rechtsinformatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie).
 
 ### 1.2 Dezelfde actie als in de documentlijst
 
@@ -11704,7 +11704,7 @@ Hier kunt u de materialen vinden die de geselecteerde objecten gemeen hebben
 
 ## 5. **Bibliotheek**
 
-Als uw geselecteerde object(en) zijn [gekoppeld aan documenten](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_d0769e55eb) of bibliotheekitems, kunt u deze hier zien. Het bibliotheekmenu kan er als volgt uitzien:
+Als uw geselecteerde object(en) zijn [gekoppeld aan documenten](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#linked-objects) of bibliotheekitems, kunt u deze hier zien. Het bibliotheekmenu kan er als volgt uitzien:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 
@@ -12314,7 +12314,7 @@ Met [QR-codestempel](https://support.catenda.com/nl/articles/9360508-qr-code-op-
 
 > Toegangsniveaus voor documenten
 
-Selecteer document(en) en/of map(pen) in het documentengebied om het menu voor toegangscontrole te vinden in het [rechterinformatiemenu](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina#h_cad792004b). Hier kunt u zien welke projectleden toegang tot het document hebben. Volg deze stappen om de toegang tot de geselecteerde items te bewerken.
+Selecteer document(en) en/of map(pen) in het documentengebied om het menu voor toegangscontrole te vinden in het [rechterinformatiemenu](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina#one-folder). Hier kunt u zien welke projectleden toegang tot het document hebben. Volg deze stappen om de toegang tot de geselecteerde items te bewerken.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 
@@ -13227,7 +13227,7 @@ Selecteer een enkel document of open de documentvoorvertoning door op het docume
 - Wijzig een gepubliceerde revisiestatus in een andere gepubliceerde revisiestatus.
   _Vereiste toegang:_ Schrijftoegang en gepubliceerde revisies
 
-**Dialoogvenster revisie-informatie** Klik op het revisievak om een overzicht van alle revisies in het document in het [dialoogvenster revisie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_6838c6ad71) te zien. Een groene verbinding tussen een gepubliceerde en een gedeelde revisie geeft aan welke gedeelde revisie is gepubliceerd.
+**Dialoogvenster revisie-informatie** Klik op het revisievak om een overzicht van alle revisies in het document in het [dialoogvenster revisie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#revisions) te zien. Een groene verbinding tussen een gepubliceerde en een gedeelde revisie geeft aan welke gedeelde revisie is gepubliceerd.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 
@@ -15033,7 +15033,7 @@ Klik op de actie toegangsoverzicht opnieuw aanmaken om de nieuwste versie van de
 
 ## 3. **Tabel toegangsoverzicht**
 
-Het is alleen mogelijk om de toegang voor mappen in de documentstructuur te zien. Om de toegang voor een specifiek document te zien, selecteert u het document en bekijkt u het [toegangsmenu](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_8525de97c2) in het [rechtermenu van een documentrevisie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie). Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor meer informatie over hoe u met tabellen in Catenda werkt.
+Het is alleen mogelijk om de toegang voor mappen in de documentstructuur te zien. Om de toegang voor een specifiek document te zien, selecteert u het document en bekijkt u het [toegangsmenu](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#access-control) in het [rechtermenu van een documentrevisie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie). Klik [hier](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda) voor meer informatie over hoe u met tabellen in Catenda werkt.
 
 ### 3.1 **Filteren in de tabel toegangsoverzicht**
 
@@ -18613,7 +18613,7 @@ Voor elk onderwerp waaraan het document is gekoppeld, wordt hier een onderwerpka
 
 > In dit artikel beschrijven we je hoe je een revision kunt intrekken.
 
-Revisions kunnen worden ingetrokken met de actie revision intrekken in het actiemenu van een revision. Selecteer één document in de [documenttabel](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_54e8dfcac2) of ga naar het [documentvoorbeeld](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van een revision om het actiemenu van revision te vinden in het [rechtermenu van de revision](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#h_508f911117).
+Revisions kunnen worden ingetrokken met de actie revision intrekken in het actiemenu van een revision. Selecteer één document in de [documenttabel](https://support.catenda.com/nl/articles/8204673-documentenpagina#h_54e8dfcac2) of ga naar het [documentvoorbeeld](https://support.catenda.com/nl/articles/5001165-documentvoorbeeld-en-aantekeningen) van een revision om het actiemenu van revision te vinden in het [rechtermenu van de revision](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#withdraw-revision).
 
 Bij het overdragen van gegevens worden soms eenvoudige fouten gemaakt door het verkeerde bestand te uploaden of een bestaand document met de verkeerde revision bij te werken. Voor dit probleem is er nu een oplossing in Catenda HUB. _Vereiste toegang:_ Volledige toegang tot het document
 

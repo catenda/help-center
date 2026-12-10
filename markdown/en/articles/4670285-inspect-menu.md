@@ -124,7 +124,7 @@ Here you can find the materials the selected objects have in common
 
 ## 5. **Libraries**
 
-If your selected object(s) are [linked to any documents](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_d0769e55eb) or library items you will be able to see them here. The libraries menu can look something like this:
+If your selected object(s) are [linked to any documents](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#linked-objects) or library items you will be able to see them here. The libraries menu can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 

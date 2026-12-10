@@ -2,7 +2,7 @@
 
 > Niveaux de contrôle d'accès pour les documents
 
-Sélectionnez le(s) document(s) et/ou dossier(s) dans la zone documents pour trouver le menu de contrôle d'accès dans le [menu d'informations de droite](https://support.catenda.com/fr/articles/8345396-menu-de-droite-sur-la-page-documents#h_cad792004b). Ici, vous pouvez voir les membres du projet qui ont accès au document. Suivez ces étapes pour modifier l'accès des éléments sélectionnés.
+Sélectionnez le(s) document(s) et/ou dossier(s) dans la zone documents pour trouver le menu de contrôle d'accès dans le [menu d'informations de droite](https://support.catenda.com/fr/articles/8345396-menu-de-droite-sur-la-page-documents#one-folder). Ici, vous pouvez voir les membres du projet qui ont accès au document. Suivez ces étapes pour modifier l'accès des éléments sélectionnés.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 

@@ -50,7 +50,7 @@ Click on the regenerate access overview action to get the latest version of the 
 
 ## 3. **Access overview table**
 
-It is only possible to see the access for folders in the document tree. To see the access for specific document, select the document and see the [access menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_8525de97c2) in the [right menu of a document revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read more about how to work with tables on Catenda.
+It is only possible to see the access for folders in the document tree. To see the access for specific document, select the document and see the [access menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#access-control) in the [right menu of a document revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read more about how to work with tables on Catenda.
 
 ### 3.1 **Filtering in the access overview table**
 

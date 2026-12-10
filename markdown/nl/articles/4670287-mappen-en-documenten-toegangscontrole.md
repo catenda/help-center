@@ -2,7 +2,7 @@
 
 > Toegangsniveaus voor documenten
 
-Selecteer document(en) en/of map(pen) in het documentengebied om het menu voor toegangscontrole te vinden in het [rechterinformatiemenu](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina#h_cad792004b). Hier kunt u zien welke projectleden toegang tot het document hebben. Volg deze stappen om de toegang tot de geselecteerde items te bewerken.
+Selecteer document(en) en/of map(pen) in het documentengebied om het menu voor toegangscontrole te vinden in het [rechterinformatiemenu](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina#one-folder). Hier kunt u zien welke projectleden toegang tot het document hebben. Volg deze stappen om de toegang tot de geselecteerde items te bewerken.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 

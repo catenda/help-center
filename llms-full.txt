@@ -5476,7 +5476,7 @@ When you select multiple documents you get the possibility to direct review your
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Single selection opens a overview in the right menu. It is the same menu as opens in the document-review in de 2D viewer, but without showing the document visual. It gives reviewers the possibility to approve / reject or submit the document without opening it.
+Single selection opens a overview in the right menu. It is the same menu as opens in the document-review in de 2D viewer, but without showing the document visual. It gives reviewers the possibility to approve / reject or submit the document without opening it. Linking documents, folders and URLs to a document is done in the right menu of the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu).
 
 ### Steps overview
 
@@ -5536,6 +5536,10 @@ Before the indication has been submitted a member of the reviewer team may indic
 In the step overview the history of the validation submissions for members in each of the reviewer teams in each of the steps is displayed. This is what the step overview can look like for a step where three reviewer teams are to submit a review. For teams that have not submitted a validation indication yet it says in review. For teams that have submitted a validation inidcation it shows which member submitted the validation indication on behalf of their reviewer team and when they did so.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
+
+### 1.5 Related documents, folders and URLs
+
+Documents, folders and URLs that are linked to the document under review are shown in the right menu, in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. Links can be added while the document is part of an approval. A link points to the document itself, not to the revision in this approval, so it shows up in every approval that the document is part of. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
 
 ## 2. Markups tab
 
@@ -9674,7 +9678,7 @@ Click on the regenerate access overview action to get the latest version of the 
 
 ## 3. **Access overview table**
 
-It is only possible to see the access for folders in the document tree. To see the access for specific document, select the document and see the [access menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_8525de97c2) in the [right menu of a document revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read more about how to work with tables on Catenda.
+It is only possible to see the access for folders in the document tree. To see the access for specific document, select the document and see the [access menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#access-control) in the [right menu of a document revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info). Click [here](https://support.catenda.com/en/articles/11748020-tables-on-catenda) to read more about how to work with tables on Catenda.
 
 ### 3.1 **Filtering in the access overview table**
 
@@ -9829,13 +9833,15 @@ Documents can be empty but will usually have at least one revision. A revision c
 
 A document can be linked to many different places around Catenda Hub.
 
-**Approvals** If document statuses have been enabled in document settings a draft revision of a document can be part of an approval
+**Related documents, folders and URLs** A document can be linked to documents and folders from the Documents page, Dropbox or SharePoint libraries, and to URLs from the Links library. In the right information menu they are shown in a menu labelled Related documents, which you click on to expand.
 
-Collections - A document can be part of a collection which might be private, shared with the project or shared externally.
+**Approvals** If document statuses have been enabled in document settings a draft revision of a document can be part of an approval.
 
-**Linked objects** It is possible to link objects from models in the models section to a document
+**Collections** A document can be part of a collection which might be private, shared with the project or shared externally.
 
-_Related issues_ - Documents can be linked to issues
+**Linked objects** It is possible to link objects from models in the models section to a document.
+
+**Related topics** Documents can be linked to topics.
 
 # Document preview and annotations
 
@@ -10281,7 +10287,7 @@ The action menu to the right of the icons can look something like this:
 
 The download icon and hamburger menu action on a document page download the latest revision of the document, even if you are looking at a previous revision you will get the latest revision with this action.
 
-If you want to download previous revisions of a document you can do so in the [revisions menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_d0769e55eb) of the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info).
+If you want to download previous revisions of a document you can do so in the [revisions menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#revisions) of the [right information menu](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info).
 
 ### 1.2 Same action as in the documents list
 
@@ -11243,7 +11249,7 @@ The right menu can be opened by clicking on the info icon towards the right of t
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Click here to read more about the right menu on the approval request review page.
+Click here to read more about the right menu on the approval request review page. In the right menu you can also link documents, folders and URLs to the document under review.
 
 ## 5. Fullscreen
 
@@ -12089,7 +12095,7 @@ With [QR code stamping](https://support.catenda.com/en/articles/9360508-qr-code-
 
 > Access Control Levels for Documents
 
-Select document(s) and/or folder(s) in the documents area to find the access control menu in the [right information menu](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page#h_cad792004b). Here the project members that have access to the document can be seen. Follow these steps to edit the access of the selected items.
+Select document(s) and/or folder(s) in the documents area to find the access control menu in the [right information menu](https://support.catenda.com/en/articles/8345396-right-menu-on-the-documents-page#one-folder). Here the project members that have access to the document can be seen. Follow these steps to edit the access of the selected items.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 
@@ -12735,7 +12741,7 @@ Here you can find the materials the selected objects have in common
 
 ## 5. **Libraries**
 
-If your selected object(s) are [linked to any documents](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_d0769e55eb) or library items you will be able to see them here. The libraries menu can look something like this:
+If your selected object(s) are [linked to any documents](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#linked-objects) or library items you will be able to see them here. The libraries menu can look something like this:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 
@@ -13191,7 +13197,7 @@ By clicking on the the new item button you will be able to add a new library.
 
 ### 1.1 **Document libraries**
 
-[Documents](https://support.catenda.com/en/articles/8204673-documents-page) - The document library in the documents section [Links library](https://support.catenda.com/en/articles/4670254-links-library) - Connect links to objects and issues _Dropbox_ - Link files from Dropbox to objects in the BIM
+[Documents](https://support.catenda.com/en/articles/8204673-documents-page) - The document library in the documents section [Links library](https://support.catenda.com/en/articles/4670254-links-library) - Connect links to objects, issues, documents and folders _Dropbox_ - Link files from Dropbox to objects in the BIM and to documents and folders
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 
@@ -13296,6 +13302,8 @@ There are two ways to add a document to a topic.
 
 ![71E8048C-9DFD-4DCC-A482-62DC812E7D11.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/8gk0dtb1/02-intro.gif)
 
+Documents, folders and URLs can also be linked to documents and folders, in the same way. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 # Linking documents to objects
 
 ## 1. Link
@@ -13311,6 +13319,8 @@ To link a document to an object. Open the 3D viewer and pick the object(s) you w
 You will be able to find the links library in as the second library on the [libraries page](https://support.catenda.com/en/articles/8065645-libraries-page). Here you will be able to click on the star to the left to always show the links library in your left navigation menu in the project.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
+
+URLs in the links library can also be linked to documents and folders, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
 
 ## 1. **Top buttons**
 
@@ -14739,7 +14749,7 @@ _Access required:_ Read access and shared revisions
 - Change a published revision status to a different published revision status.
 _Access required:_ Write access and published revisions
 
-**Revision information dialogue** Click on the revision box to see an overview of all the revisions in the document in the [revision information dialogue](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_6838c6ad71). A green link between a published and a shared revision indicates which shared revision was published.
+**Revision information dialogue** Click on the revision box to see an overview of all the revisions in the document in the [revision information dialogue](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#revisions). A green link between a published and a shared revision indicates which shared revision was published.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 
@@ -15279,6 +15289,8 @@ These are the different operations that can be performed on a folder according t
 
 **Share folder** Members with read access can share links to folders with sharelink or by linking the URL. Sharelink recipient may have different access and might not see the same contents of the folder. A public link to a collection can be made with the contents of the folder so anyone can download the content of the collection regardless of access settings.
 
+**View related documents** Members with read access to a folder can open it and see its linked documents, folders and URLs in the Related documents menu of the right menu.
+
 ### 1.2 **1.2 Access required: Write**
 
 **Default behavior** All members have at least write access by default.
@@ -15288,6 +15300,8 @@ These are the different operations that can be performed on a folder according t
 **Add folder in folder** Members with write access to a folder can create new folders in that folder.
 
 **Rename folder** Members with write access to a folder can rename the folder.
+
+**Link/Unlink documents, folders and URLs** Members with at least write access to a folder can link and unlink documents, folders and URLs to it.
 
 ### 1.3 **1.3 Access required: Full access**
 
@@ -15313,11 +15327,15 @@ These are the different operations that can be performed on a document according
 
 **Share document** Documents can be shared with sharelink or by linking the URL. Sharelink recipient may have different access and might not see the same document revisions. A public link to a collection can be made with a specific document revision so anyone can download the content of the collection regardless of access settings.
 
+**View related documents** Members with read access to a document can open it and see its linked documents, folders and URLs in the Related documents menu of the right menu.
+
 ### 2.2 **2.2 Access required: Write**
 
 **Default behavior** All members have at least write access by default.
 
 **Link/Unlink objects** Members with at least write access can link and unlink objects to a document.
+
+**Link/Unlink documents, folders and URLs** Members with at least write access can link and unlink documents, folders and URLs to a document.
 
 **Edit Labels** Members with at least write access can add and remove labels from a document.
 
@@ -17351,6 +17369,8 @@ Click on unlink next to the document, folder or link to unlink it from the topic
 
 For the Documents, SharePoint and Dropbox libaries folders and documents can be linked. Click on the name of a folder to open the documents tabel on that folder in the library structure. Click on the icon of a document to open a preview of that document in a preview dialogue box on top of the topic without having to go to the document page of that document. Click on the name of a document to open the document preview page of the latest published revision of that document.
 
+Documents and folders can also be linked to other documents, folders and URLs, from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 > **Note:** The only way to specify which revision should be previewed is by making a markup on that revision and saving it to the comment of the topic. when a markup from a topic is played the revision that that markup is on is loaded instead of the latest published revision.
 
 When the browser is zoomed all the way out the most information about library items can be seen in this menu.
@@ -17970,7 +17990,11 @@ Click [here](https://support.catenda.com/en/articles/8349340-approvals-page-lega
 
 **Status** The status that is displayed is the status of the current draft revision. Click on the status dropdown to change the status to a different status in the list of draft statuses configured in document settings. _Access required:_ write access to the document.
 
-## 9. **Access control**
+## 9. **Related documents, folders and URLs**
+
+Documents, folders and URLs that are linked to this document are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. A link belongs to the document, not to the revision you are looking at. It works exactly the same as selecting the document on the documents page and linking it there, and the link shows on every revision of the document. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
+## 10. **Access control**
 
 This is what the access control menu can look like:
 
@@ -17986,15 +18010,15 @@ Above that any members that have different access from the Others access are lis
 
 Towards the right their current access to the document is displayed. This access is either the highest access they have gotten through one of their teams or specific access that is given to their account.
 
-### 9.1 **Edit access**
+### 10.1 **Edit access**
 
 Click [here](https://support.catenda.com/en/articles/4670287-folders-and-documents-access-control) to read more about access control in the documents section.
 
-## 10. **Approvals**
+## 11. **Approvals**
 
 The approvals menu is visible for projects where the [status workflow](https://support.catenda.com/en/articles/9662473-status-workflow-shared-published) is enabled in [document settings](https://support.catenda.com/en/articles/7831371-document-settings-page).
 
-### 10.1 **No open approval requests**
+### 11.1 **No open approval requests**
 
 This is what the approvals menu can look like for a published revision where either no approval requests have been made or all approval requests have been closed:
 
@@ -18002,7 +18026,7 @@ This is what the approvals menu can look like for a published revision where eit
 
 Upload a shared revision to get started with approval requests.
 
-### 10.2 **Shared revisions**
+### 11.2 **Shared revisions**
 
 The approvals menu is visible for all new projects that have requested to start out with the new status workflow as shared statuses are enabled by default. If no approval workflows have been started and shared statuses are disabled in document settings the approval menu will be hidden.
 
@@ -18042,7 +18066,7 @@ With the new validation workflow closed approval requests are also displayed. Th
 
 _Access required:_ Checkbox for being able to publish the document checked.
 
-### 10.3 **New draft revision but no approval request yet - Legacy**
+### 11.3 **New draft revision but no approval request yet - Legacy**
 
 Note that it is only possible to upload draft revisions and thereby create approvals when not all draft statuses are archived in document settings. This is what the approvals menu can look like for documents where the latest revision is a draft revision and either no approval requests have been made or all approval requests have been closed:
 
@@ -18050,7 +18074,7 @@ Note that it is only possible to upload draft revisions and thereby create appro
 
 **New approval request** Click [here](https://support.catenda.com/en/articles/12360159-creating-a-new-approval-request-legacy) to read more about creating a new approval request
 
-### 10.4 **Approval request overview - Legacy**
+### 11.4 **Approval request overview - Legacy**
 
 In the approvals menu an overview over the requests that have not yet been validated can be seen. This is what an open approval request can look like when one of the revisions in the document is part of an approval request and the latest revision is still being validated:
 
@@ -18068,11 +18092,11 @@ If the revision was published as a result of an approval, that approval request 
 
 Whether the latest revision is published or not, a card for each document revision that is part of an approval request that is still open is displayed. This way the approvals that have not been closed can be reviewed. Click [here](https://support.catenda.com/en/articles/8349340-approvals-page-legacy) to see what is described in an approval card.
 
-### 10.5 **Archiving all draft statuses - Legacy**
+### 11.5 **Archiving all draft statuses - Legacy**
 
 If all draft statuses have been archived the approvals menu will still be visible. It is then still possible to submit new approval requests for drafts that were uploaded prior to the archival of the draft statuses. Draft revisions that remain in the project can still be published through an approval request but no new draft revisions can be uploaded to be approved. Even after all approvals are closed this menu will be visible as long as the status workflow is activated.
 
-## 11. **Revisions**
+## 12. **Revisions**
 
 Here you will see the different revisions in the document. The revision menu can look something like this:
 
@@ -18084,19 +18108,19 @@ With the download button on the right you will be able to download each revision
 
 **Recreating the document** To completely remove the revision download each revision. Next create a new document and upload each revision in order. Go to each of the linked topics in the old document and link the new document. Select the 3D objects linked to the old document and link them to the new document. Finally delete the old document. Any connections the document may have had to for example markups will be lost as well as the information about who uploaded the file and when it got uploaded.
 
-## 12. **History**
+## 13. **History**
 
 Here you can see the history of the document
 
-## 13. **Collections**
+## 14. **Collections**
 
 If your document is part of any [collections](https://support.catenda.com/en/articles/6344318-collections-page), they will be listed here.
 
-## 14. **Linked objects**
+## 15. **Linked objects**
 
 Here you can see what objects that are linked to the document
 
-## 15. **Topics**
+## 16. **Topics**
 
 A topic card for each topic that the document has been related to is displayed here. Click [here](https://support.catenda.com/en/articles/6941232-list-view-in-a-topic-board) to read more about what is displayed in a topic card.
 
@@ -18196,7 +18220,7 @@ After selecting one or more document(s) you will see the info icon appear toward
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/01-intro.png)
 
-This expanded panel can look different depending on what you have selected [_One folder_ ](#h_cad792004b) _- [One document](#h_2fac53531d) - [Multiple folder(s) and/or document(s)](#h_58d67056f7)_
+This expanded panel can look different depending on what you have selected.
 
 ## 1. One folder
 
@@ -18220,13 +18244,17 @@ To find more information about access control in the documents section read [her
 
 If your document is part of any [collections](https://support.catenda.com/en/articles/6344318-collections-page), they will be listed here.
 
+### 1.4 **Related documents, folders and URLs**
+
+Documents, folders and URLs that are linked to the folder are shown in a menu labelled Related documents. The menu is collapsed, so click on it to expand it and see what is linked, or to link new documents, folders and URLs. You can link documents and folders from the Documents page and the Dropbox and SharePoint libraries, and URLs from the Links library. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 ## 2. **One document**
 
 This is what the right menu can look like when one document is selected:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-When you have one document selected information about the latest public revision in that document is displayed. See [here](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) for which information is available.
+When you have one document selected information about the latest public revision in that document is displayed. See [here](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info) for which information is available. This includes the [documents, folders and URLs that are linked to the document](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#related-documents-folders-and-urls). When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
 
 ## 3. **Multiple folder(s) and/or document(s)**
 
@@ -18758,6 +18786,10 @@ Here you will be able to link objects to your SharePoint documents.
 ### 6.2 **Topics**
 
 After opening up a document you will be able to see the topics menu. Here you will be able to attach your SharePoint documents to topics.
+
+### 6.3 **Documents**
+
+SharePoint documents and folders can also be linked to documents and folders on the documents page. This is done from the right menu on the documents page. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
 
 ## 7. **Permissions**
 
@@ -21428,6 +21460,10 @@ You can find out what a topic is linked to in the [right panel](https://support.
 
 **Manual** Click [here](https://support.catenda.com/en/articles/4670297-linking-documents-to-objects) to find out how to link documents to objects.
 
+### 2.3 **Linking documents, folders and URLs**
+
+**Manual** Open the right menu on the documents page for a document or a folder, or the right menu in the file review of an approval, and link other documents, folders and URLs to it. Links go both ways, so the link can be seen from both sides. When the document is part of an approval request, what is linked to it is also shown in the [file review](https://support.catenda.com/en/articles/12507519-approval-request-file-review-right-menu) of that approval, in the same Related documents menu. Read more in the article [Linking documents, folders and URLs](https://github.com/catenda/help-center-ops/blob/content/content/02-product-features/04-documents/02-document-content-page/05-linking-documents-folders-and-urls/EN_DRAFT_linking-documents-folders-and-urls-6skg1j78.md).
+
 ## 3. **Linking objects**
 
 ### 3.1 **Linking topic to objects**
@@ -21811,7 +21847,7 @@ Finally we arrive at Catenda Topics. Topics aim to keep track of all the communi
 
 > In this article, we discripe you, how to withdraw an revision.
 
-Revisions can be withdrawn with the withdraw action in action menu of a revision. Select a single document in the [documents table](https://support.catenda.com/en/articles/8204673-documents-page#h_54e8dfcac2) or enter the [document preview](https://support.catenda.com/en/articles/5001165-document-preview-and-annotations) of a revision to find the revision action menu in the [right menu of the revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#h_508f911117).
+Revisions can be withdrawn with the withdraw action in action menu of a revision. Select a single document in the [documents table](https://support.catenda.com/en/articles/8204673-documents-page#h_54e8dfcac2) or enter the [document preview](https://support.catenda.com/en/articles/5001165-document-preview-and-annotations) of a revision to find the revision action menu in the [right menu of the revision](https://support.catenda.com/en/articles/8302244-right-menu-of-a-revision-revision-info#withdraw-revision).
 
 In the heat of data transfer, simple mistakes are sometimes made by uploading the wrong file or updating an existing document with the wrong revision. There is a new solution for this in Catenda HUB. _Access required:_ Full access to the document
 
@@ -28196,7 +28232,7 @@ A link to a Figma, FigJam or Miro whiteboard can be placed in a topic descriptio
 
 ### 1.8 **Document to document linking**
 
-Related documents can now be linked to each other, both in the document area and in approvals. When reviewing an architectural drawing, the linked structural, installation and drainage drawings are right there, so there is no need to hunt for them across folders. 📽️ **[Tutorial video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Related documents can now be linked to each other, both in the document area and in approvals. When reviewing an architectural drawing, the linked structural, installation and drainage drawings are right there, so there is no need to hunt for them across folders. Folders can be linked too, and so can documents and folders from the Dropbox and SharePoint libraries and URLs from the Links library. Links go both ways. Links can be added to documents that are already part of an approval, and they show up in every approval that the document is part of. Available to everyone since 3 September 2026. 📽️ **[Tutorial video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Updated features**
 

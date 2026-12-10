@@ -12,7 +12,7 @@
 
 ドキュメントページのダウンロードアイコンとハンバーガーメニューアクションは、ドキュメントの最新 revision をダウンロードします。以前の revision を見ている場合でも、このアクションで最新の revision が取得されます。
 
-ドキュメントの以前の revisions をダウンロードしたい場合は、[右情報メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)の [revisions メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_d0769e55eb) で実行できます。
+ドキュメントの以前の revisions をダウンロードしたい場合は、[右情報メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)の [revisions メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#revisions) で実行できます。
 
 ### 1.2 ドキュメントリストと同じアクション
 

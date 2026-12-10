@@ -2,7 +2,7 @@
 
 > Tilgangskontrollnivåer for Dokumenter
 
-Velg dokument(er) og/eller mappe(r) i dokumentområdet for å finne tilgangskontrollmenyen i [høyremeny](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden#h_cad792004b). Her kan du se hvilke prosjektmedlemmer som har tilgang til dokumentet. Følg disse trinnene for å redigere tilgangen for de valgte elementene.
+Velg dokument(er) og/eller mappe(r) i dokumentområdet for å finne tilgangskontrollmenyen i [høyremeny](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden#one-folder). Her kan du se hvilke prosjektmedlemmer som har tilgang til dokumentet. Følg disse trinnene for å redigere tilgangen for de valgte elementene.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 

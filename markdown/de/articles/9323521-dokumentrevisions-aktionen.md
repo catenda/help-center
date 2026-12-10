@@ -12,7 +12,7 @@ Das Aktionsmenü rechts neben den Symbolen kann etwa so aussehen:
 
 Das Downloadsymbol und die Hamburger-Menü-Aktion auf einer Dokumentseite laden die neueste Revision des Dokuments herunter. Auch wenn Sie sich eine frühere Revision ansehen, erhalten Sie mit dieser Aktion die neueste Revision.
 
-Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie dies im [Revisionsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#h_d0769e55eb) des [rechten Informationsmenüs](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) tun.
+Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie dies im [Revisionsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#revisions) des [rechten Informationsmenüs](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) tun.
 
 ### 1.2 Gleiche Aktion wie in der Dokumentliste
 

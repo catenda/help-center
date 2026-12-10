@@ -12733,7 +12733,7 @@ _必要なアクセス権:_ トピックリストへの書き込みアクセス
 
 ドキュメントページのダウンロードアイコンとハンバーガーメニューアクションは、ドキュメントの最新 revision をダウンロードします。以前の revision を見ている場合でも、このアクションで最新の revision が取得されます。
 
-ドキュメントの以前の revisions をダウンロードしたい場合は、[右情報メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)の [revisions メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_d0769e55eb) で実行できます。
+ドキュメントの以前の revisions をダウンロードしたい場合は、[右情報メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)の [revisions メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#revisions) で実行できます。
 
 ### 1.2 ドキュメントリストと同じアクション
 
@@ -14369,7 +14369,7 @@ _ドキュメントドロップダウン:_ ドロップダウンメニューを�
 
 ## 3. **ドキュメント権限一覧テーブル**
 
-ドキュメントツリー内のフォルダーのアクセス権のみを表示することができます。特定のドキュメントのアクセス権を表示するには、ドキュメントを選択し、[ドキュメント改訂版の右メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)の[アクセスメニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_8525de97c2)を参照してください。Catendaでテーブルを使用する方法の詳細については、[こちら](https://support.catenda.com/ja/articles/11748020-catendaのテーブル)をクリックしてください。
+ドキュメントツリー内のフォルダーのアクセス権のみを表示することができます。特定のドキュメントのアクセス権を表示するには、ドキュメントを選択し、[ドキュメント改訂版の右メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)の[アクセスメニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#access-control)を参照してください。Catendaでテーブルを使用する方法の詳細については、[こちら](https://support.catenda.com/ja/articles/11748020-catendaのテーブル)をクリックしてください。
 
 ### 3.1 **ドキュメント権限一覧テーブルでのフィルタリング**
 
@@ -14528,7 +14528,7 @@ _ドキュメントドロップダウン:_ ドロップダウンメニューを�
 
 > ドキュメントのアクセス権レベル
 
-ドキュメントエリアでドキュメント（複数可）またはフォルダ（複数可）を選択して、[右側の情報メニュー](https://support.catenda.com/ja/articles/8345396-ドキュメントページの右側メニュー#h_cad792004b)でアクセス権設定メニューを見つけます。ここでは、ドキュメントへのアクセス権を持つプロジェクトメンバーを確認できます。選択したアイテムのアクセス権を編集するには、以下のステップに従ってください。
+ドキュメントエリアでドキュメント（複数可）またはフォルダ（複数可）を選択して、[右側の情報メニュー](https://support.catenda.com/ja/articles/8345396-ドキュメントページの右側メニュー#one-folder)でアクセス権設定メニューを見つけます。ここでは、ドキュメントへのアクセス権を持つプロジェクトメンバーを確認できます。選択したアイテムのアクセス権を編集するには、以下のステップに従ってください。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 
@@ -16873,7 +16873,7 @@ Excelから以下をペーストした場合の結果：
 
 > この記事では、revisionを取り下げる方法について説明します。
 
-Revisionは、revisionのアクションメニューの取下げアクションを使用して取り下げることができます。[ドキュメントテーブル](https://support.catenda.com/ja/articles/8204673-ドキュメントページ#h_54e8dfcac2)で単一のドキュメントを選択するか、revisionの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)に入り、[revisionの右メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_508f911117)でrevisionアクションメニューを見つけます。
+Revisionは、revisionのアクションメニューの取下げアクションを使用して取り下げることができます。[ドキュメントテーブル](https://support.catenda.com/ja/articles/8204673-ドキュメントページ#h_54e8dfcac2)で単一のドキュメントを選択するか、revisionの[ドキュメントプレビュー](https://support.catenda.com/ja/articles/5001165-ドキュメントのプレビューと注釈)に入り、[revisionの右メニュー](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#withdraw-revision)でrevisionアクションメニューを見つけます。
 
 データ転送の過程で、誤ったファイルをアップロードしたり、既存のドキュメントを誤ったrevisionで更新したりするなどの単純な誤りが時々発生します。Catenda HUBにはこの問題に対する新しいソリューションがあります。_アクセス必須:_ ドキュメントへのフルアクセス
 
@@ -20333,7 +20333,7 @@ _必要なアクセス権:_ 共有リビジョン
 - 公開リビジョンステータスを別の公開リビジョンステータスに変更します。
   _必要なアクセス権:_ 書き込みアクセス権と公開リビジョン
 
-**リビジョン情報ダイアログ** リビジョンボックスをクリックして、[リビジョン情報ダイアログ](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_6838c6ad71)でドキュメント内のすべてのリビジョンの概要を表示します。公開リビジョンと共有リビジョンの間の緑色のリンクは、どの共有リビジョンが公開されたかを示します。
+**リビジョン情報ダイアログ** リビジョンボックスをクリックして、[リビジョン情報ダイアログ](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#revisions)でドキュメント内のすべてのリビジョンの概要を表示します。公開リビジョンと共有リビジョンの間の緑色のリンクは、どの共有リビジョンが公開されたかを示します。
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 
@@ -21648,7 +21648,7 @@ Catendaのテーブルについて詳しく知るには[ここ](https://support.
 
 ## 5. **ライブラリ**
 
-選択したオブジェクト（複数の場合を含む）が[任意のドキュメントにリンク](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#h_d0769e55eb)されているか、ライブラリアイテムがある場合、ここでそれらを確認できます。ライブラリメニューは次のようなものになります：
+選択したオブジェクト（複数の場合を含む）が[任意のドキュメントにリンク](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報#linked-objects)されているか、ライブラリアイテムがある場合、ここでそれらを確認できます。ライブラリメニューは次のようなものになります：
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 

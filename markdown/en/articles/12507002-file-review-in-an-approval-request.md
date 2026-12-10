@@ -56,7 +56,7 @@ The right menu can be opened by clicking on the info icon towards the right of t
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Click here to read more about the right menu on the approval request review page.
+Click here to read more about the right menu on the approval request review page. In the right menu you can also link documents, folders and URLs to the document under review.
 
 ## 5. Fullscreen
 

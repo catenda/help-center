@@ -2936,7 +2936,7 @@ Le menu d'action à droite des icônes peut ressembler à ceci :
 
 L'icône de téléchargement et l'action du menu hamburger sur une page de document téléchargent la dernière révision du document. Même si vous consultez une révision antérieure, vous obtiendrez la dernière révision avec cette action.
 
-Si vous souhaitez télécharger les révisions antérieures d'un document, vous pouvez le faire dans le [menu des révisions](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_d0769e55eb) du [menu d'information de droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision).
+Si vous souhaitez télécharger les révisions antérieures d'un document, vous pouvez le faire dans le [menu des révisions](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#revisions) du [menu d'information de droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision).
 
 ### 1.2 Même action que dans la liste des documents
 
@@ -6791,7 +6791,7 @@ Voici une carte de ce à quoi les connexions ressemblent en vue modèle lorsque 
 
 > Niveaux de contrôle d'accès pour les documents
 
-Sélectionnez le(s) document(s) et/ou dossier(s) dans la zone documents pour trouver le menu de contrôle d'accès dans le [menu d'informations de droite](https://support.catenda.com/fr/articles/8345396-menu-de-droite-sur-la-page-documents#h_cad792004b). Ici, vous pouvez voir les membres du projet qui ont accès au document. Suivez ces étapes pour modifier l'accès des éléments sélectionnés.
+Sélectionnez le(s) document(s) et/ou dossier(s) dans la zone documents pour trouver le menu de contrôle d'accès dans le [menu d'informations de droite](https://support.catenda.com/fr/articles/8345396-menu-de-droite-sur-la-page-documents#one-folder). Ici, vous pouvez voir les membres du projet qui ont accès au document. Suivez ces étapes pour modifier l'accès des éléments sélectionnés.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/rzxv5j3a/01-intro.png)
 
@@ -13227,7 +13227,7 @@ Vous pouvez trouver ici les matériaux que les objets sélectionnés ont en comm
 
 ## 5. **Bibliothèques**
 
-Si votre objet sélectionné ou vos objets sélectionnés sont [liés à des documents](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_d0769e55eb) ou des éléments de bibliothèque, vous pourrez les voir ici. Le menu Bibliothèques peut ressembler à ceci :
+Si votre objet sélectionné ou vos objets sélectionnés sont [liés à des documents](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#linked-objects) ou des éléments de bibliothèque, vous pourrez les voir ici. Le menu Bibliothèques peut ressembler à ceci :
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/s5wpkh4e/10-libraries.png)
 
@@ -13825,7 +13825,7 @@ Sélectionnez un seul document ou ouvrez l'aperçu du document en cliquant sur l
 - Modifiez le statut d'une révision publiée en un statut de révision publiée différent.
   _Accès requis :_ Accès en écriture et révisions publiées
 
-**Boîte de dialogue des informations de révision** Cliquez sur la zone de révision pour voir un aperçu de toutes les révisions du document dans la [boîte de dialogue des informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_6838c6ad71). Un lien vert entre une révision publiée et une révision partagée indique quelle révision partagée a été publiée.
+**Boîte de dialogue des informations de révision** Cliquez sur la zone de révision pour voir un aperçu de toutes les révisions du document dans la [boîte de dialogue des informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#revisions). Un lien vert entre une révision publiée et une révision partagée indique quelle révision partagée a été publiée.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/1csjjnv9/17-revision-information.png)
 
@@ -15009,7 +15009,7 @@ Cliquez sur l'action de régénération de l'aperçu des accès pour obtenir la 
 
 ## 3. **Tableau d'aperçu des accès**
 
-Il n'est possible de voir l'accès que pour les dossiers dans l'arborescence des documents. Pour voir l'accès à un document spécifique, sélectionnez le document et consultez le [menu d'accès](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_8525de97c2) dans le [menu droit d'une révision de document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision). Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour en savoir plus sur la façon de travailler avec les tableaux sur Catenda.
+Il n'est possible de voir l'accès que pour les dossiers dans l'arborescence des documents. Pour voir l'accès à un document spécifique, sélectionnez le document et consultez le [menu d'accès](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#access-control) dans le [menu droit d'une révision de document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision). Cliquez [ici](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda) pour en savoir plus sur la façon de travailler avec les tableaux sur Catenda.
 
 ### 3.1 **Filtrage dans le tableau d'aperçu des accès**
 
@@ -19791,7 +19791,7 @@ Cela suppose que vous êtes dans la vue « Documents ». Vous y accédez en cliq
 
 > Dans cet article, nous vous décrivons comment retirer une révision.
 
-Les révisions peuvent être retirées avec l'action de retrait dans le menu d'actions d'une révision. Sélectionnez un seul document dans le [tableau des documents](https://support.catenda.com/fr/articles/8204673-page-documents#h_54e8dfcac2) ou entrez l'[aperçu du document](https://support.catenda.com/fr/articles/5001165-apercu-des-documents-et-annotations) d'une révision pour trouver le menu d'actions de la révision dans le [menu droit de la révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#h_508f911117).
+Les révisions peuvent être retirées avec l'action de retrait dans le menu d'actions d'une révision. Sélectionnez un seul document dans le [tableau des documents](https://support.catenda.com/fr/articles/8204673-page-documents#h_54e8dfcac2) ou entrez l'[aperçu du document](https://support.catenda.com/fr/articles/5001165-apercu-des-documents-et-annotations) d'une révision pour trouver le menu d'actions de la révision dans le [menu droit de la révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#withdraw-revision).
 
 Dans la précipitation du transfert de données, des erreurs simples sont parfois commises en téléchargeant le mauvais fichier ou en mettant à jour un document existant avec la mauvaise révision. Il existe une nouvelle solution pour cela dans Catenda HUB. _Accès requis :_ Accès complet au document
 
