@@ -114,9 +114,13 @@ Her kan du koble objekter til SharePoint-dokumentene dine.
 
 Etter at du åpner et dokument, vil du kunne se saksmenyalternativet. Her vil du kunne kople SharePoint-dokumentene dine til saker.
 
+### 6.3 **Dokumenter**
+
+SharePoint-dokumenter og -mapper kan også lenkes til dokumenter og mapper på dokumentsiden. Dette gjøres fra høyre meny på dokumentsiden. Les mer i artikkelen [Lenke dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 ## 7. **Tillatelser**
 
-Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til spfx-solutions OOTB, må det ikke gjøres noen ekstra tillegg. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
+Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene gis til spfx-løsninger OOTB, trenger det ingen ekstra tillatelse. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende omfang: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen over brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
 
 Når en bruker kobler til et bibliotek, ber Microsoft dem om å godta disse tillatelsene.
 
@@ -130,7 +134,7 @@ Når en administrator har viderført appen, **Bimsync Sharepoint Library**, for 
 
 Begrenset SharePoint-tilgang er tilgjengelig for bedriftskunder. En Catenda-organisasjon kan be om at SharePoint-bibliotekene i prosjektene sine bruker begrenset tilgang. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til. Uten dette kan Catenda lese alle nettsteder som den innloggede personen som oppretter biblioteket kan lese. Begrenset tilgang passer for en IT-avdeling som gir apper kun den tilgangen de trenger.
 
-Innstillingen angis per Catenda-organisasjon, for alle prosjekter som organisasjonen eier, som [et organisasjonsvalg](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#restricted-sharepoint-access). Et selskap med flere Catenda-organisasjoner angir den for hver organisasjon som eier prosjekter med SharePoint-bibliotek.
+Alternativet angis per Catenda-organisasjon, for hvert prosjekt organisasjonen eier, som [en organisasjonsinnstilling](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#restricted-sharepoint-access). Et selskap med flere Catenda-organisasjoner angir det for hver organisasjon som eier prosjekter med SharePoint-bibliotek.
 
 ### 8.1 **Gi tilgang til et nettsted**
 
@@ -140,7 +144,7 @@ Før et nettsted kan deles, viderfører Microsoft 365-administratoren den begren
 
 ### 8.2 **Kontrollere gjennomgangen**
 
-Gjennomgangen av den begrensede appen kontrolleres [på samme måte](#permissions), på sin egen **Permissions**-side. Fanen **Admin consent** viser _Sites.Selected_ i stedet for _Sites.Read.All_.
+Gjennomgangen av den begrensede appen kontrolleres [på samme måte](#permissions), på appens egen **Tillatelser**-side. Fanen **Administratorsamtykke** viser _Sites.Selected_ i stedet for _Sites.Read.All_.
 
 ![Fanen Admin consent for Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 

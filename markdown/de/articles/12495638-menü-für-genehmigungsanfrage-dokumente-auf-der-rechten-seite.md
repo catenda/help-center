@@ -14,7 +14,7 @@ Wenn Sie mehrere Dokumente auswählen, können Sie Ihre Auswahl direkt überprü
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Die Einzelauswahl öffnet eine Übersicht im rechten Menü. Es ist dasselbe Menü, das sich in der Dokumentenüberprüfung im 2D-Viewer öffnet, zeigt aber die Dokumentvisualisierung nicht an. Es ermöglicht Prüfern, das Dokument genehmigen/ablehnen oder einreichen zu können, ohne es zu öffnen.
+Bei der Einzelauswahl wird ein Überblick im rechten Menü geöffnet. Es ist dasselbe Menü, das bei der Dokumentprüfung im 2D-Viewer angezeigt wird, jedoch ohne die Darstellung des Dokuments. Prüfer können das Dokument genehmigen, ablehnen oder einreichen, ohne es zu öffnen. Das Verknüpfen von Dokumenten, Ordnern und URLs mit einem Dokument erfolgt im rechten Menü der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu).
 
 ### Schrittsübersicht
 

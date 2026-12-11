@@ -14,6 +14,8 @@ Dit zijn de verschillende bewerkingen die kunnen worden uitgevoerd op een map op
 
 **Map delen** Leden met leestoegang kunnen mapkoppelingen delen via sharelink of door de URL in te voeren. De sharelink-ontvanger kan verschillende toegang hebben en kan dezelfde mapinhoud niet zien. Er kan een openbare koppeling naar een collectie worden gemaakt met de mapinhoud, zodat iedereen de inhoud van de collectie kan downloaden, ongeacht de toegangsinstellingen.
 
+**Gerelateerde documenten bekijken** Leden met leestoegang tot een map kunnen deze openen en de gekoppelde documenten, mappen en URL's bekijken in het menu Gerelateerde documenten van het rechtermenu.
+
 ### 1.2 **1.2 Vereiste toegang: Schrijven**
 
 **Standaardgedrag** Alle leden hebben standaard minstens schrijftoegang.
@@ -23,6 +25,8 @@ Dit zijn de verschillende bewerkingen die kunnen worden uitgevoerd op een map op
 **Map in map toevoegen** Leden met schrijftoegang tot een map kunnen nieuwe mappen in die map maken.
 
 **Map een nieuwe naam geven** Leden met schrijftoegang tot een map kunnen de map een nieuwe naam geven.
+
+**Koppelen/ontkoppelen van documenten, mappen en URL's** Leden met minimaal schrijftoegang tot een map kunnen documenten, mappen en URL's hieraan koppelen en ontkoppelen.
 
 ### 1.3 **1.3 Vereiste toegang: Volledige toegang**
 
@@ -48,11 +52,15 @@ Dit zijn de verschillende bewerkingen die kunnen worden uitgevoerd op een docume
 
 **Document delen** Documenten kunnen via sharelink of door de URL in te voeren worden gedeeld. De sharelink-ontvanger kan verschillende toegang hebben en kan dezelfde documentrevisies niet zien. Er kan een openbare koppeling naar een collectie worden gemaakt met een specifieke documentrevisie, zodat iedereen de inhoud van de collectie kan downloaden, ongeacht de toegangsinstellingen.
 
+**Gerelateerde documenten bekijken** Leden met leestoegang tot een document kunnen dit openen en de gekoppelde documenten, mappen en URL's bekijken in het menu Gerelateerde documenten van het rechtermenu.
+
 ### 2.2 **2.2 Vereiste toegang: Schrijven**
 
 **Standaardgedrag** Alle leden hebben standaard minstens schrijftoegang.
 
 **Objecten koppelen/ontkoppelen** Leden met minstens schrijftoegang kunnen objecten aan een document koppelen en ontkoppelen.
+
+**Koppelen/ontkoppelen van documenten, mappen en URL's** Leden met minimaal schrijftoegang kunnen documenten, mappen en URL's aan een document koppelen en ontkoppelen.
 
 **Labels bewerken** Leden met minstens schrijftoegang kunnen labels aan een document toevoegen en verwijderen.
 

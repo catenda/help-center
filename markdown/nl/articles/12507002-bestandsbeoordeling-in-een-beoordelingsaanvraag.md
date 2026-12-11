@@ -56,7 +56,7 @@ Het rechtermenu kan worden geopend door op het informatiepictogram aan de rechte
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Klik hier voor meer informatie over het rechtermenu op de beoordelingsaanvraag beoordelingspagina.
+Klik hier om meer te lezen over het rechtermenu op de pagina voor het beoordelen van het goedkeuringsverzoek. In het rechtermenu kun je ook documenten, mappen en URL's koppelen aan het document dat wordt beoordeeld.
 
 ## 5. Volledig scherm
 

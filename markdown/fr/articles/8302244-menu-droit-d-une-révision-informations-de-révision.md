@@ -56,7 +56,7 @@ Voici à quoi peuvent ressembler les champs qui peuvent être remplis pour l'ens
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/06-filling-out-fields.png)
 
-**Étiquettes** Ici, les [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) existantes ou nouvelles peuvent être ajoutées. Vous pouvez également supprimer toute étiquette qui a été appliquée au dossier ou au document. Il peut être utile d'étiqueter des dossiers au lieu de chaque fichier pour faciliter la recherche d'informations spécifiques dans les recherches ultérieures. Si plusieurs documents et dossiers sont sélectionnés, vous pouvez leur appliquer des étiquettes à tous à la fois.
+**Étiquettes** Vous pouvez ajouter ici des [étiquettes](https://support.catenda.com/fr/articles/4670265-page-etiquettes) existantes ou nouvelles. Vous pouvez également supprimer les étiquettes appliquées au dossier ou au document. Il peut être utile d'étiqueter les dossiers plutôt que chaque fichier, afin de faciliter la recherche d'informations précises lors de recherches ultérieures. Si plusieurs documents et dossiers sont sélectionnés, vous pouvez leur appliquer des étiquettes en une seule fois.
 
 **Métadonnées via des champs personnalisés** Les champs de métadonnées peuvent être affichés pour les documents créés où l'un des dossiers parents est configuré via la configuration du dossier dans les paramètres du document. Les champs peuvent avoir une valeur par défaut ou être vides. _Accès requis :_ Accès en écriture au document pour modifier les champs du document.
 
@@ -70,15 +70,15 @@ Voici à quoi peuvent ressembler les actions de révision :
 
 ### 3.1 **Comparer**
 
-Si plusieurs révisions PDF sont présentes dans un document, l'action [comparaison PDF](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) est affichée. Cliquez [ici](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) pour en savoir plus sur la comparaison PDF.
+Si plusieurs révisions PDF sont présentes dans un document, l'action [Comparaison PDF](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) s'affiche. Cliquez [ici](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) pour en savoir plus sur la comparaison PDF.
 
 ### 3.2 **Télécharger**
 
-Cliquez sur l'icône de téléchargement en haut à droite du menu de révision ou sur télécharger dans le menu hamburger à côté de l'icône de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'[option titre de téléchargement de document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute l'organisation, de sorte que les membres du projet ne peuvent pas la demander ou la modifier eux-mêmes. _Accès requis :_ Accès en lecture au document
+Cliquez sur l'icône de téléchargement en haut à droite du menu de révision, ou sur le téléchargement dans le menu hamburger à côté de l'icône de téléchargement, pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'option [titre de téléchargement du document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute son organisation ; les membres du projet ne peuvent donc ni la demander ni la modifier eux-mêmes. _Accès requis :_ accès en lecture au document
 
 ### 3.3 **Retirer la révision**
 
-En savoir plus sur le retrait des révisions [ici](https://support.catenda.com/fr/articles/9711174-retirer-la-revision) _Accès requis :_ Accès complet au document
+Pour en savoir plus sur le retrait de révisions, [cliquez ici](https://support.catenda.com/fr/articles/9711174-retirer-la-revision) _Accès requis :_ accès complet au document
 
 ## 4. **Informations de révision**
 
@@ -156,29 +156,29 @@ Si le nouveau workflow de statut avec révisions partagées au lieu de révision
 
 ### 6.1 **Télécharger**
 
-Utilisez l'action de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'[option titre de téléchargement de document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute l'organisation, de sorte que les membres du projet ne peuvent pas la demander ou la modifier eux-mêmes. Indépendamment du type de révision, les révisions peuvent également être téléchargées via le menu des révisions ci-dessous. Dans l'[onglet espace de travail](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision partagée du document est téléchargée via l'action d'élément existant. Dans l'[onglet publié](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision publiée du document est téléchargée via l'action d'élément existant. _Accès requis :_ Accès en lecture au document et case à cocher affichage des révisions partagées cochée.
+Utilisez l'action de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'option [titre de téléchargement du document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute son organisation, de sorte que les membres du projet ne peuvent ni la demander ni la modifier eux-mêmes. Quel que soit le type de révision, les révisions peuvent également être téléchargées via le menu des révisions ci-dessous. Dans l'onglet [Espace de travail](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision partagée du document est téléchargée via l'action existante de l'élément. Dans l'onglet [Publié](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision publiée du document est téléchargée via l'action existante de l'élément. _Accès requis :_ accès en lecture au document et case « Afficher les révisions partagées » cochée.
 
 ### 6.2 **Publier**
 
 Utilisez l'action de publication pour publier la révision partagée actuelle. Accès requis : Case à cocher Peut publier cochée
 
-En savoir plus sur le retrait des révisions [ici](https://support.catenda.com/fr/articles/9711174-retirer-la-revision) _Accès requis :_ Accès complet au document
+Pour en savoir plus sur le retrait de révisions, [cliquez ici](https://support.catenda.com/fr/articles/9711174-retirer-la-revision). _Accès requis :_ accès complet au document
 
 ### 6.3 **Comparer**
 
-Si plusieurs révisions PDF sont présentes dans un document, quel que soit leur type de révision, l'action [comparaison PDF](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) est affichée. Cliquez [ici](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) pour en savoir plus sur la comparaison PDF.
+Si plusieurs révisions PDF sont présentes dans un document, quel que soit leur type de révision, l'action [Comparaison PDF](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) s'affiche. Cliquez [ici](https://support.catenda.com/fr/articles/8461650-comparaison-pdf) pour en savoir plus sur la comparaison PDF.
 
 ## 7. **Convention de nomenclature dans le menu droit**
 
-Les documents téléchargés dans un dossier pour lequel une convention de nomenclature est configurée dans la [configuration du dossier](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document#h_6672c14d90) dans les [paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document) afficheront l'aperçu de la convention de nomenclature.
+Les documents téléversés dans un dossier pour lequel une convention de nommage est configurée dans la [configuration du dossier](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document#h_6672c14d90) des [paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document) afficheront l'aperçu de la convention de nommage.
 
 ### 7.1 **Aperçu de la convention de nomenclature**
 
-Voici à quoi peut ressembler l'aperçu de la convention de nomenclature lors du survol d'un [bloc](https://support.catenda.com/fr/articles/7832559-page-des-conventions-de-nommage#h_2409ff946c) de texte :
+Voici à quoi peut ressembler l'aperçu de la convention de nommage lorsque vous survolez un [bloc](https://support.catenda.com/fr/articles/7832559-page-des-conventions-de-nommage#h_2409ff946c) de texte :
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/14-naming-convention-preview.png)
 
-Voici à quoi peut ressembler l'aperçu de la convention de nomenclature lors du survol d'un [bloc](https://support.catenda.com/fr/articles/7832559-page-des-conventions-de-nommage#h_2409ff946c) de champ personnalisé :
+Voici à quoi peut ressembler l'aperçu de la convention de nommage lorsque vous survolez un [bloc](https://support.catenda.com/fr/articles/7832559-page-des-conventions-de-nommage#h_2409ff946c) de champ personnalisé :
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/15-naming-convention-preview.png)
 
@@ -198,13 +198,13 @@ En fonction de ce qui est reconnu dans le nom du document, un champ est rempli. 
 
 ## 8. **Workflow de statut**
 
-Voici à quoi peuvent ressembler les informations de révision lorsqu'un document est sélectionné dans le tableau des documents après l'activation du [workflow de statut](https://support.catenda.com/fr/articles/9662473-flux-de-travail-statut-partage-publie).
+Voici à quoi peuvent ressembler les informations de révision lorsqu'un document est sélectionné dans le tableau Documents après l'activation du [flux de travail des statuts](https://support.catenda.com/fr/articles/9662473-flux-de-travail-statut-partage-publie).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/18-status-workflow.png)
 
 ### 8.1 **Statut de révision publiée**
 
-Le statut affiché est le statut de la dernière révision publiée. Cliquez sur la liste déroulante de statut pour changer le statut en un statut différent dans la liste des [statuts](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document#h_e6f3ffdbff) publiés configurée dans les [paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document). _Accès requis :_ accès en écriture au document.
+Le statut affiché est celui de la dernière révision publiée. Cliquez sur la liste déroulante des statuts pour changer le statut en un autre statut de la liste des [statuts](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document#h_e6f3ffdbff) publiés configurés dans les [paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document). _Accès requis :_ accès en écriture au document.
 
 ### 8.2 **Statut de révision partagée**
 
@@ -254,17 +254,21 @@ Un indice sur la présence de nouveaux brouillons est affiché. Le reste des inf
 
 **Afficher la dernière révision** Ouvrez l'aperçu de révision de la dernière révision publiée du document indépendamment de la présence de nouvelles révisions brouillon ou non.
 
-_Nouvelle demande d'approbation_ [Créer une nouvelle demande d'approbation](https://support.catenda.com/fr/articles/12360159-creer-une-nouvelle-demande-d-approbation-herite) pour cette révision brouillon.
+_Nouvelle demande d'approbation_ [Créer une nouvelle demande d'approbation](https://support.catenda.com/fr/articles/12360159-creer-une-nouvelle-demande-d-approbation-herite) pour cette révision provisoire.
 
 **Carte d'approbation** Si un brouillon fait partie d'une approbation, la carte d'approbation pour chaque approbation dont le brouillon fait partie est affichée ici :
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/26-draft-revision-status-legacy.png)
 
-Cliquez [ici](https://support.catenda.com/fr/articles/8349340-page-des-validations-heritage) pour en savoir plus sur ce qui s'affiche sur une carte d'approbation.
+Cliquez [ici](https://support.catenda.com/fr/articles/8349340-page-des-validations-heritage) pour en savoir plus sur les informations affichées sur une carte d'approbation.
 
 **Statut** Le statut affiché est le statut de la révision brouillon actuelle. Cliquez sur la liste déroulante de statut pour changer le statut en un statut différent dans la liste des statuts de brouillon configurée dans les paramètres du document. _Accès requis :_ accès en écriture au document.
 
-## 9. **Contrôle d'accès**
+## 9. **Documents, dossiers et URL associés**
+
+Les documents, dossiers et URL liés à ce document sont affichés dans un menu intitulé Documents associés. Le menu est réduit ; cliquez dessus pour le développer et voir ce qui est lié, ou pour lier de nouveaux documents, dossiers et URL. Un lien appartient au document, et non à la révision que vous consultez. Le fonctionnement est exactement le même que lorsque vous sélectionnez le document sur la page Documents et que vous le liez à cet endroit ; le lien s'affiche sur chaque révision du document. Lorsque le document fait partie d'une demande d'approbation, les éléments qui lui sont liés sont également affichés dans la [revue de fichier](https://support.catenda.com/fr/articles/12507519-menu-droit-d-examen-de-la-demande-d-approbation) de cette approbation, dans le même menu Documents associés. Vous pouvez lier des documents et des dossiers depuis la page Documents et les bibliothèques Dropbox et SharePoint, et des URL depuis la bibliothèque Liens. Pour en savoir plus, consultez l'article [Lier des documents, dossiers et URL](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url).
+
+## 10. **Contrôle d'accès**
 
 Voici à quoi peut ressembler le menu de contrôle d'accès :
 
@@ -280,15 +284,15 @@ Au-dessus de cela, tous les membres qui ont un accès différent de l'accès Aut
 
 Sur la droite, leur accès actuel au document est affiché. Cet accès est soit l'accès le plus élevé qu'ils ont obtenu via l'une de leurs équipes, soit l'accès spécifique qui leur est accordé.
 
-### 9.1 **Modifier l'accès**
+### 10.1 **Modifier l'accès**
 
-Cliquez [ici](https://support.catenda.com/fr/articles/4670287-controle-d-acces-aux-dossiers-et-documents) pour en savoir plus sur le contrôle d'accès dans la section des documents.
+Cliquez [ici](https://support.catenda.com/fr/articles/4670287-controle-d-acces-aux-dossiers-et-documents) pour en savoir plus sur le contrôle d'accès dans la section Documents.
 
-## 10. **Validations**
+## 11. **Validations**
 
-Le menu des validations est visible pour les projets où le [workflow de statut](https://support.catenda.com/fr/articles/9662473-flux-de-travail-statut-partage-publie) est activé dans les [paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document).
+Le menu des approbations est visible pour les projets où le [flux de travail des statuts](https://support.catenda.com/fr/articles/9662473-flux-de-travail-statut-partage-publie) est activé dans les [paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document).
 
-### 10.1 **Aucune demande d'approbation ouverte**
+### 11.1 **Aucune demande d'approbation ouverte**
 
 Voici à quoi peut ressembler le menu des validations pour une révision publiée où aucune demande d'approbation n'a été faite ou toutes les demandes d'approbation ont été fermées :
 
@@ -296,7 +300,7 @@ Voici à quoi peut ressembler le menu des validations pour une révision publié
 
 Téléchargez une révision partagée pour commencer avec les demandes d'approbation.
 
-### 10.2 **Révisions partagées**
+### 11.2 **Révisions partagées**
 
 Le menu des validations est visible pour tous les nouveaux projets qui ont demandé de commencer par le nouveau workflow de statut car les statuts partagés sont activés par défaut. Si aucun workflow d'approbation n'a été lancé et que les statuts partagés sont désactivés dans les paramètres du document, le menu d'approbation sera masqué.
 
@@ -336,7 +340,7 @@ Avec le nouveau workflow de validation, les demandes d'approbation fermées sont
 
 _Accès requis :_ Case à cocher Pouvoir publier le document cochée.
 
-### 10.3 **Nouvelle révision brouillon mais pas encore de demande d'approbation - Hérité**
+### 11.3 **Nouvelle révision brouillon mais pas encore de demande d'approbation - Hérité**
 
 Notez qu'il n'est possible de télécharger des révisions brouillon et ainsi créer des approbations que lorsque pas tous les statuts de brouillon ne sont archivés dans les paramètres du document. Voici à quoi peut ressembler le menu des validations pour les documents où la dernière révision est une révision brouillon et aucune demande d'approbation n'a été faite ou toutes les demandes d'approbation ont été fermées :
 
@@ -344,7 +348,7 @@ Notez qu'il n'est possible de télécharger des révisions brouillon et ainsi cr
 
 **Nouvelle demande d'approbation** Cliquez [ici](https://support.catenda.com/fr/articles/12360159-creer-une-nouvelle-demande-d-approbation-herite) pour en savoir plus sur la création d'une nouvelle demande d'approbation
 
-### 10.4 **Aperçu de la demande d'approbation - Hérité**
+### 11.4 **Aperçu de la demande d'approbation - Hérité**
 
 Dans le menu des validations, un aperçu des demandes qui n'ont pas encore été validées peut être vu. Voici à quoi peut ressembler une demande d'approbation ouverte lorsque l'une des révisions du document fait partie d'une demande d'approbation et que la dernière révision est toujours en cours de validation :
 
@@ -360,13 +364,13 @@ Si la révision a été publiée à la suite d'une approbation, cette demande d'
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/35-approval-request-overview-legacy.png)
 
-Que la dernière révision soit publiée ou non, une carte pour chaque révision de document qui fait partie d'une demande d'approbation toujours ouverte est affichée. De cette façon, les approbations qui n'ont pas été fermées peuvent être vérifiées. Cliquez [ici](https://support.catenda.com/fr/articles/8349340-page-des-validations-heritage) pour voir ce qui est décrit dans une carte d'approbation.
+Que la dernière révision soit publiée ou non, une carte pour chaque révision de document faisant partie d'une demande d'approbation encore ouverte est affichée. Ainsi, les approbations qui n'ont pas été clôturées peuvent être examinées. Cliquez [ici](https://support.catenda.com/fr/articles/8349340-page-des-validations-heritage) pour voir ce qui est décrit sur une carte d'approbation.
 
-### 10.5 **Archivage de tous les statuts de brouillon - Hérité**
+### 11.5 **Archivage de tous les statuts de brouillon - Hérité**
 
 Si tous les statuts de brouillon ont été archivés, le menu des validations restera visible. Il sera alors toujours possible de soumettre de nouvelles demandes d'approbation pour les brouillons qui ont été téléchargés avant l'archivage des statuts de brouillon. Les révisions brouillon qui restent dans le projet peuvent toujours être publiées via une demande d'approbation, mais aucune nouvelle révision brouillon ne peut être téléchargée pour être approuvée. Même après la fermeture de toutes les approbations, ce menu restera visible tant que le workflow de statut est activé.
 
-## 11. **Révisions**
+## 12. **Révisions**
 
 Ici, vous verrez les différentes révisions du document. Le menu de révision peut ressembler à ceci :
 
@@ -378,18 +382,18 @@ Avec le bouton de téléchargement sur la droite, vous pourrez télécharger cha
 
 **Récréer le document** Pour complètement supprimer la révision, téléchargez chaque révision. Ensuite, créez un nouveau document et téléchargez chaque révision dans l'ordre. Allez à chacun des sujets liés du document ancien et liez le nouveau document. Sélectionnez les objets 3D liés au document ancien et liez-les au nouveau document. Enfin, supprimez le document ancien. Toutes les connexions que le document peut avoir eues, par exemple avec les annotations, seront perdues ainsi que les informations sur qui a téléchargé le fichier et quand il a été téléchargé.
 
-## 12. **Historique**
+## 13. **Historique**
 
 Ici, vous pouvez voir l'historique du document
 
-## 13. **Collections**
+## 14. **Collections**
 
 Si votre document fait partie de [collections](https://support.catenda.com/fr/articles/6344318-page-collections), elles seront listées ici.
 
-## 14. **Objets liés**
+## 15. **Objets liés**
 
 Ici, vous pouvez voir quels objets sont liés au document
 
-## 15. **Sujets**
+## 16. **Sujets**
 
-Une carte de sujet pour chaque sujet auquel le document a été associé s'affiche ici. Cliquez [ici](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets) pour en savoir plus sur ce qui s'affiche dans une carte de sujet.
+Une carte de sujet pour chaque sujet auquel le document a été associé est affichée ici. Cliquez [ici](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets) pour en savoir plus sur ce qui est affiché dans une carte de sujet.

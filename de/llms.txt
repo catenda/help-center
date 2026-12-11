@@ -128,12 +128,11 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Dokumentvorschau-Tools - Gummistempel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11678493-dokumentvorschau-tools-gummistempel.md)
 - [Eigenschaftswert-Bibliothek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670252-eigenschaftswert-bibliothek.md)
 - [Ein Dokument hochladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670278-ein-dokument-hochladen.md)
-- [Ein Dokument verschieben](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670251-ein-dokument-verschieben.md)
+- [Ein Dokument verschieben](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670251-ein-dokument-verschieben.md): Ein Dokument mit seinen Revisionen, Kommentaren, Links und Genehmigungen in einen anderen Ordner verschieben. Ein Dokument zu kopieren bedeutet, es herunterzuladen und im anderen Ordner erneut hochzuladen.
 - [Ein Markup speichern](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/10209740-ein-markup-speichern.md)
 - [Ein neues Lesezeichen erstellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670269-ein-neues-lesezeichen-erstellen.md)
 - [Ein neues Thema erstellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670268-ein-neues-thema-erstellen.md): Dies beschreibt alle Schritte zur Erstellung eines Themas
 - [Ein Themenkommentar bearbeiten](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6175852-ein-themenkommentar-bearbeiten.md): So bearbeiten Sie einen Kommentar in einem Thema
-- [Eine Ordnerstruktur herunterladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670258-eine-ordnerstruktur-herunterladen.md)
 - [Einfachste Namenskonvention](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7845360-einfachste-namenskonvention.md)
 - [Einschränken, wer die Catenda SharePoint App verwenden kann](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18706832-mvypnmta.md): Wie ein Microsoft Entra ID-Administrator die Catenda SharePoint App auf bestimmte Benutzer und Gruppen beschränkt und was der Fehler AADSTS50105 bei Publish to Catenda bedeutet.
 - [Einstellungsseite für Themenvorlagen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14076010-einstellungsseite-für-themenvorlagen.md): Verwalten Sie Ihre Einstellungen für Themenvorlagen
@@ -168,6 +167,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Genehmigungsseite - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8349340-genehmigungsseite-legacy.md)
 - [Genehmigungsworkflows: Administratorregeln](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/16238073-genehmigungsworkflows-administratorregeln.md): Leitfaden für Administratoren mit Details zu Einrichtungsregeln, flexiblen Konfigurationsoptionen, Sperren von Parametern nach Einreichung und wie sich Projektmitteilungsänderungen auf aktive Genehmigungsanfragen auswirken.
 - [Geschosskonfigurator-Seite](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/6921756-geschosskonfigurator-seite.md): So haben Sie eine PDF als Überlagerung in Ihrer 2D-Ansicht
+- [Herunterladen von Dokumenten und Ordnern](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670258-eine-ordnerstruktur-herunterladen.md): Exportieren Sie Dokumente und Ordner aus Catenda. Ein Download enthält die neueste Revision jedes Dokuments, entweder als Datei selbst oder in einer Zip-Datei, die die Ordnerstruktur beibehält.
 - [IFC Export Archicad-Handbuch](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670338-ifc-export-aus-archicad-eine-anleitung.md)
 - [Informationsbereich](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8238584-informationsbereich.md)
 - [Inspect-Menü](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670285-inspect-menü.md)
@@ -274,6 +274,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Topic-Template-Seite - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12371549-topic-template-seite-legacy.md)
 - [Topic-Vorlagenseite - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12367730-topic-vorlagenseite-legacy.md)
 - [Verfolgung von Informationen durch Verlinkung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/8294909-verfolgung-von-informationen-durch-verlinkung.md)
+- [Verknüpfen von Dokumenten, Ordnern und URLs](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18957197-6skg1j78.md): Verknüpfen Sie über das rechte Menü auf der Seite „Dokumente“ ein Dokument oder einen Ordner mit anderen Dokumenten, Ordnern und URLs, einschließlich Elementen aus Dropbox, SharePoint und der Bibliothek „Links“.
 - [Verknüpfung eines Dokuments mit einem Thema](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670250-verknüpfung-eines-dokuments-mit-einem-thema.md)
 - [Verwenden von Themen-Vorlagen beim Speichern von Markup-Themen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14078352-verwenden-von-themen-vorlagen-beim-speichern-von-markup-themen.md): Wenden Sie eine Dokumentthemen-Vorlage an, wenn Sie ein Markup aus einem Dokument erstellen
 - [Verwenden von Themen-Vorlagen in einem Themen-Board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14075921-verwenden-von-themen-vorlagen-in-einem-themen-board.md): Wenden Sie eine allgemeine Themen-Vorlage bei der Themenerstellung an
@@ -283,7 +284,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Wiederherstellen / Wiederherstellen von Dokumenten oder Ordnern](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670249-wiederherstellen-wiederherstellen-von-dokumenten-oder-ordnern.md)
 - [Workflow Catenda Hub - Solibri](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670339-workflow-catenda-hub-solibri.md)
 - [Workflows-Seite - Dokumenteinstellungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12309903-workflows-seite-dokumenteinstellungen.md)
-- [Zip-Datei / Dateistruktur hochladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7945410-lade-einen-zip-ordner-hoch.md)
+- [Zip-Datei / Dateistruktur hochladen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7945410-lade-einen-zip-ordner-hoch.md): Importieren Sie eine vollständige Ordnerstruktur in einem Schritt, indem Sie eine Zip-Datei hochladen. Eine einmal auf einem Computer vorbereitete oder aus Catenda heruntergeladene Struktur kann in jedem neuen Projekt erneut erstellt werden.
 - [Zugriff mit begrenztem Bildschirmplatz](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/10695677-zugriff-mit-begrenztem-bildschirmplatz.md)
 - [Zugriffskontroll-Bereitstellungs-Anwendungsfälle](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/15644249-zugriffskontroll-bereitstellungs-anwendungsfälle.md)
 - [Zugriffskontrolle für Themen-Board](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670296-zugriffskontrolle-für-themen-board.md): Zugriffskontrollebenen auf Themen-Boards
@@ -464,6 +465,7 @@ Anmeldeprobleme, Leistungsprobleme, Support usw.
 - [Fehlerbehebung bei der Dokumentvorschau](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13962654-fehlerbehebung-bei-der-dokumentvorschau.md)
 - [Fehlerbehebung bei der Genehmigungsdateiüberprüfung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/15286207-fehlerbehebung-bei-der-genehmigungsdateiüberprüfung.md)
 - [Fehlerbehebung bei der Solibri-Dokumentintegration](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11431097-fehlerbehebung-bei-der-solibri-dokumentintegration.md)
+- [Fehlerbehebung bei der SSO-Anmeldung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/a5qfgccs.md): Was zu prüfen ist, wenn die Anmeldung über das Single Sign-on (SSO) des Unternehmens mit einem Fehler endet, etwa einem 500-Fehler oder AADSTS700016, sowie ein Text für das IT-Team.
 - [Fehlerbehebung bei Dokumenteinstellungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12521958-fehlerbehebung-bei-dokumenteinstellungen.md)
 - [Fehlerbehebung bei Solibri BCF Live Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14301642-fehlerbehebung-bei-solibri-bcf-live-connector.md)
 - [Fehlerbehebung beim Zip-Download](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13399638-fehlerbehebung-beim-zip-download.md)

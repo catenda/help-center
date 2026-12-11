@@ -51,6 +51,10 @@ Dans l'aperçu des étapes, l'historique des soumissions de validation pour les 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Documents, dossiers et URL associés
+
+Les documents, dossiers et URL liés au document en cours de révision sont affichés dans le menu de droite, dans un menu intitulé Documents associés. Le menu est réduit ; cliquez dessus pour le développer et voir ce qui est lié, ou pour lier de nouveaux documents, dossiers et URL. Des liens peuvent être ajoutés pendant que le document fait partie d'une approbation. Un lien pointe vers le document lui-même, et non vers la révision de cette approbation ; il apparaît donc dans chaque approbation dont le document fait partie. Pour en savoir plus, consultez l'article [Lier des documents, dossiers et URL](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url).
+
 ## 2. Onglet Annotations
 
 Dans l'onglet Annotations, un aperçu des annotations qui ont été soumises par chacune des Équipes s'affiche. Voici à quoi peut ressembler l'onglet Annotations dans un examen de fichier d'une demande d'approbation :

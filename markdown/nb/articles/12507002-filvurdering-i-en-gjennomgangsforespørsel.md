@@ -56,7 +56,7 @@ Høyre meny kan åpnes ved å klikke på informasjonsikonet mot høyre side av g
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Klikk her for å lese mer om høyre meny på gjennomgangsforespørselsvurderingssiden.
+Klikk her for å lese mer om høyremenyen på vurderingssiden for gjennomgangsforespørselen. I høyremenyen kan du også legge til lenker til dokumenter, mapper og URL-er som er knyttet til dokumentet under vurdering.
 
 ## 5. Fullskjerm
 

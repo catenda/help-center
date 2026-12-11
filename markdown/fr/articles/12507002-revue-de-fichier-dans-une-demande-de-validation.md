@@ -56,7 +56,7 @@ Le menu de droite peut être ouvert en cliquant sur l'icône d'information vers 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Cliquez ici pour en savoir plus sur le menu de droite sur la page de revue de demande de validation.
+Cliquez ici pour en savoir plus sur le menu de droite de la page de révision de la demande d'approbation. Dans le menu de droite, vous pouvez également ajouter des liens vers des documents, des dossiers et des URL au document en cours de révision.
 
 ## 5. Plein écran
 

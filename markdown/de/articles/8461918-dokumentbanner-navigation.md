@@ -74,10 +74,12 @@ Dokumente können leer sein, aber normalerweise mindestens eine Revision haben. 
 
 Ein Dokument kann an vielen verschiedenen Orten in Catenda Hub verknüpft werden.
 
-**Genehmigungen** Wenn Dokumentstatus in den Dokumenteinstellungen aktiviert wurden, kann eine Entwurfsrevision eines Dokuments Teil einer Genehmigung sein
+**Verknüpfte Dokumente, Ordner und URLs** Ein Dokument kann mit Dokumenten und Ordnern von der Seite Dokumente, aus Dropbox- oder SharePoint-Bibliotheken sowie mit URLs aus der Links-Bibliothek verknüpft werden. Im rechten Informationsmenü werden sie in einem Menü mit der Bezeichnung Verknüpfte Dokumente angezeigt, das Sie zum Erweitern anklicken.
 
-Sammlungen - Ein Dokument kann Teil einer Sammlung sein, die privat, für das Projekt freigegeben oder extern freigegeben sein kann.
+**Genehmigungen** Wenn der Status von Dokumenten in den Dokumenteinstellungen aktiviert wurde, kann eine Entwurfs-Revision eines Dokuments Teil einer Genehmigung sein.
 
-**Verknüpfte Objekte** Es ist möglich, Objekte aus Modellen im Modellbereich mit einem Dokument zu verknüpfen
+**Sammlungen** Ein Dokument kann Teil einer Sammlung sein, die privat, mit dem Projekt geteilt oder extern geteilt sein kann.
 
-_Verwandte Probleme_ - Dokumente können mit Problemen verknüpft werden
+**Verknüpfte Objekte** Es ist möglich, Objekte aus Modellen im Modellbereich mit einem Dokument zu verknüpfen.
+
+**Verknüpfte Themen** Dokumente können mit Themen verknüpft werden.

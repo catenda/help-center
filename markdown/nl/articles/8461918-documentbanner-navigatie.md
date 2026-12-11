@@ -74,10 +74,12 @@ Documenten kunnen leeg zijn, maar hebben meestal minstens één revision. Een re
 
 Een document kan op veel verschillende plaatsen rond Catenda Hub worden gekoppeld.
 
-**Goedkeuringen** Als documentstatussen zijn ingeschakeld in de documentinstellingen, kan een concept-revision van een document deel uitmaken van een goedkeuring
+**Gerelateerde documenten, mappen en URL's** Een document kan worden gekoppeld aan documenten en mappen uit de Documentenpagina, Dropbox- of SharePoint-bibliotheken, en aan URL's uit de Koppelingen-bibliotheek. In het rechter informatiemenu worden ze weergegeven in een menu met het label Gerelateerde documenten, dat u kunt aanklikken om het uit te klappen.
 
-Verzamelingen - Een document kan deel uitmaken van een verzameling die privé kan zijn, gedeeld met het project of extern gedeeld.
+**Goedkeuringen** Als documentstatussen zijn ingeschakeld in de documentinstellingen, kan een conceptrevisie van een document deel uitmaken van een goedkeuring.
 
-**Gekoppelde objecten** Het is mogelijk om objecten van modellen in de modellensectie aan een document te koppelen
+**Verzamelingen** Een document kan deel uitmaken van een verzameling die privé is, gedeeld is met het project of extern gedeeld is.
 
-_Gerelateerde problemen_ - Documenten kunnen aan problemen worden gekoppeld
+**Gekoppelde objecten** Het is mogelijk om objecten uit modellen in de modellensectie aan een document te koppelen.
+
+**Gerelateerde topics** Documenten kunnen aan Topics worden gekoppeld.

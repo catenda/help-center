@@ -40,7 +40,7 @@ Un lien vers un tableau blanc Figma, FigJam ou Miro peut être placé dans une d
 
 ### 1.8 **Liaison Document à Document**
 
-Les Documents connexes peuvent maintenant être liés les uns aux autres, à la fois dans la zone de Document et dans les approbations. Lors de l'examen d'un dessin architectural, les dessins structurels, d'installation et de drainage liés sont directement là, donc pas besoin de les chercher dans les dossiers. 📽️ **[Vidéo de tutoriel](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Les documents liés peuvent désormais être reliés entre eux, à la fois dans la zone des documents et dans les approbations. Lors de la revue d'un plan d'architecture, les plans de structure, d'installation et d'évacuation des eaux liés sont directement accessibles, sans qu'il soit nécessaire de les chercher dans différents dossiers. Les dossiers peuvent également être liés, tout comme les documents et dossiers provenant des bibliothèques Dropbox et SharePoint, ainsi que les URL de la bibliothèque Liens. Les liens fonctionnent dans les deux sens. Des liens peuvent être ajoutés aux documents déjà inclus dans une approbation, et ils apparaissent dans chaque approbation dont le document fait partie. Disponible pour tous depuis le 3 septembre 2026. 📽️ **[Vidéo tutorielle](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Fonctionnalités mises à jour**
 

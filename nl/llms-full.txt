@@ -1592,7 +1592,7 @@ Een nieuw lid kan worden toegevoegd door naar het volgende te gaan:
 
 De optie Document download title bepaalt welke bestandsnaam een gedownload bestand krijgt. Je kunt het bestand zijn [revisienaam](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina#h_01e7f2d654) laten behouden, of je kunt de documentnaam in Catenda gebruiken. Dit kan handig zijn in combinatie met de naamgevingsafspraak, en om bestanden met dezelfde naam te overschrijven in plaats van elke keer een ander revisienummer te krijgen.
 
-De optie is een van de standaardinstellingen voor nieuwe projecten. Wanneer de organisatie deze wijzigt, geldt de wijziging alleen voor projecten die daarna worden aangemaakt. Bestaande projecten behouden de instelling die ze al hebben.
+De optie is een van de standaardinstellingen voor nieuwe projecten. Catenda-support wijzigt de optie meestal voor elk project dat de organisatie bezit, zowel voor de bestaande projecten als voor nieuwe. Zo krijgen downloads in alle projecten dezelfde naamgeving. Een wijziging kan ook alleen gelden voor de bestaande projecten of alleen voor projecten die daarna worden aangemaakt.
 
 ## 1. **Opties**
 
@@ -2456,9 +2456,16 @@ Iedereen die inlogt met een Catenda-wachtwoord, gebruikt Catenda MFA. Iedereen d
 
 SSO wordt op verzoek ingesteld voor enterprise-klanten, via contact met Catenda-support. Het werkt met elke identity provider die SAML ondersteunt, de standaard voor SSO.
 
-### 4.1 **Microsoft Entra ID**
+SSO can be set up for two sign-in pages, each with its own SAML application in the identity provider:
 
-Microsoft Entra ID is de nieuwe naam van Azure Active Directory (Azure AD). De beheerder van het bedrijf maakt in Microsoft Entra ID een enterprise-applicatie voor Catenda aan, met SAML-inlog en deze waarden:
+- The [Catenda Hub sign-in page](https://support.catenda.com/nl/articles/7891486-aanmeldingspagina), for Catenda Hub itself.
+- The [add-on sign-in page](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), for add-ons such as Catenda AI Connect and apps on the Catenda App Platform.
+
+A company sets up SSO for one of them or for both. The values for the Catenda Hub sign-in page are below, and Catenda support sends the values for the add-on sign-in page.
+
+### 4.1 **Identity providers**
+
+**Microsoft Entra ID** Microsoft Entra ID is the new name of Azure Active Directory (Azure AD). For the Catenda Hub sign-in page, the company's administrator creates an enterprise application for Catenda in Microsoft Entra ID, with SAML sign-in and these values:
 
 - **Entity ID:** `https://hub.catenda.com/metadata.xml`
 - **Assertion Consumer Service (ACS)-URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
@@ -2466,9 +2473,13 @@ Microsoft Entra ID is de nieuwe naam van Azure Active Directory (Azure AD). De b
 
 De ACS-URL accepteert alleen de inloggegevens van de identity provider, dus die geeft een foutmelding wanneer je hem in een browser opent. De beheerder stuurt Catenda-support daarna de **App Federation Metadata URL** en de **Federation Metadata XML** van de nieuwe applicatie.
 
-### 4.2 **Google Workspace**
+For the add-on sign-in page, the administrator creates a second enterprise application with the values from Catenda support. The application for the Catenda Hub sign-in page stays as it is.
 
-SSO met Google Workspace wordt ingesteld zoals Google beschrijft in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+**Google Workspace** SSO with Google Workspace is set up as described by Google in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+
+### 4.2 **The company button on the add-on sign-in page**
+
+SSO on the add-on sign-in page appears as a button with the company's name under **Or sign in with**. Everyone who opens the page sees the same buttons, including people from other companies and people who are not Catenda customers. A company that prefers to keep its name off this page signs in there with Catenda passwords.
 
 ### 4.3 **Testgebruikers en wie SSO gebruikt**
 
@@ -4183,6 +4194,10 @@ In het stapoverzicht wordt de geschiedenis van de validatiesindieningen voor led
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Gerelateerde documenten, mappen en URL's
+
+Documenten, mappen en URL's die gekoppeld zijn aan het document in beoordeling worden getoond in het rechtermenu, in een menu met het label Gerelateerde documenten. Het menu is ingeklapt, dus klik erop om het uit te klappen en te zien wat gekoppeld is, of om nieuwe documenten, mappen en URL's te koppelen. Koppelingen kunnen worden toegevoegd terwijl het document deel uitmaakt van een goedkeuring. Een koppeling verwijst naar het document zelf, niet naar de revisie in deze goedkeuring, dus ze verschijnt in elke goedkeuring waarvan het document deel uitmaakt. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 2. Opmaakingen tab
 
 In het opmaakingentabblad wordt een overzicht weergegeven van de opmaakingen die door elk van de teams zijn ingediend. Dit is hoe het opmaakingentabblad in een beoordelingvan een goedkeuringaanvraag eruit kan zien:
@@ -4881,7 +4896,7 @@ Het rechtermenu kan worden geopend door op het informatiepictogram aan de rechte
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Klik hier voor meer informatie over het rechtermenu op de beoordelingsaanvraag beoordelingspagina.
+Klik hier om meer te lezen over het rechtermenu op de pagina voor het beoordelen van het goedkeuringsverzoek. In het rechtermenu kun je ook documenten, mappen en URL's koppelen aan het document dat wordt beoordeeld.
 
 ## 5. Volledig scherm
 
@@ -5003,6 +5018,8 @@ Dit zijn de verschillende bewerkingen die kunnen worden uitgevoerd op een map op
 
 **Map delen** Leden met leestoegang kunnen mapkoppelingen delen via sharelink of door de URL in te voeren. De sharelink-ontvanger kan verschillende toegang hebben en kan dezelfde mapinhoud niet zien. Er kan een openbare koppeling naar een collectie worden gemaakt met de mapinhoud, zodat iedereen de inhoud van de collectie kan downloaden, ongeacht de toegangsinstellingen.
 
+**Gerelateerde documenten bekijken** Leden met leestoegang tot een map kunnen deze openen en de gekoppelde documenten, mappen en URL's bekijken in het menu Gerelateerde documenten van het rechtermenu.
+
 ### 1.2 **1.2 Vereiste toegang: Schrijven**
 
 **Standaardgedrag** Alle leden hebben standaard minstens schrijftoegang.
@@ -5012,6 +5029,8 @@ Dit zijn de verschillende bewerkingen die kunnen worden uitgevoerd op een map op
 **Map in map toevoegen** Leden met schrijftoegang tot een map kunnen nieuwe mappen in die map maken.
 
 **Map een nieuwe naam geven** Leden met schrijftoegang tot een map kunnen de map een nieuwe naam geven.
+
+**Koppelen/ontkoppelen van documenten, mappen en URL's** Leden met minimaal schrijftoegang tot een map kunnen documenten, mappen en URL's hieraan koppelen en ontkoppelen.
 
 ### 1.3 **1.3 Vereiste toegang: Volledige toegang**
 
@@ -5037,11 +5056,15 @@ Dit zijn de verschillende bewerkingen die kunnen worden uitgevoerd op een docume
 
 **Document delen** Documenten kunnen via sharelink of door de URL in te voeren worden gedeeld. De sharelink-ontvanger kan verschillende toegang hebben en kan dezelfde documentrevisies niet zien. Er kan een openbare koppeling naar een collectie worden gemaakt met een specifieke documentrevisie, zodat iedereen de inhoud van de collectie kan downloaden, ongeacht de toegangsinstellingen.
 
+**Gerelateerde documenten bekijken** Leden met leestoegang tot een document kunnen dit openen en de gekoppelde documenten, mappen en URL's bekijken in het menu Gerelateerde documenten van het rechtermenu.
+
 ### 2.2 **2.2 Vereiste toegang: Schrijven**
 
 **Standaardgedrag** Alle leden hebben standaard minstens schrijftoegang.
 
 **Objecten koppelen/ontkoppelen** Leden met minstens schrijftoegang kunnen objecten aan een document koppelen en ontkoppelen.
+
+**Koppelen/ontkoppelen van documenten, mappen en URL's** Leden met minimaal schrijftoegang kunnen documenten, mappen en URL's aan een document koppelen en ontkoppelen.
 
 **Labels bewerken** Leden met minstens schrijftoegang kunnen labels aan een document toevoegen en verwijderen.
 
@@ -5177,7 +5200,7 @@ Door op de knop nieuw item te klikken kunt u een nieuwe bibliotheek toevoegen.
 
 ### 1.1 **Document bibliotheken**
 
-[Documenten](https://support.catenda.com/nl/articles/8204673-documentenpagina) - De document bibliotheek in de documenten sectie [Koppelingen bibliotheek](https://support.catenda.com/nl/articles/4670254-koppelingen-bibliotheek) - Koppel koppelingen aan objecten en problemen _Dropbox_ - Koppel bestanden van Dropbox aan objecten in de BIM
+[Documenten](https://support.catenda.com/nl/articles/8204673-documentenpagina) - De documentbibliotheek in de sectie Documenten [Koppelingenbibliotheek](https://support.catenda.com/nl/articles/4670254-koppelingen-bibliotheek) - Koppel links aan objecten, issues, documenten en mappen _Dropbox_ - Koppel bestanden uit Dropbox aan objecten in de BIM en aan documenten en mappen
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 
@@ -7245,13 +7268,15 @@ Documenten kunnen leeg zijn, maar hebben meestal minstens één revision. Een re
 
 Een document kan op veel verschillende plaatsen rond Catenda Hub worden gekoppeld.
 
-**Goedkeuringen** Als documentstatussen zijn ingeschakeld in de documentinstellingen, kan een concept-revision van een document deel uitmaken van een goedkeuring
+**Gerelateerde documenten, mappen en URL's** Een document kan worden gekoppeld aan documenten en mappen uit de Documentenpagina, Dropbox- of SharePoint-bibliotheken, en aan URL's uit de Koppelingen-bibliotheek. In het rechter informatiemenu worden ze weergegeven in een menu met het label Gerelateerde documenten, dat u kunt aanklikken om het uit te klappen.
 
-Verzamelingen - Een document kan deel uitmaken van een verzameling die privé kan zijn, gedeeld met het project of extern gedeeld.
+**Goedkeuringen** Als documentstatussen zijn ingeschakeld in de documentinstellingen, kan een conceptrevisie van een document deel uitmaken van een goedkeuring.
 
-**Gekoppelde objecten** Het is mogelijk om objecten van modellen in de modellensectie aan een document te koppelen
+**Verzamelingen** Een document kan deel uitmaken van een verzameling die privé is, gedeeld is met het project of extern gedeeld is.
 
-_Gerelateerde problemen_ - Documenten kunnen aan problemen worden gekoppeld
+**Gekoppelde objecten** Het is mogelijk om objecten uit modellen in de modellensectie aan een document te koppelen.
+
+**Gerelateerde topics** Documenten kunnen aan Topics worden gekoppeld.
 
 # Documenten aan objecten koppelen
 
@@ -7262,6 +7287,68 @@ Om een document aan een object te koppelen, opent u de 3D-viewer en selecteert u
 > **Opmerking:** U kunt een map niet koppelen
 
 ![652EA749-905C-460F-A1F2-596E434270A5.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/z8dy6159/01-link.gif)
+
+# Documenten en mappen downloaden
+
+> Exporteer documenten en mappen uit Catenda. Een download bevat de laatste revisie van elk document, als het bestand zelf of in één zip-bestand dat de mappenstructuur behoudt.
+
+De **Downloaden**-actie is een van de [geselecteerde itemacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#download) op de Documentenpagina. Hij downloadt de laatste revisie van elk geselecteerd document, als het bestand zelf of in één zip-bestand. Een zip-bestand behoudt de mappenstructuur, met elke submap en elk document op de juiste plek.
+
+1. Open **Documenten**.
+1. Selecteer de rijen die je wilt downloaden met de selectievakjes links in de tabel. Lees meer over [het selecteren van rijen](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda#selected-item-actions).
+1. Klik op het downloadpictogram boven de tabel, of op **Downloaden** in het actiemenu.
+
+_Vereiste toegang:_ leesrechten voor de geselecteerde documenten en mappen
+
+![Documenten geopend, een map geselecteerd met het selectievakje, en Downloaden in het actiemenu boven de tabel](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
+
+Wat de download bevat, hangt af van wat er is geselecteerd.
+
+**Een enkel document** Het bestand van de laatste revisie, zonder zip-bestand.
+
+**Meer dan één document** Een zip-bestand met de laatste revisie van elk document.
+
+**Een of meer mappen** Een zip-bestand met de mappen en al hun submappen, met de laatste revisie van elk document.
+
+## 1. **Bestandsnamen in de download**
+
+Een gedownload bestand behoudt zijn revisienaam, dat is de standaard. Het krijgt in plaats daarvan de naam van het document in Catenda als de organisatie die het project bezit dat heeft gekozen in de [optie documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#document-download-title-option).
+
+## 2. **De download voorbereiden**
+
+Catenda bereidt een zip-bestand voor voordat het downloadt. Linksonder op de pagina toont een dialoogvenster "Download wordt voorbereid" de voortgang.
+
+![Het dialoogvenster Download wordt voorbereid terwijl Catenda de bestanden zoekt](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/02-preparing-the-download.png)
+
+Terwijl de download wordt voorbereid, kun je veilig naar een andere pagina in Catenda gaan. Je kunt zelfs de computer uitzetten en later terugkomen. Downloads die tegelijk worden gestart, worden toegevoegd aan hetzelfde dialoogvenster.
+
+### 2.1 **Bestanden zippen**
+
+Zodra alle bestanden zijn gevonden, toont het dialoogvenster hoeveel bestanden de download bevat. Concepten en ingetrokken revisies worden hierin niet meegeteld. Catenda voegt de bestanden daarna samen in één zip-bestand.
+
+![Het dialoogvenster Download wordt voorbereid terwijl de bestanden worden gezipt](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/03-zipping-files.png)
+
+### 2.2 **Klaar voor download**
+
+Wanneer het zip-bestand klaar is, opent het opslagvenster van de computer om het op te slaan.
+
+![Het dialoogvenster Download wordt voorbereid zodra de bestanden zijn gezipt](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/04-ready-for-download.png)
+
+Catenda stuurt ook een notificatie wanneer het zip-bestand klaar is. Klik op **Klik om te downloaden** in de notificatie om het zip-bestand op elk later moment te downloaden.
+
+![De notificatie dat de zip-download klaar is, met Klik om te downloaden](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/05-ready-for-download.png)
+
+## 3. **Een map met submappen kopiëren**
+
+Om dezelfde mappenstructuur in een andere map of een ander project te krijgen, download je eerst de map. Open daarna de bestemming en upload het zip-bestand daar met [Zip uploaden](https://support.catenda.com/nl/articles/7945410-een-zip-bestandsstructuur-uploaden#copying-a-folder-structure). Catenda maakt de mappen, submappen en documenten opnieuw aan op de nieuwe locatie.
+
+## 4. **De bestandsnamen wijzigen**
+
+De optie documentdownloadtitel is een van de standaardinstellingen voor nieuwe projecten in de [organisatie-opties](https://support.catenda.com/nl/articles/8224886-organisatieopties#document-download-title-option). Catenda-support stelt deze in op verzoek van de organisatie die het project bezit. De contactpersoon van die organisatie bij Catenda beslist over het verzoek voor de hele organisatie.
+
+Een lid van het project dat een andere instelling wil, ook een lid dat van een andere organisatie is uitgenodigd, vraagt dit aan een projectbeheerder. De projectbeheerder geeft het verzoek door aan de contactpersoon van de organisatie bij Catenda.
+
+Catenda-support past de optie meestal toe op elk project van de organisatie, zowel op de bestaande projecten als op nieuwe. Zo worden downloads in alle projecten op dezelfde manier benoemd. Een wijziging kan ook alleen gelden voor de bestaande projecten, of alleen voor projecten die daarna worden aangemaakt.
 
 # Documenten menu - Catenda Site
 
@@ -7320,6 +7407,62 @@ Dit gaat ervan uit dat u zich in de weergave "Documenten" bevindt. U kunt daar k
 3\. Selecteer met behulp van de selectievakjes welke bestanden/mappen u wilt herstellen
 
 4\. Klik op de knop "Herstellen"
+
+# Documenten, mappen en URL's koppelen
+
+> Koppel vanuit het rechtermenu op de documentenpagina een document of map aan andere documenten, mappen en URL's, inclusief items uit Dropbox, SharePoint en de bibliotheek Koppelingen.
+
+Selecteer een document of map op de documentenpagina en open het [rechtermenu op de documentenpagina](https://support.catenda.com/nl/articles/8345396-rechtermenu-op-de-documentenpagina). Daar kun je documenten en mappen uit de Documenten-pagina, Dropbox- of SharePoint-bibliotheken koppelen, en URL's uit de [bibliotheek Koppelingen](https://support.catenda.com/nl/articles/4670254-koppelingen-bibliotheek). Terwijl je een document in een beoordeling bekijkt, kun je ze ook aan dat document koppelen in het [rechtermenu van de bestandsbeoordeling](https://support.catenda.com/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant).
+
+Mensen die met een document of map werken, vinden het gerelateerde materiaal dan direct ernaast, zonder ernaar te hoeven zoeken.
+
+Enkele voorbeelden waarvoor dit nuttig is:
+
+- Een architectonische tekening van de eerste verdieping gekoppeld aan de constructieve, installatie- en afvoertekeningen voor dezelfde verdieping.
+- Een tekening gekoppeld aan de richtlijnen, eisen en modellen die deze moet volgen, ook wanneer die zelf niet worden beoordeeld.
+- Een map met tekeningen gekoppeld aan het eisendocument dat op alle tekeningen van toepassing is.
+
+Koppelen werkt op dezelfde manier als [documenten, mappen en URL's aan een topic koppelen](https://support.catenda.com/nl/articles/4670250-een-document-aan-een-onderwerp-koppelen).
+
+📽️ **[Instructievideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+
+## 1. **Koppelen en ontkoppelen**
+
+Selecteer een document of map op de documentenpagina en open het rechtermenu. Koppelen werkt op één document of map tegelijk. Wanneer meerdere items zijn geselecteerd, wordt het menu Related documents niet getoond in het rechtermenu. Wat eraan gekoppeld is, wordt getoond in een menu met het label Related documents, dat ook de gekoppelde mappen en URL's bevat. Het menu is ingeklapt; klik erop om het uit te klappen en te zien wat er gekoppeld is, of om nieuwe documenten, mappen en URL's te koppelen. De opties zijn dezelfde als bij het koppelen van documenten, mappen en URL's aan een topic. Je hebt minimaal leesrechten nodig voor een document of map om te zien wat eraan gekoppeld is, en minimaal schrijfrechten om te koppelen en ontkoppelen. In het toevoegvenster kun je elk document of elke map kiezen waarvoor je minimaal leesrechten hebt. Een document zonder gepubliceerde revisie verschijnt daar alleen als je ook het selectievakje View shared revisions voor dat document hebt aangevinkt. Meer informatie vind je in [Handelingen met items in de documentbibliotheek](https://support.catenda.com/nl/articles/15647394-bewerkingen-op-documenten-in-de-bibliotheek).
+
+### 1.1 **Een bestaand document, map of URL koppelen**
+
+Koppel een document, map of URL die al in Catenda Hub staat. Dit kan afkomstig zijn van de documentenpagina of uit de Dropbox-, SharePoint- of bibliotheek Koppelingen.
+
+### 1.2 **Uploaden en koppelen van een nieuw document**
+
+Upload een nieuw document vanuit de bestandsverkenner op je computer. Het wordt in één stap geüpload en gekoppeld.
+
+### 1.3 **Niet meer koppelen**
+
+Gebruik Niet meer koppelen bij een document, map of URL om de koppeling te verwijderen. Het document, de map of de URL zelf wordt niet verwijderd.
+
+## 2. **Hoe koppelingen zich gedragen**
+
+### 2.1 **Koppelingen werken twee kanten op**
+
+Wanneer een document of map aan een ander document of map is gekoppeld, is de koppeling bij beide zichtbaar. Je hoeft ze niet in beide richtingen te koppelen.
+
+### 2.2 **Koppelingen horen bij het document, niet bij een revisie**
+
+Wanneer je vanuit het rechtermenu koppelt terwijl je een revisie bekijkt, wordt de koppeling gemaakt met het document waartoe de revisie behoort. Dit is precies hetzelfde als het document selecteren op de documentenpagina en daar koppelen. Hetzelfde geldt voor een document dat je koppelt: het hele document wordt gekoppeld, niet een van de revisies, dus de koppeling is op elke revisie zichtbaar.
+
+### 2.3 **Alleen wat je kunt openen wordt getoond**
+
+Leden zien alleen gekoppelde documenten, mappen en URL's waartoe ze toegang hebben. Alles wat gekoppeld is en waar een lid geen toegang toe heeft, wordt niet aan dat lid getoond. Als een lid toegang heeft tot een gekoppeld document of map, maar niet tot een map erboven, wordt die map in het pad weergegeven met een vraagteken.
+
+### 2.4 **Verwijderen en herstellen**
+
+Wanneer een gekoppeld document wordt verwijderd, wordt het niet meer getoond in het menu Related documents. De koppelingen blijven bewaard, dus wanneer het document wordt hersteld, zijn de koppelingen weer aanwezig, aan beide kanten.
+
+## 3. **Koppelingen in beoordelingen**
+
+Documenten, mappen en URL's kunnen worden gekoppeld aan een document dat al onderdeel is van een beoordeling. Een koppeling verwijst naar het document zelf, niet naar een specifieke revisie daarvan in een beoordeling. Dat betekent dat de koppeling verschijnt in elke beoordeling waarvan het document onderdeel is.
 
 # Documentenpagina
 
@@ -7387,7 +7530,7 @@ Nadat u een of meer rijen heeft geselecteerd, verschijnen de acties voor geselec
 
 | Actie                      | Wat het doet                                                                                                                     |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Downloaden](https://support.catenda.com/nl/articles/4670258-een-mapstructuur-downloaden)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
+| [Downloaden](https://support.catenda.com/nl/articles/4670258-documenten-en-mappen-downloaden)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
 | [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)       | Verplaatst de geselecteerde documenten en mappen naar een andere map.                                            |
 | [Rapport maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_845e918313)     | Maakt een rapport van de geselecteerde documenten op projecten met ingeschakelde rapportagepagina.               |
 | [Koppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)          | Koppelt de geselecteerde documenten aan de objecten die zijn geselecteerd in de <b>3</b>D Viewer.                |
@@ -7858,6 +8001,8 @@ Er zijn twee manieren om een document aan een onderwerp toe te voegen.
 
 ![71E8048C-9DFD-4DCC-A482-62DC812E7D11.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/8gk0dtb1/02-intro.gif)
 
+Documenten, mappen en URL's kunnen op dezelfde manier ook aan documenten en mappen worden gekoppeld. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 # Een document uploaden
 
 In de sectie Documenten kunt u bestanden naar mappen uploaden. In Catenda Hub zijn documenten containers voor verschillende versies (revisies) van een bestand. Kies ervoor om een nieuw document te maken of het bestand als revisie naar een bestaand document te uploaden wanneer u een bestand uploadt.
@@ -7928,13 +8073,17 @@ Nadat een document is geüpload, worden Documenten onder 200 MB gecontroleerd op
 
 # Een document verplaatsen
 
+> Een document verplaatsen naar een andere map met de revisies, opmerkingen, koppelingen en goedkeuringen. Een document kopiëren betekent het downloaden en in de andere map uploaden ervan.
+
+De actie **Verplaatsen** is een van de [acties voor geselecteerde items](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#move) op de documentenpagina. Het verplaatst een document naar een andere map met de revisies, opmerkingen en koppelingen. De geschiedenis van wie elke revisie wanneer heeft geüpload, en de goedkeuringen op die revisies, gaan ook mee. Het document behoudt zijn eigen toegangsinstellingen in de nieuwe map.
+
 ## 1. Een document verplaatsen
 
 1. Selecteer het document met behulp van de selectievakjes links van het document
-2. Rechtsboven verschijnt een hamburgermenu (drie punten). Druk daarop
-3. Klik op verplaatsen
-4. Selecteer de map waarnaar u het wilt verplaatsen.
-5. Druk op "Verplaats hier"
+1. Rechtsboven verschijnt een hamburgermenu (drie punten). Druk daarop
+1. Klik op verplaatsen
+1. Selecteer de map waarnaar u het wilt verplaatsen.
+1. Druk op "Verplaats hier"
 
 ### 1.1 Toegang voor het verplaatsen van documenten
 
@@ -7942,17 +8091,11 @@ Om een document te verplaatsen, hebt u volledige toegang tot de map nodig, niet 
 
 ![8A5AADBB-8C11-43B0-9F86-A6D53EA19D32.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/zbj2n73j/01-access-for-moving-documents.gif)
 
-# Een mapstructuur downloaden
+## 2. Een document naar een andere map kopiëren
 
-U kunt mappen en de inhoud ervan downloaden op de pagina Documenten.
+Om hetzelfde bestand in een tweede map te hebben, download je het document en upload je het bestand in die map. Door deze upload wordt een nieuw, los document aangemaakt met een eigen revisiegeschiedenis die begint bij die upload.
 
-Ga naar Documenten en gebruik de selectievakjes aan de linkerkant om te kiezen welke mappen u wilt downloaden.
-
-Wanneer een map is ingeschakeld, verschijnt er een nieuw venster aan de rechterkant van de pagina. Druk op downloaden.
-
-Een gecomprimeerd bestand van de mapstructuur en bestanden wordt gedownload.
-
-![Snag_27e0945c.png](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
+Eén document behouden is de aanbevolen werkwijze. Twee kopieën zijn twee afzonderlijke documenten, elk met een eigen laatste revisie. Een nieuwe revisie die naar één kopie wordt geüpload, bereikt alleen die kopie, waardoor de andere op de oudere versie blijft staan. Om het document overal bij de hand te hebben waar het nodig is, [koppel je het aan de andere documenten of mappen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen) in plaats daarvan. Elke koppeling verwijst naar het ene document en de laatste revisie ervan.
 
 # Een miniatuur voor uw model maken
 
@@ -8889,13 +9032,19 @@ U kunt het/de commentaar(en) van een topic dat u al heeft becommentarieerd bewer
 
 # Een zip / bestandsstructuur uploaden
 
-In vergelijking met het uploaden van een regulier zipbestand, zal de functie een zip uploaden en uitpakken. Op deze manier kunt u een bestandsstructuur in de [Documenten pagina](https://support.catenda.com/nl/articles/8204673-documentenpagina) importeren zonder handmatig mappen te hoeven maken.
+> Importeer in één keer een volledige mappenstructuur door een zip-bestand te uploaden. Een structuur die eenmaal is voorbereid, op een computer of gedownload uit Catenda, kan in elk nieuw project opnieuw worden aangemaakt.
 
-De functie voor het uploaden van een zip bestand is te vinden in het actiemenu aan de rechterkant van de groene + knop in de rechterbovenhoek van de Documenten pagina.
+Upload zip maakt in één keer een volledige mappenstructuur aan op basis van een zip-bestand. Een structuur die eenmaal is voorbereid, kan in elk nieuw project of elke nieuwe map opnieuw worden aangemaakt. Upload zip staat in het actiemenu rechts van de groene +-knop op de [pagina Documenten](https://support.catenda.com/nl/articles/8204673-documentenpagina).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/01-intro.png)
 
-## 1. **Een zip bestand selecteren**
+Catenda pakt het zip-bestand uit en maakt de mappen, submappen en documenten opnieuw aan in de map die open is.
+
+## 1. **Een zip-bestand voorbereiden**
+
+Een zip-bestand voor Upload zip kan op een computer worden gemaakt door de mappen te zippen, met elke submap en elk document op de juiste plek. Een structuur die al in Catenda is ingericht, kan ook als zip-bestand worden gedownload, zoals beschreven in [Een mappenstructuur kopiëren](#copying-a-folder-structure). Hetzelfde zip-bestand kan zo vaak als nodig worden geüpload, zodat elk nieuw project met dezelfde mappenstructuur begint.
+
+## 2. **Een zip bestand selecteren**
 
 Na het klikken op het menu-item Upload zip, wordt het volgende dialoogvenster geopend:
 
@@ -8911,15 +9060,15 @@ Nadat u met succes een zip bestand op uw lokale systeem hebt geselecteerd, ziet 
 
 Als u geen map in de sectie Document hebt ingevoerd, wordt aangegeven dat de inhoud wordt geëxtraheerd naar de map Root. Dit betekent dat u de inhoud meteen ziet wanneer u de sectie Documenten opent. Het is ook mogelijk om naar een map in Catenda te navigeren en uw zip daar te uploaden als u wilt dat de bestandsstructuur daar verschijnt.
 
-## 2. **Uploadconfiguratie**
+## 3. **Uploadconfiguratie**
 
 Instellingen kunnen worden geconfigureerd voor elementen waarvan de namen in het zip bestand reeds aanwezig zijn op de locatie waar de zip-extractie probeert ze in het Catenda project te plaatsen.
 
-### 2.1 **Mappen**
+### 3.1 **Mappen**
 
 Nieuwe mappen worden alleen aangemaakt als er op de locatie waar de zip een map probeert uit te pakken nog geen map met die naam aanwezig is. Alle elementen in een map waarbij een map met dezelfde naam al aanwezig is, worden in de bestaande map met dezelfde naam in het Catenda project geplaatst.
 
-### 2.2 **Documenten**
+### 3.2 **Documenten**
 
 Verschillende gedragingen kunnen worden geconfigureerd voor hoe de extractie van het zip bestand zich gedraagt wanneer een document met dezelfde naam als het bestand in het zip bestand al op dezelfde locatie aanwezig is waar het zip bestand in het Catenda project probeert het uit te pakken.
 
@@ -8929,7 +9078,7 @@ Verschillende gedragingen kunnen worden geconfigureerd voor hoe de extractie van
 
 **Overslaan en doorgaan** Als een document met dezelfde naam op dezelfde locatie aanwezig is als waar de zip een bestand probeert uit te pakken, wordt het bestand overgeslagen en wordt geen nieuwe revisie in het document aangemaakt.
 
-### 2.3 **Status toepassen**
+### 3.3 **Status toepassen**
 
 Als de statusworkflow in uw project is ingeschakeld, kunt u configureren welke status nieuwe Documenten krijgen. Als u voor de optie nieuwe revisie maken kiest, wordt de status van Documenten die een nieuwe revisie ontvangen automatisch gewijzigd.
 
@@ -8937,7 +9086,7 @@ Als de statusworkflow in uw project is ingeschakeld, kunt u configureren welke s
 
 Het is alleen mogelijk om te kiezen tussen gedeelde revisiestatus. Na het uploaden kunnen de gedeelde revisies in het tabblad werkruimte worden gevonden en kunnen later worden gepubliceerd.
 
-## 3. **Uploaden**
+## 4. **Uploaden**
 
 Nadat u op upload zip hebt geklikt, wordt uw zip geüpload
 
@@ -8947,7 +9096,7 @@ U kunt doorgaan met werken in Catenda op een ander tabblad terwijl u wacht tot h
 
 **Vereiste toegang:** Schrijftoegang tot elk van de locaties waar mappen en Documenten worden aangemaakt. Schrijftoegang tot Documenten revisies die worden toegevoegd.
 
-## 4. **Uitpakken**
+## 5. **Uitpakken**
 
 Nadat uw zip is geüpload, begint Catenda uw zip uit te pakken. Tijdens het uitpakken ziet u het volgende menu in de linkerbenedenhoek:
 
@@ -8955,7 +9104,7 @@ Nadat uw zip is geüpload, begint Catenda uw zip uit te pakken. Tijdens het uitp
 
 U kunt dit menu open houden terwijl u door Catenda bladert, of het sluiten als u dat wilt. U kunt de browser zelfs volledig sluiten tijdens het uitpakproces. De zip blijft op de achtergrond uitpakken. Als u Catenda in een ander tabblad hebt gebruikt terwijl de zip wordt uitgepakt, ziet u de mappen, Documenten en revisies op de locatie waar u ze hebt uitgepakt door de pagina te vernieuwen.
 
-### 4.1 **Uitpakken voltooid**
+### 5.1 **Uitpakken voltooid**
 
 Wanneer de zip klaar is met uitpakken, staat in het dialoogvenster voltooid.
 
@@ -8963,19 +9112,25 @@ Wanneer de zip klaar is met uitpakken, staat in het dialoogvenster voltooid.
 
 Klik op details weergeven om te zien welke bestanden zijn geëxtraheerd. U kunt deze details later vinden in "Mijn zip uploads" zoals hieronder uitgelegd. Vernieuw de pagina om alle geüploade bestanden te zien.
 
-### 4.2 **Melding zip-import voltooid**
+### 5.2 **Melding zip-import voltooid**
 
 Als u het dialoogvenster hebt gesloten, de browser hebt vernieuwd of de pagina hebt vernieuwd, ziet u het dialoogvenster niet meer. U ontvangt ook een melding dat uw zip-extractie is voltooid. Op deze manier weet u wanneer uw zip-upload is voltooid, zelfs als u het extractiedialoogvenster niet meer ziet.
 
-## 5. **De bestandsgroottelimiet omzeilen**
+## 6. **Een mapstructuur kopiëren**
+
+Met Upload zip kun je ook een mapstructuur die al in Catenda staat, kopiëren naar een andere map of een ander project. Download eerst [de map](https://support.catenda.com/nl/articles/4670258-documenten-en-mappen-downloaden): deze wordt geleverd als zip-bestand met alle submappen en documenten. Open vervolgens de bestemming en upload dat zip-bestand met Upload zip. Catenda maakt de mappen en documenten opnieuw aan op de nieuwe locatie. Als er al een map of document met dezelfde naam aanwezig is, bepaalt de [uploadconfiguratie](#upload-configuration) wat er gebeurt.
+
+Elk gekopieerd document krijgt op de nieuwe locatie een eigen revisiegeschiedenis.
+
+## 7. **De bestandsgroottelimiet omzeilen**
 
 Met het uploaden van een zip kunt u bestanden uploaden die groter zijn dan 7 GB omdat de zip het bestand comprimeert.
 
-## 6. **Mijn zip-uploads**
+## 8. **Mijn zip-uploads**
 
 De optie onder de zip-upload in het actiemenu stelt u in staat om een overzicht van uw vorige zip-uploads te zien. Dit is hoe zip-imports met de verschillende mogelijke statussen er uit kunnen zien:
 
-### 6.1 **Uitpakken**
+### 8.1 **Uitpakken**
 
 Terwijl de zip wordt uitgepakt, verschijnen de geëxtraheerde bestanden als rijen in de Documenten tabel.
 
@@ -8985,7 +9140,7 @@ Terwijl de zip wordt uitgepakt, verschijnen de geëxtraheerde bestanden als rije
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/11-extracting.png)
 
-### 6.2 **Zip-importpagina**
+### 8.2 **Zip-importpagina**
 
 Klik op een zip-import om meer informatie over het importproces te zien. Dit is hoe de zip-importpagina van een voltooide zip-import er uit kan zien:
 
@@ -8995,9 +9150,9 @@ Dit is hoe het rechtermenu van de zip-importpagina van een voltooide zip-import 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/13-zip-import-page.png)
 
-## 7. **Desktopconnector**
+## 9. **Desktopconnector**
 
-Met de [Catenda Desktop Connector](https://support.catenda.com/nl/articles/8358861-catenda-desktop-connector) kun je de nieuwste versies van documenten vanuit je lokale systeem automatisch en periodiek uploaden naar Catenda Hub. De Desktop Connector is zowel sneller dan het reguliere uploadproces als minder gevoelig voor fouten, omdat documenten bestand voor bestand worden geüpload in plaats van in één grote drag-and-drop- of zip-uploadbatch.
+Met de [Catenda Desktop Connector](https://support.catenda.com/nl/articles/8358861-catenda-desktop-connector) kun je de nieuwste versies van documenten vanaf je lokale systeem automatisch en periodiek uploaden naar Catenda Hub. De Desktop Connector is hiermee zowel sneller dan het reguliere uploadproces als minder foutgevoelig, omdat documenten bestand voor bestand worden geüpload in plaats van in één grote sleep-en-neerzetactie of zip-upload.
 
 # Eenvoudigste naamgevingsafspraak
 
@@ -10122,7 +10277,7 @@ Wanneer u meerdere documenten selecteert, hebt u de mogelijkheid om uw selectie 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Enkele selectie opent een overzicht in het rechtermenu. Het is hetzelfde menu dat in de documentbeoordeling in de 2D-viewer wordt geopend, maar zonder het visuele document weer te geven. Dit geeft revisoren de mogelijkheid om het document goed te keuren/af te wijzen of in te dienen zonder het te openen.
+Bij selectie van één document wordt een overzicht geopend in het rechter menu. Dit is hetzelfde menu als dat wordt geopend bij het beoordelen van documenten in de 2D viewer, maar zonder de visuele weergave van het document. Hiermee kunnen beoordelaars het document goedkeuren, afwijzen of indienen zonder het te openen. Het koppelen van documenten, mappen en URL's aan een document gebeurt in het rechter menu van de [file review](https://support.catenda.com/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant).
 
 ### Stappenoverzicht
 
@@ -12038,6 +12193,8 @@ U vindt de koppelingenbibliothek als de tweede bibliotheek op de [bibliothekenpa
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
 
+URL's in de koppelingenbibliotheek kunnen ook worden gekoppeld aan documenten en mappen, via het rechtermenu op de pagina Documenten. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 1. **Bovenknoppen**
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/02-top-buttons.png)
@@ -12066,7 +12223,7 @@ Klik op de filterknop om de verschillende mogelijke filters te zien. In de koppe
 
 _Selectievakje_ - hiermee kunt u de koppeling selecteren, waardoor het informatievenster aan de rechterkant wordt weergegeven. _Naam_ - De naam van de koppeling _URL_ - Geeft u een knop om op te klikken om naar de URL van de koppeling te gaan
 
-**Koppelingen** Als er objecten aan deze koppeling zijn gekoppeld, ziet u hier het aantal objecten dat aan deze koppeling is gekoppeld. Als u op dit getal klikt, kunt u: De gekoppelde objecten in de [3D-viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) selecteren De gekoppelde objecten in de [3D-viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) isoleren De gekoppelde objecten als een [query](https://support.catenda.com/nl/articles/4854514-query-s) in de [3D-viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) laden
+**Koppelingen** Als er objecten aan deze koppeling zijn gekoppeld, ziet u hier het aantal objecten dat aan deze koppeling is gekoppeld. Door op dit getal te klikken, kunt u: de gekoppelde objecten selecteren in de [3D viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) de gekoppelde objecten isoleren in de [3D viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) de gekoppelde objecten als [query](https://support.catenda.com/nl/articles/4854514-query-s) laden in de [3D viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer)
 
 # Labelfilter - Catenda Site
 
@@ -17592,6 +17749,8 @@ Klik op ontkoppelen naast het document, de map of koppeling om het los te koppel
 
 Voor de bibliotheken Documenten, SharePoint en Dropbox kunnen mappen en documenten worden gekoppeld. Klik op de naam van een map om de documenttabel voor die map in de bibliotheekstructuur te openen. Klik op het pictogram van een document om een voorbeeld van dat document in een voorbeelddialoogvak boven op het topic te openen zonder naar de documentpagina van dat document te gaan. Klik op de naam van een document om de voorbeeldpagina van het document van de meest recente gepubliceerde revisie van dat document te openen.
 
+Documenten en mappen kunnen ook worden gekoppeld aan andere documenten, mappen en URL's via het rechtermenu op de documentenpagina. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 > **Opmerking:** De enige manier om op te geven welke revisie moet worden bekeken in het voorbeeld, is door een markup op die revisie aan te brengen en deze op te slaan in de opmerking van het topic. Wanneer een markup uit een topic wordt afgespeeld, wordt de revisie waarop die markup staat geladen in plaats van de meest recente gepubliceerde revisie.
 
 Wanneer de browser volledig is ingezoomd, ziet u de meeste informatie over bibliotheekitems in dit menu.
@@ -17608,7 +17767,7 @@ Voor mappen worden de naam van de map weergegeven, samen met labels die aan de m
 - Grootte van de meest recente revisie
 - Maker van de meest recente revisie
 - Aantal 3D-objecten gekoppeld aan het gerelateerde document
-    - Klik op het objectaantal om het 3D-objectactiemenu te openen.
+  - Klik op het objectaantal om het 3D-objectactiemenu te openen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7pvzrk75/07-related-folders-and-documents.png)
 
@@ -17831,7 +17990,7 @@ Nadat u één of meer document(en) hebt geselecteerd, ziet u het informatiepicto
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/01-intro.png)
 
-Dit uitgevouwen paneel kan er anders uitzien afhankelijk van wat u hebt geselecteerd [_Één map_ ](#h_cad792004b) _- [Eén Documenten](#h_2fac53531d) - [Meerdere map(pen) en/of Documenten](#h_58d67056f7)_
+Dit uitgeklapte paneel kan er anders uitzien, afhankelijk van wat je hebt geselecteerd.
 
 ## 1. Eén map
 
@@ -17849,11 +18008,15 @@ _Vereiste toegang:_ schrijftoegang tot de map.
 
 ### 1.2 **Toegangscontrole**
 
-Lees [hier](https://support.catenda.com/nl/articles/4670287-mappen-en-documenten-toegangscontrole) voor meer informatie over toegangscontrole in de documentensectie.
+Lees [hier](https://support.catenda.com/nl/articles/4670287-mappen-en-documenten-toegangscontrole) meer informatie over toegangsbeheer in het gedeelte Documenten.
 
 ### 1.3 **Bundels**
 
-Als uw document deel uitmaakt van [bundels](https://support.catenda.com/nl/articles/6344318-collectiespagina), worden deze hier weergegeven.
+Als je document deel uitmaakt van [collecties](https://support.catenda.com/nl/articles/6344318-collectiespagina), worden deze hier weergegeven.
+
+### 1.4 **Gerelateerde documenten, mappen en URL's**
+
+Documenten, mappen en URL's die aan de map zijn gekoppeld, worden getoond in een menu met het label Gerelateerde documenten. Het menu is ingeklapt; klik erop om het uit te klappen en te zien wat er gekoppeld is, of om nieuwe documenten, mappen en URL's te koppelen. Je kunt documenten en mappen koppelen vanaf de pagina Documenten en de Dropbox- en SharePoint-bibliotheek, en URL's vanuit de Koppelingen-bibliotheek. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
 
 ## 2. **Eén document**
 
@@ -17861,7 +18024,7 @@ Dit is hoe het rechtermenu eruit kan zien wanneer één document is geselecteerd
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-Wanneer u één document hebt geselecteerd, wordt informatie over de meest recente openbare revision in dat document weergegeven. Zie [hier](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie) voor welke informatie beschikbaar is.
+Wanneer je één document hebt geselecteerd, wordt informatie over de meest recente publieke revisie van dat document weergegeven. Zie [hier](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie) voor welke informatie beschikbaar is. Dit omvat de [documenten, mappen en URL's die aan het document zijn gekoppeld](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie#related-documents-folders-and-urls). Wanneer het document onderdeel is van een goedkeuringsverzoek, wordt wat eraan gekoppeld is ook getoond in de [bestandsreview](https://support.catenda.com/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant) van die goedkeuring, in hetzelfde menu Gerelateerde documenten. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
 
 ## 3. **Meerdere map(pen) en/of document(en)**
 
@@ -17881,11 +18044,11 @@ Met dit menu kunt u waarden voor meerdere map(pen) en/of document(en) tegelijk w
 
 ### 3.2 **Toegangscontrole**
 
-Met dit menu kunt u de toegang van meerdere map(pen) en/of document(en) tegelijk wijzigen. Lees [hier](https://support.catenda.com/nl/articles/4670287-mappen-en-documenten-toegangscontrole) voor meer informatie over toegangscontrole in de documentensectie.
+Met dit menu kun je de toegang van meerdere map(pen) en/of document(en) tegelijk wijzigen. Lees [hier](https://support.catenda.com/nl/articles/4670287-mappen-en-documenten-toegangscontrole) meer informatie over toegangsbeheer in het gedeelte Documenten.
 
 ### 3.3 **Bundels**
 
-Als uw map(pen) en/of document(en) deel uitmaken van [bundels](https://support.catenda.com/nl/articles/6344318-collectiespagina), worden deze hier weergegeven.
+Als je map(pen) en/of document(en) deel uitmaken van [collecties](https://support.catenda.com/nl/articles/6344318-collectiespagina), worden ze hier weergegeven.
 
 ### 3.4 **Gekoppelde objecten**
 
@@ -18271,7 +18434,7 @@ Dit is hoe de velden die voor het hele document kunnen worden ingevuld eruit kun
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/06-filling-out-fields.png)
 
-**Labels** Hier kunnen bestaande of nieuwe [labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) worden toegevoegd. U kunt ook labels verwijderen die op de map of het document zijn toegepast. Het kan handig zijn om mappen van labels te voorzien in plaats van elk afzonderlijk bestand om het later gemakkelijker te maken om specifieke informatie in zoekopdrachten te vinden. Als meerdere documenten en mappen zijn geselecteerd, kunt u labels tegelijk op alle mappen toepassen.
+**Labels** Hier kunnen bestaande of nieuwe [labels](https://support.catenda.com/nl/articles/4670265-pagina-labels) worden toegevoegd. Je kunt ook labels verwijderen die aan de map of het document zijn toegekend. Het kan handig zijn om mappen te labelen in plaats van elk afzonderlijk bestand, zodat specifieke informatie later makkelijker te vinden is. Als meerdere documenten en mappen zijn geselecteerd, kun je ze allemaal tegelijk van labels voorzien.
 
 **Metadata via aangepaste velden** Metagegevensvelden kunnen worden weergegeven voor documenten die worden gemaakt waarbij een van de bovenliggende mappen via mapconfiguratie in documentinstellingen is geconfigureerd. De velden kunnen een standaardwaarde hebben of leeg zijn. _Vereiste toegang:_ Schrijftoegang tot het document om velden voor het document te wijzigen.
 
@@ -18285,15 +18448,15 @@ Dit is hoe de revisieacties eruit kunnen zien:
 
 ### 3.1 **Vergelijken**
 
-Als er meerdere pdf-revisies in een document aanwezig zijn, wordt de [PDF-vergelijking](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) actie weergegeven. Klik [hier](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) voor meer informatie over pdf-vergelijking.
+Als er meerdere pdf-revisies in een document aanwezig zijn, wordt de actie [PDF-vergelijken](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) weergegeven. Klik [hier](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) voor meer informatie over PDF-vergelijken.
 
 ### 3.2 **Download**
 
-Klik op het downloadpictogram rechtsboven in het revisie-menu of klik op downloaden in het hamburgermenu naast het downloadpictogram om de huidige revisie te downloaden. De naam van het gedownloade bestand kan worden beïnvloed door de [optie voor documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze niet zelf aanvragen of wijzigen. _Vereiste toegang:_ Leestoegang tot het document
+Klik op het downloadpictogram rechtsboven in het revisiemenu of op download in het hamburgermenu naast het downloadpictogram om de huidige revisie te downloaden. De naam van het gedownloade bestand kan worden beïnvloed door de optie [documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, zodat projectleden deze zelf niet kunnen aanvragen of wijzigen. _Vereiste toegang:_ Leestoegang tot het document
 
 ### 3.3 **Revisie intrekken**
 
-Lees meer over het intrekken van revisies [hier](https://support.catenda.com/nl/articles/9711174-revisie-intrekken) _Vereiste toegang:_ Volledige toegang tot het document
+Zie meer over het intrekken van revisies [hier](https://support.catenda.com/nl/articles/9711174-revisie-intrekken) _Vereiste toegang:_ Volledige toegang tot het document
 
 ## 4. **Revisie-informatie**
 
@@ -18371,29 +18534,29 @@ Als de nieuwe statusworkflow met gedeelde revisies in plaats van conceptrevisies
 
 ### 6.1 **Download**
 
-Gebruik de downloadactie om de huidige revisie te downloaden. De naam van het gedownloade bestand kan worden beïnvloed door de [optie voor documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze niet zelf aanvragen of wijzigen. Ongeacht het revisietypen kunnen revisies ook worden gedownload via het revisiemenu hieronder. In het [werkruimtetabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311) van de [documenttabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatst gedeelde revisie in het document gedownload via de actie voor bestaande elementen. In het [gepubliceerde tabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311) van de [documenttabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatst gepubliceerde revisie in het document gedownload via de actie voor bestaande elementen. _Vereiste toegang:_ Leestoegang tot het document en het selectievakje gedeelde revisies weergeven is ingeschakeld.
+Gebruik de downloadactie om de huidige revisie te downloaden. De naam van het gedownloade bestand kan worden beïnvloed door de [optie documentdownloadtitel](https://support.catenda.com/nl/articles/8224886-organisatieopties#h_5564d6602f). De projecteigenaar configureert deze optie voor de hele organisatie, dus projectleden kunnen deze niet zelf aanvragen of wijzigen. Ongeacht het type revisie kunnen revisies ook worden gedownload via het revisiemenu hieronder. In het [werkruimte-tabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311) van de [documententabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatste gedeelde revisie in het document gedownload via de bestaande elementactie. In het [gepubliceerd-tabblad](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311) van de [documententabel](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) wordt de laatste gepubliceerde revisie in het document gedownload via de bestaande elementactie. _Vereiste toegang:_ Leestoegang tot het document en het selectievakje Gedeelde revisies bekijken aangevinkt.
 
 ### 6.2 **Publiceren**
 
 Gebruik de publicatieactie om de huidige gedeelde revisie te publiceren. Vereiste toegang: Selectievakje Kan publiceren is ingeschakeld
 
-Lees meer over het intrekken van revisies [hier](https://support.catenda.com/nl/articles/9711174-revisie-intrekken) _Vereiste toegang:_ Volledige toegang tot het document
+Meer informatie over het intrekken van revisies vindt u [hier](https://support.catenda.com/nl/articles/9711174-revisie-intrekken). _Vereiste toegang:_ Volledige toegang tot het document
 
 ### 6.3 **Vergelijken**
 
-Als er meerdere pdf-revisies in een document aanwezig zijn, ongeacht hun revisietype, wordt de [PDF-vergelijking](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) actie weergegeven. Klik [hier](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) voor meer informatie over pdf-vergelijking.
+Als er meerdere pdf-revisies in een document aanwezig zijn, ongeacht hun revisietype, wordt de [PDF-vergelijkingsactie](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) weergegeven. Klik [hier](https://support.catenda.com/nl/articles/8461650-pdf-vergelijk) om meer te lezen over pdf-vergelijking.
 
 ## 7. **Naamgevingsconventie in het rechtermenu**
 
-Documenten die naar een map worden geüpload waarvoor een naamgevingsconventie is geconfigureerd in de [mapconfiguratie](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen#h_6672c14d90) in [documentinstellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen) tonen het voorbeeld van de naamgevingsconventie.
+Documenten die worden geüpload naar een map waarvoor een naamgevingsafspraak is geconfigureerd in de [mapconfiguratie](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen#h_6672c14d90) in [documentinstellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen), tonen de voorbeeldweergave van de naamgevingsafspraak.
 
 ### 7.1 **Voorbeeld van naamgevingsconventie**
 
-Dit is hoe het voorbeeld van de naamgevingsconventie eruit kan zien wanneer u de muis over een tekstblok [beweegt](https://support.catenda.com/nl/articles/7832559-pagina-naamgevingsafspraken#h_2409ff946c):
+Zo kan de voorbeeldweergave van de naamgevingsafspraak eruitzien wanneer u over een [tekstblok](https://support.catenda.com/nl/articles/7832559-pagina-naamgevingsafspraken#h_2409ff946c) beweegt:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/14-naming-convention-preview.png)
 
-Dit is hoe het voorbeeld van de naamgevingsconventie eruit kan zien wanneer u de muis over een aangepast veldblok [beweegt](https://support.catenda.com/nl/articles/7832559-pagina-naamgevingsafspraken#h_2409ff946c):
+Zo kan de voorbeeldweergave van de naamgevingsafspraak eruitzien wanneer u over een [aangepast veldblok](https://support.catenda.com/nl/articles/7832559-pagina-naamgevingsafspraken#h_2409ff946c) beweegt:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/15-naming-convention-preview.png)
 
@@ -18413,13 +18576,13 @@ Op basis van wat in de documentnaam wordt herkend, wordt een veld ingevuld. Veld
 
 ## 8. **Statusworkflow**
 
-Dit is hoe de revisie-informatie eruit kan zien wanneer een document in de documenttabel is geselecteerd na activering van de [statusworkflow](https://support.catenda.com/nl/articles/9662473-status-workflow-gedeeld-gepubliceerd).
+Zo kan de revisie-informatie eruitzien wanneer een document in de documententabel is geselecteerd na het activeren van de [statusworkflow](https://support.catenda.com/nl/articles/9662473-status-workflow-gedeeld-gepubliceerd).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/18-status-workflow.png)
 
 ### 8.1 **Status van gepubliceerde revisie**
 
-De status die wordt weergegeven, is de status van de meest recent gepubliceerde revisie. Klik op de statusvervolgkeuzelijst om de status in de lijst met gepubliceerde [statussen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen#h_e6f3ffdbff) die in [documentinstellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen) zijn geconfigureerd, te wijzigen. _Vereiste toegang:_ Schrijftoegang tot het document.
+De weergegeven status is de status van de laatst gepubliceerde revisie. Klik op de statusvervolgkeuzelijst om de status te wijzigen naar een andere status in de lijst met gepubliceerde [statussen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen#h_e6f3ffdbff) die zijn geconfigureerd in [documentinstellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen). _Vereiste toegang:_ schrijftoegang tot het document.
 
 ### 8.2 **Status van gedeelde revisie**
 
@@ -18469,17 +18632,21 @@ Een hint over het bestaan van nieuwe concepten wordt weergegeven. De rest van de
 
 **Toon vorige revisie** Open het revisievoorbeeld van de meest recent gepubliceerde revisie in het document, ongeacht of er nieuwere conceptrevisies zijn of niet.
 
-_Nieuw goedkeuringsverzoek_ [Maak een nieuw goedkeuringsverzoek](https://support.catenda.com/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy) voor deze conceptrevisie.
+_Nieuw goedkeuringsverzoek_ [Maak een nieuw goedkeuringsverzoek](https://support.catenda.com/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy) aan voor deze conceptrevisie.
 
 **Goedkeuringskaart** Als een concept onderdeel uitmaakt van een goedkeuring, wordt de goedkeuringskaart voor elke goedkeuring waarvan het concept onderdeel uitmaakt, hier weergegeven:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/26-draft-revision-status-legacy.png)
 
-Klik [hier](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy) voor meer informatie over wat op een goedkeuringskaart wordt weergegeven.
+Klik [hier](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy) om meer te lezen over wat er op een goedkeuringskaart wordt weergegeven.
 
 **Status** De status die wordt weergegeven, is de status van de huidige conceptrevisie. Klik op de statusvervolgkeuzelijst om de status in de lijst met conceptstatussen die in documentinstellingen zijn geconfigureerd, te wijzigen. _Vereiste toegang:_ Schrijftoegang tot het document.
 
-## 9. **Toegangscontrole**
+## 9. **Gerelateerde documenten, mappen en URL's**
+
+Documenten, mappen en URL's die aan dit document zijn gekoppeld, worden getoond in een menu met het label Gerelateerde documenten. Het menu is ingeklapt, dus klik erop om het uit te vouwen en te zien wat er is gekoppeld, of om nieuwe documenten, mappen en URL's te koppelen. Een koppeling hoort bij het document, niet bij de revisie die u bekijkt. Het werkt precies hetzelfde als het selecteren van het document op de documentenpagina en het daar koppelen, en de koppeling wordt op elke revisie van het document getoond. Wanneer het document deel uitmaakt van een goedkeuringsverzoek, wordt wat eraan gekoppeld is ook getoond in de [bestandsbeoordeling](https://support.catenda.com/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant) van die goedkeuring, in hetzelfde menu Gerelateerde documenten. U kunt documenten en mappen koppelen vanaf de documentenpagina en de bibliotheken Dropbox en SharePoint, en URL's vanuit de bibliotheek Koppelingen. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
+## 10. **Toegangscontrole**
 
 Dit is hoe het toegangscontrolemenu eruit kan zien:
 
@@ -18495,15 +18662,15 @@ Daarboven worden alle leden die andere toegang hebben dan de toegang van Overige
 
 Rechts wordt hun huidige toegang tot het document weergegeven. Deze toegang is ofwel de hoogste toegang die ze via een van hun teams hebben gekregen, ofwel specifieke toegang die aan hun account is gegeven.
 
-### 9.1 **Toegang bewerken**
+### 10.1 **Toegang bewerken**
 
-Klik [hier](https://support.catenda.com/nl/articles/4670287-mappen-en-documenten-toegangscontrole) voor meer informatie over toegangscontrole in de documentensectie.
+Klik [hier](https://support.catenda.com/nl/articles/4670287-mappen-en-documenten-toegangscontrole) om meer te lezen over toegangsbeheer in het gedeelte Documenten.
 
-## 10. **Goedkeuringen**
+## 11. **Goedkeuringen**
 
-Het goedkeuringenmenu is zichtbaar voor projecten waar de [statusworkflow](https://support.catenda.com/nl/articles/9662473-status-workflow-gedeeld-gepubliceerd) is ingeschakeld in [documentinstellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen).
+Het goedkeuringsmenu is zichtbaar voor projecten waarin de [statusworkflow](https://support.catenda.com/nl/articles/9662473-status-workflow-gedeeld-gepubliceerd) is ingeschakeld in [documentinstellingen](https://support.catenda.com/nl/articles/7831371-pagina-documentinstellingen).
 
-### 10.1 **Geen open goedkeuringsverzoeken**
+### 11.1 **Geen open goedkeuringsverzoeken**
 
 Dit is hoe het goedkeuringenmenu eruit kan zien voor een gepubliceerde revisie waarvoor geen goedkeuringsverzoeken zijn ingediend of alle goedkeuringsverzoeken zijn gesloten:
 
@@ -18511,7 +18678,7 @@ Dit is hoe het goedkeuringenmenu eruit kan zien voor een gepubliceerde revisie w
 
 Upload een gedeelde revisie om aan de slag te gaan met goedkeuringsverzoeken.
 
-### 10.2 **Gedeelde revisies**
+### 11.2 **Gedeelde revisies**
 
 Het goedkeuringenmenu is zichtbaar voor alle nieuwe projecten die hebben gekozen om met de nieuwe statusworkflow te beginnen, aangezien gedeelde statussen standaard zijn ingeschakeld. Als er geen goedkeuringswerkflows zijn gestart en gedeelde statussen zijn uitgeschakeld in documentinstellingen, wordt het goedkeuringenmenu verborgen.
 
@@ -18531,7 +18698,7 @@ Als gedeelde statussen niet zijn uitgeschakeld met de nieuwe statusworkflow in d
 
 **Vereiste toegang om gedeelde revisies te bekijken:** Leestoegang tot het document. Selectievakje voor het weergeven van gedeelde revisies is ingeschakeld.
 
-**Nieuw goedkeuringsverzoek** Klik [hier](https://support.catenda.com/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy) voor meer informatie over het maken van een nieuw goedkeuringsverzoek
+**Nieuw goedkeuringsverzoek** Klik [hier](https://support.catenda.com/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy) om meer te lezen over het aanmaken van een nieuw goedkeuringsverzoek
 
 **Overzicht goedkeuringsverzoek** Met de nieuwe validatiewerkflow is het mogelijk om een concept van een goedkeuringswerkflow te maken. Concept-goedkeuringen verschijnen niet in het overzicht. Zodra een goedkeuringswerkflow is gestart, wordt deze weergegeven en blijft deze in het overzicht van de goedkeuringswerkflow. Er kunnen meerdere verzoeken zijn gedaan om elk van de gedeelde revisies in het document goed te keuren, waarvan sommige mogelijk nog steeds open zijn. Dit is hoe het goedkeuringsoverzicht eruit kan zien wanneer een van de revisies in het document onderdeel uitmaakt van een open goedkeuringsverzoek met de nieuwe validatiewerkflow wanneer de nieuwste revisie nog wordt gevalideerd:
 
@@ -18551,15 +18718,15 @@ Met de nieuwe validatiewerkflow worden gesloten goedkeuringsverzoeken ook weerge
 
 _Vereiste toegang:_ Selectievakje voor het kunnen publiceren van het document is ingeschakeld.
 
-### 10.3 **Nieuwe conceptrevisie maar nog geen goedkeuringsverzoek - Legacy**
+### 11.3 **Nieuwe conceptrevisie maar nog geen goedkeuringsverzoek - Legacy**
 
 Opmerking: het is alleen mogelijk om conceptrevisies te uploaden en dus goedkeuringen te maken wanneer niet alle conceptstatussen zijn gearchiveerd in documentinstellingen. Dit is hoe het goedkeuringenmenu eruit kan zien voor documenten waarvoor de nieuwste revisie een conceptrevisie is en waarvoor geen goedkeuringsverzoeken zijn ingediend of alle goedkeuringsverzoeken zijn gesloten:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/33-new-draft-revision-but-no-approval-request-yet-legacy.png)
 
-**Nieuw goedkeuringsverzoek** Klik [hier](https://support.catenda.com/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy) voor meer informatie over het maken van een nieuw goedkeuringsverzoek
+**Nieuw goedkeuringsverzoek** Klik [hier](https://support.catenda.com/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy) om meer te lezen over het aanmaken van een nieuw goedkeuringsverzoek
 
-### 10.4 **Overzicht goedkeuringsverzoek - Legacy**
+### 11.4 **Overzicht goedkeuringsverzoek - Legacy**
 
 In het goedkeuringenmenu is een overzicht zichtbaar van de verzoeken die nog niet zijn gevalideerd. Dit is hoe een open goedkeuringsverzoek eruit kan zien wanneer een van de revisies in het document onderdeel uitmaakt van een goedkeuringsverzoek en de nieuwste revisie nog wordt gevalideerd:
 
@@ -18575,13 +18742,13 @@ Als de revisie is gepubliceerd als gevolg van een goedkeuring, wordt dat goedkeu
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/35-approval-request-overview-legacy.png)
 
-Of de meest recente revisie nu is gepubliceerd of niet, er wordt een kaart weergegeven voor elke documentrevisie die onderdeel uitmaakt van een goedkeuringsverzoek dat nog steeds open is. Op deze manier kunnen de goedkeuringen die niet zijn gesloten, worden herzien. Klik [hier](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy) om te zien wat in een goedkeuringskaart wordt beschreven.
+Of de laatste revisie nu gepubliceerd is of niet, er wordt een kaart weergegeven voor elke documentrevisie die onderdeel is van een goedkeuringsverzoek dat nog open is. Zo kunnen goedkeuringen die nog niet zijn gesloten, worden beoordeeld. Klik [hier](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy) om te zien wat er op een goedkeuringskaart wordt beschreven.
 
-### 10.5 **Alle conceptstatussen archiveren - Legacy**
+### 11.5 **Alle conceptstatussen archiveren - Legacy**
 
 Als alle conceptstatussen zijn gearchiveerd, blijft het goedkeuringenmenu zichtbaar. Het is dan nog mogelijk om nieuwe goedkeuringsverzoeken in te dienen voor concepten die vóór archivering van de conceptstatussen zijn geüpload. Conceptrevisies die in het project aanwezig blijven, kunnen nog steeds via een goedkeuringsverzoek worden gepubliceerd, maar er kunnen geen nieuwe conceptrevisies worden geüpload voor goedkeuring. Zelfs nadat alle goedkeuringen zijn gesloten, blijft dit menu zichtbaar zolang de statusworkflow is geactiveerd.
 
-## 11. **Revisies**
+## 12. **Revisies**
 
 Hier ziet u de verschillende revisies in het document. Het revisiemenu kan er ongeveer zo uitzien:
 
@@ -18593,21 +18760,21 @@ Met de downloadknop aan de rechterkant kunt u elke revisie downloaden. Als een v
 
 **Document opnieuw maken** Om de revisie volledig te verwijderen, download elke revisie. Maak vervolgens een nieuw document en upload elke revisie in volgorde. Ga naar elk van de gekoppelde onderwerpen in het oude document en koppel het nieuwe document. Selecteer de 3D-objecten die aan het oude document zijn gekoppeld en koppel deze aan het nieuwe document. Verwijder ten slotte het oude document. Alle verbindingen die het document mogelijk had, bijvoorbeeld met markeringen, gaan verloren, evenals de informatie over wie het bestand heeft geüpload en wanneer dit is gedaan.
 
-## 12. **Geschiedenis**
+## 13. **Geschiedenis**
 
 Hier kunt u de geschiedenis van het document zien
 
-## 13. **Bundels**
+## 14. **Bundels**
 
-Als uw document onderdeel uitmaakt van [bundels](https://support.catenda.com/nl/articles/6344318-collectiespagina), worden deze hier vermeld.
+Als uw document deel uitmaakt van [collecties](https://support.catenda.com/nl/articles/6344318-collectiespagina), worden deze hier vermeld.
 
-## 14. **Gekoppelde objecten**
+## 15. **Gekoppelde objecten**
 
 Hier kunt u zien welke objecten aan het document zijn gekoppeld
 
-## 15. **Onderwerpen**
+## 16. **Onderwerpen**
 
-Voor elk onderwerp waaraan het document is gekoppeld, wordt hier een onderwerpkaart weergegeven. Klik [hier](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) voor meer informatie over wat in een onderwerpkaart wordt weergegeven.
+Hier wordt een Topic-kaart weergegeven voor elk Topic waarmee het document is verbonden. Klik [hier](https://support.catenda.com/nl/articles/6941232-lijstweergave-in-een-topic-board) om meer te lezen over wat er op een Topic-kaart wordt weergegeven.
 
 # Revisie intrekken
 
@@ -19609,9 +19776,13 @@ Hier kunt u objecten aan uw SharePoint-documenten koppelen.
 
 Nadat u een document hebt geopend, ziet u het menu Onderwerpen. Hier kunt u uw SharePoint-documenten aan onderwerpen koppelen.
 
+### 6.3 **Documenten**
+
+SharePoint-documenten en -mappen kunnen ook worden gekoppeld aan documenten en mappen op de documentenpagina. Dit gebeurt via het rechtermenu op de documentenpagina. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 7. **Machtigingen**
 
-Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze machtigingen standaard aan spfx-solutions zijn toegekend, hoeft er geen extra toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang heeft tot de Catenda-backend. Er worden alleen gedelegeerde machtigingen gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
+Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST-API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze rechten standaard aan spfx-solutions zijn toegekend, is er geen aanvullende toekenning nodig. De volgende rechten zijn nodig zodat de app toegang krijgt tot de Catenda-backend. Er worden alleen gedelegeerde rechten gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met de gebruikers van het Catenda-project goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
 
 Wanneer een gebruiker een bibliotheek koppelt, vraagt Microsoft hem of haar deze machtigingen te accepteren.
 
@@ -19625,7 +19796,7 @@ Zodra een beheerder de app **Bimsync Sharepoint Library** voor de organisatie he
 
 Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. Een Catenda-organisatie kan vragen dat de SharePoint-bibliotheken in haar projecten beperkte toegang gebruiken. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend. Zonder deze optie kan Catenda elke site lezen die de aangemelde bibliotheekmaker kan lezen. Beperkte toegang past bij een IT-afdeling die apps alleen de toegang geeft die ze nodig hebben.
 
-De optie wordt ingesteld per Catenda-organisatie, voor elk project dat die organisatie bezit, als [een organisatie-instelling](https://support.catenda.com/nl/articles/8224886-organisatieopties#restricted-sharepoint-access). Een bedrijf met meerdere Catenda-organisaties stelt deze in voor elke organisatie die projecten met SharePoint-bibliotheken bezit.
+De optie wordt per Catenda-organisatie ingesteld, voor elk project dat die organisatie bezit, als [een organisatieoptie](https://support.catenda.com/nl/articles/8224886-organisatieopties#restricted-sharepoint-access). Een bedrijf met meerdere Catenda-organisaties stelt deze in op elke organisatie die eigenaar is van projecten met SharePoint-bibliotheken.
 
 ### 8.1 **Een site toekennen**
 
@@ -19635,7 +19806,7 @@ Voordat een site gedeeld kan worden, verleent de Microsoft 365-beheerder de bepe
 
 ### 8.2 **De beoordeling controleren**
 
-De beoordeling van de beperkte app wordt [op dezelfde manier](#permissions) gecontroleerd, op de eigen pagina **Permissions**. Op het tabblad **Admin consent** staat _Sites.Selected_ in plaats van _Sites.Read.All_.
+De goedkeuring van de beperkte app wordt [op dezelfde manier](#permissions) gecontroleerd, op de eigen pagina **Permissions**. Op het tabblad **Admin consent** wordt _Sites.Selected_ getoond in plaats van _Sites.Read.All_.
 
 ![Het tabblad Admin consent van Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 
@@ -21520,7 +21691,7 @@ Om ervoor te zorgen dat de afbeelding correct wordt weergegeven, moet Catenda to
 
 > **Opmerking:** \+ De afbeelding kan aan een beschrijving worden toegevoegd \+ De afbeelding kan met tekst worden gemengd zodat u tekst zowel voor als na de afbeelding in dezelfde opmerkingen of beschrijving kunt hebben. \+ Afbeeldingen kunnen met tabellen en lijsten worden gecombineerd. U kunt bijvoorbeeld een vinkje in het midden van een zin/tabel toevoegen in plaats van het opmaakkeuzevakje, dat alleen aan het begin van een zin werkt \- U kunt niet garanderen dat de koppeling naar de afbeelding in de toekomst beschikbaar blijft.
 
-_Een Catenda-afbeeldingsdocumentkoppeling ophalen_ Als u met de rechtermuisknop op de [downloadactieknop klikt nadat u een document hebt geselecteerd](https://support.catenda.com/nl/articles/4670258-een-mapstructuur-downloaden) of met de rechtermuisknop op de [downloadactie voor de nieuwste versie klikt nadat u een document hebt geopend](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision), kunt u de downloadkoppeling van het document kopiëren. Als u deze koppeling in uw topic gebruikt zoals hierboven, kunt u Catenda-documenten in topics gebruiken.
+_Een Catenda-afbeeldingsdocumentkoppeling ophalen_ Als u met de rechtermuisknop op de [downloadactieknop klikt nadat u een document hebt geselecteerd](https://support.catenda.com/nl/articles/4670258-documenten-en-mappen-downloaden) of met de rechtermuisknop op de [downloadactie voor de nieuwste versie klikt nadat u een document hebt geopend](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision), kunt u de downloadkoppeling van het document kopiëren. Als u deze koppeling in uw topic gebruikt zoals hierboven, kunt u Catenda-documenten in topics gebruiken.
 
 > **Opmerking:** \+ Als u een koppeling naar een Catenda-afbeeldingsdocument toevoegt, kunt u afbeeldingen toevoegen die alleen in Catenda worden weergegeven en niet beschikbaar zijn op andere platforms waar het topic mee kan worden uitgewisseld. \+ Door koppelingen naar een Catenda-afbeeldingsdocument toe te voegen, zien alleen mensen met toegang tot het document de afbeelding. \- Als u een koppeling naar een Catenda-afbeeldingsdocument toevoegt, is het niet zichtbaar op andere platforms waarmee het topic is gesynchroniseerd en voor mensen die geen toegang tot het document hebben.
 
@@ -27940,7 +28111,7 @@ Een koppeling naar een Figma-, FigJam- of Miro-whiteboard kan in een onderwerp o
 
 ### 1.8 **Documenten-naar-documentenkoppeling**
 
-Verwante Documenten kunnen nu aan elkaar worden gekoppeld, zowel in het documentgebied als in goedkeuringen. Bij het beoordelen van een architectuurtekening bevinden de gekoppelde structuur-, installatie- en afwateringststekeningen zich meteen daar, dus er is geen noodzaak om ze in mappen op te zoeken. 📽️ **[Zelfstudievideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Gerelateerde documenten kunnen nu aan elkaar worden gekoppeld, zowel in het documentgebied als in goedkeuringen. Bij het beoordelen van een architectonische tekening staan de gekoppelde constructie-, installatie- en afvoertekeningen direct klaar, zodat je ze niet hoeft te zoeken in verschillende mappen. Ook mappen kunnen worden gekoppeld, en documenten en mappen uit de Dropbox- en SharePoint-bibliotheken, evenals URL's uit de Koppelingen-bibliotheek. Koppelingen werken in beide richtingen. Koppelingen kunnen worden toegevoegd aan documenten die al onderdeel van een goedkeuring zijn, en ze verschijnen in elke goedkeuring waarvan het document deel uitmaakt. Beschikbaar voor iedereen sinds 3 september 2026. 📽️ **[Tutorialvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Bijgewerkte functies**
 
@@ -30236,6 +30407,58 @@ Over de app:
 Een Global Administrator of Cloud Application Administrator kan de app voor onze organisatie goedkeuren: open een Word-, Excel- of PowerPoint-bestand om te bewerken in Catenda Hub, controleer of de uitgever Catenda AS is, selecteer "Namens uw organisatie toestemming geven" als die optie wordt getoond, en klik op Accepteren.
 
 Of in het Entra-beheercentrum: Enterprise-applicaties > Catenda Hub Office Integration > Machtigingen > Beheerderstoestemming verlenen.
+
+Bedankt,
+[Uw naam]
+```
+
+# Problemen met SSO-aanmelding oplossen
+
+> Wat u moet controleren wanneer het aanmelden met de single sign-on (SSO) van een bedrijf eindigt in een fout, zoals een 500-fout of AADSTS700016, en een tekst voor het IT-team.
+
+Deze problemen doen zich alleen voor bij personen die zich aanmelden met de single sign-on (SSO) van hun bedrijf. De meeste worden opgelost in de identity provider van het bedrijf, door het IT-team. Problemen met Catenda-wachtwoorden worden beschreven in [Aanmelden en wachtwoorden](https://support.catenda.com/nl/articles/10798891-inloggen-en-wachtwoorden).
+
+## 1. **Problemen**
+
+### 1.1 **500-fout na aanmelden**
+
+Catenda Hub toont **Error [500]** direct nadat iemand zich met SSO heeft aangemeld. De identity provider heeft een e-mailadres verstuurd dat afwijkt van het e-mailadres van het Catenda-account van de persoon. Catenda vindt dan geen account met dat adres, waardoor de aanmelding stopt. De IT-beheerder van het bedrijf controleert welk e-mailadres de identity provider voor de persoon verstuurt.
+
+![De pagina Error “500” met Terug naar vorige pagina, weergegeven na het aanmelden met SSO](https://raw.githubusercontent.com/catenda/help-center/main/images/a5qfgccs/01-500-error-after-signing-in.png)
+
+### 1.2 **AADSTS700016**
+
+Na de bedrijfsknop op de [aanmeldpagina van de add-on](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md) toont Microsoft de fout `AADSTS700016` met het bericht `Application with identifier 'https://auth.catenda.com/realms/hub' was not found in the directory`. Het Microsoft Entra ID van het bedrijf heeft geen enterprise application met die identifier in de tenant waarmee de persoon zich aanmeldt. De fout verschijnt voordat de aanmelding Catenda bereikt, dus deze is hetzelfde bij elke add-on die deze pagina gebruikt.
+
+De aanmeldpagina van de add-on gebruikt een eigen enterprise application, los van die voor Catenda Hub, zoals beschreven in [Single sign-on (SSO)](https://support.catenda.com/nl/articles/18706830-single-sign-on-sso#setting-up-sso). De beheerder van het bedrijf controleert deze applicatie in Microsoft Entra ID:
+
+- De identifier (Entity ID) is `https://auth.catenda.com/realms/hub`.
+- De reply URL (ACS) is de URL van Catenda support.
+- Deze staat in de tenant waarmee de personen zich aanmelden, wat per groep van bedrijven kan verschillen.
+- De personen die zich aanmelden zijn toegewezen aan deze applicatie.
+
+Totdat dit is opgelost, kunnen personen met een Catenda-wachtwoord zich aanmelden met hun gebruikersnaam en wachtwoord.
+
+## 2. **Tekst om naar het IT-team te sturen**
+
+Een gebruiker kan deze tekst kopiëren, invullen en naar het IT-team van het bedrijf sturen.
+
+```
+Onderwerp: Verzoek: aanmelden bij Catenda met ons bedrijfsaccount
+
+Hallo,
+
+Aanmelden bij Catenda met ons bedrijfsaccount eindigt in een fout. De melding die ik zie: [error message]
+
+Afhankelijk van de fout moet het volgende in onze identity provider worden gecontroleerd:
+
+[ ] Error [500] in Catenda Hub: het e-mailadres dat voor mijn account wordt verstuurd is het e-mailadres van mijn Catenda-account: [email address]
+[ ] AADSTS700016: er bestaat een enterprise application (SAML) voor de aanmeldpagina van de add-on, los van die voor Catenda Hub
+[ ] AADSTS700016: de identifier (Entity ID) is https://auth.catenda.com/realms/hub, en de reply URL (ACS) is de URL van Catenda support
+[ ] AADSTS700016: de applicatie staat in de tenant waarmee wij ons aanmelden, en mijn account, of een groep waarin ik zit, is eraan toegewezen
+
+Instructies voor het instellen van SSO:
+https://support.catenda.com/nl/articles/18706830-single-sign-on-sso
 
 Bedankt,
 [Uw naam]

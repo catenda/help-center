@@ -40,7 +40,7 @@ Mit der Aktion "Verschieben" können Sie Ihre Dokumente an einen anderen Ort ver
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-Nachdem Sie die Schaltfläche "Verschieben" gedrückt haben, wird ein Fenster angezeigt, in dem Sie gefragt werden, wohin Sie das Dokument oder die Ordner verschieben möchten. _Erforderlicher Zugriff:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner und Schreibzugriff auf den Ort, an den Sie verschieben.
+Nach dem Drücken der Schaltfläche Verschieben erscheint ein Fenster, in dem Sie festlegen, wohin Sie die Dokumente und/oder Ordner verschieben möchten. Weitere Informationen finden Sie unter [Verschieben eines Dokuments und was damit verschoben wird](https://support.catenda.com/de/articles/4670251-ein-dokument-verschieben). _Zugriff erforderlich:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner sowie Schreibzugriff auf den Zielort, in den verschoben wird.
 
 ### 1.3 **Verknüpfen und Verknüpfung aufheben**
 
@@ -70,7 +70,7 @@ Im Tab Arbeitsbereich sind geteilte Revisionen zu sehen. Sie erkennen geteilte R
 
 Um eine Vorschau der ausgewählten Dokument(e) anzuzeigen, können Sie entweder auf die Schaltfläche "Vorschau" im Hamburger-Menü klicken oder auf das Symbol des Dokuments in der Dokumentenliste klicken. Sie erhalten dann ein Vorschaudialogfeld, mit dem Sie die verschiedenen Dokumente einfach in der Vorschau anzeigen können, ohne die Seite jedes Dokuments öffnen zu müssen. Dies ist besonders schön, wenn Sie versuchen, viele Bilder in der Vorschau anzuzeigen, kann aber auch nützlich sein, wenn Sie zwei Dokumente nebeneinander sehen müssen, da Sie die Vorschau anheften können, damit sie offen bleibt. _Erforderlicher Zugriff:_ Lesezugriff
 
-> **Hinweis:** Ordner und Dokumentenentwürfe können im Vorschaudialog nicht angezeigt werden. Dokumentenentwürfe können weiterhin auf ihrer [Dokumentseite](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) angezeigt werden.
+> **Hinweis:** Ordner und Dokumententwürfe können im Vorschaudialog nicht angezeigt werden. Dokumententwürfe können weiterhin auf ihrer [Dokumentseite](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) angezeigt werden.
 
 ### 1.7 **3D-Modelle**
 
@@ -96,7 +96,7 @@ Ein ausgewähltes PDF-Dokument kann in eine Zeichnung umgewandelt werden, die zu
 
 ### 1.11 **Link kopieren**
 
-Mit der Aktion Link kopieren kann ein Link kopiert werden, der nur die ausgewählten Tabellenzeilen anzeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/14323982-link-aktion-kopieren), um mehr über das Kopieren von Links zu erfahren.
+Mit der Aktion „Link kopieren“ kann ein Link kopiert werden, der nur die ausgewählten Tabellenzeilen anzeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/14323982-link-aktion-kopieren), um mehr über das Kopieren von Links zu erfahren.
 
 ### 1.12 **Löschen und Wiederherstellen**
 

@@ -136,7 +136,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Filtrering på samlingssiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8999945-filtrering-på-samlingssiden.md)
 - [Filvurdering i en gjennomgangsforespørsel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12507002-filvurdering-i-en-gjennomgangsforespørsel.md)
 - [Filvurdering i en gjennomgangsforespørsel - Eldre versjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12507422-filvurdering-i-en-gjennomgangsforespørsel-eldre-versjon.md)
-- [Flytte et dokument](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670251-flytte-et-dokument.md)
+- [Flytte et dokument](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670251-flytte-et-dokument.md): Flytt et dokument til en annen mappe sammen med revisjonene, kommentarene, lenkene og gjennomgangene. Kopiering av et dokument betyr å laste det ned og laste det opp i den andre mappen.
 - [Frakoblet modus i Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7325268-frakoblet-modus-i-catenda-site.md)
 - [Frykoplingen av dokument fra objekt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670301-frykoplingen-av-dokument-fra-objekt.md)
 - [Gjennomgang av fil - høyre meny - Arv](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12507914-gjennomgang-av-fil-høyre-meny-arv.md)
@@ -173,10 +173,9 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Kolonner på dokumentsiden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8466850-kolonner-på-dokumentsiden.md)
 - [Kopier lenkeslipp](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/14323982-kopier-lenkeslipp.md)
 - [Lagring av merknad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/10209740-lagring-av-merknad.md)
-- [Last ned en mappestruktur](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670258-last-ned-en-mappestruktur.md)
 - [Last ned mobilappen Catenda 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/17601630-last-ned-mobilappen-catenda.md): Last ned Catenda-mobilappen, tilgjengelig i tidlig tilgang, og logg inn med Catenda-kontoen din.
 - [Last ned mobil­appen Catenda Site 📲](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/6530821-last-ned-mobil-appen-catenda-site.md)
-- [Last opp en zip / filstruktur](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7945410-opplasting-av-zip-filstruktur.md)
+- [Last opp en zip / filstruktur](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7945410-opplasting-av-zip-filstruktur.md): Importer en hel mappestruktur i ett steg ved å laste opp en zip-fil. En struktur som er klargjort én gang, på en datamaskin eller lastet ned fra Catenda, kan opprettes på nytt i hvert nytt prosjekt.
 - [Laster opp et dokument](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670278-laster-opp-et-dokument.md)
 - [Laster opp ny dokumentrevisjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670293-laster-opp-ny-dokumentrevisjon.md)
 - [Legg til gratis IGN-punktskyer (HD LiDAR) i et prosjekt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12498975-legg-til-kontekst-til-prosjektene-dine-med-fritt-tilgjengelige-ign-punktskyer-hd-lidar.md)
@@ -187,6 +186,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Lenker et dokument til en sak](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670250-lenker-et-dokument-til-en-sak.md)
 - [Lenker-bibliotek](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670254-lenker-bibliotek.md)
 - [Lenking av dokumenter til objekter](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670297-lenking-av-dokumenter-til-objekter.md)
+- [Lenking av dokumenter, mapper og URL-er](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18957197-6skg1j78.md): Fra høyre meny på Dokumenter-siden kan du lenke et dokument eller en mappe til andre dokumenter, mapper og URL-er, inkludert elementer fra Dropbox, SharePoint og Lenker-biblioteket.
 - [Listevisning i en saksliste](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/6941232-listevisning-i-en-saksliste.md)
 - [Logg på Catenda fra Power BI](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/17778878-8jvrzkes.md): Hvordan Catenda-koblingen for Power BI logger på Catenda, og hva du skal gjøre når påloggingen mislykkes eller utløper.
 - [Mappekonfigurasjon - Dokumentinnstillinger](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12302595-mappekonfigurasjon-dokumentinnstillinger.md)
@@ -212,6 +212,7 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Måling til glideplaner](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670298-måling-til-glideplaner.md)
 - [Navnekonvensjon for medium nivå](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7936943-navnekonvensjon-for-medium-nivå.md)
 - [Navnekonvensjonsside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/7832559-navnekonvensjonsside.md)
+- [Nedlasting av dokumenter og mapper](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670258-last-ned-en-mappestruktur.md): Eksporter dokumenter og mapper fra Catenda. En nedlasting inneholder den siste revisjonen av hvert dokument, enten som selve filen eller i én zip-fil som beholder mappestrukturen.
 - [Ny statusarbeidsflyt - ISO 19650](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9874698-ny-statusarbeidsflyt-iso-19650.md)
 - [Objektside](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/12352750-objektside.md)
 - [Om Catenda AI Connect](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/17778695-3abb6spn.md): Catenda AI Connect kobler KI-verktøyet som organisasjonen allerede bruker, som Claude, Microsoft Copilot, ChatGPT eller Gemini, til Catenda Hub-prosjektene den deltar i. Hva det er, hvordan det fungerer og hvordan du kommer i gang.
@@ -461,6 +462,7 @@ Påloggingsproblemer, ytelsesproblemer, support osv.
 - [Desktop Connector - ikke alle mapper lastet ned](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13772277-desktop-connector-feilsøking-ikke-alle-mapper-har-blitt-lastet-ned.md)
 - [Feilsøk Catenda SharePoint-appen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706839-7b086gq7.md): Hva du bør sjekke når Publish to Catenda i SharePoint mangler, ikke gjør noe eller ender med AADSTS50105, samt en tekst du kan sende til organisasjonens IT-team.
 - [Feilsøk Office 365-redigering i Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706835-g8sdsdjb.md): Hva feilmeldingene betyr når en Word-, Excel- eller PowerPoint-fil i Catenda Hub ikke kan redigeres, og en tekst som kan sendes til organisasjonens IT-team.
+- [Feilsøk SSO-pålogging](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/a5qfgccs.md): Hva du bør sjekke når pålogging med bedriftens single sign-on (SSO) ender med en feil, for eksempel en 500-feil eller AADSTS700016, samt en tekst til IT-teamet.
 - [Feilsøking av Desktop Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11019637-feilsøking-av-desktop-connector.md)
 - [Feilsøking av innhold i egendefinert felt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13750419-feilsøking-av-innhold-i-egendefinert-felt.md)
 - [Feilsøking av zip-nedlasting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13399638-feilsøking-av-zip-nedlasting.md)

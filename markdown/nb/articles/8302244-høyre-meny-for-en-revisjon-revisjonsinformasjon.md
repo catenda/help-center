@@ -56,7 +56,7 @@ Slik kan feltene som kan fylles ut for hele dokumentet se ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/06-filling-out-fields.png)
 
-_Merkelapper_ Her kan eksisterende eller nye [merkelapper](https://support.catenda.com/nb/articles/4670265-merkelappersiden) legges til. Du kan også fjerne eventuelle merkelapper som er blitt brukt på mappen eller dokumentet. Det kan være nyttig å merke mapper i stedet for hver enkelt fil for å gjøre det lettere å finne spesifikk informasjon i senere søk. Hvis flere dokumenter og mapper er valgt, kan du bruke merkelapper på dem alle samtidig.
+_Merkelapper_ Her kan eksisterende eller nye [merkelapper](https://support.catenda.com/nb/articles/4670265-merkelappersiden) legges til. Du kan også fjerne merkelapper som er brukt på mappen eller dokumentet. Det kan være nyttig å merkelappe mapper i stedet for hver enkelt fil, for å gjøre det enklere å finne spesifikk informasjon i senere søk. Hvis flere dokumenter og mapper er valgt, kan du legge merkelapper på alle samtidig.
 
 _Metadata gjennom egendefinerte felt_ Metadatafelt kan vises for dokumenter som er opprettet der en av de overordnede mappene er konfigurert gjennom mappeinnstillinger i dokumentinnstillinger. Feltene kan ha en standardverdi eller være tomme. _Nødvendig tilgang:_ Skriverettighet til dokumentet for å endre felt for dokumentet.
 
@@ -70,15 +70,15 @@ Slik kan revisjonshandlingene se ut:
 
 ### 3.1 **Sammenlign**
 
-Hvis flere PDF-revisjoner finnes i et dokument, vises [PDF-sammenligningshandlingen](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
+Hvis flere PDF-revisjoner finnes i et dokument, vises handlingen [PDF-sammenligning](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
 
 ### 3.2 **Last ned**
 
-Klikk på nedlastingsikonet øverst til høyre på revisjonmenyen eller nedlasting i hamburgemenyen ved siden av nedlastingsikonet for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen sin, slik at prosjektmedlemmer ikke kan be om eller endre det selv. _Tilgang påkrevd:_ Lesestatus til dokumentet
+Klikk på nedlastingsikonet øverst til høyre i revisjonsmenyen, eller last ned via hamburgermenyen ved siden av nedlastingsikonet, for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan ikke be om eller endre det selv. _Tilgang påkrevd:_ Lesetilgang til dokumentet
 
 ### 3.3 **Trekk tilbake revisjon**
 
-Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Nødvendig tilgang:_ Full tilgang til dokumentet
+Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Tilgang påkrevd:_ Full tilgang til dokumentet
 
 ## 4. **Revisjonsinformasjon**
 
@@ -108,7 +108,7 @@ Det anbefales ikke å laste ned en dokumentrevisjon som er infisert. Du vil ikke
 
 ### 4.3 **Revisjonsnavn**
 
-[Revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654) på revisjonen.
+[Revisjonsnavnet](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654) for revisjonen.
 
 ### 4.4 **Publisert av**
 
@@ -156,29 +156,29 @@ Hvis den nye statusarbeidsflyten med delte revisjoner i stedet for utkastrevisjo
 
 ### 6.1 **Last ned**
 
-Bruk nedlastingshandlingen for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen sin, slik at prosjektmedlemmer ikke kan be om eller endre det selv. Uavhengig av revisjontype kan revisjoner også lastes ned via revisjonmenyen nedenfor. I [arbeidsstedfanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste delte revisjonen i dokumentet ned via den eksisterende elementhandlingen. I [publisert fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste publiserte revisjonen i dokumentet ned via den eksisterende elementhandlingen. _Tilgang påkrevd:_ Lesestatus til dokumentet og avmerkingsboksen for visning av delte revisjoner er merket av.
+Bruk nedlastingshandlingen for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentets nedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan ikke be om eller endre det selv. Uavhengig av revisjonstype kan revisjoner også lastes ned via revisjonsmenyen nedenfor. I [arbeidsområde-fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste delte revisjonen i dokumentet ned via den eksisterende elementhandlingen. I [publisert-fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste publiserte revisjonen i dokumentet ned via den eksisterende elementhandlingen. _Tilgang kreves:_ Lesetilgang til dokumentet og avkrysningsboksen «Vis delte revisjoner» er avkrysset.
 
 ### 6.2 **Publiser**
 
 Bruk publiseringshandlingen for å publisere gjeldende delte revisjon. Nødvendig tilgang: Avkrysningsmerkeutsendelse for å kunne publisere
 
-Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Nødvendig tilgang:_ Full tilgang til dokumentet
+Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Tilgang kreves:_ Full tilgang til dokumentet
 
 ### 6.3 **Sammenlign**
 
-Hvis flere PDF-revisjoner i et dokument finnes, uavhengig av revisjonstype, vises [PDF-sammenligningshandlingen](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
+Hvis flere PDF-revisjoner finnes i et dokument, uavhengig av revisjonstype, vises handlingen [PDF-sammenligning](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
 
 ## 7. **Navnekonvensjon i høyre meny**
 
-Dokumenter lastet opp til en mappe som har en navnekonvensjon konfigurert i [mappeinnstillingene](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_6672c14d90) i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger) vil vise forhåndsvisningen av navnekonvensjon.
+Dokumenter som lastes opp til en mappe der en navnekonvensjon er konfigurert i [mappekonfigurasjonen](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_6672c14d90) i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger) vil vise forhåndsvisningen av navnekonvensjonen.
 
 ### 7.1 **Forhåndsvisning av navnekonvensjon**
 
-Slik kan forhåndsvisningen av navnekonvensjon se ut når du holder over en tekst [blokk](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
+Slik kan forhåndsvisningen av navnekonvensjonen se ut når du holder musepekeren over en [tekstblokk](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/14-naming-convention-preview.png)
 
-Slik kan forhåndsvisningen av navnekonvensjon se ut når du holder over et egendefinert felt [blokk](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
+Slik kan forhåndsvisningen av navnekonvensjonen se ut når du holder musepekeren over en [blokk for egendefinert felt](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/15-naming-convention-preview.png)
 
@@ -198,13 +198,13 @@ Basert på hva som gjenkjennes i dokumentnavnet, fylles et felt ut. Felt for blo
 
 ## 8. **Statusarbeidsflyt**
 
-Slik kan revisjonsinformasjonen se ut når et dokument er valgt i dokumenttabellen etter aktivering av [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert).
+Slik kan revisjonsinformasjonen se ut når et dokument er valgt i dokumenttabellen etter at [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert) er aktivert.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/18-status-workflow.png)
 
 ### 8.1 **Publisert revisjonsstatus**
 
-Statusen som vises er statusen for den siste publiserte revisjonen. Klikk på statusrullemenyen for å endre statusen til en annen status i listen over publiserte [statuser](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_e6f3ffdbff) konfigurert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger). _Nødvendig tilgang:_ skriverettighet til dokumentet.
+Statusen som vises er statusen til den siste publiserte revisjonen. Klikk på statusrullegardinen for å endre statusen til en annen status i listen over publiserte [statuser](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_e6f3ffdbff) konfigurert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger). _Tilgang kreves:_ skrivetilgang til dokumentet.
 
 ### 8.2 **Delt revisjonsstatus**
 
@@ -254,17 +254,21 @@ En hint om at det finnes nye utkast vises. Resten av informasjonen gjelder forts
 
 _Vis siste revisjon_ Åpne revisjonsforhåndsvisningen av den siste publiserte revisjonen i dokumentet uavhengig av om det finnes nyere utkastrevisjoner eller ikke.
 
-_Ny godkjenningsforespørsel_ [Opprett en ny godkjenningsforespørsel](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for denne utkastrevisjonen.
+_Ny gjennomgangsforespørsel_ [Opprett en ny gjennomgangsforespørsel](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for denne utkastrevisjonen.
 
 _Godkjenningskort_ Hvis et utkast er del av en godkjenning, vises godkjenningskortet for hver godkjenning som utkastet er del av her:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/26-draft-revision-status-legacy.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å lese mer om hva som vises på et godkjenningskort.
+Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å lese mer om hva som vises på et gjennomgangskort.
 
 _Status_ Statusen som vises er statusen for gjeldende utkastversjon. Klikk på statusrullemenyen for å endre statusen til en annen status i listen over utkaststatuser konfigurert i dokumentinnstillinger. _Nødvendig tilgang:_ skriverettighet til dokumentet.
 
-## 9. **Tilgangskontroll**
+## 9. **Relaterte dokumenter, mapper og URL-er**
+
+Dokumenter, mapper og URL-er som er koblet til dette dokumentet vises i en meny merket Relaterte dokumenter. Menyen er skjult, så klikk på den for å utvide den og se hva som er koblet til, eller for å koble til nye dokumenter, mapper og URL-er. En kobling tilhører dokumentet, ikke revisjonen du ser på. Det fungerer akkurat på samme måte som å velge dokumentet på dokumentsiden og koble det der, og koblingen vises på alle revisjoner av dokumentet. Når dokumentet er en del av en gjennomgangsforespørsel, vises også det som er koblet til det, i [filvurderingen](https://support.catenda.com/nb/articles/12507519-gjennomgang-av-fil-hoyre-meny) for den gjennomgangen, i samme meny for Relaterte dokumenter. Du kan koble dokumenter og mapper fra dokumentsiden og bibliotekene Dropbox og SharePoint, og URL-er fra Lenker-biblioteket. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
+## 10. **Tilgangskontroll**
 
 Slik kan tilgangskontrollmenyen se ut:
 
@@ -280,15 +284,15 @@ Over dette vises medlemmer som har annen tilgang enn Øvrig tilgang med følgend
 
 Mot høyre vises deres gjeldende tilgang til dokumentet. Denne tilgangen er enten den høyeste tilgangen de har fått gjennom ett av deres team eller spesifikk tilgang gitt til kontoen deres.
 
-### 9.1 **Rediger tilgang**
+### 10.1 **Rediger tilgang**
 
-Klikk [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring) for å lese mer om tilgangskontroll i dokumentseksjonen.
+Klikk [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring) for å lese mer om tilgangskontroll i dokumentdelen.
 
-## 10. **Gjennomganger**
+## 11. **Gjennomganger**
 
-Godkjenningsmenyen er synlig for prosjekter der [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert) er aktivert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger).
+Gjennomgangsmenyen vises for prosjekter der [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert) er aktivert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger).
 
-### 10.1 **Ingen åpne godkjenningsforespørsler**
+### 11.1 **Ingen åpne godkjenningsforespørsler**
 
 Slik kan godkjenningsmenyen se ut for en publisert revisjon der enten ingen godkjenningsforespørsler er gjort eller alle godkjenningsforespørsler er lukket:
 
@@ -296,7 +300,7 @@ Slik kan godkjenningsmenyen se ut for en publisert revisjon der enten ingen godk
 
 Last opp en delt revisjon for å komme i gang med godkjenningsforespørsler.
 
-### 10.2 **Delte revisjoner**
+### 11.2 **Delte revisjoner**
 
 Godkjenningsmenyen er synlig for alle nye prosjekter som har bedt om å starte med den nye statusarbeidsflyten da delte statuser er aktivert som standard. Hvis ingen godkjenningsarbeidsflyter er startet og delte statuser er deaktivert i dokumentinnstillinger, vil godkjenningsmenyen være skjult.
 
@@ -316,7 +320,7 @@ Hvis delte statuser ikke er deaktivert med den nye statusarbeidsflyten i dokumen
 
 _Nødvendig tilgang for å vise delte revisjoner:_ Lesetilgang til dokumentet. Avkrysningsmerkeutsendelse for visning av delte revisjoner merket.
 
-_Ny godkjenningsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om opprettelse av en ny godkjenningsforespørsel
+_Ny gjennomgangsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om hvordan du oppretter en ny gjennomgangsforespørsel
 
 _Godkjenningsforespørseloversikt_ Med den nye validerararbeidsflyten er det mulig å lage et utkast av en godkjenningsarbeidsflyt. Utkastgodkjenninger vises ikke i oversikten. Så snart en godkjenningsarbeidsflyt er startet, vises den, og blir værende, i godkjenningsarbeidsflytoversikten. Et hvilket som helst antall forespørsler om godkjenning av hver av de delte revisjonene i dokumentet kan ha blitt gjort, hvorav noen fortsatt kan være åpne. Slik kan godkjenningsoversikten se ut når en av revisjonene i dokumentet er del av en åpen godkjenningsforespørsel med den nye validerararbeidsflyten når den siste revisjonen fortsatt blir validert:
 
@@ -336,15 +340,15 @@ _Validert siste revisjon_ Når en revisjon publiseres i et dokument, er den sist
 
 _Nødvendig tilgang:_ Avkrysningsmerkeutsendelse for å kunne publisere dokumentet merket.
 
-### 10.3 **Ny utkastversjon men ingen godkjenningsforespørsel ennå - Arv**
+### 11.3 **Ny utkastversjon men ingen godkjenningsforespørsel ennå - Arv**
 
 Merk at det bare er mulig å laste opp utkastrevisjoner og derved lage godkjenninger når ikke alle utkaststatuser er arkivert i dokumentinnstillinger. Slik kan godkjenningsmenyen se ut for dokumenter der den siste revisjonen er en utkastversjon og enten ingen godkjenningsforespørsler er gjort eller alle godkjenningsforespørsler er lukket:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/33-new-draft-revision-but-no-approval-request-yet-legacy.png)
 
-_Ny godkjenningsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om opprettelse av en ny godkjenningsforespørsel
+_Ny gjennomgangsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om hvordan du oppretter en ny gjennomgangsforespørsel
 
-### 10.4 **Godkjenningsforespørseloversikt - Arv**
+### 11.4 **Godkjenningsforespørseloversikt - Arv**
 
 I godkjenningsmenyen kan en oversikt over forespørslene som ennå ikke er validert ses. Slik kan en åpen godkjenningsforespørsel se ut når en av revisjonene i dokumentet er del av en godkjenningsforespørsel og den siste revisjonen fortsatt blir validert:
 
@@ -360,13 +364,13 @@ Hvis revisjonen ble publisert som et resultat av en godkjenning, er den godkjenn
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/35-approval-request-overview-legacy.png)
 
-Uavhengig av om den siste revisjonen er publisert eller ikke, vises et kort for hver dokumentrevisjon som er del av en godkjenningsforespørsel som fortsatt er åpen. På denne måten kan godkjenningene som ikke er lukket, gjennomgås. Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å se hva som beskrives i et godkjenningskort.
+Uansett om siste revisjon er publisert eller ikke, vises et kort for hver dokumentrevisjon som er en del av en gjennomgangsforespørsel som fortsatt er åpen. Slik kan gjennomganger som ikke er avsluttet, gjennomgås. Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å se hva som beskrives på et gjennomgangskort.
 
-### 10.5 **Arkivering all utkaststatuser - Arv**
+### 11.5 **Arkivering all utkaststatuser - Arv**
 
 Hvis alle utkaststatuser er arkivert, vil godkjenningsmenyen fortsatt være synlig. Det er da fortsatt mulig å sende nye godkjenningsforespørsler for utkast som ble lastet opp før arkiveringen av utkaststatusene. Utkastrevisjoner som gjenstår i prosjektet, kan fortsatt publiseres gjennom en godkjenningsforespørsel, men ingen nye utkastrevisjoner kan lastes opp til å bli godkjent. Selv etter at alle godkjenninger er lukket, vil denne menyen være synlig så lenge statusarbeidsflyten er aktivert.
 
-## 11. **Revisjoner**
+## 12. **Revisjoner**
 
 Her vil du se de ulike revisjonene i dokumentet. Revisjonmenyen kan se slik ut:
 
@@ -378,18 +382,18 @@ _Tilbaketrukket revisjon_ Dokumentrevisjoner kan bare trekkes tilbake og ikke sl
 
 _Gjenadrening av dokumentet_ For å fjerne revisjonen helt, last ned hver revisjon. Opprett deretter et nytt dokument og last opp hver revisjon i rekkefølge. Gå til hver av de koblede sakene i det gamle dokumentet og kobl det nye dokumentet. Velg 3D-objektene som er koblet til det gamle dokumentet og kople dem til det nye dokumentet. Slett til slutt det gamle dokumentet. Alle tilkoblinger dokumentet kan ha hatt til for eksempel merknader vil gå tapt, sammen med informasjonen om hvem som lastet opp filen og når den ble lastet opp.
 
-## 12. **Historikk**
+## 13. **Historikk**
 
 Her kan du se historikken til dokumentet
 
-## 13. **Samlinger**
+## 14. **Samlinger**
 
-Hvis dokumentet ditt er del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), blir de oppført her.
+Hvis dokumentet ditt er en del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), vil de bli listet her.
 
-## 14. **Koblede objekter**
+## 15. **Koblede objekter**
 
 Her kan du se hvilke objekter som er koblet til dokumentet
 
-## 15. **Saker**
+## 16. **Saker**
 
-Et sakkort for hver sak som dokumentet har blitt relatert til vises her. Klikk [her](https://support.catenda.com/nb/articles/6941232-listevisning-i-en-saksliste) for å lese mer om hva som vises i et sakkort.
+Et sakskort for hver sak som dokumentet har vært knyttet til, vises her. Klikk [her](https://support.catenda.com/nb/articles/6941232-listevisning-i-en-saksliste) for å lese mer om hva som vises på et sakskort.

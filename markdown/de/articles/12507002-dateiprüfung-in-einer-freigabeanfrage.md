@@ -56,7 +56,7 @@ Das rechte Menü kann geöffnet werden, indem Sie auf das Infosymbol rechts auf 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Klicken Sie hier, um mehr über das rechte Menü auf der Dateiprüfungsseite der Genehmigungsanfrage zu erfahren.
+Klicken Sie hier, um mehr über das rechte Menü auf der Überprüfungsseite des Genehmigungsantrags zu erfahren. Im rechten Menü können Sie außerdem Dokumente, Ordner und URLs mit dem zu prüfenden Dokument verknüpfen.
 
 ## 5. Vollbild
 

@@ -38,6 +38,8 @@ Klikk på koble fra ved siden av dokumentet, mappen eller lenken for å koble de
 
 For bibliotekene Dokumenter, SharePoint og Dropbox kan mapper og dokumenter kobles. Klikk på mappen navn for å åpne dokumenttabellen for den mappen i bibliotekstrukturen. Klikk på ikonet for et dokument for å åpne en forhåndsvisning av dokumentet i en forhåndsvisningsdialog øverst i saken uten å måtte gå til dokumentsiden for det dokumentet. Klikk på dokumentnavnet for å åpne dokumentforhåndsvisningssiden for den siste publiserte revisjonen av dokumentet.
 
+Dokumenter og mapper kan også kobles til andre dokumenter, mapper og URL-er fra høyre meny på dokumentsiden. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 > **Merk:** Den eneste måten å angi hvilken revisjon som skal forhåndsvises på er å lage en merknad på den revisjonen og lagre den i kommentaren til saken. når en merknad fra en sak spilles av, blir revisjonen som merknadene er på, lastet inn i stedet for den siste publiserte revisjonen.
 
 Når nettleseren er zoomet helt ut, kan du se mest informasjon om bibliotekelementer i denne menyen.

@@ -114,9 +114,13 @@ Hier können Sie Objekte mit Ihren SharePoint-Dokumenten verknüpfen.
 
 Nach dem Öffnen eines Dokuments können Sie das Menü Themen sehen. Hier können Sie Ihre SharePoint-Dokumente mit Themen verknüpfen.
 
+### 6.3 **Dokumente**
+
+SharePoint-Dokumente und -Ordner können auch mit Dokumenten und Ordnern auf der Seite Dokumente verknüpft werden. Dies erfolgt über das rechte Menü auf der Seite Dokumente. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 7. **Berechtigungen**
 
-Wenn Dokumente aus einer SharePoint-Dokumentbibliothek in Catenda hochgeladen werden, wird die SharePoint-REST-API verwendet (über die [pnpjs](https://pnp.github.io/pnpjs/)-Bibliothek). Da diese Berechtigungen standardmäßig für SPFx-Lösungen gewährt werden, ist keine zusätzliche Genehmigung erforderlich. Die folgenden Berechtigungen werden benötigt, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Der oben genannte Zugriff wird nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt des Benutzers zu genehmigen. Bei [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) wird stattdessen _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ anstelle von _Sites.Read.All_ verwendet.
+Beim Hochladen von Dokumenten aus einer SharePoint-Dokumentbibliothek in Catenda wird die SharePoint-REST-API verwendet (über die Bibliothek [pnpjs](https://pnp.github.io/pnpjs/)). Da diese Berechtigungen standardmäßig für SPFx-Lösungen gewährt werden, ist keine zusätzliche Freigabe erforderlich. Die folgenden Berechtigungen sind erforderlich, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Der oben genannte Zugriff wird nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt der Benutzer zu genehmigen. Bei [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) wird stattdessen _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ anstelle von _Sites.Read.All_ verwendet.
 
 Wenn ein Benutzer eine Bibliothek verbindet, fordert Microsoft ihn auf, diese Berechtigungen zu akzeptieren.
 
@@ -130,7 +134,7 @@ Sobald ein Administrator die App **Bimsync Sharepoint Library** für die Organis
 
 Eingeschränkter SharePoint-Zugriff ist für Enterprise-Kunden verfügbar. Eine Catenda-Organisation kann beantragen, dass die SharePoint-Bibliotheken in ihren Projekten eingeschränkten Zugriff verwenden. Catenda liest dann nur die SharePoint-Websites, die der Microsoft-365-Administrator des Unternehmens ihr gewährt hat. Ohne diese Option kann Catenda jede Website lesen, die der angemeldete Bibliotheksersteller lesen kann. Eingeschränkter Zugriff eignet sich für eine IT-Abteilung, die Apps nur die Zugriffsrechte gibt, die sie benötigen.
 
-Die Option wird pro Catenda-Organisation für jedes Projekt dieser Organisation festgelegt, als [Organisationsoption](https://support.catenda.com/de/articles/8224886-organisationsoptionen#restricted-sharepoint-access). Ein Unternehmen mit mehreren Catenda-Organisationen legt sie für jede Organisation fest, die Projekte mit SharePoint-Bibliotheken besitzt.
+Die Option wird pro Catenda-Organisation festgelegt, für jedes Projekt, das diese Organisation besitzt, als [Organisationsoption](https://support.catenda.com/de/articles/8224886-organisationsoptionen#restricted-sharepoint-access). Ein Unternehmen mit mehreren Catenda-Organisationen legt sie für jede Organisation fest, die Projekte mit SharePoint-Bibliotheken besitzt.
 
 ### 8.1 **Eine Website freigeben**
 
@@ -140,7 +144,7 @@ Bevor eine Website freigegeben werden kann, gewährt der Microsoft 365-Administr
 
 ### 8.2 **Freigabe prüfen**
 
-Die Freigabe der eingeschränkten App wird [auf die gleiche Weise](#permissions) geprüft, auf ihrer eigenen Seite **Berechtigungen**. Die Registerkarte **Administratoreinwilligung** zeigt _Sites.Selected_ anstelle von _Sites.Read.All_.
+Die Genehmigung der eingeschränkten App wird [auf die gleiche Weise](#permissions) auf deren eigener Seite **Berechtigungen** überprüft. Auf der Registerkarte **Administratorzustimmung** wird _Sites.Selected_ anstelle von _Sites.Read.All_ angezeigt.
 
 ![Die Registerkarte Administratoreinwilligung von Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 

@@ -127,7 +127,7 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [Solibriモデルとドキュメント統合](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/6988148-solibriモデルとドキュメント統合.md)
 - [topic board のカスタムフィールド](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/6563368-topic-board-のカスタムフィールド.md)
 - [topic board内のテーブルビュー](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/6941099-topic-board内のテーブルビュー.md)
-- [Zipファイル/ファイル構造をアップロード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7945410-zipファイル-ファイル構造をアップロードする.md)
+- [Zipファイル/ファイル構造をアップロード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7945410-zipファイル-ファイル構造をアップロードする.md): zipファイルをアップロードすることで、フォルダー構造全体を一度に取り込めます。一度準備した構造は、コンピューター上で作成したものでも、Catendaからダウンロードしたものでも、新しいプロジェクトに何度でも再作成できます。
 - [アクセスレベルの計算方法](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/15644094-アクセスレベルの計算方法.md)
 - [アクセス制御デプロイメントのユースケース](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/15644249-アクセス制御デプロイメントのユースケース.md)
 - [アクセス制御レベル](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8967083-アクセス制御レベル.md)
@@ -183,13 +183,15 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [ドキュメント テーブル アクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670288-ドキュメント-テーブル-アクション.md)
 - [ドキュメント プレビュー ツール - ゴム印](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11678493-ドキュメント-プレビュー-ツール-ゴム印.md)
 - [ドキュメント ページ - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17601649-ドキュメント-ページ-catenda-mobile.md): Catenda Mobile でプロジェクトのドキュメントを参照して開きます。
+- [ドキュメント、フォルダ、URLのリンク](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18957197-6skg1j78.md): ドキュメントページの右メニューから、ドキュメントやフォルダを、他のドキュメント、フォルダ、URLにリンクできます。Dropbox、SharePoint、リンクライブラリのアイテムも含まれます。
+- [ドキュメントとフォルダのダウンロード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670258-フォルダ構造をダウンロードする.md): Catendaからドキュメントとフォルダをエクスポートします。ダウンロードには、各ドキュメントの最新リビジョンが含まれ、ファイルそのもの、またはフォルダ構造を保持した1つのzipファイルとして提供されます。
 - [ドキュメントのカスタムフィールド](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9531080-ドキュメントのカスタムフィールド.md)
 - [ドキュメントのプレビューと注釈](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/5001165-ドキュメントのプレビューと注釈.md): 注釈ツール、赤字、イシューのドキュメントへのコメント
 - [ドキュメントの削除取消 / 復元](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670249-ドキュメントの削除取消-復元.md)
 - [ドキュメントをアップロード](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670278-ドキュメントをアップロード.md)
 - [ドキュメントをオブジェクトにリンクする](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670297-ドキュメントをオブジェクトにリンクする.md)
 - [ドキュメントをトピックにリンクする](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670250-ドキュメントをトピックにリンクする.md)
-- [ドキュメントを移動する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670251-ドキュメントを移動する.md)
+- [ドキュメントを移動する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670251-ドキュメントを移動する.md): ドキュメントを、リビジョン、コメント、リンク、承認とともに別のフォルダーに移動します。ドキュメントをコピーするには、ダウンロードしてから別のフォルダーにアップロードします。
 - [ドキュメントバナー - ナビゲーション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8461918-ドキュメントバナー-ナビゲーション.md)
 - [ドキュメントプレビューツール](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11384618-ドキュメントプレビューツール.md)
 - [ドキュメントページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8204673-ドキュメントページ.md)
@@ -203,7 +205,6 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [ドキュメント設定ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7831371-ドキュメント設定ページ.md)
 - [ドラフト承認依頼ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12495175-ドラフト承認依頼ページ.md)
 - [フォルダとドキュメントのアクセス権設定](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670287-フォルダとドキュメントのアクセス権設定.md): ドキュメントのアクセス権レベル
-- [フォルダ構造をダウンロードする](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670258-フォルダ構造をダウンロードする.md)
 - [フォルダ設定 - ドキュメント設定](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12302595-フォルダ設定-ドキュメント設定.md)
 - [フォームページ - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17601640-フォームページ-catenda-mobile.md): Catenda Mobileでサイト上のフォームに入力します。一度に1つの質問ずつ入力します。
 - [フロア設定ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/6921756-フロア設定ページ.md): 2D ビューのオーバーレイとして PDF を使用する方法
@@ -464,6 +465,7 @@ Catenda Hubの最新情報はこちら
 - [Navisworksプラグインのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12597294-navisworksプラグインのトラブルシューティング.md)
 - [Solibri BCF Live Connectorのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/14301642-solibri-bcf-live-connectorのトラブルシューティング.md)
 - [Solibriドキュメント統合のトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11431097-solibriドキュメント統合のトラブルシューティング.md)
+- [SSOサインインのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/a5qfgccs.md): 会社のシングルサインオン（SSO）でサインインした際に、500エラーやAADSTS700016などのエラーが発生した場合の確認事項と、ITチームに送るテキストについて説明します。
 - [Zipダウンロードのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13399638-zipダウンロードのトラブルシューティング.md)
 - [Zipファイルアップロードのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11017391-zipファイルアップロードのトラブルシューティング.md)
 - [アクセス不可ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9172624-アクセス不可ページ.md)

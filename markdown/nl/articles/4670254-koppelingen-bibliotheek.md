@@ -4,6 +4,8 @@ U vindt de koppelingenbibliothek als de tweede bibliotheek op de [bibliothekenpa
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
 
+URL's in de koppelingenbibliotheek kunnen ook worden gekoppeld aan documenten en mappen, via het rechtermenu op de pagina Documenten. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 1. **Bovenknoppen**
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/02-top-buttons.png)
@@ -32,4 +34,4 @@ Klik op de filterknop om de verschillende mogelijke filters te zien. In de koppe
 
 _Selectievakje_ - hiermee kunt u de koppeling selecteren, waardoor het informatievenster aan de rechterkant wordt weergegeven. _Naam_ - De naam van de koppeling _URL_ - Geeft u een knop om op te klikken om naar de URL van de koppeling te gaan
 
-**Koppelingen** Als er objecten aan deze koppeling zijn gekoppeld, ziet u hier het aantal objecten dat aan deze koppeling is gekoppeld. Als u op dit getal klikt, kunt u: De gekoppelde objecten in de [3D-viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) selecteren De gekoppelde objecten in de [3D-viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) isoleren De gekoppelde objecten als een [query](https://support.catenda.com/nl/articles/4854514-query-s) in de [3D-viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) laden
+**Koppelingen** Als er objecten aan deze koppeling zijn gekoppeld, ziet u hier het aantal objecten dat aan deze koppeling is gekoppeld. Door op dit getal te klikken, kunt u: de gekoppelde objecten selecteren in de [3D viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) de gekoppelde objecten isoleren in de [3D viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer) de gekoppelde objecten als [query](https://support.catenda.com/nl/articles/4854514-query-s) laden in de [3D viewer](https://support.catenda.com/nl/articles/8227211-3d-viewer)

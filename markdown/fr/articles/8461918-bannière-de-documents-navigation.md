@@ -74,10 +74,12 @@ Les documents peuvent être vides mais auront généralement au moins une révis
 
 Un document peut être lié à de nombreux endroits différents autour de Catenda Hub.
 
-**Approbations** Si les statuts de documents ont été activés dans les paramètres des documents, une révision brouillon d'un document peut faire partie d'une approbation
+**Documents, dossiers et URL liés** Un document peut être lié à des documents et dossiers de la page Documents, aux bibliothèques Dropbox ou SharePoint, ainsi qu'à des URL de la bibliothèque Liens. Dans le menu d'informations à droite, ils sont affichés dans un menu intitulé Documents liés, que vous cliquez pour développer.
 
-Collections - Un document peut faire partie d'une collection qui peut être privée, partagée avec le projet ou partagée de manière externe.
+**Approbations** Si les statuts de documents ont été activés dans les paramètres de documents, une révision à l'état de brouillon d'un document peut faire partie d'une approbation.
 
-**Objets liés** Il est possible de lier des objets à partir de modèles dans la section modèles à un document
+**Collections** Un document peut faire partie d'une collection, qui peut être privée, partagée avec le projet ou partagée à l'externe.
 
-_Problèmes liés_ - Les documents peuvent être liés à des problèmes
+**Objets liés** Il est possible de lier à un document des objets provenant de modèles de la section Modèles.
+
+**Sujets liés** Des documents peuvent être liés à des sujets.

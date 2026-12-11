@@ -154,7 +154,7 @@ _Videre lesing:_ [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-v
 
 Alternativet «Document download title» bestemmer hvilket filnavn en nedlastet fil får. Du kan la filen beholde sitt [revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654), eller du kan bruke navnet på dokumentet i Catenda. Dette kan være nyttig sammen med navnekonvensjonen, og for å overskrive dokumenter som har samme navn i stedet for å få et nytt revisjonsnummer hver gang.
 
-Alternativet er et av standardvalgene for nye prosjekter. Når organisasjonen endrer det, gjelder endringen bare for prosjekter som opprettes senere. Eksisterende prosjekter beholder innstillingen de allerede har.
+Alternativet er en av standardinnstillingene for nye prosjekter. Catenda-support endrer vanligvis alternativet for alle prosjekter organisasjonen eier, både eksisterende prosjekter og nye. Dette sørger for at nedlastinger får samme navngivning i alle prosjektene. En endring kan også gjelde bare eksisterende prosjekter, eller bare prosjekter som opprettes etterpå.
 
 ## 1. **Valg**
 
@@ -4455,7 +4455,7 @@ Ved å klikke på knappen for nytt element vil du kunne legge til et nytt biblio
 
 ### 1.1 **Dokumentbibliotek**
 
-[Dokumenter](https://support.catenda.com/nb/articles/8204673-dokumenter-side) - Dokumentbiblioteket i dokumentdelen [Lenkerbibliotek](https://support.catenda.com/nb/articles/4670254-lenker-bibliotek) - Koble lenker til objekter og problemer _Dropbox_ - Koble filer fra Dropbox til objekter i BIM
+[Dokumenter](https://support.catenda.com/nb/articles/8204673-dokumenter-side) - Dokumentbiblioteket i dokumentseksjonen [Lenkebibliotek](https://support.catenda.com/nb/articles/4670254-lenker-bibliotek) - Koble lenker til objekter, saker, dokumenter og mapper _Dropbox_ - Koble filer fra Dropbox til objekter i BIM og til dokumenter og mapper
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 
@@ -6493,13 +6493,15 @@ Dokumenter kan være tomme, men har vanligvis minst én revisjon. En revisjon ka
 
 Et dokument kan kobles til mange ulike steder rundt Catenda Hub.
 
-**Gjennomganger** Hvis dokumentstatuser er aktivert i dokumentinnstillinger, kan en utkastversjon av et dokument være del av en gjennomgang
+**Relaterte dokumenter, mapper og URL-er** Et dokument kan kobles til dokumenter og mapper fra Dokumenter-siden, Dropbox- eller SharePoint-bibliotek, og til URL-er fra Lenker-biblioteket. I høyre informasjonsmeny vises de i en meny merket Relaterte dokumenter, som du klikker på for å utvide.
 
-**Samlinger** - Et dokument kan være del av en samling som kan være privat, delt med prosjektet eller delt eksternt.
+**Gjennomganger** Hvis dokumentstatuser er aktivert i dokumentinnstillingene, kan en utkastrevisjon av et dokument være en del av en gjennomgang.
 
-**Koblede objekter** Det er mulig å koble objekter fra modeller i modelldelen til et dokument
+**Samlinger** Et dokument kan være en del av en samling, som kan være privat, delt med prosjektet eller delt eksternt.
 
-_Relaterte saker_ - Dokumenter kan kobles til saker
+**Koblede objekter** Det er mulig å koble objekter fra modeller i modellseksjonen til et dokument.
+
+**Relaterte saker** Dokumenter kan kobles til saker.
 
 # Dokumenter-fanen i en gjennomgangsforespørsel
 
@@ -6617,7 +6619,7 @@ Etter at en eller flere rader er valgt, vises handlingene for valgte elementer �
 
 | Handling                 | Hva den gjør                                                                                                |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------- |
-| [Last ned](https://support.catenda.com/nb/articles/4670258-last-ned-en-mappestruktur)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
+| [Last ned](https://support.catenda.com/nb/articles/4670258-nedlasting-av-dokumenter-og-mapper)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
 | [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
 | [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
 | [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |
@@ -8321,7 +8323,7 @@ Høyre meny kan åpnes ved å klikke på informasjonsikonet mot høyre side av g
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Klikk her for å lese mer om høyre meny på gjennomgangsforespørselsvurderingssiden.
+Klikk her for å lese mer om høyremenyen på vurderingssiden for gjennomgangsforespørselen. I høyremenyen kan du også legge til lenker til dokumenter, mapper og URL-er som er knyttet til dokumentet under vurdering.
 
 ## 5. Fullskjerm
 
@@ -8429,19 +8431,29 @@ Dokumentforhåndsvisningen på gjennomgangsforespørselsvurderingssiden fungerer
 
 # Flytte et dokument
 
+> Flytt et dokument til en annen mappe sammen med revisjonene, kommentarene, lenkene og gjennomgangene. Kopiering av et dokument betyr å laste det ned og laste det opp i den andre mappen.
+
+Handlingen **Flytt** er en av [valgte elementhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#move) på dokumentsiden. Den flytter et dokument til en annen mappe med revisjonene, kommentarene og lenkene. Historikken over hvem som lastet opp hver revisjon og når, samt gjennomgangene av disse revisjonene, følger også med. Dokumentet beholder sine egne tilgangsinnstillinger i den nye mappen.
+
 ## 1. Slik flytter du et dokument
 
 1. Velg dokumentet ved å bruke avmerkingsboksene til venstre for dokumentet
-2. Øverst til høyre vises en hamburgermeny (tre prikker). Trykk på den
-3. Klikk på flytt
-4. Velg mappen du vil flytte det til.
-5. Trykk "Flytt hit"
+1. Øverst til høyre vises en hamburgermeny (tre prikker). Trykk på den
+1. Klikk på flytt
+1. Velg mappen du vil flytte det til.
+1. Trykk "Flytt hit"
 
 ### 1.1 Tilgang for å flytte dokumenter
 
 For å flytte et dokument trenger du full tilgang til mappen, ikke bare skrivetilgang.
 
 ![8A5AADBB-8C11-43B0-9F86-A6D53EA19D32.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/zbj2n73j/01-access-for-moving-documents.gif)
+
+## 2. Kopiere et dokument til en annen mappe
+
+For å ha samme fil i en annen mappe, last ned dokumentet og last filen opp i den mappen. Opplastingen oppretter et nytt dokument med en egen historikk over revisjoner, som starter ved denne opplastingen.
+
+Å beholde ett dokument er den anbefalte arbeidsmåten. To kopier er to separate dokumenter, hver med sin egen siste revisjon. En ny revisjon lastet opp til én kopi vises bare der, slik at den andre blir stående på den eldre versjonen. For å ha dokumentet tilgjengelig der det trengs, [lenk det til de andre dokumentene eller mappene](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er) i stedet. Hver lenke peker til det ene dokumentet og dets siste revisjon.
 
 # Frakoblet modus i Catenda Site
 
@@ -8680,6 +8692,10 @@ I trinnoppsummeringen vises historikken over valideringsinnsendinger for medlemm
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Relaterte dokumenter, mapper og URL-er
+
+Dokumenter, mapper og URL-er som er koblet til dokumentet under vurdering, vises i høyre meny, i en meny merket Relaterte dokumenter. Menyen er skjult, så klikk på den for å utvide den og se hva som er koblet til, eller for å koble til nye dokumenter, mapper og URL-er. Lenker kan legges til mens dokumentet er en del av en gjennomgang. En lenke peker til selve dokumentet, ikke til revisjonen i denne gjennomgangen, så den vises i alle gjennomganger dokumentet inngår i. Les mer i artikkelen [Koble til dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 ## 2. Merknader-fane
 
 I merknader-fanen vises en oversikt over merknadene som er blitt sendt inn av hvert av teamene. Dette er hvordan merknader-fanen i en filgjennomgang av en gjennomgangsanmodning kan se ut:
@@ -8879,7 +8895,7 @@ Når du velger flere dokumenter får du muligheten til å direkte vurdere ditt v
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Enkeltvalg åpner en oversikt i høyre meny. Det er samme meny som åpnes i dokumentvurderingen i 2D-viseren, men uten å vise dokumentet visuelt. Det gir vurderere muligheten til å viderefør / til oppfølging eller sende inn dokumentet uten å åpne det.
+Enkeltvalg åpner en oversikt i høyre meny. Det er samme meny som vises under dokumentvurdering i 2D-viser, men uten dokumentvisningen. Den gir vurderere mulighet til å viderefør / til oppfølging eller sende inn dokumentet uten å åpne det. Lenker til dokumenter, mapper og URL-er knyttes til et dokument i høyre meny i [filvurdering](https://support.catenda.com/nb/articles/12507519-gjennomgang-av-fil-hoyre-meny).
 
 ### Stegoversikt
 
@@ -9453,7 +9469,7 @@ Med Flytt-handlingen kan du flytte dokumentene dine til et annet sted enten ved 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-Etter å ha trykket på Flytt-knappen får du et vindu som spør deg hvor du vil flytte dokumentet(ene) og/eller mappen(e) til. _Nødvendig tilgang:_ Full tilgang til dine valgte dokument(er) og/eller mappe(r) og skrivetilgang til plasseringen du flytter til.
+Etter at du trykker på flytt-knappen, får du et vindu som spør hvor du vil flytte dokumentet(ene) og/eller mappen(e) til. Les mer om [flytting av et dokument, og hva som flytter med det](https://support.catenda.com/nb/articles/4670251-flytte-et-dokument). _Tilgang kreves:_ full tilgang til dine valgte dokument(er) og/eller mappe(r) og skrivetilgang til stedet du flytter til.
 
 ### 1.3 **Lenk og fjern lenke**
 
@@ -9483,7 +9499,7 @@ På fanen arbeidsområde vises delte revisjoner. Du kan skille delte revisjoner 
 
 For å forhåndsvise ditt valgte dokument eller dine valgte dokumenter kan du enten klikke på Forhåndsvisning-handlingsknappen i hamburger-menyen eller klikke på ikonet for dokumentet i dokumentlisten. Du vil da få en forhåndsvisningsdialogboks som du kan bruke til å enkelt forhåndsvise de ulike dokumentene uten å måtte åpne siden for hvert dokument. Dette er spesielt fint hvis du prøver å forhåndsvise mange bilder, men kan også være nyttig hvis du trenger å se to dokumenter side ved side da du kan feste forhåndsvisningen slik at den forblir åpen. _Nødvendig tilgang:_ Lesetilgang
 
-> **Merk:** Mapper og dokumentutkast kan ikke forhåndsvises i forhåndsvisningsdialogen. Dokumentutkast kan fortsatt forhåndsvises på deres [dokumentside](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon).
+> **Merk:** Mapper og dokumentutkast kan ikke forhåndsvises i forhåndsvisningsdialogen. Dokumentutkast kan fortsatt forhåndsvises på sin [dokumentside](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon).
 
 ### 1.7 **3D-modeller**
 
@@ -9879,7 +9895,7 @@ Slik kan feltene som kan fylles ut for hele dokumentet se ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/06-filling-out-fields.png)
 
-_Merkelapper_ Her kan eksisterende eller nye [merkelapper](https://support.catenda.com/nb/articles/4670265-merkelappersiden) legges til. Du kan også fjerne eventuelle merkelapper som er blitt brukt på mappen eller dokumentet. Det kan være nyttig å merke mapper i stedet for hver enkelt fil for å gjøre det lettere å finne spesifikk informasjon i senere søk. Hvis flere dokumenter og mapper er valgt, kan du bruke merkelapper på dem alle samtidig.
+_Merkelapper_ Her kan eksisterende eller nye [merkelapper](https://support.catenda.com/nb/articles/4670265-merkelappersiden) legges til. Du kan også fjerne merkelapper som er brukt på mappen eller dokumentet. Det kan være nyttig å merkelappe mapper i stedet for hver enkelt fil, for å gjøre det enklere å finne spesifikk informasjon i senere søk. Hvis flere dokumenter og mapper er valgt, kan du legge merkelapper på alle samtidig.
 
 _Metadata gjennom egendefinerte felt_ Metadatafelt kan vises for dokumenter som er opprettet der en av de overordnede mappene er konfigurert gjennom mappeinnstillinger i dokumentinnstillinger. Feltene kan ha en standardverdi eller være tomme. _Nødvendig tilgang:_ Skriverettighet til dokumentet for å endre felt for dokumentet.
 
@@ -9893,15 +9909,15 @@ Slik kan revisjonshandlingene se ut:
 
 ### 3.1 **Sammenlign**
 
-Hvis flere PDF-revisjoner finnes i et dokument, vises [PDF-sammenligningshandlingen](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
+Hvis flere PDF-revisjoner finnes i et dokument, vises handlingen [PDF-sammenligning](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
 
 ### 3.2 **Last ned**
 
-Klikk på nedlastingsikonet øverst til høyre på revisjonmenyen eller nedlasting i hamburgemenyen ved siden av nedlastingsikonet for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen sin, slik at prosjektmedlemmer ikke kan be om eller endre det selv. _Tilgang påkrevd:_ Lesestatus til dokumentet
+Klikk på nedlastingsikonet øverst til høyre i revisjonsmenyen, eller last ned via hamburgermenyen ved siden av nedlastingsikonet, for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan ikke be om eller endre det selv. _Tilgang påkrevd:_ Lesetilgang til dokumentet
 
 ### 3.3 **Trekk tilbake revisjon**
 
-Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Nødvendig tilgang:_ Full tilgang til dokumentet
+Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Tilgang påkrevd:_ Full tilgang til dokumentet
 
 ## 4. **Revisjonsinformasjon**
 
@@ -9931,7 +9947,7 @@ Det anbefales ikke å laste ned en dokumentrevisjon som er infisert. Du vil ikke
 
 ### 4.3 **Revisjonsnavn**
 
-[Revisjonsnavn](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654) på revisjonen.
+[Revisjonsnavnet](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden#h_01e7f2d654) for revisjonen.
 
 ### 4.4 **Publisert av**
 
@@ -9979,29 +9995,29 @@ Hvis den nye statusarbeidsflyten med delte revisjoner i stedet for utkastrevisjo
 
 ### 6.1 **Last ned**
 
-Bruk nedlastingshandlingen for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen sin, slik at prosjektmedlemmer ikke kan be om eller endre det selv. Uavhengig av revisjontype kan revisjoner også lastes ned via revisjonmenyen nedenfor. I [arbeidsstedfanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste delte revisjonen i dokumentet ned via den eksisterende elementhandlingen. I [publisert fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste publiserte revisjonen i dokumentet ned via den eksisterende elementhandlingen. _Tilgang påkrevd:_ Lesestatus til dokumentet og avmerkingsboksen for visning av delte revisjoner er merket av.
+Bruk nedlastingshandlingen for å laste ned gjeldende revisjon. Navnet på den nedlastede filen kan påvirkes av [alternativet for dokumentets nedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#h_5564d6602f). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan ikke be om eller endre det selv. Uavhengig av revisjonstype kan revisjoner også lastes ned via revisjonsmenyen nedenfor. I [arbeidsområde-fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste delte revisjonen i dokumentet ned via den eksisterende elementhandlingen. I [publisert-fanen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311) i [dokumenttabellen](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) lastes den siste publiserte revisjonen i dokumentet ned via den eksisterende elementhandlingen. _Tilgang kreves:_ Lesetilgang til dokumentet og avkrysningsboksen «Vis delte revisjoner» er avkrysset.
 
 ### 6.2 **Publiser**
 
 Bruk publiseringshandlingen for å publisere gjeldende delte revisjon. Nødvendig tilgang: Avkrysningsmerkeutsendelse for å kunne publisere
 
-Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Nødvendig tilgang:_ Full tilgang til dokumentet
+Se mer om tilbaketrekking av revisjoner [her](https://support.catenda.com/nb/articles/9711174-trekk-tilbake-revisjon) _Tilgang kreves:_ Full tilgang til dokumentet
 
 ### 6.3 **Sammenlign**
 
-Hvis flere PDF-revisjoner i et dokument finnes, uavhengig av revisjonstype, vises [PDF-sammenligningshandlingen](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
+Hvis flere PDF-revisjoner finnes i et dokument, uavhengig av revisjonstype, vises handlingen [PDF-sammenligning](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign). Klikk [her](https://support.catenda.com/nb/articles/8461650-pdf-sammenlign) for å lese mer om PDF-sammenligning.
 
 ## 7. **Navnekonvensjon i høyre meny**
 
-Dokumenter lastet opp til en mappe som har en navnekonvensjon konfigurert i [mappeinnstillingene](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_6672c14d90) i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger) vil vise forhåndsvisningen av navnekonvensjon.
+Dokumenter som lastes opp til en mappe der en navnekonvensjon er konfigurert i [mappekonfigurasjonen](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_6672c14d90) i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger) vil vise forhåndsvisningen av navnekonvensjonen.
 
 ### 7.1 **Forhåndsvisning av navnekonvensjon**
 
-Slik kan forhåndsvisningen av navnekonvensjon se ut når du holder over en tekst [blokk](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
+Slik kan forhåndsvisningen av navnekonvensjonen se ut når du holder musepekeren over en [tekstblokk](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/14-naming-convention-preview.png)
 
-Slik kan forhåndsvisningen av navnekonvensjon se ut når du holder over et egendefinert felt [blokk](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
+Slik kan forhåndsvisningen av navnekonvensjonen se ut når du holder musepekeren over en [blokk for egendefinert felt](https://support.catenda.com/nb/articles/7832559-navnekonvensjonsside#h_2409ff946c):
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/15-naming-convention-preview.png)
 
@@ -10021,13 +10037,13 @@ Basert på hva som gjenkjennes i dokumentnavnet, fylles et felt ut. Felt for blo
 
 ## 8. **Statusarbeidsflyt**
 
-Slik kan revisjonsinformasjonen se ut når et dokument er valgt i dokumenttabellen etter aktivering av [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert).
+Slik kan revisjonsinformasjonen se ut når et dokument er valgt i dokumenttabellen etter at [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert) er aktivert.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/18-status-workflow.png)
 
 ### 8.1 **Publisert revisjonsstatus**
 
-Statusen som vises er statusen for den siste publiserte revisjonen. Klikk på statusrullemenyen for å endre statusen til en annen status i listen over publiserte [statuser](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_e6f3ffdbff) konfigurert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger). _Nødvendig tilgang:_ skriverettighet til dokumentet.
+Statusen som vises er statusen til den siste publiserte revisjonen. Klikk på statusrullegardinen for å endre statusen til en annen status i listen over publiserte [statuser](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_e6f3ffdbff) konfigurert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger). _Tilgang kreves:_ skrivetilgang til dokumentet.
 
 ### 8.2 **Delt revisjonsstatus**
 
@@ -10077,17 +10093,21 @@ En hint om at det finnes nye utkast vises. Resten av informasjonen gjelder forts
 
 _Vis siste revisjon_ Åpne revisjonsforhåndsvisningen av den siste publiserte revisjonen i dokumentet uavhengig av om det finnes nyere utkastrevisjoner eller ikke.
 
-_Ny godkjenningsforespørsel_ [Opprett en ny godkjenningsforespørsel](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for denne utkastrevisjonen.
+_Ny gjennomgangsforespørsel_ [Opprett en ny gjennomgangsforespørsel](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for denne utkastrevisjonen.
 
 _Godkjenningskort_ Hvis et utkast er del av en godkjenning, vises godkjenningskortet for hver godkjenning som utkastet er del av her:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/26-draft-revision-status-legacy.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å lese mer om hva som vises på et godkjenningskort.
+Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å lese mer om hva som vises på et gjennomgangskort.
 
 _Status_ Statusen som vises er statusen for gjeldende utkastversjon. Klikk på statusrullemenyen for å endre statusen til en annen status i listen over utkaststatuser konfigurert i dokumentinnstillinger. _Nødvendig tilgang:_ skriverettighet til dokumentet.
 
-## 9. **Tilgangskontroll**
+## 9. **Relaterte dokumenter, mapper og URL-er**
+
+Dokumenter, mapper og URL-er som er koblet til dette dokumentet vises i en meny merket Relaterte dokumenter. Menyen er skjult, så klikk på den for å utvide den og se hva som er koblet til, eller for å koble til nye dokumenter, mapper og URL-er. En kobling tilhører dokumentet, ikke revisjonen du ser på. Det fungerer akkurat på samme måte som å velge dokumentet på dokumentsiden og koble det der, og koblingen vises på alle revisjoner av dokumentet. Når dokumentet er en del av en gjennomgangsforespørsel, vises også det som er koblet til det, i [filvurderingen](https://support.catenda.com/nb/articles/12507519-gjennomgang-av-fil-hoyre-meny) for den gjennomgangen, i samme meny for Relaterte dokumenter. Du kan koble dokumenter og mapper fra dokumentsiden og bibliotekene Dropbox og SharePoint, og URL-er fra Lenker-biblioteket. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
+## 10. **Tilgangskontroll**
 
 Slik kan tilgangskontrollmenyen se ut:
 
@@ -10103,15 +10123,15 @@ Over dette vises medlemmer som har annen tilgang enn Øvrig tilgang med følgend
 
 Mot høyre vises deres gjeldende tilgang til dokumentet. Denne tilgangen er enten den høyeste tilgangen de har fått gjennom ett av deres team eller spesifikk tilgang gitt til kontoen deres.
 
-### 9.1 **Rediger tilgang**
+### 10.1 **Rediger tilgang**
 
-Klikk [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring) for å lese mer om tilgangskontroll i dokumentseksjonen.
+Klikk [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring) for å lese mer om tilgangskontroll i dokumentdelen.
 
-## 10. **Gjennomganger**
+## 11. **Gjennomganger**
 
-Godkjenningsmenyen er synlig for prosjekter der [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert) er aktivert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger).
+Gjennomgangsmenyen vises for prosjekter der [statusarbeidsflyten](https://support.catenda.com/nb/articles/9662473-statusarbeidsflyt-delt-publisert) er aktivert i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger).
 
-### 10.1 **Ingen åpne godkjenningsforespørsler**
+### 11.1 **Ingen åpne godkjenningsforespørsler**
 
 Slik kan godkjenningsmenyen se ut for en publisert revisjon der enten ingen godkjenningsforespørsler er gjort eller alle godkjenningsforespørsler er lukket:
 
@@ -10119,7 +10139,7 @@ Slik kan godkjenningsmenyen se ut for en publisert revisjon der enten ingen godk
 
 Last opp en delt revisjon for å komme i gang med godkjenningsforespørsler.
 
-### 10.2 **Delte revisjoner**
+### 11.2 **Delte revisjoner**
 
 Godkjenningsmenyen er synlig for alle nye prosjekter som har bedt om å starte med den nye statusarbeidsflyten da delte statuser er aktivert som standard. Hvis ingen godkjenningsarbeidsflyter er startet og delte statuser er deaktivert i dokumentinnstillinger, vil godkjenningsmenyen være skjult.
 
@@ -10139,7 +10159,7 @@ Hvis delte statuser ikke er deaktivert med den nye statusarbeidsflyten i dokumen
 
 _Nødvendig tilgang for å vise delte revisjoner:_ Lesetilgang til dokumentet. Avkrysningsmerkeutsendelse for visning av delte revisjoner merket.
 
-_Ny godkjenningsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om opprettelse av en ny godkjenningsforespørsel
+_Ny gjennomgangsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om hvordan du oppretter en ny gjennomgangsforespørsel
 
 _Godkjenningsforespørseloversikt_ Med den nye validerararbeidsflyten er det mulig å lage et utkast av en godkjenningsarbeidsflyt. Utkastgodkjenninger vises ikke i oversikten. Så snart en godkjenningsarbeidsflyt er startet, vises den, og blir værende, i godkjenningsarbeidsflytoversikten. Et hvilket som helst antall forespørsler om godkjenning av hver av de delte revisjonene i dokumentet kan ha blitt gjort, hvorav noen fortsatt kan være åpne. Slik kan godkjenningsoversikten se ut når en av revisjonene i dokumentet er del av en åpen godkjenningsforespørsel med den nye validerararbeidsflyten når den siste revisjonen fortsatt blir validert:
 
@@ -10159,15 +10179,15 @@ _Validert siste revisjon_ Når en revisjon publiseres i et dokument, er den sist
 
 _Nødvendig tilgang:_ Avkrysningsmerkeutsendelse for å kunne publisere dokumentet merket.
 
-### 10.3 **Ny utkastversjon men ingen godkjenningsforespørsel ennå - Arv**
+### 11.3 **Ny utkastversjon men ingen godkjenningsforespørsel ennå - Arv**
 
 Merk at det bare er mulig å laste opp utkastrevisjoner og derved lage godkjenninger når ikke alle utkaststatuser er arkivert i dokumentinnstillinger. Slik kan godkjenningsmenyen se ut for dokumenter der den siste revisjonen er en utkastversjon og enten ingen godkjenningsforespørsler er gjort eller alle godkjenningsforespørsler er lukket:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/33-new-draft-revision-but-no-approval-request-yet-legacy.png)
 
-_Ny godkjenningsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om opprettelse av en ny godkjenningsforespørsel
+_Ny gjennomgangsforespørsel_ Klikk [her](https://support.catenda.com/nb/articles/12360159-opprette-en-ny-gjennomgangforesporsel-eldre-versjon) for å lese mer om hvordan du oppretter en ny gjennomgangsforespørsel
 
-### 10.4 **Godkjenningsforespørseloversikt - Arv**
+### 11.4 **Godkjenningsforespørseloversikt - Arv**
 
 I godkjenningsmenyen kan en oversikt over forespørslene som ennå ikke er validert ses. Slik kan en åpen godkjenningsforespørsel se ut når en av revisjonene i dokumentet er del av en godkjenningsforespørsel og den siste revisjonen fortsatt blir validert:
 
@@ -10183,13 +10203,13 @@ Hvis revisjonen ble publisert som et resultat av en godkjenning, er den godkjenn
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/35-approval-request-overview-legacy.png)
 
-Uavhengig av om den siste revisjonen er publisert eller ikke, vises et kort for hver dokumentrevisjon som er del av en godkjenningsforespørsel som fortsatt er åpen. På denne måten kan godkjenningene som ikke er lukket, gjennomgås. Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å se hva som beskrives i et godkjenningskort.
+Uansett om siste revisjon er publisert eller ikke, vises et kort for hver dokumentrevisjon som er en del av en gjennomgangsforespørsel som fortsatt er åpen. Slik kan gjennomganger som ikke er avsluttet, gjennomgås. Klikk [her](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon) for å se hva som beskrives på et gjennomgangskort.
 
-### 10.5 **Arkivering all utkaststatuser - Arv**
+### 11.5 **Arkivering all utkaststatuser - Arv**
 
 Hvis alle utkaststatuser er arkivert, vil godkjenningsmenyen fortsatt være synlig. Det er da fortsatt mulig å sende nye godkjenningsforespørsler for utkast som ble lastet opp før arkiveringen av utkaststatusene. Utkastrevisjoner som gjenstår i prosjektet, kan fortsatt publiseres gjennom en godkjenningsforespørsel, men ingen nye utkastrevisjoner kan lastes opp til å bli godkjent. Selv etter at alle godkjenninger er lukket, vil denne menyen være synlig så lenge statusarbeidsflyten er aktivert.
 
-## 11. **Revisjoner**
+## 12. **Revisjoner**
 
 Her vil du se de ulike revisjonene i dokumentet. Revisjonmenyen kan se slik ut:
 
@@ -10201,21 +10221,21 @@ _Tilbaketrukket revisjon_ Dokumentrevisjoner kan bare trekkes tilbake og ikke sl
 
 _Gjenadrening av dokumentet_ For å fjerne revisjonen helt, last ned hver revisjon. Opprett deretter et nytt dokument og last opp hver revisjon i rekkefølge. Gå til hver av de koblede sakene i det gamle dokumentet og kobl det nye dokumentet. Velg 3D-objektene som er koblet til det gamle dokumentet og kople dem til det nye dokumentet. Slett til slutt det gamle dokumentet. Alle tilkoblinger dokumentet kan ha hatt til for eksempel merknader vil gå tapt, sammen med informasjonen om hvem som lastet opp filen og når den ble lastet opp.
 
-## 12. **Historikk**
+## 13. **Historikk**
 
 Her kan du se historikken til dokumentet
 
-## 13. **Samlinger**
+## 14. **Samlinger**
 
-Hvis dokumentet ditt er del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), blir de oppført her.
+Hvis dokumentet ditt er en del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), vil de bli listet her.
 
-## 14. **Koblede objekter**
+## 15. **Koblede objekter**
 
 Her kan du se hvilke objekter som er koblet til dokumentet
 
-## 15. **Saker**
+## 16. **Saker**
 
-Et sakkort for hver sak som dokumentet har blitt relatert til vises her. Klikk [her](https://support.catenda.com/nb/articles/6941232-listevisning-i-en-saksliste) for å lese mer om hva som vises i et sakkort.
+Et sakskort for hver sak som dokumentet har vært knyttet til, vises her. Klikk [her](https://support.catenda.com/nb/articles/6941232-listevisning-i-en-saksliste) for å lese mer om hva som vises på et sakskort.
 
 # Høyre meny på samlinginnholdsiden
 
@@ -10467,6 +10487,8 @@ Klikk på koble fra ved siden av dokumentet, mappen eller lenken for å koble de
 
 For bibliotekene Dokumenter, SharePoint og Dropbox kan mapper og dokumenter kobles. Klikk på mappen navn for å åpne dokumenttabellen for den mappen i bibliotekstrukturen. Klikk på ikonet for et dokument for å åpne en forhåndsvisning av dokumentet i en forhåndsvisningsdialog øverst i saken uten å måtte gå til dokumentsiden for det dokumentet. Klikk på dokumentnavnet for å åpne dokumentforhåndsvisningssiden for den siste publiserte revisjonen av dokumentet.
 
+Dokumenter og mapper kan også kobles til andre dokumenter, mapper og URL-er fra høyre meny på dokumentsiden. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 > **Merk:** Den eneste måten å angi hvilken revisjon som skal forhåndsvises på er å lage en merknad på den revisjonen og lagre den i kommentaren til saken. når en merknad fra en sak spilles av, blir revisjonen som merknadene er på, lastet inn i stedet for den siste publiserte revisjonen.
 
 Når nettleseren er zoomet helt ut, kan du se mest informasjon om bibliotekelementer i denne menyen.
@@ -10706,7 +10728,7 @@ Etter å ha valgt ett eller flere dokument(er) vil du se infoikonet vises til h�
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/01-intro.png)
 
-Dette utvidede panelet kan se annerledes ut avhengig av hva du har valgt [_En mappe_ ](#h_cad792004b) _- [Ett dokument](#h_2fac53531d) - [Flere mappe(r) og/eller dokument(er)](#h_58d67056f7)_
+Dette utvidede panelet kan se annerledes ut avhengig av hva du har valgt.
 
 ## 1. En mappe
 
@@ -10724,11 +10746,15 @@ _Tilgang kreves:_ skrivetilgang til mappen.
 
 ### 1.2 **Tilgangsstyring**
 
-Hvis du vil ha mer informasjon om tilgangsstyring i dokumentseksjonen, les [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring).
+For å finne mer informasjon om tilgangskontroll i Dokumenter-delen, les [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring).
 
 ### 1.3 **Samlinger**
 
-Hvis dokumentet ditt er en del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), vil de bli listet opp her.
+Hvis dokumentet ditt er en del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), vil de være oppført her.
+
+### 1.4 **Relaterte dokumenter, mapper og URL-er**
+
+Dokumenter, mapper og URL-er som er koblet til mappen, vises i en meny merket Relaterte dokumenter. Menyen er skjult, så klikk på den for å utvide den og se hva som er koblet til, eller for å koble til nye dokumenter, mapper og URL-er. Du kan koble dokumenter og mapper fra siden Dokumenter og fra Dropbox- og SharePoint-bibliotekene, og URL-er fra Lenker-biblioteket. Les mer i artikkelen [Koble dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
 
 ## 2. **Ett dokument**
 
@@ -10736,7 +10762,7 @@ Slik kan høyremenyen se ut når ett dokument er valgt:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-Når du har ett dokument valgt, vises informasjon om den nyeste offentlige revisjonen i det dokumentet. Se [her](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon) for hvilken informasjon som er tilgjengelig.
+Når du har ett dokument valgt, vises informasjon om den siste offentlige revisjonen av dokumentet. Se [her](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon) for hvilken informasjon som er tilgjengelig. Dette inkluderer [dokumenter, mapper og URL-er som er koblet til dokumentet](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon#related-documents-folders-and-urls). Når dokumentet er en del av en gjennomgangsforespørsel, vises også det som er koblet til det, i [filvurderingen](https://support.catenda.com/nb/articles/12507519-gjennomgang-av-fil-hoyre-meny) for gjennomgangen, i samme meny Relaterte dokumenter. Les mer i artikkelen [Koble dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
 
 ## 3. **Flere mappe(r) og/eller dokument(er)**
 
@@ -10756,11 +10782,11 @@ Med denne menyen kan du endre verdier for flere mappe(r) og/eller dokument(er) s
 
 ### 3.2 **Tilgangsstyring**
 
-Med denne menyen kan du endre tilgangen for flere mappe(r) og/eller dokument(er) samtidig. Hvis du vil ha mer informasjon om tilgangsstyring i dokumentseksjonen, les [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring).
+Med denne menyen kan du endre tilgangen til flere mapper og/eller dokumenter samtidig. For å finne mer informasjon om tilgangskontroll i Dokumenter-delen, les [her](https://support.catenda.com/nb/articles/4670287-mapper-og-dokumenter-tilgangstyring).
 
 ### 3.3 **Samlinger**
 
-Hvis mappen(e) dine og/eller dokumentet(ene) ditt er en del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), vil de bli listet opp her.
+Hvis mappen(e) og/eller dokumentet(ene) dine er en del av noen [samlinger](https://support.catenda.com/nb/articles/6344318-samlingside), vil de være oppført her.
 
 ### 3.4 **Koblede objekter**
 
@@ -12164,18 +12190,6 @@ Klikk på forkast for å forkaste alle annotasjoner som er opprettet på denne s
 
 For hvert sett med annotasjoner blir et bilde av området på siden av revisjonen hvor annotasjonene blir gjort opprettet. Bildet oppdateres hver gang det er en endring i annotasjoner på siden. Når nye annotasjoner blir opprettet, lages et større bilde for å inkludere alle annotasjoner, mens bildet kan justeres mindre hvis en annotasjon fjernes. For å fremheve en del av en side anbefales det å bruke en rektangelantotasjon med 0 dekkende for å sikre at bildet fanger hele området innen rektangelen.
 
-# Last ned en mappestruktur
-
-Du kan laste ned mapper og deres innhold på Dokumenter-siden.
-
-Gå til Dokumenter og bruk avkryssingsboksene på venstre side for å velge hvilke mapper du vil laste ned.
-
-Når en mappe er avkrysset, vil et nytt vindu på høyre side av siden vises, trykk last ned.
-
-En zippet fil av mappestrukturen og filene vil bli lastet ned.
-
-![Snag_27e0945c.png](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
-
 # Last ned mobilappen Catenda 📲
 
 > Last ned Catenda-mobilappen, tilgjengelig i tidlig tilgang, og logg inn med Catenda-kontoen din.
@@ -12280,13 +12294,19 @@ Du er koblet til! 🎉 Etter innlogging blir du tatt til [prosjekt­siden](https
 
 # Last opp en zip / filstruktur
 
-Sammenlignet med å laste opp en vanlig zip-fil, vil funksjonen for opplasting av zip pakke ut en zip. På denne måten kan du importere en filstruktur til [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) uten å måtte opprette mapper manuelt.
+> Importer en hel mappestruktur i ett steg ved å laste opp en zip-fil. En struktur som er klargjort én gang, på en datamaskin eller lastet ned fra Catenda, kan opprettes på nytt i hvert nytt prosjekt.
 
-Funksjonen Last opp zip finnes i handlingsmenyen til høyre for den grønne + knappen øverst til høyre på Dokumenter-siden.
+Upload zip oppretter en hel mappestruktur i ett steg fra en zip-fil. En struktur som er klargjort én gang, kan opprettes på nytt i hvert nytt prosjekt eller i hver ny mappe. Upload zip finnes i handlingsmenyen til høyre for den grønne +-knappen på [Dokumenter-siden](https://support.catenda.com/nb/articles/8204673-dokumenter-side).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/01-intro.png)
 
-## 1. **Velge en zip-fil**
+Catenda pakker ut zip-filen og gjenskaper mappene, undermappene og dokumentene i mappen som er åpen.
+
+## 1. **Klargjør en zip-fil**
+
+En zip-fil for Upload zip kan lages på en datamaskin ved å zippe mappene, med alle undermapper og dokumenter på plass. En struktur som allerede er satt opp i Catenda, kan også lastes ned som en zip-fil, slik det er beskrevet i [Kopiere en mappestruktur](#copying-a-folder-structure). Den samme zip-filen kan lastes opp så ofte som nødvendig, slik at hvert nye prosjekt starter med samme mappestruktur.
+
+## 2. **Velge en zip-fil**
 
 Etter å ha klikket på menyalternativet Last opp zip, åpnes følgende dialog:
 
@@ -12302,25 +12322,25 @@ Etter å ha valgt en zip-fil på det lokale systemet ditt, bør du se navnet på
 
 Hvis du ikke skrev inn en mappe i dokumentdelen, vil det si at innholdet vil bli pakket ut til rotmappen. Dette betyr at du vil se innholdet rett når du åpner Dokumenter-delen. Det er også mulig å navigere til en mappe i Catenda og laste opp zip-filen din der hvis du vil at filstrukturen skal vises der.
 
-## 2. **Opplastingskonfigurasjon**
+## 3. **Opplastingskonfigurasjon**
 
 Innstillinger kan konfigureres for elementer med navn i zip-filen som allerede finnes på plasseringen der zip-utpakningen forsøker å plassere dem i Catenda-prosjektet.
 
-### 2.1 **Mapper**
+### 3.1 **Mapper**
 
 Nye mapper opprettes bare hvis en mappe med det samme navnet ikke allerede finnes på plasseringen der zip-filen forsøker å pakke ut en mappe til. Alle elementer i en mappe der en mappe med samme navn allerede finnes, blir plassert i den eksisterende mappen med samme navn i Catenda-prosjektet.
 
-### 2.2 **Dokumenter**
+### 3.2 **Dokumenter**
 
 Ulike handlinger kan konfigureres for hvordan utpakningen av zip-filen oppfører seg når et dokument med samme navn som filen i zip-filen allerede finnes på samme plassering som der zip-filen forsøker å pakke det ut i Catenda-prosjektet.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/05-documents.png)
 
-**Opprett ny revisjon - Standard** Hvis et dokument med samme navn finnes på samme plassering som zip-en forsøker å pakke ut en fil til, opprettes en ny revisjon i det dokumentet.
+_Opprett ny revisjon - Standard_ Hvis et dokument med samme navn finnes på samme plassering som zip-en forsøker å pakke ut en fil til, opprettes en ny revisjon i det dokumentet.
 
-**Hopp over og fortsett** Hvis et dokument med samme navn finnes på samme plassering som zip-en forsøker å pakke ut en fil til, hoppes filen over og ingen ny revisjon opprettes i dokumentet.
+_Hopp over og fortsett_ Hvis et dokument med samme navn finnes på samme plassering som zip-en forsøker å pakke ut en fil til, hoppes filen over og ingen ny revisjon opprettes i dokumentet.
 
-### 2.3 **Bruk status**
+### 3.3 **Bruk status**
 
 Hvis statusarbeidsflyten er aktivert i prosjektet ditt, kan du konfigurere hva statusen for nye dokumenter skal være. Hvis du valgte alternativet opprett ny revisjon, endres statusen for dokumenter som mottar ny revisjon automatisk.
 
@@ -12328,7 +12348,7 @@ Hvis statusarbeidsflyten er aktivert i prosjektet ditt, kan du konfigurere hva s
 
 Det er bare mulig å velge mellom delte revisjonsstatuser. Etter opplasting finnes de delte revisjonene i arbeidsfanen og kan senere publiseres.
 
-## 3. **Laster opp**
+## 4. **Laster opp**
 
 Etter å ha klikket på last opp zip, begynner zip-en å laste opp
 
@@ -12336,9 +12356,9 @@ Etter å ha klikket på last opp zip, begynner zip-en å laste opp
 
 Du kan fortsette å arbeide med Catenda i en annen fane mens du venter på at opplastingen skal bli ferdig.
 
-**Påkrevd tilgang:** Skrivetilgang til hver av stedene der mapper og dokumenter skal opprettes Skrivetilgang til dokumentrevisjoner som skal legges til.
+_Påkrevd tilgang:_ Skrivetilgang til hver av stedene der mapper og dokumenter skal opprettes Skrivetilgang til dokumentrevisjoner som skal legges til.
 
-## 4. **Pakker ut**
+## 5. **Pakker ut**
 
 Etter at zip-en din er lastet opp, begynner Catenda å pakke ut zip-en din. Under utpakningen vil du se følgende meny nederst til venstre:
 
@@ -12346,7 +12366,7 @@ Etter at zip-en din er lastet opp, begynner Catenda å pakke ut zip-en din. Unde
 
 Du kan holde denne menyen åpen mens du blar gjennom Catenda, eller lukke den hvis du vil. Du kan til og med lukke nettleseren helt under utpakkingsprosessen. Zip-en vil fortsette å pakke ut i bakgrunnen. Hvis du brukte Catenda i en annen fane mens zip-en pakkes ut, vil du se mapper, dokumenter og revisjoner begynne å vises på plasseringen du pakket ut til ved å oppdatere siden.
 
-### 4.1 **Utpakking fullført**
+### 5.1 **Utpakking fullført**
 
 Når zip-en er ferdig med å pakkes ut, vil den si fullført i dialogen.
 
@@ -12354,29 +12374,35 @@ Når zip-en er ferdig med å pakkes ut, vil den si fullført i dialogen.
 
 Klikk på vis detaljer for å se hvilke filer som ble pakket ut. Du vil senere kunne finne disse detaljene i "Mine zip-opplastinger" som forklart nedenfor. Oppdater siden for å se alle filene som har blitt lastet opp.
 
-### 4.2 **Zip-import fullført varsel**
+### 5.2 **Zip-import fullført varsel**
 
 Hvis du har lukket dialogen, nettleseren eller oppdatert siden, vil du ikke lenger se dialogen. Du vil også få et varsel om at zip-utpakningen din er fullført. På denne måten vil du vite når zip-opplastingen din er fullført, selv om du ikke lenger ser utpakkingsdialogen.
 
-## 5. **Omgå størrelsesbegrensningen for filer**
+## 6. **Kopiere en mappestruktur**
+
+Upload zip kopierer også en mappestruktur som allerede finnes i Catenda, til en annen mappe eller et annet prosjekt. Først [laster du ned mappen](https://support.catenda.com/nb/articles/4670258-nedlasting-av-dokumenter-og-mapper): den kommer som en zip-fil med alle undermapper og dokumenter. Åpne deretter målet og last opp zip-filen med Upload zip. Catenda oppretter mappene og dokumentene på nytt på den nye plasseringen. Der en mappe eller et dokument med samme navn allerede finnes, avgjør [opplastingskonfigurasjonen](#upload-configuration) hva som skjer.
+
+Hvert kopiert dokument starter sin egen revisjonshistorikk på den nye plasseringen.
+
+## 7. **Omgå størrelsesbegrensningen for filer**
 
 Opplasting av en zip-fil lar deg laste opp filer som er større enn 7 GB, da zip komprimerer filen.
 
-## 6. **Mine zip-opplastinger**
+## 8. **Mine zip-opplastinger**
 
 Alternativet under zip-opplastingen i handlingsmenyen lar deg se en oversikt over dine tidligere zip-opplastinger. Slik kan zip-importer med de ulike mulige statusene se ut:
 
-### 6.1 **Pakker ut**
+### 8.1 **Pakker ut**
 
 Mens zip-en pakkes ut, begynner de pakkede filene å vises som rader i Dokumenter-tabellen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/10-extracting.png)
 
-**Fullført** Når zip-importen er fullført, pakkes alle filer ut.
+_Fullført_ Når zip-importen er fullført, pakkes alle filer ut.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/11-extracting.png)
 
-### 6.2 **Zip-importside**
+### 8.2 **Zip-importside**
 
 Klikk på en zip-import for å se mer informasjon om importprosessen. Slik kan zip-importsiden for en fullført zip-import se ut:
 
@@ -12386,9 +12412,9 @@ Slik kan høyremeny for zip-importsiden for en fullført zip-import se ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/13-zip-import-page.png)
 
-## 7. **Skrivebordskontakt**
+## 9. **Skrivebordskontakt**
 
-Med [Catenda Desktop Connector](https://support.catenda.com/nb/articles/8358861-catenda-desktop-connector) kan du automatisk og med jevne mellomrom laste opp de nyeste versjonene av Dokumenter fra ditt lokale system til Catenda Hub. Desktop Connector er både raskere enn den vanlige opplastingsprosessen og minimerer risikoen for feil, fordi den laster opp dokumenter fil for fil i stedet for i én stor dra-og-slipp- eller zip-opplastingsbatch.
+Med [Catenda Desktop Connector](https://support.catenda.com/nb/articles/8358861-catenda-desktop-connector) kan du automatisk, med jevne mellomrom, laste opp de nyeste versjonene av dokumenter fra ditt lokale system til Catenda Hub. Desktop Connector er både raskere enn den vanlige opplastingsprosessen og minimerer risikoen for feil, ettersom den laster opp dokumenter fil for fil i stedet for i én stor dra-og-slipp- eller zip-opplastingsbatch.
 
 # Laster opp et dokument
 
@@ -12967,11 +12993,15 @@ Det er to måter å legge til et dokument i en sak.
 
 ![71E8048C-9DFD-4DCC-A482-62DC812E7D11.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/8gk0dtb1/02-intro.gif)
 
+Dokumenter, mapper og URL-er kan også kobles til dokumenter og mapper på samme måte. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 # Lenker-bibliotek
 
 Du finner lenker-biblioteket som det andre biblioteket på [bibliotek-siden](https://support.catenda.com/nb/articles/8065645-biblioteksside). Her kan du klikke på stjernen til venstre for alltid å vise lenker-biblioteket i venstre navigasjonsmeny i prosjektet.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
+
+URL-er i lenkebiblioteket kan også kobles til dokumenter og mapper fra høyre meny på dokumentsiden. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
 
 ## 1. **Øverste knapper**
 
@@ -13001,7 +13031,7 @@ Klikk på filterknappen for å se de ulike mulige filtrene. I lenker-biblioteket
 
 _Avmerkingsboks_ - lar deg velge lenken som gjør at den høyre informasjonspanelet vises. _Navn_ - Navn på lenken _URL_ - Gir deg en knapp du kan klikke på for å gå til URL-en for lenken
 
-_Lenker_ Hvis noen objekter har blitt koblet til denne lenken, vil du se antall objekter koblet til denne lenken her. Hvis du klikker på dette tallet, kan du: Velge de koblede objektene i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser) Isolere de koblede objektene i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser) Laste de koblede objektene som en [spørring](https://support.catenda.com/nb/articles/4854514-sporringer) i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser)
+_Lenker_ Hvis noen objekter er koblet til denne lenken, vises antallet koblede objekter her. Ved å klikke på dette tallet kan du: Velge de koblede objektene i [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-viser) Isolere de koblede objektene i [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-viser) Laste de koblede objektene som en [spørring](https://support.catenda.com/nb/articles/4854514-sporringer) i [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-viser)
 
 # Lenking av dokumenter til objekter
 
@@ -13012,6 +13042,62 @@ For å lenke et dokument til et objekt. Åpne 3D-viseren og velg objektet(ene) d
 > **Merk:** Du kan ikke lenke en mappe
 
 ![652EA749-905C-460F-A1F2-596E434270A5.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/z8dy6159/01-link.gif)
+
+# Lenking av dokumenter, mapper og URL-er
+
+> Fra høyre meny på Dokumenter-siden kan du lenke et dokument eller en mappe til andre dokumenter, mapper og URL-er, inkludert elementer fra Dropbox, SharePoint og Lenker-biblioteket.
+
+Velg et dokument eller en mappe på Dokumenter-siden og åpne [høyre meny på Dokumenter-siden](https://support.catenda.com/nb/articles/8345396-hoyremeny-pa-dokumentsiden). Der kan du lenke dokumenter og mapper fra Dokumenter-siden, Dropbox- eller SharePoint-biblioteker, og URL-er fra [Lenker-biblioteket](https://support.catenda.com/nb/articles/4670254-lenker-bibliotek) til det. Når du gjennomgår et dokument i en gjennomgang, kan du også lenke dem til dokumentet i [høyre meny for filvurderingen](https://support.catenda.com/nb/articles/12507519-gjennomgang-av-fil-hoyre-meny).
+
+Personer som jobber med et dokument eller en mappe, finner da det relaterte materialet rett ved siden av, uten å måtte søke etter det.
+
+Noen eksempler på bruksområder:
+
+- En arkitekttegning for første etasje lenket til konstruksjons-, installasjons- og avløpstegningene for samme etasje.
+- En tegning lenket til retningslinjene, kravene og modellene den må følge, selv når disse ikke vurderes i seg selv.
+- En mappe med tegninger lenket til kravdokumentet som gjelder for alle av dem.
+
+Lenking fungerer på samme måte som [lenking av dokumenter, mapper og URL-er til en sak](https://support.catenda.com/nb/articles/4670250-lenker-et-dokument-til-en-sak).
+
+📽️ **[Opplæringsvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+
+## 1. **Lenking og frakobling**
+
+Velg et dokument eller en mappe på Dokumenter-siden og åpne høyre meny. Lenking gjelder ett dokument eller én mappe om gangen. Når flere er valgt, vises ikke menyen Relaterte dokumenter i høyre meny. Det som er lenket til dokumentet eller mappen, vises i en meny merket Relaterte dokumenter, som også inneholder lenkede mapper og URL-er. Menyen er minimert som standard, så klikk på den for å utvide den og se hva som er lenket, eller for å lenke nye dokumenter, mapper og URL-er. Alternativene er de samme som ved lenking av dokumenter, mapper og URL-er til en sak. Du trenger minst lesetilgang til et dokument eller en mappe for å se hva som er lenket til det, og minst skrivetilgang for å lenke og frakoble. I Legg til-dialogen kan du velge alle dokumenter eller mapper du har minst lesetilgang til. Et dokument som ikke har en publisert revisjon ennå, vises der bare hvis du også har huket av for Vis delte revisjoner for det. Les mer i [Operasjoner på elementer i dokumentbiblioteket](https://support.catenda.com/nb/articles/15647394-operasjoner-pa-dokumentbibliotekselementer).
+
+### 1.1 **Lenk et eksisterende dokument, en mappe eller URL**
+
+Lenk et dokument, en mappe eller en URL som allerede finnes i Catenda Hub. Det kan komme fra Dokumenter-siden, eller fra Dropbox-, SharePoint- eller Lenker-biblioteket.
+
+### 1.2 **Last opp og lenk et nytt dokument**
+
+Last opp et nytt dokument fra filutforskeren på datamaskinen din. Det lastes opp og lenkes i ett trinn.
+
+### 1.3 **Frakoble**
+
+Frakoble et dokument, en mappe eller en URL for å fjerne lenken. Selve dokumentet, mappen eller URL-en fjernes ikke.
+
+## 2. **Slik oppfører lenker seg**
+
+### 2.1 **Lenker går begge veier**
+
+Når et dokument eller en mappe lenkes til et annet dokument eller en annen mappe, kan lenken sees fra begge. Det er ikke nødvendig å lenke dem i begge retninger.
+
+### 2.2 **Lenker tilhører dokumentet, ikke revisjonen**
+
+Når du lenker fra høyre meny mens du ser på en revisjon, lenkes det til dokumentet revisjonen tilhører. Dette er akkurat det samme som å velge dokumentet på Dokumenter-siden og lenke det der. Det samme gjelder for et dokument du lenker: hele dokumentet lenkes, ikke én av revisjonene, slik at lenken vises på alle revisjoner.
+
+### 2.3 **Bare det du har tilgang til, vises**
+
+Medlemmer ser bare lenkede dokumenter, mapper og URL-er som de har tilgang til. Alt som er lenket, og som et medlem ikke har tilgang til, vises ikke for det medlemmet. Hvis et medlem har tilgang til et lenket dokument eller en mappe, men ikke til en mappe over det, vises den mappen med et spørsmålstegn i banen.
+
+### 2.4 **Sletting og gjenoppretting**
+
+Når et lenket dokument slettes, vises det ikke lenger i menyen Relaterte dokumenter. Lenkene beholdes, så når dokumentet gjenopprettes, er lenkene tilbake, på begge sider.
+
+## 3. **Lenker i gjennomganger**
+
+Dokumenter, mapper og URL-er kan lenkes til et dokument som allerede er en del av en gjennomgang. En lenke peker til selve dokumentet, ikke til en bestemt revisjon av det i en gjennomgang. Det betyr at lenken vises i hver gjennomgang som dokumentet er en del av.
 
 # Listevisning i en saksliste
 
@@ -14534,6 +14620,68 @@ En konvensjon har alltid minst to blokker: 1\. Navne på filen/dokumentet. 2\. N
 
 Etter innsending av en navnekonvensjon kan den [aktiveres per mappe](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger#h_6672c14d90) i [dokumentinnstillinger](https://support.catenda.com/nb/articles/7831371-dokumentinnstillinger).
 
+# Nedlasting av dokumenter og mapper
+
+> Eksporter dokumenter og mapper fra Catenda. En nedlasting inneholder den siste revisjonen av hvert dokument, enten som selve filen eller i én zip-fil som beholder mappestrukturen.
+
+**Last ned**-handlingen er en av de [valgte elementhandlingene](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#download) på siden Dokumenter. Den laster ned den siste revisjonen av hvert valgte dokument, enten som selve filen eller i én zip-fil. En zip-fil beholder mappestrukturen, med alle undermapper og dokumenter på sine plasser.
+
+1. Åpne **Dokumenter**.
+1. Velg radene som skal lastes ned med avkrysningsboksene til venstre i tabellen. Les mer om [valg av rader](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda#selected-item-actions).
+1. Klikk på nedlastingsikonet over tabellen, eller **Last ned** i handlingsmenyen.
+
+_Nødvendig tilgang:_ lesetilgang til de valgte dokumentene og mappene
+
+![Dokumenter åpnet, en mappe valgt med avkrysningsboksen, og Last ned i handlingsmenyen over tabellen](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
+
+Innholdet i nedlastingen avhenger av hva som er valgt.
+
+_Ett enkelt dokument_ Filen med den siste revisjonen, uten zip-fil.
+
+_Mer enn ett dokument_ En zip-fil med den siste revisjonen av hvert dokument.
+
+_En eller flere mapper_ En zip-fil med mappene og alle undermappene deres, med den siste revisjonen av hvert dokument.
+
+## 1. **Filnavn i nedlastingen**
+
+En nedlastet fil beholder sitt revisjonsnavn, som er standard. Den får i stedet navnet på dokumentet i Catenda når organisasjonen som eier prosjektet har valgt det i [alternativet «dokumenttittel ved nedlasting»](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#document-download-title-option).
+
+## 2. **Forbereder nedlasting**
+
+Catenda forbereder en zip-fil før den lastes ned. En dialogboks nederst til venstre på siden viser fremdriften.
+
+![Dialogboksen Forbereder nedlasting mens Catenda finner filene](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/02-preparing-the-download.png)
+
+Mens nedlastingen forberedes, er det trygt å gå til en annen side i Catenda. Det er til og med trygt å slå av datamaskinen og komme tilbake senere. Nedlastinger som startes samtidig, legges til i samme dialogboks.
+
+### 2.1 **Zipping av filer**
+
+Når alle filene er funnet, viser dialogboksen hvor mange filer nedlastingen inneholder. Utkast- og tilbakekalte revisjoner holdes utenfor dette tallet. Catenda setter deretter filene sammen i én zip-fil.
+
+![Dialogboksen Forbereder nedlasting mens filene zippes](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/03-zipping-files.png)
+
+### 2.2 **Klar for nedlasting**
+
+Når zip-filen er klar, åpnes datamaskinens lagringsdialog for å lagre den.
+
+![Dialogboksen Forbereder nedlasting når filene er zippet](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/04-ready-for-download.png)
+
+Catenda sender også et varsel når zip-filen er klar. Klikk på **Klikk for å laste ned** i varselet for å laste ned zip-filen senere.
+
+![Varselet om at zip-nedlastingen er klar, med Klikk for å laste ned](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/05-ready-for-download.png)
+
+## 3. **Kopiere en mappe med undermappene**
+
+For å få samme mappestruktur i en annen mappe eller et annet prosjekt, last ned mappen først. Åpne deretter målet og last opp zip-filen der med [Last opp zip](https://support.catenda.com/nb/articles/7945410-last-opp-en-zip-filstruktur#copying-a-folder-structure). Catenda oppretter mappene, undermappene og dokumentene på nytt på det nye stedet.
+
+## 4. **Endre filnavnene**
+
+Alternativet for dokumenttittel ved nedlasting er et av standardvalgene for nye prosjekter i [organisasjonsinnstillingene](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#document-download-title-option). Catenda support setter det etter forespørsel fra organisasjonen som eier prosjektet. Organisasjonens kontaktperson hos Catenda avgjør forespørselen for hele organisasjonen.
+
+En prosjektmedlem som ønsker en annen innstilling, også et medlem invitert fra en annen organisasjon, spør en prosjektadministrator. Prosjektadministratoren videreformidler ønsket til organisasjonens kontaktperson hos Catenda.
+
+Catenda support endrer vanligvis innstillingen for alle prosjektene organisasjonen eier, både eksisterende og nye. Det sørger for at nedlastinger får samme navngivning i alle. En endring kan også gjelde bare eksisterende prosjekter, eller bare prosjekter opprettet senere.
+
 # Ny statusarbeidsflyt - ISO 19650
 
 Den nye statusarbeidsflyten er en etterspørselsfunksjon som kan aktiveres for pågående prosjekter. Nye prosjekter som opprettes basert på et malprosjekt der denne funksjonen er aktivert, får denne funksjonen aktivert. ISO 19650-serien er en internasjonal standard for god praksis som definerer informasjonsstyringsprocesser i en bredere kontekst av digital transformasjon i byggebransjen. Mange interessenter i byggebransjen har tatt i bruk ISO-19650 som standarden for å styre dokumentlevering og godkjenningsprosesser i prosjekter.
@@ -15324,6 +15472,8 @@ Dette er de forskjellige operasjonene som kan utføres på en mappe i henhold ti
 
 **Del mappe** Medlemmer med lesetilgang kan dele lenker til mapper med sharelink eller ved å lenke URL-en. Mottaker av sharelink kan ha annen tilgang og kan ikke se det samme innholdet i mappen. En offentlig kobling til en samling kan opprettes med mappeinnholdet, slik at hvem som helst kan laste ned samlingens innhold uavhengig av tilgangsinnstillinger.
 
+**Vis relaterte dokumenter** Medlemmer med lesetilgang til en mappe kan åpne den og se tilknyttede dokumenter, mapper og URL-er i menyen Relaterte dokumenter i høyre meny.
+
 ### 1.2 **1.2 Påkrevd tilgang: Skriv**
 
 **Standardatferd** Alle medlemmer har minst skrivetilgang som standard.
@@ -15333,6 +15483,8 @@ Dette er de forskjellige operasjonene som kan utføres på en mappe i henhold ti
 **Legg til mappe i mappe** Medlemmer med skrivetilgang til en mappe kan opprette nye mapper i den mappen.
 
 **Gi mappen nytt navn** Medlemmer med skrivetilgang til en mappe kan gi mappen nytt navn.
+
+**Koble til/fra dokumenter, mapper og URL-er** Medlemmer med minst skrivetilgang til en mappe kan koble dokumenter, mapper og URL-er til og fra den.
 
 ### 1.3 **1.3 Påkrevd tilgang: Full tilgang**
 
@@ -15358,11 +15510,15 @@ Dette er de forskjellige operasjonene som kan utføres på et dokument i henhold
 
 **Del dokument** Dokumenter kan deles med sharelink eller ved å lenke URL-en. Mottaker av sharelink kan ha annen tilgang og kan ikke se de samme dokumentrevisjonene. En offentlig kobling til en samling kan opprettes med en spesifikk dokumentrevisjon, slik at hvem som helst kan laste ned samlingens innhold uavhengig av tilgangsinnstillinger.
 
+**Vis relaterte dokumenter** Medlemmer med lesetilgang til et dokument kan åpne det og se tilknyttede dokumenter, mapper og URL-er i menyen Relaterte dokumenter i høyre meny.
+
 ### 2.2 **2.2 Påkrevd tilgang: Skriv**
 
 **Standardatferd** Alle medlemmer har minst skrivetilgang som standard.
 
 **Koble/avkoble objekter** Medlemmer med minst skrivetilgang kan koble og avkoble objekter til et dokument.
+
+**Koble til/fra dokumenter, mapper og URL-er** Medlemmer med minst skrivetilgang kan koble dokumenter, mapper og URL-er til og fra et dokument.
 
 **Rediger merkelapper** Medlemmer med minst skrivetilgang kan legge til og fjerne merkelapper fra et dokument.
 
@@ -19208,9 +19364,13 @@ Her kan du koble objekter til SharePoint-dokumentene dine.
 
 Etter at du åpner et dokument, vil du kunne se saksmenyalternativet. Her vil du kunne kople SharePoint-dokumentene dine til saker.
 
+### 6.3 **Dokumenter**
+
+SharePoint-dokumenter og -mapper kan også lenkes til dokumenter og mapper på dokumentsiden. Dette gjøres fra høyre meny på dokumentsiden. Les mer i artikkelen [Lenke dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 ## 7. **Tillatelser**
 
-Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene er gitt til spfx-solutions OOTB, må det ikke gjøres noen ekstra tillegg. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen ovenfor brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
+Når dokumenter lastes opp fra et SharePoint-dokumentbibliotek til Catenda, brukes SharePoint REST-API-et (via [pnpjs](https://pnp.github.io/pnpjs/)-biblioteket). Siden disse tillatelsene gis til spfx-løsninger OOTB, trenger det ingen ekstra tillatelse. Følgende tillatelser kreves for at appen skal få tilgang til Catenda-backend. Kun delegerte tillatelser brukes, med følgende omfang: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Tilgangen over brukes kun til å viderefør deling av dokumenter til brukerens Catenda-prosjekt. Med [begrenset SharePoint-tilgang](#restricted-sharepoint-access) brukes _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ i stedet for _Sites.Read.All_.
 
 Når en bruker kobler til et bibliotek, ber Microsoft dem om å godta disse tillatelsene.
 
@@ -19224,7 +19384,7 @@ Når en administrator har viderført appen, **Bimsync Sharepoint Library**, for 
 
 Begrenset SharePoint-tilgang er tilgjengelig for bedriftskunder. En Catenda-organisasjon kan be om at SharePoint-bibliotekene i prosjektene sine bruker begrenset tilgang. Catenda leser da bare de SharePoint-nettstedene som selskapets Microsoft 365-administrator har gitt tilgang til. Uten dette kan Catenda lese alle nettsteder som den innloggede personen som oppretter biblioteket kan lese. Begrenset tilgang passer for en IT-avdeling som gir apper kun den tilgangen de trenger.
 
-Innstillingen angis per Catenda-organisasjon, for alle prosjekter som organisasjonen eier, som [et organisasjonsvalg](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#restricted-sharepoint-access). Et selskap med flere Catenda-organisasjoner angir den for hver organisasjon som eier prosjekter med SharePoint-bibliotek.
+Alternativet angis per Catenda-organisasjon, for hvert prosjekt organisasjonen eier, som [en organisasjonsinnstilling](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#restricted-sharepoint-access). Et selskap med flere Catenda-organisasjoner angir det for hver organisasjon som eier prosjekter med SharePoint-bibliotek.
 
 ### 8.1 **Gi tilgang til et nettsted**
 
@@ -19234,7 +19394,7 @@ Før et nettsted kan deles, viderfører Microsoft 365-administratoren den begren
 
 ### 8.2 **Kontrollere gjennomgangen**
 
-Gjennomgangen av den begrensede appen kontrolleres [på samme måte](#permissions), på sin egen **Permissions**-side. Fanen **Admin consent** viser _Sites.Selected_ i stedet for _Sites.Read.All_.
+Gjennomgangen av den begrensede appen kontrolleres [på samme måte](#permissions), på appens egen **Tillatelser**-side. Fanen **Administratorsamtykke** viser _Sites.Selected_ i stedet for _Sites.Read.All_.
 
 ![Fanen Admin consent for Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 
@@ -19869,53 +20029,55 @@ Du kan finne ut hva en sak er lenket til i [høyre panel](https://support.catend
 
 ### 1.1 **Lenking av objekter til saker**
 
-**Manuelt** Klikk [her](https://support.catenda.com/nb/articles/8053299-hoyremeny-i-en-sak#h_758f17abbc) for å finne ut hvordan du lenker saker til objekter
+_Manuelt_ Klikk [her](https://support.catenda.com/nb/articles/8053299-hoyremeny-i-en-sak#h_758f17abbc) for å finne ut hvordan du lenker saker til objekter
 
-**Automatisk** Hvis du har 3D-objekter valgt i øyeblikksbildet når du sender inn saken, vil disse objektene bli lenket til saken.
+_Automatisk_ Hvis du har 3D-objekter valgt i øyeblikksbildet når du sender inn saken, vil disse objektene bli lenket til saken.
 
 ### 1.2 **Lenking av dokumenter til saker**
 
-**Manuelt** Klikk [her](https://support.catenda.com/nb/articles/4670250-lenker-et-dokument-til-en-sak) for å finne ut hvordan du lenker dokumenter til saker
+_Manuelt_ Klikk [her](https://support.catenda.com/nb/articles/4670250-lenker-et-dokument-til-en-sak) for å finne ut hvordan du lenker dokumenter til saker
 
 ### 1.3 **Lenking av saker til andre saker**
 
-**Manuelt** Klikk [her](https://support.catenda.com/nb/articles/8053299-hoyremeny-i-en-sak#h_edf2cb07a8) for å finne ut hvordan du lenker en sak til en annen sak
+_Manuelt_ Klikk [her](https://support.catenda.com/nb/articles/8053299-hoyremeny-i-en-sak#h_edf2cb07a8) for å finne ut hvordan du lenker en sak til en annen sak
 
-**Automatisk** Hvis du bruker # for å peke til en sak i kommentaren eller en beskrivelse av en sak, vil denne saken bli lenket til den saken, og den saken vil bli lenket til denne saken. Denne lenken kan senere redigeres.
+_Automatisk_ Hvis du bruker # for å peke til en sak i kommentaren eller en beskrivelse av en sak, vil denne saken bli lenket til den saken, og den saken vil bli lenket til denne saken. Denne lenken kan senere redigeres.
 
 ## 2. **Lenking av dokumenter**
 
 ### 2.1 **Lenking av saker til dokumenter**
 
-**Manuelt** Hvis du lager en sak fra [merknader-fanen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) i det høyre informasjonspanelet til et dokument og sender den inn, vil dokumentet bli lenket til den saken.
+_Manuelt_ Hvis du lager en sak fra [merknader-fanen](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) i det høyre informasjonspanelet til et dokument og sender den inn, vil dokumentet bli lenket til den saken.
 
-**Automatisk** Hvis du lager en [merknad](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) og legger den til en sak, vil dokumentet automatisk bli lenket til den saken.
+_Automatisk_ Hvis du lager en [merknad](https://support.catenda.com/nb/articles/5001165-dokumentvisning-og-merknader) og legger den til en sak, vil dokumentet automatisk bli lenket til den saken.
 
 ### 2.2 **Lenking av objekter til dokumenter**
 
-**Manuelt** Klikk [her](https://support.catenda.com/nb/articles/4670297-lenking-av-dokumenter-til-objekter) for å finne ut hvordan du lenker dokumenter til objekter.
+_Manuelt_ Klikk [her](https://support.catenda.com/nb/articles/4670297-lenking-av-dokumenter-til-objekter) for å finne ut hvordan du lenker dokumenter til objekter.
+
+### 2.3 **Kobling av dokumenter, mapper og URL-er**
+
+_Manuelt_ Åpne høyremenyen på dokumentsiden for et dokument eller en mappe, eller høyremenyen i filvurderingen for en gjennomgang, og koble andre dokumenter, mapper og URL-er til det. Lenker går begge veier, så lenken kan ses fra begge sider. Når dokumentet er en del av en gjennomgangsforespørsel, vises også det som er koblet til det i [filvurderingen](https://support.catenda.com/nb/articles/12507519-gjennomgang-av-fil-hoyre-meny) for den gjennomgangen, i samme Relaterte dokumenter-meny. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
 
 ## 3. **Lenking av objekter**
 
 ### 3.1 **Lenking av sak til objekter**
 
-**Manuelt** Klikk [her](https://support.catenda.com/nb/articles/4670285-inspeksjonsmeny#h_8550da1056) for å finne ut hvordan du lenker objekter til saker
+_Manuelt_ Klikk [her](https://support.catenda.com/nb/articles/4670285-inspeksjonsmeny#h_8550da1056) for å finne ut hvordan du kobler objekter til saker
 
-**Automatisk**
+_Automatisk_
 
 1. Last inn en modell i 3D og velg et objekt.
+1. Enten
 
-2. Enten
+    Klikk på plusknappen i [Saker-seksjonen](https://support.catenda.com/nb/articles/4670285-inspeksjonsmeny#h_8550da1056) i Inspiser-seksjonen i informasjonspanelet.
 
-   Klikk plusknappen i [saker-delen](https://support.catenda.com/nb/articles/4670285-inspeksjonsmeny#h_8550da1056) av inspeksjonsdelen av informasjonspanelet.
+    eller
 
-   eller
+    Lag en ny sak-del ved å klikke på ny sak på saker-siden i innholdspanelet.
 
-   Lag en ny sak-del ved å klikke på ny sak på saker-siden i innholdspanelet.
-
-3. Gi saken en tittel og send den inn
-
-4. Legg merke til at saken din vil ha de valgte objektene lenket
+1. Gi saken en tittel og send den inn
+1. Legg merke til at saken din vil ha de valgte objektene lenket
 
 ### 3.2 **Lenking av dokumenter til objekter**
 
@@ -21501,7 +21663,7 @@ For at bildet skal vises riktig, må Catenda ha tilgang til lenken som er gitt.
 
 > **Merk:** \+ Bildet kan legges til en beskrivelse \+ Bildet kan blandes med tekst slik at du kan ha tekst både før og etter bildet i samme kommentarer eller beskrivelse. \+ Bilder som disse kan kombineres med tabeller og lister. Du kan for eksempel legge til et hakemerke-bilde midt i en setning/tabell i stedet for avkryssingsboksen som bare fungerer på starten av en setning \- Du kan ikke garantere at lenken til bildet forblir tilgjengelig i fremtiden.
 
-_Få en Catenda-bildedokumentlenke_ Hvis du høyreklikker på [nedlastingsknappen etter å ha valgt et dokument](https://support.catenda.com/nb/articles/4670258-last-ned-en-mappestruktur) eller høyreklikker på [nedlast siste revisjonsknapp etter å ha åpnet et dokument](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger), kan du kopiere nedlastingslenken til dokumentet. Hvis du bruker denne lenken i saken din som ovenfor, vil du kunne bruke Catenda-dokumenter i saker.
+_Få en Catenda-bildedokumentlenke_ Hvis du høyreklikker på [nedlastingsknappen etter å ha valgt et dokument](https://support.catenda.com/nb/articles/4670258-nedlasting-av-dokumenter-og-mapper) eller høyreklikker på [nedlast siste revisjonsknapp etter å ha åpnet et dokument](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger), kan du kopiere nedlastingslenken til dokumentet. Hvis du bruker denne lenken i saken din som ovenfor, vil du kunne bruke Catenda-dokumenter i saker.
 
 > **Merk:** \+ Hvis du legger til en lenke til et Catenda-bildedokument, kan du legge til bilder som bare vises på Catenda og som ikke er tilgjengelige på andre plattformer som saken kan utveksles med. \+ Ved å legge til lenker til et Catenda-bildedokument kan bare personer med tilgang til dokumentet se bildet. \- Hvis du legger til en lenke til et Catenda-bildedokument, vil det ikke være synlig på andre plattformer som saken kan ha blitt synkronisert med, og for personer som ikke har tilgang til dokumentet.
 
@@ -28233,7 +28395,7 @@ En lenke til en Figma-, FigJam- eller Miro-tavle kan plasseres i en saksbeskrive
 
 ### 1.8 **Dokumentlenking**
 
-Relaterte dokumenter kan nå lenkes til hverandre, både i dokumentområdet og i gjennomganger. Når du vurderer en arkitektonisk tegning, er de tilknyttede struktur-, installasjon- og dreneringsteagningene rett der, så det er ikke behov for å lete etter dem på tvers av mapper. 📽️ **[Opplæringsvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Relaterte dokumenter kan nå kobles til hverandre, både i dokumentområdet og i gjennomganger. Når du vurderer en arkitekttegning, er de koblede konstruksjons-, installasjons- og drenasjetegningene rett der, slik at du ikke trenger å lete etter dem i ulike mapper. Mapper kan også kobles, og det samme gjelder dokumenter og mapper fra Dropbox- og SharePoint-bibliotekene, samt URL-er fra Lenker-biblioteket. Lenker går begge veier. Lenker kan legges til dokumenter som allerede er en del av en gjennomgang, og de vises i alle gjennomganger dokumentet inngår i. Tilgjengelig for alle siden 3. september 2026. 📽️ **[Opplæringsvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Oppdaterte funksjonar**
 
@@ -29395,6 +29557,58 @@ Eller i Entra admin center: Enterprise applications > Catenda Hub Office Integra
 
 Takk,
 [Ditt navn]
+```
+
+# Feilsøk SSO-pålogging
+
+> Hva du bør sjekke når pålogging med bedriftens single sign-on (SSO) ender med en feil, for eksempel en 500-feil eller AADSTS700016, samt en tekst til IT-teamet.
+
+Disse problemene oppstår bare for personer som logger på med bedriftens single sign-on (SSO). De fleste løses i bedriftens identitetsleverandør, av IT-teamet. Problemer med Catenda-passord beskrives i [Pålogging og passord](https://support.catenda.com/nb/articles/10798891-palogging-og-passord).
+
+## 1. **Problemer**
+
+### 1.1 **500-feil etter pålogging**
+
+Catenda Hub viser **Error [500]** like etter at en person logger på med SSO. Identitetsleverandøren sendte en e-postadresse som avviker fra e-postadressen til personens Catenda-konto. Catenda finner derfor ingen konto med den adressen, og påloggingen stopper. Bedriftens IT-administrator kontrollerer hvilken e-postadresse identitetsleverandøren sender for personen.
+
+![Feilsiden Error «500» med Tilbake til forrige side, vist etter pålogging med SSO](https://raw.githubusercontent.com/catenda/help-center/main/images/a5qfgccs/01-500-error-after-signing-in.png)
+
+### 1.2 **AADSTS700016**
+
+Etter å ha klikket på bedriftsknappen på [påloggingssiden for tilleggsprogrammer](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), viser Microsoft feilen `AADSTS700016` med meldingen `Application with identifier 'https://auth.catenda.com/realms/hub' was not found in the directory`. Bedriftens Microsoft Entra ID har ingen bedriftsapplikasjon med den identifikatoren i tenanten som personen logger på med. Feilen oppstår før påloggingen når Catenda, så den er lik for alle tilleggsprogrammer som bruker denne siden.
+
+Påloggingssiden for tilleggsprogrammer bruker sin egen bedriftsapplikasjon, atskilt fra den for Catenda Hub, som beskrevet i [Single sign-on (SSO)](https://support.catenda.com/nb/articles/18706830-single-sign-on-sso#setting-up-sso). Bedriftens administrator kontrollerer denne applikasjonen i Microsoft Entra ID:
+
+- Identifikatoren (Entity ID) er `https://auth.catenda.com/realms/hub`.
+- Svar-URL-en (ACS) er den som er gitt av Catenda support.
+- Den finnes i tenanten som personene logger på med, og den kan variere innenfor en gruppe av selskaper.
+- Personene som logger på, er tildelt den.
+
+Inntil videre kan personer som har et Catenda-passord logge på med brukernavn og passord.
+
+## 2. **Tekst til IT-teamet**
+
+En bruker kan kopiere denne teksten, fylle den ut og sende den til bedriftens IT-team.
+
+```
+Subject: Forespørsel: pålogging til Catenda med bedriftskontoen vår
+
+Hei,
+
+Pålogging til Catenda med bedriftskontoen vår ender med en feil. Meldingen jeg ser: [error message]
+
+Avhengig av feilen må følgende kontrolleres i identitetsleverandøren vår:
+
+[ ] Error [500] i Catenda Hub: e-postadressen som sendes for kontoen min, er e-postadressen til Catenda-kontoen min: [email address]
+[ ] AADSTS700016: en bedriftsapplikasjon (SAML) for påloggingssiden for tilleggsprogrammer finnes, atskilt fra den for Catenda Hub
+[ ] AADSTS700016: identifikatoren (Entity ID) er https://auth.catenda.com/realms/hub, og svar-URL-en (ACS) er URL-en fra Catenda support
+[ ] AADSTS700016: applikasjonen finnes i tenanten vi logger på med, og kontoen min, eller en gruppe jeg er i, er tildelt den
+
+Instruksjoner for oppsett av SSO:
+https://support.catenda.com/nb/articles/18706830-single-sign-on-sso
+
+Takk,
+[Your name]
 ```
 
 # Feilsøking av Desktop Connector

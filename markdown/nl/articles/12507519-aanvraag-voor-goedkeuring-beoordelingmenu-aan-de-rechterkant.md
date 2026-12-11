@@ -51,6 +51,10 @@ In het stapoverzicht wordt de geschiedenis van de validatiesindieningen voor led
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Gerelateerde documenten, mappen en URL's
+
+Documenten, mappen en URL's die gekoppeld zijn aan het document in beoordeling worden getoond in het rechtermenu, in een menu met het label Gerelateerde documenten. Het menu is ingeklapt, dus klik erop om het uit te klappen en te zien wat gekoppeld is, of om nieuwe documenten, mappen en URL's te koppelen. Koppelingen kunnen worden toegevoegd terwijl het document deel uitmaakt van een goedkeuring. Een koppeling verwijst naar het document zelf, niet naar de revisie in deze goedkeuring, dus ze verschijnt in elke goedkeuring waarvan het document deel uitmaakt. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 2. Opmaakingen tab
 
 In het opmaakingentabblad wordt een overzicht weergegeven van de opmaakingen die door elk van de teams zijn ingediend. Dit is hoe het opmaakingentabblad in een beoordelingvan een goedkeuringaanvraag eruit kan zien:

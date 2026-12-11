@@ -38,6 +38,8 @@ Klik op ontkoppelen naast het document, de map of koppeling om het los te koppel
 
 Voor de bibliotheken Documenten, SharePoint en Dropbox kunnen mappen en documenten worden gekoppeld. Klik op de naam van een map om de documenttabel voor die map in de bibliotheekstructuur te openen. Klik op het pictogram van een document om een voorbeeld van dat document in een voorbeelddialoogvak boven op het topic te openen zonder naar de documentpagina van dat document te gaan. Klik op de naam van een document om de voorbeeldpagina van het document van de meest recente gepubliceerde revisie van dat document te openen.
 
+Documenten en mappen kunnen ook worden gekoppeld aan andere documenten, mappen en URL's via het rechtermenu op de documentenpagina. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 > **Opmerking:** De enige manier om op te geven welke revisie moet worden bekeken in het voorbeeld, is door een markup op die revisie aan te brengen en deze op te slaan in de opmerking van het topic. Wanneer een markup uit een topic wordt afgespeeld, wordt de revisie waarop die markup staat geladen in plaats van de meest recente gepubliceerde revisie.
 
 Wanneer de browser volledig is ingezoomd, ziet u de meeste informatie over bibliotheekitems in dit menu.
@@ -54,7 +56,7 @@ Voor mappen worden de naam van de map weergegeven, samen met labels die aan de m
 - Grootte van de meest recente revisie
 - Maker van de meest recente revisie
 - Aantal 3D-objecten gekoppeld aan het gerelateerde document
-    - Klik op het objectaantal om het 3D-objectactiemenu te openen.
+  - Klik op het objectaantal om het 3D-objectactiemenu te openen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7pvzrk75/07-related-folders-and-documents.png)
 

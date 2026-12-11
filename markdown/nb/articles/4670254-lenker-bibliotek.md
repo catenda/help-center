@@ -4,6 +4,8 @@ Du finner lenker-biblioteket som det andre biblioteket på [bibliotek-siden](htt
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
 
+URL-er i lenkebiblioteket kan også kobles til dokumenter og mapper fra høyre meny på dokumentsiden. Les mer i artikkelen [Kobling av dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 ## 1. **Øverste knapper**
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/02-top-buttons.png)
@@ -32,4 +34,4 @@ Klikk på filterknappen for å se de ulike mulige filtrene. I lenker-biblioteket
 
 _Avmerkingsboks_ - lar deg velge lenken som gjør at den høyre informasjonspanelet vises. _Navn_ - Navn på lenken _URL_ - Gir deg en knapp du kan klikke på for å gå til URL-en for lenken
 
-_Lenker_ Hvis noen objekter har blitt koblet til denne lenken, vil du se antall objekter koblet til denne lenken her. Hvis du klikker på dette tallet, kan du: Velge de koblede objektene i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser) Isolere de koblede objektene i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser) Laste de koblede objektene som en [spørring](https://support.catenda.com/nb/articles/4854514-sporringer) i [3D-viseren](https://support.catenda.com/nb/articles/8227211-3d-viser)
+_Lenker_ Hvis noen objekter er koblet til denne lenken, vises antallet koblede objekter her. Ved å klikke på dette tallet kan du: Velge de koblede objektene i [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-viser) Isolere de koblede objektene i [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-viser) Laste de koblede objektene som en [spørring](https://support.catenda.com/nb/articles/4854514-sporringer) i [3D-viser](https://support.catenda.com/nb/articles/8227211-3d-viser)

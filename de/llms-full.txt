@@ -1578,7 +1578,7 @@ Ein neues Mitglied kann hinzugefügt werden, indem Sie zu folgendem gehen:
 
 Die Option „Dokument-Download-Titel“ legt fest, welchen Dateinamen eine heruntergeladene Datei erhält. Sie können die Datei [ihren Revisionsnamen behalten](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite#h_01e7f2d654) lassen oder den Namen des Dokuments in Catenda verwenden. Dies kann in Kombination mit der Benennungskonvention nützlich sein sowie zum Überschreiben von Dateien mit demselben Namen, anstatt jedes Mal eine neue Revisionsnummer zu erhalten.
 
-Die Option ist eine der Standardeinstellungen für neue Projekte. Wenn die Organisation sie ändert, gilt die Änderung nur für Projekte, die danach erstellt werden. Bestehende Projekte behalten die Einstellung, die sie bereits haben.
+Die Option ist eine der Standardeinstellungen für neue Projekte. Der Catenda-Support ändert die Option in der Regel für jedes Projekt der Organisation, sowohl für bestehende als auch für neue Projekte. Dadurch werden Downloads in allen Projekten gleich benannt. Eine Änderung kann auch nur für bestehende Projekte oder nur für Projekte gelten, die danach erstellt werden.
 
 ## 1. **Optionen**
 
@@ -6902,7 +6902,7 @@ Das rechte Menü kann geöffnet werden, indem Sie auf das Infosymbol rechts auf 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zr7fa0bv/02-right-menu.png)
 
-Klicken Sie hier, um mehr über das rechte Menü auf der Dateiprüfungsseite der Genehmigungsanfrage zu erfahren.
+Klicken Sie hier, um mehr über das rechte Menü auf der Überprüfungsseite des Genehmigungsantrags zu erfahren. Im rechten Menü können Sie außerdem Dokumente, Ordner und URLs mit dem zu prüfenden Dokument verknüpfen.
 
 ## 5. Vollbild
 
@@ -7152,13 +7152,15 @@ Dokumente können leer sein, aber normalerweise mindestens eine Revision haben. 
 
 Ein Dokument kann an vielen verschiedenen Orten in Catenda Hub verknüpft werden.
 
-**Genehmigungen** Wenn Dokumentstatus in den Dokumenteinstellungen aktiviert wurden, kann eine Entwurfsrevision eines Dokuments Teil einer Genehmigung sein
+**Verknüpfte Dokumente, Ordner und URLs** Ein Dokument kann mit Dokumenten und Ordnern von der Seite Dokumente, aus Dropbox- oder SharePoint-Bibliotheken sowie mit URLs aus der Links-Bibliothek verknüpft werden. Im rechten Informationsmenü werden sie in einem Menü mit der Bezeichnung Verknüpfte Dokumente angezeigt, das Sie zum Erweitern anklicken.
 
-Sammlungen - Ein Dokument kann Teil einer Sammlung sein, die privat, für das Projekt freigegeben oder extern freigegeben sein kann.
+**Genehmigungen** Wenn der Status von Dokumenten in den Dokumenteinstellungen aktiviert wurde, kann eine Entwurfs-Revision eines Dokuments Teil einer Genehmigung sein.
 
-**Verknüpfte Objekte** Es ist möglich, Objekte aus Modellen im Modellbereich mit einem Dokument zu verknüpfen
+**Sammlungen** Ein Dokument kann Teil einer Sammlung sein, die privat, mit dem Projekt geteilt oder extern geteilt sein kann.
 
-_Verwandte Probleme_ - Dokumente können mit Problemen verknüpft werden
+**Verknüpfte Objekte** Es ist möglich, Objekte aus Modellen im Modellbereich mit einem Dokument zu verknüpfen.
+
+**Verknüpfte Themen** Dokumente können mit Themen verknüpft werden.
 
 # Dokumente mit Objekten verknüpfen
 
@@ -7236,7 +7238,7 @@ Nach der Auswahl einer oder mehrerer Zeilen erscheinen die Aktionen für ausgew�
 
 | Aktion                        | Funktion                                                                                                                         |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Herunterladen](https://support.catenda.com/de/articles/4670258-eine-ordnerstruktur-herunterladen)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
+| [Herunterladen](https://support.catenda.com/de/articles/4670258-herunterladen-von-dokumenten-und-ordnern)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
 | [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
 | [Bericht erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
 | [Verknüpfen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
@@ -7534,7 +7536,7 @@ Mit der Aktion "Verschieben" können Sie Ihre Dokumente an einen anderen Ort ver
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-Nachdem Sie die Schaltfläche "Verschieben" gedrückt haben, wird ein Fenster angezeigt, in dem Sie gefragt werden, wohin Sie das Dokument oder die Ordner verschieben möchten. _Erforderlicher Zugriff:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner und Schreibzugriff auf den Ort, an den Sie verschieben.
+Nach dem Drücken der Schaltfläche Verschieben erscheint ein Fenster, in dem Sie festlegen, wohin Sie die Dokumente und/oder Ordner verschieben möchten. Weitere Informationen finden Sie unter [Verschieben eines Dokuments und was damit verschoben wird](https://support.catenda.com/de/articles/4670251-ein-dokument-verschieben). _Zugriff erforderlich:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner sowie Schreibzugriff auf den Zielort, in den verschoben wird.
 
 ### 1.3 **Verknüpfen und Verknüpfung aufheben**
 
@@ -7564,7 +7566,7 @@ Im Tab Arbeitsbereich sind geteilte Revisionen zu sehen. Sie erkennen geteilte R
 
 Um eine Vorschau der ausgewählten Dokument(e) anzuzeigen, können Sie entweder auf die Schaltfläche "Vorschau" im Hamburger-Menü klicken oder auf das Symbol des Dokuments in der Dokumentenliste klicken. Sie erhalten dann ein Vorschaudialogfeld, mit dem Sie die verschiedenen Dokumente einfach in der Vorschau anzeigen können, ohne die Seite jedes Dokuments öffnen zu müssen. Dies ist besonders schön, wenn Sie versuchen, viele Bilder in der Vorschau anzuzeigen, kann aber auch nützlich sein, wenn Sie zwei Dokumente nebeneinander sehen müssen, da Sie die Vorschau anheften können, damit sie offen bleibt. _Erforderlicher Zugriff:_ Lesezugriff
 
-> **Hinweis:** Ordner und Dokumentenentwürfe können im Vorschaudialog nicht angezeigt werden. Dokumentenentwürfe können weiterhin auf ihrer [Dokumentseite](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) angezeigt werden.
+> **Hinweis:** Ordner und Dokumententwürfe können im Vorschaudialog nicht angezeigt werden. Dokumententwürfe können weiterhin auf ihrer [Dokumentseite](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) angezeigt werden.
 
 ### 1.7 **3D-Modelle**
 
@@ -7590,7 +7592,7 @@ Ein ausgewähltes PDF-Dokument kann in eine Zeichnung umgewandelt werden, die zu
 
 ### 1.11 **Link kopieren**
 
-Mit der Aktion Link kopieren kann ein Link kopiert werden, der nur die ausgewählten Tabellenzeilen anzeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/14323982-link-aktion-kopieren), um mehr über das Kopieren von Links zu erfahren.
+Mit der Aktion „Link kopieren“ kann ein Link kopiert werden, der nur die ausgewählten Tabellenzeilen anzeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/14323982-link-aktion-kopieren), um mehr über das Kopieren von Links zu erfahren.
 
 ### 1.12 **Löschen und Wiederherstellen**
 
@@ -8130,19 +8132,29 @@ Nachdem ein Dokument hochgeladen wurde, werden Dokumente unter 200 MB auf Viren 
 
 # Ein Dokument verschieben
 
+> Ein Dokument mit seinen Revisionen, Kommentaren, Links und Genehmigungen in einen anderen Ordner verschieben. Ein Dokument zu kopieren bedeutet, es herunterzuladen und im anderen Ordner erneut hochzuladen.
+
+Die Aktion **Verschieben** ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#move) auf der Dokumentenseite. Dabei wird ein Dokument mit seinen Revisionen, Kommentaren und Links in einen anderen Ordner verschoben. Die Historie, wer welche Revision wann hochgeladen hat, sowie die Genehmigungen dieser Revisionen werden ebenfalls übernommen. Das Dokument behält seine eigenen Zugriffseinstellungen im neuen Ordner bei.
+
 ## 1. Wie man ein Dokument verschiebt
 
 1. Wählen Sie das Dokument mit den Kontrollkästchen links neben dem Dokument aus
-2. Oben rechts wird ein Hamburger-Menü angezeigt (drei Punkte). Drücken Sie diesen
-3. Klicken Sie auf "Verschieben"
-4. Wählen Sie den Ordner aus, in den Sie es verschieben möchten.
-5. Drücken Sie "Hier verschieben"
+1. Oben rechts wird ein Hamburger-Menü angezeigt (drei Punkte). Drücken Sie diesen
+1. Klicken Sie auf "Verschieben"
+1. Wählen Sie den Ordner aus, in den Sie es verschieben möchten.
+1. Drücken Sie "Hier verschieben"
 
 ### 1.1 Zugriff zum Verschieben von Dokumenten
 
 Um ein Dokument zu verschieben, benötigen Sie vollständigen Zugriff auf den Ordner, nicht nur Schreibzugriff.
 
 ![8A5AADBB-8C11-43B0-9F86-A6D53EA19D32.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/zbj2n73j/01-access-for-moving-documents.gif)
+
+## 2. Ein Dokument in einen anderen Ordner kopieren
+
+Um dieselbe Datei in einem zweiten Ordner zu haben, laden Sie das Dokument herunter und laden die Datei in diesen Ordner hoch. Durch den Upload wird ein neues Dokument mit einer eigenen Revisionshistorie erstellt, die mit diesem Upload beginnt.
+
+Es ist empfehlenswert, mit einem einzigen Dokument zu arbeiten. Zwei Kopien sind zwei separate Dokumente, die jeweils ihre eigene neueste Revision haben. Eine neue Revision, die in eine Kopie hochgeladen wird, betrifft nur diese Kopie, sodass die andere auf der älteren Version bleibt. Damit das Dokument überall dort verfügbar ist, wo es benötigt wird, [verlinken Sie es stattdessen mit den anderen Dokumenten oder Ordnern](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls). Jeder Link verweist auf dasselbe Dokument und dessen neueste Revision.
 
 # Ein Markup speichern
 
@@ -8398,18 +8410,6 @@ Sie können den/die Kommentar(e) eines Themas bearbeiten, zu dem Sie bereits ein
 5\. Sie können auch die Historie der Änderungen anzeigen, indem Sie auf das Hamburger-Menü und dann auf: "**Änderungen anzeigen**" klicken
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/pwjqg6c5/03-intro.png)
-
-# Eine Ordnerstruktur herunterladen
-
-Sie können Ordner und deren Inhalt auf der Seite "Dokumente" herunterladen.
-
-Gehen Sie zu Dokumente und verwenden Sie die Kontrollkästchen auf der linken Seite, um auszuwählen, welche Ordner heruntergeladen werden sollen.
-
-Wenn ein Ordner aktiviert ist, wird ein neues Fenster auf der rechten Seite der Seite angezeigt. Drücken Sie "Herunterladen".
-
-Eine gezippte Datei der Ordnerstruktur und Dateien wird heruntergeladen.
-
-![Snag_27e0945c.png](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
 
 # Einfachste Namenskonvention
 
@@ -10818,6 +10818,10 @@ In der Schrittübersicht wird der Verlauf der Validierungseinsendungen für Mitg
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Verknüpfte Dokumente, Ordner und URLs
+
+Dokumente, Ordner und URLs, die mit dem gerade geprüften Dokument verknüpft sind, werden im rechten Menü in einem Menü mit der Bezeichnung „Verknüpfte Dokumente“ angezeigt. Das Menü ist eingeklappt. Klicken Sie darauf, um es zu erweitern und zu sehen, was verknüpft ist, oder um neue Dokumente, Ordner und URLs zu verknüpfen. Links können hinzugefügt werden, während das Dokument Teil einer Freigabe ist. Ein Link verweist auf das Dokument selbst und nicht auf die Revision in dieser Freigabe, daher wird er in jeder Freigabe angezeigt, an der das Dokument beteiligt ist. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 2. Registerkarte "Markierungen"
 
 In der Registerkarte "Markierungen" wird eine Übersicht der Markierungen angezeigt, die von jedem der Teams eingereicht wurden. So kann die Registerkarte "Markierungen" in einer Dateiüberprüfung einer Genehmigungsanfrage aussehen:
@@ -11503,6 +11507,68 @@ Und Ihre PDF-Überlagerung wird sichtbar.
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/hn8gfwtp/21-how-to-use-it.png)
 
 Der Geschosskonfigurator zeigt immer die neueste Version der ausgerichteten Zeichnung(en)
+
+# Herunterladen von Dokumenten und Ordnern
+
+> Exportieren Sie Dokumente und Ordner aus Catenda. Ein Download enthält die neueste Revision jedes Dokuments, entweder als Datei selbst oder in einer Zip-Datei, die die Ordnerstruktur beibehält.
+
+Die **Download**-Aktion ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#download) auf der Seite Dokumente. Sie lädt die neueste Revision jedes ausgewählten Dokuments herunter, entweder als Datei selbst oder in einer Zip-Datei. Eine Zip-Datei behält die Ordnerstruktur bei, wobei jeder Unterordner und jedes Dokument an seinem Platz bleibt.
+
+1. Öffnen Sie **Dokumente**.
+1. Wählen Sie die herunterzuladenden Zeilen mit den Kontrollkästchen links in der Tabelle aus. Weitere Informationen zu [Auswählen von Zeilen](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda#selected-item-actions).
+1. Klicken Sie auf das Download-Symbol über der Tabelle oder auf **Download** im Aktionsmenü.
+
+_Erforderliche Berechtigung:_ Lesezugriff auf die ausgewählten Dokumente und Ordner
+
+![Dokumente geöffnet, ein Ordner mit ausgewähltem Kontrollkästchen und Download im Aktionsmenü über der Tabelle](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/01-intro.png)
+
+Der Inhalt des Downloads hängt von der Auswahl ab.
+
+**Ein einzelnes Dokument** Die Datei seiner neuesten Revision, ohne Zip-Datei.
+
+**Mehr als ein Dokument** Eine Zip-Datei mit der neuesten Revision jedes Dokuments.
+
+**Ein oder mehrere Ordner** Eine Zip-Datei mit den Ordnern und allen ihren Unterordnern, die die neueste Revision jedes Dokuments enthält.
+
+## 1. **Dateinamen im Download**
+
+Eine heruntergeladene Datei behält ihren Revisionsnamen, das ist die Standardeinstellung. Sie erhält stattdessen den Namen des Dokuments in Catenda, wenn die Organisation, der das Projekt gehört, dies in der [Option für den Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#document-download-title-option) ausgewählt hat.
+
+## 2. **Download vorbereiten**
+
+Catenda bereitet eine Zip-Datei vor, bevor der Download beginnt. Ein Dialog unten links auf der Seite zeigt den Fortschritt an.
+
+![Der Dialog „Download vorbereiten“, während Catenda die Dateien sucht](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/02-preparing-the-download.png)
+
+Während der Download vorbereitet wird, können Sie problemlos zu einer anderen Seite in Catenda wechseln. Sie können sogar den Computer ausschalten und später zurückkehren. Gleichzeitig gestartete Downloads werden demselben Dialog hinzugefügt.
+
+### 2.1 **Zippen der Dateien**
+
+Sobald alle Dateien gefunden sind, zeigt der Dialog an, wie viele Dateien der Download enthält. Entwurfs- und zurückgezogene Revisionen werden bei dieser Anzahl nicht berücksichtigt. Anschließend fasst Catenda die Dateien in einer Zip-Datei zusammen.
+
+![Der Dialog „Download vorbereiten“, während die Dateien gezippt werden](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/03-zipping-files.png)
+
+### 2.2 **Zum Download verfügbar**
+
+Wenn die Zip-Datei bereit ist, öffnet sich der Speicherdialog des Computers, um sie zu speichern.
+
+![Der Dialog „Download vorbereiten“, nachdem die Dateien gezippt wurden](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/04-ready-for-download.png)
+
+Catenda sendet außerdem eine Benachrichtigung, sobald die Zip-Datei bereit ist. Klicken Sie in der Benachrichtigung auf **Zum Download klicken**, um die Zip-Datei zu einem späteren Zeitpunkt herunterzuladen.
+
+![Die Benachrichtigung, dass der Zip-Download bereit ist, mit der Schaltfläche Zum Download klicken](https://raw.githubusercontent.com/catenda/help-center/main/images/zsgb2cbh/05-ready-for-download.png)
+
+## 3. **Kopieren eines Ordners mit seinen Unterordnern**
+
+Um dieselbe Ordnerstruktur in einem anderen Ordner oder einem anderen Projekt zu haben, laden Sie zuerst den Ordner herunter. Öffnen Sie dann das Ziel und laden Sie dort die Zip-Datei mit [Upload zip](https://support.catenda.com/de/articles/7945410-zip-datei-dateistruktur-hochladen#copying-a-folder-structure) hoch. Catenda erstellt die Ordner, Unterordner und Dokumente an der neuen Stelle erneut.
+
+## 4. **Ändern der Dateinamen**
+
+Die Option für den Dokument-Download-Titel ist eine der Standardeinstellungen für neue Projekte in den [Organisationsoptionen](https://support.catenda.com/de/articles/8224886-organisationsoptionen#document-download-title-option). Der Catenda-Support legt sie auf Anfrage der Organisation fest, der das Projekt gehört. Die Kontaktperson der Organisation bei Catenda entscheidet über diese Anfrage für die gesamte Organisation.
+
+Ein Projektmitglied, das eine andere Einstellung wünscht, auch ein von einer anderen Organisation eingeladenes Mitglied, wendet sich an einen Projektadministrator. Der Projektadministrator leitet den Wunsch an die Kontaktperson der Organisation bei Catenda weiter.
+
+Der Catenda-Support ändert die Option in der Regel für jedes Projekt der Organisation, sowohl für bestehende als auch für neue Projekte. So werden Downloads in allen gleich benannt. Eine Änderung kann auch nur für bestehende Projekte oder nur für danach erstellte Projekte gelten.
 
 # IFC Export Archicad-Handbuch
 
@@ -12595,6 +12661,8 @@ Sie finden die Links-Bibliothek als zweite Bibliothek auf der [Bibliotheken-Seit
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
 
+URLs in der Links-Bibliothek können auch über das rechte Menü auf der Seite Dokumente mit Dokumenten und Ordnern verknüpft werden. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 1. **Obere Schaltflächen**
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/02-top-buttons.png)
@@ -12623,7 +12691,7 @@ Klicken Sie auf die Filterschaltfläche, um die verschiedenen möglichen Filter 
 
 _Kontrollkästchen_ - Ermöglicht es Ihnen, den Link auszuwählen, was dazu führt, dass das rechte Informationsfeld angezeigt wird. _Name_ - Der Name des Links _URL_ - Bietet Ihnen eine Schaltfläche zum Anklicken, um zur URL des Links zu gelangen
 
-**Links** Wenn Objekte mit diesem Link verknüpft wurden, sehen Sie hier die Anzahl der Objekte, die mit diesem Link verknüpft sind. Wenn Sie auf diese Anzahl klicken, können Sie: Die verknüpften Objekte im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) auswählen Die verknüpften Objekte im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) isolieren Die verknüpften Objekte als [Abfrage](https://support.catenda.com/de/articles/4854514-abfragen) im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) laden
+**Links** Wenn Objekte mit diesem Link verknüpft wurden, sehen Sie hier die Anzahl der mit diesem Link verknüpften Objekte. Wenn Sie auf diese Zahl klicken, können Sie: Die verknüpften Objekte im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) auswählen. Die verknüpften Objekte im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) isolieren. Die verknüpften Objekte als [Abfrage](https://support.catenda.com/de/articles/4854514-abfragen) im [3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) laden
 
 # Listenansicht in einem Themen-Board
 
@@ -12888,7 +12956,7 @@ Wenn Sie mehrere Dokumente auswählen, können Sie Ihre Auswahl direkt überprü
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Die Einzelauswahl öffnet eine Übersicht im rechten Menü. Es ist dasselbe Menü, das sich in der Dokumentenüberprüfung im 2D-Viewer öffnet, zeigt aber die Dokumentvisualisierung nicht an. Es ermöglicht Prüfern, das Dokument genehmigen/ablehnen oder einreichen zu können, ohne es zu öffnen.
+Bei der Einzelauswahl wird ein Überblick im rechten Menü geöffnet. Es ist dasselbe Menü, das bei der Dokumentprüfung im 2D-Viewer angezeigt wird, jedoch ohne die Darstellung des Dokuments. Prüfer können das Dokument genehmigen, ablehnen oder einreichen, ohne es zu öffnen. Das Verknüpfen von Dokumenten, Ordnern und URLs mit einem Dokument erfolgt im rechten Menü der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu).
 
 ### Schrittsübersicht
 
@@ -14112,6 +14180,8 @@ Dies sind die verschiedenen Operationen, die je nach Zugriffsstufen an einem Ord
 
 **Ordner teilen** Mitglieder mit Lesezugriff können Links zu Ordnern mit Sharelink oder durch Verlinkung der URL teilen. Der Sharelink-Empfänger kann unterschiedliche Zugriffe haben und sieht möglicherweise nicht die gleichen Inhalte des Ordners. Ein öffentlicher Link zu einer Sammlung kann mit den Inhalten des Ordners erstellt werden, sodass jeder den Inhalt der Sammlung unabhängig von den Zugriffseinstellungen herunterladen kann.
 
+**Verwandte Dokumente anzeigen** Mitglieder mit Lesezugriff auf einen Ordner können diesen öffnen und die verknüpften Dokumente, Ordner und URLs im Menü „Verwandte Dokumente“ im rechten Menü einsehen.
+
 ### 1.2 **1.2 Erforderlicher Zugriff: Schreiben**
 
 **Standardverhalten** Alle Mitglieder haben standardmäßig mindestens Schreibzugriff.
@@ -14121,6 +14191,8 @@ Dies sind die verschiedenen Operationen, die je nach Zugriffsstufen an einem Ord
 **Ordner im Ordner hinzufügen** Mitglieder mit Schreibzugriff auf einen Ordner können neue Ordner in diesem Ordner erstellen.
 
 **Ordner umbenennen** Mitglieder mit Schreibzugriff auf einen Ordner können den Ordner umbenennen.
+
+**Dokumente, Ordner und URLs verknüpfen/Verknüpfung aufheben** Mitglieder mit mindestens Schreibzugriff auf einen Ordner können Dokumente, Ordner und URLs mit diesem verknüpfen und die Verknüpfung wieder aufheben.
 
 ### 1.3 **1.3 Erforderlicher Zugriff: Vollständiger Zugriff**
 
@@ -14146,11 +14218,15 @@ Dies sind die verschiedenen Operationen, die je nach Zugriffsstufen an einem Dok
 
 **Dokument teilen** Dokumente können mit Sharelink oder durch Verlinkung der URL geteilt werden. Der Sharelink-Empfänger kann unterschiedliche Zugriffe haben und sieht möglicherweise nicht die gleichen Dokumentversionen. Ein öffentlicher Link zu einer Sammlung kann mit einer bestimmten Dokumentversion erstellt werden, sodass jeder den Inhalt der Sammlung unabhängig von den Zugriffseinstellungen herunterladen kann.
 
+**Verwandte Dokumente anzeigen** Mitglieder mit Lesezugriff auf ein Dokument können es öffnen und dessen verknüpfte Dokumente, Ordner und URLs im Menü „Verwandte Dokumente“ im rechten Menü einsehen.
+
 ### 2.2 **2.2 Erforderlicher Zugriff: Schreiben**
 
 **Standardverhalten** Alle Mitglieder haben standardmäßig mindestens Schreibzugriff.
 
 **Objekte verknüpfen/entfernen** Mitglieder mit mindestens Schreibzugriff können Objekte mit einem Dokument verknüpfen und entfernen.
+
+**Dokumente, Ordner und URLs verknüpfen/Verknüpfung aufheben** Mitglieder mit mindestens Schreibzugriff können Dokumente, Ordner und URLs mit einem Dokument verknüpfen und die Verknüpfung wieder aufheben.
 
 **Etiketten bearbeiten** Mitglieder mit mindestens Schreibzugriff können Etiketten von einem Dokument hinzufügen und entfernen.
 
@@ -14817,7 +14893,7 @@ Nachdem Sie ein oder mehrere Dokument(e) ausgewählt haben, wird das Infosymbol 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/01-intro.png)
 
-Dieses erweiterte Menü kann je nach Ihrer Auswahl unterschiedlich aussehen [_Ein Ordner_ ](#h_cad792004b) _- [Ein Dokument](#h_2fac53531d) - [Mehrere Ordner und/oder Dokumente](#h_58d67056f7)_
+Dieses erweiterte Panel kann je nach Auswahl anders aussehen.
 
 ## 1. Ein Ordner
 
@@ -14835,11 +14911,15 @@ _Erforderlicher Zugriff:_ Schreibzugriff auf den Ordner.
 
 ### 1.2 **Zugangskontrolle**
 
-Weitere Informationen zur Zugangskontrolle im Bereich Dokumente finden Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle).
+Weitere Informationen zur Zugriffskontrolle im Bereich Dokumente finden Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle).
 
 ### 1.3 **Sammlungen**
 
 Wenn Ihr Dokument Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) ist, werden diese hier aufgelistet.
+
+### 1.4 **Verwandte Dokumente, Ordner und URLs**
+
+Dokumente, Ordner und URLs, die mit dem Ordner verknüpft sind, werden in einem Menü mit der Bezeichnung Verwandte Dokumente angezeigt. Das Menü ist eingeklappt. Klicken Sie darauf, um es zu erweitern und zu sehen, was verknüpft ist, oder um neue Dokumente, Ordner und URLs zu verknüpfen. Sie können Dokumente und Ordner von der Seite Dokumente sowie aus den Bibliotheken Dropbox und SharePoint verknüpfen und URLs aus der Bibliothek Links. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
 
 ## 2. **Ein Dokument**
 
@@ -14847,7 +14927,7 @@ So könnte das rechte Menü aussehen, wenn ein Dokument ausgewählt ist:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-Wenn Sie ein Dokument ausgewählt haben, werden Informationen zur neuesten öffentlichen Version in diesem Dokument angezeigt. Siehe [hier](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen), welche Informationen verfügbar sind.
+Wenn Sie ein Dokument ausgewählt haben, werden Informationen zur neuesten öffentlichen Revision dieses Dokuments angezeigt. Welche Informationen verfügbar sind, finden Sie [hier](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen). Dazu gehören die [Dokumente, Ordner und URLs, die mit dem Dokument verknüpft sind](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen#related-documents-folders-and-urls). Wenn das Dokument Teil einer Genehmigungsanfrage ist, werden die damit verknüpften Elemente auch in der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu) dieser Genehmigung im selben Menü „Verwandte Dokumente“ angezeigt. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
 
 ## 3. **Mehrere Ordner (und/oder Dokumente)**
 
@@ -14867,11 +14947,11 @@ Mit diesem Menü können Sie Werte für mehrere Ordner (und/oder Dokumente) glei
 
 ### 3.2 **Zugangskontrolle**
 
-Mit diesem Menü können Sie den Zugriff auf mehrere Ordner (und/oder Dokumente) gleichzeitig ändern. Weitere Informationen zur Zugangskontrolle im Bereich Dokumente finden Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle).
+Mit diesem Menü können Sie den Zugriff auf Ordner(s) und/oder Dokument(e) gleichzeitig ändern. Weitere Informationen zur Zugriffskontrolle im Bereich Dokumente finden Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle).
 
 ### 3.3 **Sammlungen**
 
-Wenn Ihr Ordner (und/oder Dokument) Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) ist, werden diese hier aufgelistet.
+Wenn Ihre Ordner(s) und/oder Dokument(e) Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) sind, werden diese hier aufgelistet.
 
 ### 3.4 **Verknüpfte Objekte**
 
@@ -15257,7 +15337,7 @@ So können die Felder aussehen, die für das gesamte Dokument ausgefüllt werden
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/06-filling-out-fields.png)
 
-**Etiketten** Hier können vorhandene oder neue [Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite) hinzugefügt werden. Sie können auch alle Etiketten entfernen, die auf den Ordner oder das Dokument angewendet wurden. Es kann sinnvoll sein, Ordner statt einzelne Dateien mit Etiketten zu versehen, um später spezifische Informationen leichter zu finden. Wenn mehrere Dokumente und Ordner ausgewählt sind, können Sie Etiketten auf alle gleichzeitig anwenden.
+**Etiketten** Hier können vorhandene oder neue [Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite) hinzugefügt werden. Sie können auch alle Etiketten entfernen, die dem Ordner oder Dokument zugewiesen wurden. Es kann hilfreich sein, Ordner statt jeder einzelnen Datei zu kennzeichnen, um bestimmte Informationen bei späteren Suchen leichter zu finden. Wenn mehrere Dokumente und Ordner ausgewählt sind, können Sie ihnen allen gleichzeitig Etiketten zuweisen.
 
 **Metadaten durch benutzerdefinierte Felder** Metadatenfelder können für Dokumente angezeigt werden, die in einem Ordner erstellt werden, für den eine Ordnerkonfiguration durch die Ordnerkonfiguration in den Dokumenteinstellungen konfiguriert ist. Die Felder können einen Standardwert haben oder leer sein. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument, um Felder für das Dokument zu ändern.
 
@@ -15271,15 +15351,15 @@ So können die Revisionsaktionen aussehen:
 
 ### 3.1 **Vergleichen**
 
-Wenn mehrere PDF-Revisionen in einem Dokument vorhanden sind, wird die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
+Wenn in einem Dokument mehrere PDF-Revisionen vorhanden sind, wird die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
 
 ### 3.2 **Herunterladen**
 
-Klicken Sie auf das Download-Symbol oben rechts im Revisions-Menü oder auf "Herunterladen" im Hamburger-Menü neben dem Download-Symbol, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die [Option zum Herunterladen von Dokumenten](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht anfordern oder ändern. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument
+Klicken Sie auf das Download-Symbol oben rechts im Revisionsmenü oder auf Herunterladen im Hamburger-Menü neben dem Download-Symbol, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument
 
 ### 3.3 **Revision zurückziehen**
 
-Weitere Informationen zum Zurückziehen von Revisionen finden Sie [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Dokument
+Weitere Informationen zum Zurückziehen von Revisionen [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollzugriff auf das Dokument
 
 ## 4. **Revisionsinformationen**
 
@@ -15357,29 +15437,29 @@ Wenn der neue Status-Workflow mit gemeinsam genutzten Revisionen statt Draft-Rev
 
 ### 6.1 **Herunterladen**
 
-Verwenden Sie die Download-Aktion, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die [Option zum Herunterladen von Dokumenten](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das Revisions-Menü unten heruntergeladen werden. In der [Registerkarte "Arbeitsbereich"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte gemeinsame Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. In der [Registerkarte "Veröffentlicht"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und das Kontrollkästchen "Gemeinsame Revisionen anzeigen" aktiviert.
+Verwenden Sie die Aktion „Herunterladen“, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das unten stehende Revisionsmenü heruntergeladen werden. Im [Arbeitsbereich-Tab](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte geteilte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. Im [Veröffentlicht-Tab](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und aktiviertes Kontrollkästchen „Geteilte Revisionen anzeigen“.
 
 ### 6.2 **Veröffentlichen**
 
 Verwenden Sie die Aktion "Veröffentlichen", um die aktuelle gemeinsam genutzte Revision zu veröffentlichen. Erforderlicher Zugriff: Kontrollkästchen "Veröffentlichung möglich" aktiviert
 
-Weitere Informationen zum Zurückziehen von Revisionen finden Sie [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Dokument
+Weitere Informationen zum Zurückziehen von Revisionen [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen). _Erforderlicher Zugriff:_ Vollzugriff auf das Dokument
 
 ### 6.3 **Vergleichen**
 
-Wenn mehrere PDF-Revisionen in einem Dokument vorhanden sind, unabhängig von ihrem Revisionstyp, wird die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
+Wenn in einem Dokument mehrere PDF-Revisionen vorhanden sind, wird unabhängig von ihrem Revisionstyp die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
 
 ## 7. **Namenskonvention im rechten Menü**
 
-Dokumente, die in einen Ordner hochgeladen werden, für den eine Namenskonvention in der [Ordnerkonfiguration](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_6672c14d90) in [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) konfiguriert ist, zeigen die Vorschau der Namenskonvention an.
+Dokumente, die in einen Ordner hochgeladen werden, für den in der [Ordnerkonfiguration](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_6672c14d90) unter [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) eine Benennungskonvention konfiguriert ist, zeigen die Vorschau der Benennungskonvention an.
 
 ### 7.1 **Vorschau der Namenskonvention**
 
-So kann die Vorschau der Namenskonvention aussehen, wenn Sie mit der Maus über einen Text [Block](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) fahren:
+So kann die Vorschau der Benennungskonvention aussehen, wenn Sie mit dem Mauszeiger über einen [Textblock](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) fahren:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/14-naming-convention-preview.png)
 
-So kann die Vorschau der Namenskonvention aussehen, wenn Sie mit der Maus über einen benutzerdefinierten Feld [Block](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) fahren:
+So kann die Vorschau der Benennungskonvention aussehen, wenn Sie mit dem Mauszeiger über einen [Block](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) mit einem benutzerdefinierten Feld fahren:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/15-naming-convention-preview.png)
 
@@ -15399,13 +15479,13 @@ Basierend auf dem, was im Dokumentnamen erkannt wird, wird ein Feld ausgefüllt.
 
 ## 8. **Status-Workflow**
 
-So können die Revisionsinformationen aussehen, wenn ein Dokument in der Dokumenttabelle ausgewählt wird, nachdem der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) aktiviert wurde.
+So können die Revisionsinformationen aussehen, wenn ein Dokument in der Dokumententabelle ausgewählt wird, nachdem der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) aktiviert wurde.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/18-status-workflow.png)
 
 ### 8.1 **Status veröffentlichter Revisionen**
 
-Der angezeigte Status ist der Status der neuesten veröffentlichten Revision. Klicken Sie auf das Status-Dropdown, um den Status in einen anderen Status in der Liste der veröffentlichten [Statuse](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_e6f3ffdbff) zu ändern, die in [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) konfiguriert sind. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument.
+Angezeigt wird der Status der zuletzt veröffentlichten Revision. Klicken Sie auf das Statusdropdown, um den Status in einen anderen Eintrag aus der Liste der konfigurierten veröffentlichten [Status](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_e6f3ffdbff) zu ändern, die in den [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) festgelegt sind. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument.
 
 ### 8.2 **Status gemeinsam genutzter Revisionen**
 
@@ -15455,17 +15535,21 @@ Es wird ein Hinweis angezeigt, dass es neue Entwürfe gibt. Die übrigen Informa
 
 **Letzte Revision anzeigen** Öffnen Sie die Revisionsvorschau der neuesten veröffentlichten Revision im Dokument, unabhängig davon, ob es neuere Draft-Revisionen gibt oder nicht.
 
-_Neue Genehmigungsanfrage_ [Erstellen Sie eine neue Genehmigungsanfrage](https://support.catenda.com/de/articles/12360159-erstellen-einer-neuen-genehmigungsanfrage-legacy) für diese Draft-Revision.
+_Neue Genehmigungsanfrage_ [Erstellen Sie eine neue Genehmigungsanfrage](https://support.catenda.com/de/articles/12360159-erstellen-einer-neuen-genehmigungsanfrage-legacy) für diese Entwurfsrevision.
 
 **Genehmigungskarte** Wenn ein Entwurf Teil einer Genehmigung ist, wird die Genehmigungskarte für jede Genehmigung, zu der der Entwurf gehört, hier angezeigt:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/26-draft-revision-status-legacy.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um mehr über das auf einer Genehmigungskarte angezeigte Material zu erfahren.
+Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um mehr darüber zu erfahren, was auf einer Genehmigungskarte angezeigt wird.
 
 **Status** Der angezeigte Status ist der Status der aktuellen Draft-Revision. Klicken Sie auf das Status-Dropdown, um den Status in einen anderen Status in der Liste der Draft-Statuse zu ändern, die in den Dokumenteinstellungen konfiguriert sind. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument.
 
-## 9. **Zugangskontrolle**
+## 9. **Verknüpfte Dokumente, Ordner und URLs**
+
+Dokumente, Ordner und URLs, die mit diesem Dokument verknüpft sind, werden in einem Menü mit der Bezeichnung Verknüpfte Dokumente angezeigt. Das Menü ist eingeklappt. Klicken Sie darauf, um es zu erweitern und zu sehen, was verknüpft ist, oder um neue Dokumente, Ordner und URLs zu verknüpfen. Eine Verknüpfung gehört zum Dokument, nicht zur gerade betrachteten Revision. Sie funktioniert genau so, wie wenn Sie das Dokument auf der Dokumentenseite auswählen und dort verknüpfen, und die Verknüpfung wird bei jeder Revision des Dokuments angezeigt. Wenn das Dokument Teil einer Genehmigungsanfrage ist, werden die damit verknüpften Elemente auch in der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu) dieser Genehmigung im selben Menü Verknüpfte Dokumente angezeigt. Dokumente und Ordner können über die Dokumentenseite sowie die Bibliotheken Dropbox und SharePoint verknüpft werden, URLs über die Bibliothek Links. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
+## 10. **Zugangskontrolle**
 
 So kann das Zugriffskontrollmenü aussehen:
 
@@ -15481,15 +15565,15 @@ Darüber hinaus werden alle Mitglieder, die einen anderen Zugriff als den Zugrif
 
 Auf der rechten Seite wird ihr aktueller Zugriff auf das Dokument angezeigt. Dieser Zugriff ist entweder der höchste Zugriff, den sie durch eines ihrer Teams erhalten haben, oder ein spezifischer Zugriff, der ihrem Konto gewährt wird.
 
-### 9.1 **Zugriff bearbeiten**
+### 10.1 **Zugriff bearbeiten**
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle), um mehr über die Zugriffskontrolle im Bereich "Dokumente" zu erfahren.
+Klicken Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle), um mehr über die Zugriffskontrolle im Bereich Dokumente zu erfahren.
 
-## 10. **Genehmigungen**
+## 11. **Genehmigungen**
 
-Das Menü "Genehmigungen" ist für Projekte sichtbar, für die der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) in [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) aktiviert ist.
+Das Genehmigungsmenü ist für Projekte sichtbar, in denen der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) in den [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) aktiviert ist.
 
-### 10.1 **Keine offenen Genehmigungsanfragen**
+### 11.1 **Keine offenen Genehmigungsanfragen**
 
 So kann das Genehmigungsmenü für eine veröffentlichte Revision aussehen, für die entweder keine Genehmigungsanfragen gestellt wurden oder alle Genehmigungsanfragen geschlossen wurden:
 
@@ -15497,7 +15581,7 @@ So kann das Genehmigungsmenü für eine veröffentlichte Revision aussehen, für
 
 Laden Sie eine gemeinsam genutzte Revision hoch, um mit Genehmigungsanfragen zu beginnen.
 
-### 10.2 **Gemeinsam genutzte Revisionen**
+### 11.2 **Gemeinsam genutzte Revisionen**
 
 Das Genehmigungsmenü ist für alle neuen Projekte sichtbar, die mit dem neuen Status-Workflow beginnen möchten, da gemeinsam genutzte Statuse standardmäßig aktiviert sind. Wenn keine Genehmigungsworkflows gestartet wurden und gemeinsam genutzte Statuse in Dokumenteinstellungen deaktiviert sind, wird das Genehmigungsmenü ausgeblendet.
 
@@ -15537,7 +15621,7 @@ Mit dem neuen Validierungsworkflow werden auch geschlossene Genehmigungsanfragen
 
 _Erforderlicher Zugriff:_ Kontrollkästchen zum Veröffentlichen des Dokuments aktiviert.
 
-### 10.3 **Neue Draft-Revision, aber noch keine Genehmigungsanfrage - Legacy**
+### 11.3 **Neue Draft-Revision, aber noch keine Genehmigungsanfrage - Legacy**
 
 Beachten Sie, dass es nur möglich ist, Draft-Revisionen hochzuladen und dadurch Genehmigungen zu erstellen, wenn nicht alle Draft-Statuse in Dokumenteinstellungen archiviert sind. So kann das Genehmigungsmenü für Dokumente aussehen, für die die neueste Revision eine Draft-Revision ist und entweder keine Genehmigungsanfragen gestellt wurden oder alle Genehmigungsanfragen geschlossen wurden:
 
@@ -15545,7 +15629,7 @@ Beachten Sie, dass es nur möglich ist, Draft-Revisionen hochzuladen und dadurch
 
 **Neue Genehmigungsanfrage** Klicken Sie [hier](https://support.catenda.com/de/articles/12360159-erstellen-einer-neuen-genehmigungsanfrage-legacy), um mehr über das Erstellen einer neuen Genehmigungsanfrage zu erfahren
 
-### 10.4 **Übersicht der Genehmigungsanfrage - Legacy**
+### 11.4 **Übersicht der Genehmigungsanfrage - Legacy**
 
 Im Genehmigungsmenü kann eine Übersicht über die Anfragen angezeigt werden, die noch nicht validiert wurden. So kann eine offene Genehmigungsanfrage aussehen, wenn eine der Revisionen im Dokument Teil einer Genehmigungsanfrage ist und die neueste Revision noch validiert wird:
 
@@ -15561,13 +15645,13 @@ Wenn die Revision als Ergebnis einer Genehmigung veröffentlicht wurde, wird die
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/35-approval-request-overview-legacy.png)
 
-Unabhängig davon, ob die neueste Revision veröffentlicht wird oder nicht, wird eine Karte für jede Dokumentrevision angezeigt, die Teil einer noch offenen Genehmigungsanfrage ist. Auf diese Weise können die nicht geschlossenen Genehmigungen überprüft werden. Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um zu sehen, was auf einer Genehmigungskarte beschrieben ist.
+Unabhängig davon, ob die neueste Revision veröffentlicht ist oder nicht, wird für jede Dokumentrevision, die Teil einer noch offenen Genehmigungsanfrage ist, eine Karte angezeigt. So können noch nicht abgeschlossene Genehmigungen überprüft werden. Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um zu sehen, was auf einer Genehmigungskarte beschrieben wird.
 
-### 10.5 **Alle Draft-Statuse archivieren - Legacy**
+### 11.5 **Alle Draft-Statuse archivieren - Legacy**
 
 Wenn alle Draft-Statuse archiviert wurden, bleibt das Genehmigungsmenü weiterhin sichtbar. Es ist dann immer noch möglich, neue Genehmigungsanfragen für Entwürfe einzureichen, die vor der Archivierung der Draft-Statuse hochgeladen wurden. Draft-Revisionen, die im Projekt verbleiben, können immer noch durch eine Genehmigungsanfrage veröffentlicht werden, aber es können keine neuen Draft-Revisionen zum Genehmigen hochgeladen werden. Selbst nach Abschluss aller Genehmigungen bleibt dieses Menü solange sichtbar, wie der Status-Workflow aktiviert ist.
 
-## 11. **Revisionen**
+## 12. **Revisionen**
 
 Hier sehen Sie die verschiedenen Revisionen im Dokument. Das Revisionsmenü kann etwa so aussehen:
 
@@ -15579,21 +15663,21 @@ Mit der Download-Schaltfläche auf der rechten Seite können Sie jede Revision h
 
 **Dokument neu erstellen** Um die Revision vollständig zu entfernen, laden Sie jede Revision herunter. Erstellen Sie als Nächstes ein neues Dokument und laden Sie jede Revision der Reihe nach hoch. Wechseln Sie zu jedem der verknüpften Themen im alten Dokument und verknüpfen Sie das neue Dokument. Wählen Sie die 3D-Objekte aus, die mit dem alten Dokument verknüpft sind, und verknüpfen Sie sie mit dem neuen Dokument. Löschen Sie abschließend das alte Dokument. Alle Verbindungen, die das Dokument möglicherweise zu Beispiel-Markups hatte, gehen verloren, ebenso wie die Informationen darüber, wer die Datei hochgeladen hat und wann sie hochgeladen wurde.
 
-## 12. **Historie**
+## 13. **Historie**
 
 Hier können Sie die Historie des Dokuments einsehen
 
-## 13. **Sammlungen**
+## 14. **Sammlungen**
 
-Wenn Ihr Dokument Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) ist, werden diese hier aufgelistet.
+Falls Ihr Dokument Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) ist, werden diese hier aufgelistet.
 
-## 14. **Verknüpfte Objekte**
+## 15. **Verknüpfte Objekte**
 
 Hier können Sie sehen, welche Objekte mit dem Dokument verknüpft sind
 
-## 15. **Themen**
+## 16. **Themen**
 
-Für jedes Thema, dem das Dokument zugeordnet wurde, wird hier eine Themenkarte angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr über das auf einer Themenkarte angezeigte Material zu erfahren.
+Hier wird für jedes Thema, mit dem das Dokument verknüpft wurde, eine Themenkarte angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr darüber zu erfahren, was auf einer Themenkarte angezeigt wird.
 
 # Rechtes Menü in einem Thema
 
@@ -15635,6 +15719,8 @@ Klicken Sie auf Verknüpfung aufheben neben dem Dokument, Ordner oder Link, um d
 
 Für die Bibliotheken Dokumente, SharePoint und Dropbox können Ordner und Dokumente verknüpft werden. Klicken Sie auf den Namen eines Ordners, um die Dokumenttabelle dieses Ordners in der Bibliotheksstruktur zu öffnen. Klicken Sie auf das Symbol eines Dokuments, um eine Vorschau dieses Dokuments in einem Vorschaudialogfeld oben im Thema anzuzeigen, ohne zur Dokumentseite dieses Dokuments gehen zu müssen. Klicken Sie auf den Namen eines Dokuments, um die Dokumentvorschauseite der neuesten veröffentlichten Revision des Dokuments zu öffnen.
 
+Dokumente und Ordner können auch über das rechte Menü auf der Dokumentenseite mit anderen Dokumenten, Ordnern und URLs verknüpft werden. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 > **Hinweis:** Die einzige Möglichkeit, anzugeben, welche Revision angezeigt werden soll, besteht darin, eine Markierung auf dieser Revision zu erstellen und sie in den Kommentar des Themas zu speichern. Wenn eine Markierung aus einem Thema abgespielt wird, wird die Revision, auf der sich diese Markierung befindet, geladen, anstatt die neueste veröffentlichte Revision zu laden.
 
 Wenn der Browser vollständig vergrößert wird, können die meisten Informationen über Bibliothekselemente in diesem Menü angezeigt werden.
@@ -15651,7 +15737,7 @@ Bei Ordnern werden der Name des Ordners zusammen mit allen dem Ordner zugewiesen
 - Größe der neuesten Revision
 - Ersteller der neuesten Revision
 - Anzahl der 3D-Objekte, die mit dem zugehörigen Dokument verknüpft sind
-    - Klicken Sie auf die Objektanzahl, um das Menü der 3D-Objektaktionen zu öffnen.
+  - Klicken Sie auf die Objektanzahl, um das Menü der 3D-Objektaktionen zu öffnen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7pvzrk75/07-related-folders-and-documents.png)
 
@@ -17354,7 +17440,7 @@ Durch Klicken auf die Schaltfläche "Neues Element" können Sie eine neue Biblio
 
 ### 1.1 **Dokument-Bibliotheken**
 
-[Dokumente](https://support.catenda.com/de/articles/8204673-dokumentenseite) - Die Dokumentbibliothek im Dokumentbereich [Links-Bibliothek](https://support.catenda.com/de/articles/4670254-links-bibliothek) - Verbinden Sie Links mit Objekten und Problemen _Dropbox_ - Verlinken Sie Dateien von Dropbox zu Objekten im BIM
+[Dokumente](https://support.catenda.com/de/articles/8204673-dokumentenseite) - Die Dokumentenbibliothek im Bereich Dokumente [Links-Bibliothek](https://support.catenda.com/de/articles/4670254-links-bibliothek) - Links mit Objekten, Problemen, Dokumenten und Ordnern verknüpfen _Dropbox_ - Dateien aus Dropbox mit Objekten im BIM sowie mit Dokumenten und Ordnern verknüpfen
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 
@@ -18256,9 +18342,13 @@ Hier können Sie Objekte mit Ihren SharePoint-Dokumenten verknüpfen.
 
 Nach dem Öffnen eines Dokuments können Sie das Menü Themen sehen. Hier können Sie Ihre SharePoint-Dokumente mit Themen verknüpfen.
 
+### 6.3 **Dokumente**
+
+SharePoint-Dokumente und -Ordner können auch mit Dokumenten und Ordnern auf der Seite Dokumente verknüpft werden. Dies erfolgt über das rechte Menü auf der Seite Dokumente. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 7. **Berechtigungen**
 
-Wenn Dokumente aus einer SharePoint-Dokumentbibliothek in Catenda hochgeladen werden, wird die SharePoint-REST-API verwendet (über die [pnpjs](https://pnp.github.io/pnpjs/)-Bibliothek). Da diese Berechtigungen standardmäßig für SPFx-Lösungen gewährt werden, ist keine zusätzliche Genehmigung erforderlich. Die folgenden Berechtigungen werden benötigt, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Der oben genannte Zugriff wird nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt des Benutzers zu genehmigen. Bei [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) wird stattdessen _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ anstelle von _Sites.Read.All_ verwendet.
+Beim Hochladen von Dokumenten aus einer SharePoint-Dokumentbibliothek in Catenda wird die SharePoint-REST-API verwendet (über die Bibliothek [pnpjs](https://pnp.github.io/pnpjs/)). Da diese Berechtigungen standardmäßig für SPFx-Lösungen gewährt werden, ist keine zusätzliche Freigabe erforderlich. Die folgenden Berechtigungen sind erforderlich, damit die App auf das Catenda-Backend zugreifen kann. Es werden nur delegierte Berechtigungen mit folgenden Bereichen verwendet: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ Der oben genannte Zugriff wird nur verwendet, um die Freigabe von Dokumenten für das Catenda-Projekt der Benutzer zu genehmigen. Bei [eingeschränktem SharePoint-Zugriff](#restricted-sharepoint-access) wird stattdessen _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ anstelle von _Sites.Read.All_ verwendet.
 
 Wenn ein Benutzer eine Bibliothek verbindet, fordert Microsoft ihn auf, diese Berechtigungen zu akzeptieren.
 
@@ -18272,7 +18362,7 @@ Sobald ein Administrator die App **Bimsync Sharepoint Library** für die Organis
 
 Eingeschränkter SharePoint-Zugriff ist für Enterprise-Kunden verfügbar. Eine Catenda-Organisation kann beantragen, dass die SharePoint-Bibliotheken in ihren Projekten eingeschränkten Zugriff verwenden. Catenda liest dann nur die SharePoint-Websites, die der Microsoft-365-Administrator des Unternehmens ihr gewährt hat. Ohne diese Option kann Catenda jede Website lesen, die der angemeldete Bibliotheksersteller lesen kann. Eingeschränkter Zugriff eignet sich für eine IT-Abteilung, die Apps nur die Zugriffsrechte gibt, die sie benötigen.
 
-Die Option wird pro Catenda-Organisation für jedes Projekt dieser Organisation festgelegt, als [Organisationsoption](https://support.catenda.com/de/articles/8224886-organisationsoptionen#restricted-sharepoint-access). Ein Unternehmen mit mehreren Catenda-Organisationen legt sie für jede Organisation fest, die Projekte mit SharePoint-Bibliotheken besitzt.
+Die Option wird pro Catenda-Organisation festgelegt, für jedes Projekt, das diese Organisation besitzt, als [Organisationsoption](https://support.catenda.com/de/articles/8224886-organisationsoptionen#restricted-sharepoint-access). Ein Unternehmen mit mehreren Catenda-Organisationen legt sie für jede Organisation fest, die Projekte mit SharePoint-Bibliotheken besitzt.
 
 ### 8.1 **Eine Website freigeben**
 
@@ -18282,7 +18372,7 @@ Bevor eine Website freigegeben werden kann, gewährt der Microsoft 365-Administr
 
 ### 8.2 **Freigabe prüfen**
 
-Die Freigabe der eingeschränkten App wird [auf die gleiche Weise](#permissions) geprüft, auf ihrer eigenen Seite **Berechtigungen**. Die Registerkarte **Administratoreinwilligung** zeigt _Sites.Selected_ anstelle von _Sites.Read.All_.
+Die Genehmigung der eingeschränkten App wird [auf die gleiche Weise](#permissions) auf deren eigener Seite **Berechtigungen** überprüft. Auf der Registerkarte **Administratorzustimmung** wird _Sites.Selected_ anstelle von _Sites.Read.All_ angezeigt.
 
 ![Die Registerkarte Administratoreinwilligung von Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 
@@ -20171,7 +20261,7 @@ Damit das Bild ordnungsgemäß angezeigt wird, muss Catenda auf den bereitgestel
 
 > **Hinweis:** \+ Das Bild kann einer Beschreibung hinzugefügt werden \+ Das Bild kann mit Text gemischt werden, sodass Sie Text sowohl vor als auch nach dem Bild in denselben Kommentaren oder Beschreibungen haben können. \+ Bilder wie diese können mit Tabellen und Listen kombiniert werden. Sie können beispielsweise ein Häkchenbild in der Mitte eines Satzes/einer Tabelle hinzufügen, anstatt das Formatierungskontrollkästchen zu verwenden, das nur am Anfang eines Satzes funktioniert \- Sie können nicht garantieren, dass der Link zum Bild in Zukunft verfügbar bleibt.
 
-_Catenda-Bild-Dokumentenlink abrufen_ Wenn Sie mit der rechten Maustaste auf die [Download-Aktionsschaltfläche nach Auswahl eines Dokuments](https://support.catenda.com/de/articles/4670258-eine-ordnerstruktur-herunterladen) oder mit der rechten Maustaste auf die [Download-Schaltfläche für die neueste Überarbeitung klicken, nachdem Sie ein Dokument geöffnet haben](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen), können Sie den Download-Link des Dokuments kopieren. Wenn Sie diesen Link in Ihrem Thema wie oben verwenden, können Sie Catenda-Dokumente in Themen verwenden.
+_Catenda-Bild-Dokumentenlink abrufen_ Wenn Sie mit der rechten Maustaste auf die [Download-Aktionsschaltfläche nach Auswahl eines Dokuments](https://support.catenda.com/de/articles/4670258-herunterladen-von-dokumenten-und-ordnern) oder mit der rechten Maustaste auf die [Download-Schaltfläche für die neueste Überarbeitung klicken, nachdem Sie ein Dokument geöffnet haben](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen), können Sie den Download-Link des Dokuments kopieren. Wenn Sie diesen Link in Ihrem Thema wie oben verwenden, können Sie Catenda-Dokumente in Themen verwenden.
 
 > **Hinweis:** \+ Wenn Sie einen Link zu einem Catenda-Bilddokument hinzufügen, können Sie Bilder hinzufügen, die nur auf Catenda angezeigt werden und nicht auf anderen Plattformen verfügbar sind, mit denen das Thema möglicherweise ausgetauscht wird. \+ Durch das Hinzufügen von Links zu einem Catenda-Bilddokument können nur Personen mit Zugriff auf das Dokument das Bild sehen. \- Wenn Sie einen Link zu einem Catenda-Bilddokument hinzufügen, ist es auf anderen Plattformen, mit denen das Thema möglicherweise synchronisiert wurde, und für Personen ohne Zugriff auf das Dokument nicht sichtbar.
 
@@ -20635,6 +20725,62 @@ Sie können nur Objekte zu Dokumenten hinzufügen und nicht anders herum, siehe 
 
 Laden Sie ein Modell im 3D-Viewer und wählen Sie ein Objekt. Erstellen Sie eine Auswahl für die Objekte im Auswahlbereich des Informationspanels. Erstellen Sie ein neues Thema Geben Sie dem Thema einen Titel. Verlinken Sie ein Dokument mit dem Thema. Reichen Sie das Thema ein. Wechseln Sie zum Dokument und verlinken Sie die Objekte mit dem Dokument.
 
+# Verknüpfen von Dokumenten, Ordnern und URLs
+
+> Verknüpfen Sie über das rechte Menü auf der Seite „Dokumente“ ein Dokument oder einen Ordner mit anderen Dokumenten, Ordnern und URLs, einschließlich Elementen aus Dropbox, SharePoint und der Bibliothek „Links“.
+
+Wählen Sie auf der Seite „Dokumente“ ein Dokument oder einen Ordner aus und öffnen Sie das [rechte Menü der Seite „Dokumente“](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite). Dort können Sie Dokumente und Ordner von der Seite „Dokumente“, aus den Bibliotheken Dropbox oder SharePoint sowie URLs aus der [Bibliothek „Links“](https://support.catenda.com/de/articles/4670254-links-bibliothek) damit verknüpfen. Beim Prüfen eines Dokuments in einer Freigabe können Sie diese ebenfalls über das [rechte Menü der Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu) mit diesem Dokument verknüpfen.
+
+Personen, die mit einem Dokument oder Ordner arbeiten, finden die zugehörigen Materialien direkt daneben, ohne danach suchen zu müssen.
+
+Einige Beispiele, wofür dies nützlich ist:
+
+- Eine Architekturzeichnung des ersten Obergeschosses, verknüpft mit den Statik-, Installations- und Entwässerungszeichnungen für dasselbe Geschoss.
+- Eine Zeichnung, verknüpft mit den Richtlinien, Anforderungen und Modellen, die sie einhalten muss, auch wenn diese selbst nicht geprüft werden.
+- Ein Ordner mit Zeichnungen, verknüpft mit dem Anforderungsdokument, das für alle gilt.
+
+Das Verknüpfen funktioniert genauso wie das [Verknüpfen von Dokumenten, Ordnern und URLs mit einem Thema](https://support.catenda.com/de/articles/4670250-verknupfung-eines-dokuments-mit-einem-thema).
+
+📽️ **[Tutorial-Video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+
+## 1. **Verknüpfen und Verknüpfung aufheben**
+
+Wählen Sie auf der Seite „Dokumente“ ein Dokument oder einen Ordner aus und öffnen Sie das rechte Menü. Das Verknüpfen funktioniert jeweils nur für ein Dokument oder einen Ordner. Wenn mehrere ausgewählt sind, wird das Menü „Related documents“ im rechten Menü nicht angezeigt. Was damit verknüpft ist, wird in einem Menü mit der Bezeichnung „Related documents“ angezeigt, das auch die verknüpften Ordner und URLs enthält. Das Menü ist standardmäßig eingeklappt. Klicken Sie darauf, um es zu erweitern und zu sehen, was verknüpft ist, oder um neue Dokumente, Ordner und URLs zu verknüpfen. Die Optionen entsprechen denen beim Verknüpfen von Dokumenten, Ordnern und URLs mit einem Thema. Um zu sehen, was mit einem Dokument oder Ordner verknüpft ist, benötigen Sie mindestens Lesezugriff darauf; zum Verknüpfen und Aufheben der Verknüpfung benötigen Sie mindestens Schreibzugriff. Im Hinzufügen-Dialog können Sie ein beliebiges Dokument oder einen beliebigen Ordner auswählen, für den Sie mindestens Lesezugriff haben. Ein Dokument ohne veröffentlichte Revision wird dort nur angezeigt, wenn Sie für dieses Dokument das Kontrollkästchen „View shared revisions“ aktiviert haben. Weitere Informationen finden Sie unter [Vorgänge bei Elementen der Dokumentbibliothek](https://support.catenda.com/de/articles/15647394-operationen-auf-dokumentbibliothekselementen).
+
+### 1.1 **Vorhandenes Dokument, vorhandenen Ordner oder vorhandene URL verknüpfen**
+
+Verknüpfen Sie ein Dokument, einen Ordner oder eine URL, die bereits in Catenda Hub vorhanden ist. Es kann von der Seite „Dokumente“ oder aus den Bibliotheken Dropbox, SharePoint oder „Links“ stammen.
+
+### 1.2 **Neues Dokument hochladen und verknüpfen**
+
+Laden Sie ein neues Dokument aus dem Datei-Explorer auf Ihrem Computer hoch. Es wird in einem Schritt hochgeladen und verknüpft.
+
+### 1.3 **Verknüpfung aufheben**
+
+Heben Sie die Verknüpfung eines Dokuments, Ordners oder einer URL auf, um die Verknüpfung zu entfernen. Das Dokument, der Ordner bzw. die URL selbst wird dabei nicht entfernt.
+
+## 2. **So verhalten sich Links**
+
+### 2.1 **Links gehen in beide Richtungen**
+
+Wenn ein Dokument oder ein Ordner mit einem anderen Dokument oder Ordner verknüpft wird, ist die Verknüpfung von beiden aus sichtbar. Es ist nicht nötig, sie in beide Richtungen zu verknüpfen.
+
+### 2.2 **Links gehören zum Dokument, nicht zur Revision**
+
+Wenn Sie aus dem rechten Menü heraus eine Revision betrachten und verknüpfen, wird die Verknüpfung mit dem Dokument hergestellt, zu dem die Revision gehört. Dies entspricht genau dem Auswählen des Dokuments auf der Seite „Dokumente“ und dem Verknüpfen dort. Dasselbe gilt für ein Dokument, das Sie verknüpfen: Das gesamte Dokument wird verknüpft, nicht eine seiner Revisionen, sodass die Verknüpfung bei jeder Revision angezeigt wird.
+
+### 2.3 **Nur sichtbar, worauf Sie Zugriff haben**
+
+Mitglieder sehen nur verknüpfte Dokumente, Ordner und URLs, auf die sie Zugriff haben. Alles, was verknüpft ist und auf das ein Mitglied keinen Zugriff hat, wird diesem Mitglied nicht angezeigt. Wenn ein Mitglied Zugriff auf ein verknüpftes Dokument oder einen Ordner, aber nicht auf einen übergeordneten Ordner hat, wird dieser Ordner im Pfad mit einem Fragezeichen angezeigt.
+
+### 2.4 **Löschen und Wiederherstellen**
+
+Wenn ein verknüpftes Dokument gelöscht wird, wird es nicht mehr im Menü „Related documents“ angezeigt. Die Verknüpfungen bleiben erhalten, sodass sie beim Wiederherstellen des Dokuments auf beiden Seiten wieder vorhanden sind.
+
+## 3. **Links in Freigaben**
+
+Dokumente, Ordner und URLs können mit einem Dokument verknüpft werden, das bereits Teil einer Freigabe ist. Eine Verknüpfung bezieht sich auf das Dokument selbst, nicht auf eine bestimmte Revision davon in einer Freigabe. Das bedeutet, dass die Verknüpfung in jeder Freigabe angezeigt wird, an der das Dokument beteiligt ist.
+
 # Verknüpfung eines Dokuments mit einem Thema
 
 Es gibt zwei Möglichkeiten, um ein Dokument zu einem Thema hinzuzufügen.
@@ -20646,6 +20792,8 @@ Es gibt zwei Möglichkeiten, um ein Dokument zu einem Thema hinzuzufügen.
 2\. Laden Sie ein neues Dokument aus dem Datei-Explorer von Ihrem Computer hoch
 
 ![71E8048C-9DFD-4DCC-A482-62DC812E7D11.GIF](https://raw.githubusercontent.com/catenda/help-center/main/images/8gk0dtb1/02-intro.gif)
+
+Dokumente, Ordner und URLs können auf die gleiche Weise auch mit Dokumenten und Ordnern verknüpft werden. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
 
 # Verwenden von Themen-Vorlagen beim Speichern von Markup-Themen
 
@@ -20912,13 +21060,19 @@ Projekte, die auf einem Template-Projekt basieren, enthalten die Genehmigungs-Wo
 
 # Zip-Datei / Dateistruktur hochladen
 
-Im Gegensatz zum Hochladen einer regulären Zip-Datei entpackt die Funktion "Zip hochladen" eine Zip-Datei. Auf diese Weise können Sie eine Dateistruktur in die [Seite "Dokumente"](https://support.catenda.com/de/articles/8204673-dokumentenseite) importieren, ohne Ordner manuell erstellen zu müssen.
+> Importieren Sie eine vollständige Ordnerstruktur in einem Schritt, indem Sie eine Zip-Datei hochladen. Eine einmal auf einem Computer vorbereitete oder aus Catenda heruntergeladene Struktur kann in jedem neuen Projekt erneut erstellt werden.
 
-Die Funktion "Zip hochladen" finden Sie im Aktionsmenü rechts neben der grünen Schaltfläche + oben rechts auf der Seite "Dokumente".
+Mit Upload zip wird in einem Schritt eine vollständige Ordnerstruktur aus einer Zip-Datei erstellt. Eine einmal vorbereitete Struktur kann in jedem neuen Projekt oder Ordner erneut erstellt werden. Upload zip befindet sich im Aktionsmenü rechts neben der grünen +-Schaltfläche auf der [Seite „Dokumente“](https://support.catenda.com/de/articles/8204673-dokumentenseite).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/01-intro.png)
 
-## 1. **Zip-Datei auswählen**
+Catenda entpackt die Zip-Datei und erstellt deren Ordner, Unterordner und Dokumente im aktuell geöffneten Ordner.
+
+## 1. **Zip-Datei vorbereiten**
+
+Eine Zip-Datei für Upload zip kann auf einem Computer erstellt werden, indem die Ordner mitsamt allen Unterordnern und Dokumenten gezippt werden. Eine Struktur, die bereits in Catenda eingerichtet ist, kann ebenfalls als Zip-Datei heruntergeladen werden, wie unter [Ordnerstruktur kopieren](#copying-a-folder-structure) beschrieben. Dieselbe Zip-Datei kann beliebig oft hochgeladen werden, sodass jedes neue Projekt mit derselben Ordnerstruktur beginnt.
+
+## 2. **Zip-Datei auswählen**
 
 Nach dem Klicken auf das Menüelement "Zip hochladen" wird das folgende Dialogfeld geöffnet:
 
@@ -20934,15 +21088,15 @@ Nach erfolgreicher Auswahl einer Zip-Datei auf Ihrem lokalen System sollten Sie 
 
 Wenn Sie keinen Ordner im Abschnitt "Dokumente" angegeben haben, wird angezeigt, dass der Inhalt in den Root-Ordner extrahiert wird. Dies bedeutet, dass Sie den Inhalt sehen, sobald Sie die Seite "Dokumente" öffnen. Es ist auch möglich, in Catenda zu einem Ordner zu navigieren und Ihre Zip-Datei dort hochzuladen, wenn die Dateistruktur dort angezeigt werden soll.
 
-## 2. **Hochladen konfigurieren**
+## 3. **Hochladen konfigurieren**
 
 Die Einstellungen können für Elemente mit Namen in der Zip-Datei konfiguriert werden, die bereits an dem Ort vorhanden sind, an dem die Zip-Extraktion versucht, sie im Catenda-Projekt zu platzieren.
 
-### 2.1 **Ordner**
+### 3.1 **Ordner**
 
 Neue Ordner werden nur erstellt, wenn an dem Ort, an den die Zip-Datei einen Ordner extrahiert möchte, noch kein Ordner mit diesem Namen vorhanden ist. Alle Elemente in einem Ordner, für den bereits ein Ordner mit dem gleichen Namen vorhanden ist, werden in den vorhandenen Ordner mit dem gleichen Namen im Catenda-Projekt eingefügt.
 
-### 2.2 **Dokumente**
+### 3.2 **Dokumente**
 
 Verschiedene Verhaltensweisen können dafür konfiguriert werden, wie die Extraktion der Zip-Datei funktioniert, wenn ein Dokument mit dem gleichen Namen wie die Datei in der Zip-Datei bereits am gleichen Ort vorhanden ist, an den die Zip-Datei versucht, es im Catenda-Projekt zu extrahieren.
 
@@ -20952,7 +21106,7 @@ Verschiedene Verhaltensweisen können dafür konfiguriert werden, wie die Extrak
 
 **Überspringen und fortfahren** Wenn ein Dokument mit dem gleichen Namen am gleichen Ort vorhanden ist, an den die Zip-Datei versucht, eine Datei zu extrahieren, wird die Datei übersprungen und es wird keine neue Revision im Dokument erstellt.
 
-### 2.3 **Status anwenden**
+### 3.3 **Status anwenden**
 
 Wenn der Status-Workflow in Ihrem Projekt aktiviert wurde, können Sie konfigurieren, welchen Status neue Dokumente haben werden. Wenn Sie die Option "Neue Revision erstellen" wählen, wird der Status von Dokumenten, die eine neue Revision erhalten, automatisch geändert.
 
@@ -20960,7 +21114,7 @@ Wenn der Status-Workflow in Ihrem Projekt aktiviert wurde, können Sie konfiguri
 
 Es ist nur möglich, zwischen freigegebenen Revisionsstatus zu wählen. Nach dem Hochladen finden Sie die freigegebenen Revisionen auf der Registerkarte "Arbeitsbereich" und können diese später veröffentlicht werden.
 
-## 3. **Hochladen**
+## 4. **Hochladen**
 
 Nach dem Klicken auf "Zip hochladen" wird Ihre Zip-Datei hochgeladen
 
@@ -20970,7 +21124,7 @@ Sie können mit Catenda auf einer anderen Registerkarte arbeiten, während Sie a
 
 **Erforderlicher Zugriff:** Schreibzugriff auf jeden der Orte, an denen Ordner und Dokumente erstellt werden Schreibzugriff auf Dokumentrevisionen, die hinzugefügt werden.
 
-## 4. **Entpacken**
+## 5. **Entpacken**
 
 Nach dem Hochladen Ihrer Zip-Datei beginnt Catenda mit dem Entpacken Ihrer Zip-Datei. Während des Entpackens wird das folgende Menü unten links angezeigt:
 
@@ -20978,7 +21132,7 @@ Nach dem Hochladen Ihrer Zip-Datei beginnt Catenda mit dem Entpacken Ihrer Zip-D
 
 Sie können dieses Menü beim Durchsuchen von Catenda offen lassen oder schließen, wenn Sie möchten. Sie könnten sogar den Browser während des Entpackungsprozesses ganz schließen. Die Zip-Datei wird im Hintergrund weiter entpackt. Wenn Sie Catenda auf einer anderen Registerkarte verwendet haben, während die Zip-Datei entpackt wird, sehen Sie, dass die Ordner, Dokumente und Revisionen an dem Ort, an dem Sie extrahiert haben, durch Aktualisieren der Seite angezeigt werden.
 
-### 4.1 **Extraktion abgeschlossen**
+### 5.1 **Extraktion abgeschlossen**
 
 Wenn das Entpacken der Zip-Datei abgeschlossen ist, wird im Dialogfeld "abgeschlossen" angezeigt.
 
@@ -20986,19 +21140,25 @@ Wenn das Entpacken der Zip-Datei abgeschlossen ist, wird im Dialogfeld "abgeschl
 
 Klicken Sie auf "Details anzeigen", um zu sehen, welche Dateien extrahiert wurden. Sie können diese Details später unter "Meine Zip-Uploads" wie unten erläutert finden. Aktualisieren Sie die Seite, um alle hochgeladenen Dateien zu sehen.
 
-### 4.2 **Benachrichtigung: Zip-Import abgeschlossen**
+### 5.2 **Benachrichtigung: Zip-Import abgeschlossen**
 
 Wenn Sie das Dialogfeld, den Browser geschlossen oder die Seite aktualisiert haben, wird das Dialogfeld nicht mehr angezeigt. Sie erhalten auch eine Benachrichtigung, dass das Entpacken Ihrer Zip-Datei abgeschlossen ist. Auf diese Weise wissen Sie, wann Ihr Zip-Upload abgeschlossen ist, auch wenn Sie das Entpackungsdialogfeld nicht mehr sehen.
 
-## 5. **Das Größenlimit umgehen**
+## 6. **Kopieren einer Ordnerstruktur**
+
+Mit Upload zip können Sie auch eine Ordnerstruktur, die bereits in Catenda vorhanden ist, in einen anderen Ordner oder in ein anderes Projekt kopieren. Laden Sie dazu zunächst [den Ordner herunter](https://support.catenda.com/de/articles/4670258-herunterladen-von-dokumenten-und-ordnern): Er wird als zip-Datei mit allen Unterordnern und Dokumenten bereitgestellt. Öffnen Sie anschließend den Zielordner und laden Sie diese zip-Datei mit Upload zip hoch. Catenda erstellt die Ordner und Dokumente am neuen Speicherort erneut. Falls dort bereits ein Ordner oder Dokument mit demselben Namen vorhanden ist, entscheidet die [Upload-Konfiguration](#upload-configuration), was passiert.
+
+Jedes kopierte Dokument startet am neuen Speicherort eine eigene Revisionshistorie.
+
+## 7. **Das Größenlimit umgehen**
 
 Mit dem Hochladen einer ZIP-Datei können Sie Dateien hochladen, die größer als 7 GB sind, da die ZIP-Datei die Datei komprimiert.
 
-## 6. **Meine Zip-Uploads**
+## 8. **Meine Zip-Uploads**
 
 Die Option unter dem Zip-Upload im Aktionsmenü zeigt Ihnen einen Überblick über Ihre vorherigen Zip-Uploads. So können Zip-Importe mit den verschiedenen möglichen Status aussehen:
 
-### 6.1 **Entpacken**
+### 8.1 **Entpacken**
 
 Während die Zip-Datei entpackt wird, erscheinen die extrahierten Dateien als Zeilen in der Dokumenttabelle.
 
@@ -21008,7 +21168,7 @@ Während die Zip-Datei entpackt wird, erscheinen die extrahierten Dateien als Ze
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/11-extracting.png)
 
-### 6.2 **Zip-Importseite**
+### 8.2 **Zip-Importseite**
 
 Klicken Sie auf einen Zip-Import, um weitere Informationen zum Importprozess anzuzeigen. Dies ist ein Beispiel für die Zip-Importseite eines abgeschlossenen Zip-Imports:
 
@@ -21018,9 +21178,9 @@ Dies ist ein Beispiel für das rechte Menü der Zip-Importseite eines abgeschlos
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/q3fxr4yj/13-zip-import-page.png)
 
-## 7. **Desktop Connector**
+## 9. **Desktop Connector**
 
-Mit dem [Catenda Desktop Connector](https://support.catenda.com/de/articles/8358861-catenda-desktop-connector) können Sie die neuesten Versionen von Dokumenten automatisch und in regelmäßigen Abständen von Ihrem lokalen System in Catenda Hub hochladen. Der Desktop Connector ist sowohl schneller als der reguläre Upload-Vorgang als auch weniger anfällig für Fehler, da er Dokumente einzeln hochlädt, anstatt sie in einem großen Drag-and-Drop- oder Zip-Upload-Stapel zu übertragen.
+Mit dem [Catenda Desktop Connector](https://support.catenda.com/de/articles/8358861-catenda-desktop-connector) können Sie die neuesten Versionen von Dokumenten aus Ihrem lokalen System automatisch und regelmäßig in Catenda Hub hochladen. Der Desktop Connector ist dabei schneller als der reguläre Upload-Prozess und minimiert das Fehlerrisiko, da Dokumente Datei für Datei statt in einem großen Drag-and-Drop- oder Zip-Upload-Stapel hochgeladen werden.
 
 # Zugriff mit begrenztem Bildschirmplatz
 
@@ -28312,7 +28472,7 @@ Ein Link zu einem Figma-, FigJam- oder Miro-Whiteboard kann in einer Themenbesch
 
 ### 1.8 **Dokumente zu Dokumenten verlinken**
 
-Verwandte Dokumente können nun miteinander verlinkt werden, sowohl im Dokumentbereich als auch in Genehmigungen. Beim Überprüfen einer Architekturzeichnung sind die verlinkten Struktur-, Installations- und Entwässerungszeichnungen direkt vorhanden, sodass kein Durchsuchen von Ordnern erforderlich ist. 📽️ **[Tutorial-Video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Verwandte Dokumente können jetzt miteinander verknüpft werden, sowohl im Dokumentbereich als auch in Freigaben. Wenn Sie eine Architekturzeichnung prüfen, stehen die verknüpften Tragwerks-, Installations- und Entwässerungszeichnungen direkt zur Verfügung, sodass Sie sie nicht in verschiedenen Ordnern suchen müssen. Auch Ordner können verknüpft werden, ebenso Dokumente und Ordner aus den Dropbox- und SharePoint-Bibliotheken sowie URLs aus der Links-Bibliothek. Verknüpfungen funktionieren in beide Richtungen. Verknüpfungen können auch zu Dokumenten hinzugefügt werden, die bereits Teil einer Freigabe sind, und sie werden in jeder Freigabe angezeigt, zu der das Dokument gehört. Seit dem 3. September 2026 für alle verfügbar. 📽️ **[Tutorialvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Aktualisierte Funktionen**
 
@@ -29704,6 +29864,58 @@ Der Versuch, ein Dokument mit einer anderen Erweiterung herunterzuladen, hat kei
 Das Konto, mit dem Sie angemeldet sind, unterscheidet sich von dem Konto, für das Sie Zugriff gewährt haben.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/ah50b5kr/11-nothing-happens.png)
+
+# Fehlerbehebung bei der SSO-Anmeldung
+
+> Was zu prüfen ist, wenn die Anmeldung über das Single Sign-on (SSO) des Unternehmens mit einem Fehler endet, etwa einem 500-Fehler oder AADSTS700016, sowie ein Text für das IT-Team.
+
+Diese Probleme treten nur bei Personen auf, die sich über das Single Sign-on (SSO) ihres Unternehmens anmelden. Die meisten davon werden vom IT-Team des Unternehmens beim Identity Provider behoben. Probleme mit Catenda-Passwörtern werden in [Anmeldung und Passwörter](https://support.catenda.com/de/articles/10798891-anmelden-und-passworter) beschrieben.
+
+## 1. **Probleme**
+
+### 1.1 **500-Fehler nach der Anmeldung**
+
+Catenda Hub zeigt **Error [500]** direkt nach der Anmeldung über SSO an. Der Identity Provider hat eine E-Mail-Adresse gesendet, die von der E-Mail-Adresse des Catenda-Kontos der Person abweicht. Catenda findet daher kein Konto mit dieser Adresse, sodass die Anmeldung abbricht. Der IT-Administrator des Unternehmens prüft, welche E-Mail-Adresse der Identity Provider für die Person sendet.
+
+![Die Seite Error „500“ mit der Schaltfläche Zurück zur vorherigen Seite, die nach der Anmeldung über SSO angezeigt wird](https://raw.githubusercontent.com/catenda/help-center/main/images/a5qfgccs/01-500-error-after-signing-in.png)
+
+### 1.2 **AADSTS700016**
+
+Nach dem Klick auf die Unternehmensschaltfläche auf der [Anmeldeseite für Add-ons](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md) zeigt Microsoft den Fehler `AADSTS700016` mit der Meldung `Application with identifier 'https://auth.catenda.com/realms/hub' was not found in the directory` an. Die Microsoft Entra ID des Unternehmens enthält im Mandanten, mit dem sich die Person anmeldet, keine Unternehmensanwendung mit dieser Kennung. Der Fehler tritt auf, bevor die Anmeldung Catenda erreicht, und ist daher bei jedem Add-on gleich, das diese Seite verwendet.
+
+Die Anmeldeseite für Add-ons verwendet eine eigene Unternehmensanwendung, getrennt von der für Catenda Hub, wie in [Single Sign-on (SSO)](https://support.catenda.com/de/articles/18706830-single-sign-on-sso#setting-up-sso) beschrieben. Der Administrator des Unternehmens prüft diese Anwendung in Microsoft Entra ID:
+
+- Die Kennung (Entity ID) lautet `https://auth.catenda.com/realms/hub`.
+- Die Antwort-URL (ACS) ist die vom Catenda Support bereitgestellte.
+- Sie befindet sich im Mandanten, über den sich die Personen anmelden. Dieser kann innerhalb einer Unternehmensgruppe abweichen.
+- Die Personen, die sich anmelden, sind ihr zugewiesen.
+
+Personen mit einem Catenda-Passwort melden sich in der Zwischenzeit mit Benutzername und Passwort an.
+
+## 2. **Text für das IT-Team**
+
+Ein Benutzer kann diesen Text kopieren, ausfüllen und an das IT-Team seines Unternehmens senden.
+
+```
+Betreff: Anfrage: Anmeldung bei Catenda mit unserem Unternehmenskonto
+
+Hallo,
+
+Die Anmeldung bei Catenda mit unserem Unternehmenskonto endet mit einem Fehler. Die Meldung, die ich sehe: [error message]
+
+Je nach Fehler muss Folgendes in unserem Identity Provider geprüft werden:
+
+[ ] Error [500] in Catenda Hub: Die für mein Konto gesendete E-Mail-Adresse ist die E-Mail-Adresse meines Catenda-Kontos: [email address]
+[ ] AADSTS700016: Eine Unternehmensanwendung (SAML) für die Anmeldeseite für Add-ons existiert, getrennt von der für Catenda Hub
+[ ] AADSTS700016: Deren Kennung (Entity ID) ist https://auth.catenda.com/realms/hub, und deren Antwort-URL (ACS) ist die URL vom Catenda Support
+[ ] AADSTS700016: Die Anwendung befindet sich im Mandanten, mit dem wir uns anmelden, und mein Konto oder eine Gruppe, in der ich bin, ist ihr zugewiesen
+
+Anleitung zur Einrichtung von SSO:
+https://support.catenda.com/de/articles/18706830-single-sign-on-sso
+
+Vielen Dank,
+[Ihr Name]
+```
 
 # Fehlerbehebung bei Dokumenteinstellungen
 

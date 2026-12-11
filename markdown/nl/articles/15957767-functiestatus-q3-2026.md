@@ -40,7 +40,7 @@ Een koppeling naar een Figma-, FigJam- of Miro-whiteboard kan in een onderwerp o
 
 ### 1.8 **Documenten-naar-documentenkoppeling**
 
-Verwante Documenten kunnen nu aan elkaar worden gekoppeld, zowel in het documentgebied als in goedkeuringen. Bij het beoordelen van een architectuurtekening bevinden de gekoppelde structuur-, installatie- en afwateringststekeningen zich meteen daar, dus er is geen noodzaak om ze in mappen op te zoeken. 📽️ **[Zelfstudievideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Gerelateerde documenten kunnen nu aan elkaar worden gekoppeld, zowel in het documentgebied als in goedkeuringen. Bij het beoordelen van een architectonische tekening staan de gekoppelde constructie-, installatie- en afvoertekeningen direct klaar, zodat je ze niet hoeft te zoeken in verschillende mappen. Ook mappen kunnen worden gekoppeld, en documenten en mappen uit de Dropbox- en SharePoint-bibliotheken, evenals URL's uit de Koppelingen-bibliotheek. Koppelingen werken in beide richtingen. Koppelingen kunnen worden toegevoegd aan documenten die al onderdeel van een goedkeuring zijn, en ze verschijnen in elke goedkeuring waarvan het document deel uitmaakt. Beschikbaar voor iedereen sinds 3 september 2026. 📽️ **[Tutorialvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Bijgewerkte functies**
 

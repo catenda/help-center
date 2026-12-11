@@ -121,8 +121,10 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Document ontkoppelen van object](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670301-document-ontkoppelen-van-object.md)
 - [Documentbanner - Navigatie](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8461918-documentbanner-navigatie.md)
 - [Documenten aan objecten koppelen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670297-documenten-aan-objecten-koppelen.md)
+- [Documenten en mappen downloaden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670258-een-mapstructuur-downloaden.md): Exporteer documenten en mappen uit Catenda. Een download bevat de laatste revisie van elk document, als het bestand zelf of in één zip-bestand dat de mappenstructuur behoudt.
 - [Documenten menu - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7774637-documenten-menu-catenda-site.md)
 - [Documenten verwijderen ongedaan maken / Documenten of mappen herstellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670249-documenten-verwijderen-ongedaan-maken-documenten-of-mappen-herstellen.md)
+- [Documenten, mappen en URL's koppelen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18957197-6skg1j78.md): Koppel vanuit het rechtermenu op de documentenpagina een document of map aan andere documenten, mappen en URL's, inclusief items uit Dropbox, SharePoint en de bibliotheek Koppelingen.
 - [Documentenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8204673-documentenpagina.md)
 - [Documentenpagina - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/17601649-documentenpagina-catenda-mobile.md): Blader door de documenten van uw project in Catenda Mobile en open deze.
 - [Documentgoedkeuring - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/5784717-documentgoedkeuring-legacy.md): Ontdek hoe u een documentgoedkeuringswerkstroom instelt
@@ -134,8 +136,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Een aangepast veld maken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/8445575-een-aangepast-veld-maken.md)
 - [Een document aan een onderwerp koppelen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670250-een-document-aan-een-onderwerp-koppelen.md)
 - [Een document uploaden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670278-een-document-uploaden.md)
-- [Een document verplaatsen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670251-een-document-verplaatsen.md)
-- [Een mapstructuur downloaden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670258-een-mapstructuur-downloaden.md)
+- [Een document verplaatsen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670251-een-document-verplaatsen.md): Een document verplaatsen naar een andere map met de revisies, opmerkingen, koppelingen en goedkeuringen. Een document kopiëren betekent het downloaden en in de andere map uploaden ervan.
 - [Een miniatuur voor uw model maken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670257-een-miniatuur-voor-uw-model-maken.md)
 - [Een nieuw goedkeuringsverzoek maken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12495005-een-nieuw-goedkeuringsverzoek-maken.md)
 - [Een nieuw goedkeuringsverzoek maken - Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12360159-een-nieuw-goedkeuringsverzoek-maken-legacy.md)
@@ -147,7 +148,7 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Een nieuwe workflow maken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12313251-een-nieuwe-workflow-maken.md)
 - [Een opmerking opslaan](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/10209740-een-opmerking-opslaan.md)
 - [Een topiccommentaar bewerken](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/6175852-een-topiccommentaar-bewerken.md): Een commentaar in een topic bewerken
-- [Een zip / bestandsstructuur uploaden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7945410-upload-een-zip-bestandsstructuur.md)
+- [Een zip / bestandsstructuur uploaden](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7945410-upload-een-zip-bestandsstructuur.md): Importeer in één keer een volledige mappenstructuur door een zip-bestand te uploaden. Een structuur die eenmaal is voorbereid, op een computer of gedownload uit Catenda, kan in elk nieuw project opnieuw worden aangemaakt.
 - [Eenvoudigste naamgevingsafspraak](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/7845360-eenvoudigste-naamgevingsafspraak.md)
 - [Einddatum- en milestonefilters in kanbanweergave](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18776381-v8vs0vhg.md): De twee kanbanfilters op basis van tijd: één die Topics groepeert op hoe snel ze aandacht nodig hebben en één die ze groepeert op de milestone waartoe ze behoren.
 - [Filteren op de documentenpagina](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670283-filteren-op-de-documentenpagina.md)
@@ -470,6 +471,7 @@ Problemen met inloggen, prestatieproblemen, ondersteuning etc.
 - [Probleemoplossing voor aangepaste veldinhoud](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13750419-probleemoplossing-voor-aangepaste-veldinhoud.md)
 - [Problemen met Microsoft Teams-meldingen oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/14685172-problemen-met-microsoft-teams-meldingen-oplossen.md)
 - [Problemen met Office 365-bewerking in Catenda oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706835-g8sdsdjb.md): Wat de foutmeldingen betekenen wanneer een Word-, Excel- of PowerPoint-bestand in Catenda Hub niet bewerkt kan worden, en een tekst om naar het IT-team van de organisatie te sturen.
+- [Problemen met SSO-aanmelding oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/a5qfgccs.md): Wat u moet controleren wanneer het aanmelden met de single sign-on (SSO) van een bedrijf eindigt in een fout, zoals een 500-fout of AADSTS700016, en een tekst voor het IT-team.
 - [Problemen met zip-download oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13399638-problemen-met-zip-download-oplossen.md)
 - [Problemen met zip-upload oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11017391-problemen-met-zip-upload-oplossen.md)
 - [Problemen oplossen met documentinstellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12521958-problemen-oplossen-met-documentinstellingen.md)

@@ -51,6 +51,10 @@ In der Schrittübersicht wird der Verlauf der Validierungseinsendungen für Mitg
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Verknüpfte Dokumente, Ordner und URLs
+
+Dokumente, Ordner und URLs, die mit dem gerade geprüften Dokument verknüpft sind, werden im rechten Menü in einem Menü mit der Bezeichnung „Verknüpfte Dokumente“ angezeigt. Das Menü ist eingeklappt. Klicken Sie darauf, um es zu erweitern und zu sehen, was verknüpft ist, oder um neue Dokumente, Ordner und URLs zu verknüpfen. Links können hinzugefügt werden, während das Dokument Teil einer Freigabe ist. Ein Link verweist auf das Dokument selbst und nicht auf die Revision in dieser Freigabe, daher wird er in jeder Freigabe angezeigt, an der das Dokument beteiligt ist. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 2. Registerkarte "Markierungen"
 
 In der Registerkarte "Markierungen" wird eine Übersicht der Markierungen angezeigt, die von jedem der Teams eingereicht wurden. So kann die Registerkarte "Markierungen" in einer Dateiüberprüfung einer Genehmigungsanfrage aussehen:

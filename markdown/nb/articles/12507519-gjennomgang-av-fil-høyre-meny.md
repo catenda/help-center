@@ -51,6 +51,10 @@ I trinnoppsummeringen vises historikken over valideringsinnsendinger for medlemm
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/sb8szdmp/05-step-overview.png)
 
+### 1.5 Relaterte dokumenter, mapper og URL-er
+
+Dokumenter, mapper og URL-er som er koblet til dokumentet under vurdering, vises i høyre meny, i en meny merket Relaterte dokumenter. Menyen er skjult, så klikk på den for å utvide den og se hva som er koblet til, eller for å koble til nye dokumenter, mapper og URL-er. Lenker kan legges til mens dokumentet er en del av en gjennomgang. En lenke peker til selve dokumentet, ikke til revisjonen i denne gjennomgangen, så den vises i alle gjennomganger dokumentet inngår i. Les mer i artikkelen [Koble til dokumenter, mapper og URL-er](https://support.catenda.com/nb/articles/18957197-lenking-av-dokumenter-mapper-og-url-er).
+
 ## 2. Merknader-fane
 
 I merknader-fanen vises en oversikt over merknadene som er blitt sendt inn av hvert av teamene. Dette er hvordan merknader-fanen i en filgjennomgang av en gjennomgangsanmodning kan se ut:

@@ -40,7 +40,7 @@ Ein Link zu einem Figma-, FigJam- oder Miro-Whiteboard kann in einer Themenbesch
 
 ### 1.8 **Dokumente zu Dokumenten verlinken**
 
-Verwandte Dokumente können nun miteinander verlinkt werden, sowohl im Dokumentbereich als auch in Genehmigungen. Beim Überprüfen einer Architekturzeichnung sind die verlinkten Struktur-, Installations- und Entwässerungszeichnungen direkt vorhanden, sodass kein Durchsuchen von Ordnern erforderlich ist. 📽️ **[Tutorial-Video](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Verwandte Dokumente können jetzt miteinander verknüpft werden, sowohl im Dokumentbereich als auch in Freigaben. Wenn Sie eine Architekturzeichnung prüfen, stehen die verknüpften Tragwerks-, Installations- und Entwässerungszeichnungen direkt zur Verfügung, sodass Sie sie nicht in verschiedenen Ordnern suchen müssen. Auch Ordner können verknüpft werden, ebenso Dokumente und Ordner aus den Dropbox- und SharePoint-Bibliotheken sowie URLs aus der Links-Bibliothek. Verknüpfungen funktionieren in beide Richtungen. Verknüpfungen können auch zu Dokumenten hinzugefügt werden, die bereits Teil einer Freigabe sind, und sie werden in jeder Freigabe angezeigt, zu der das Dokument gehört. Seit dem 3. September 2026 für alle verfügbar. 📽️ **[Tutorialvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Aktualisierte Funktionen**
 

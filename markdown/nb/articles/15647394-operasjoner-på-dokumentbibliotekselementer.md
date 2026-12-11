@@ -14,6 +14,8 @@ Dette er de forskjellige operasjonene som kan utføres på en mappe i henhold ti
 
 **Del mappe** Medlemmer med lesetilgang kan dele lenker til mapper med sharelink eller ved å lenke URL-en. Mottaker av sharelink kan ha annen tilgang og kan ikke se det samme innholdet i mappen. En offentlig kobling til en samling kan opprettes med mappeinnholdet, slik at hvem som helst kan laste ned samlingens innhold uavhengig av tilgangsinnstillinger.
 
+**Vis relaterte dokumenter** Medlemmer med lesetilgang til en mappe kan åpne den og se tilknyttede dokumenter, mapper og URL-er i menyen Relaterte dokumenter i høyre meny.
+
 ### 1.2 **1.2 Påkrevd tilgang: Skriv**
 
 **Standardatferd** Alle medlemmer har minst skrivetilgang som standard.
@@ -23,6 +25,8 @@ Dette er de forskjellige operasjonene som kan utføres på en mappe i henhold ti
 **Legg til mappe i mappe** Medlemmer med skrivetilgang til en mappe kan opprette nye mapper i den mappen.
 
 **Gi mappen nytt navn** Medlemmer med skrivetilgang til en mappe kan gi mappen nytt navn.
+
+**Koble til/fra dokumenter, mapper og URL-er** Medlemmer med minst skrivetilgang til en mappe kan koble dokumenter, mapper og URL-er til og fra den.
 
 ### 1.3 **1.3 Påkrevd tilgang: Full tilgang**
 
@@ -48,11 +52,15 @@ Dette er de forskjellige operasjonene som kan utføres på et dokument i henhold
 
 **Del dokument** Dokumenter kan deles med sharelink eller ved å lenke URL-en. Mottaker av sharelink kan ha annen tilgang og kan ikke se de samme dokumentrevisjonene. En offentlig kobling til en samling kan opprettes med en spesifikk dokumentrevisjon, slik at hvem som helst kan laste ned samlingens innhold uavhengig av tilgangsinnstillinger.
 
+**Vis relaterte dokumenter** Medlemmer med lesetilgang til et dokument kan åpne det og se tilknyttede dokumenter, mapper og URL-er i menyen Relaterte dokumenter i høyre meny.
+
 ### 2.2 **2.2 Påkrevd tilgang: Skriv**
 
 **Standardatferd** Alle medlemmer har minst skrivetilgang som standard.
 
 **Koble/avkoble objekter** Medlemmer med minst skrivetilgang kan koble og avkoble objekter til et dokument.
+
+**Koble til/fra dokumenter, mapper og URL-er** Medlemmer med minst skrivetilgang kan koble dokumenter, mapper og URL-er til og fra et dokument.
 
 **Rediger merkelapper** Medlemmer med minst skrivetilgang kan legge til og fjerne merkelapper fra et dokument.
 

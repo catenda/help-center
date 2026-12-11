@@ -14,7 +14,7 @@ Lorsque vous sélectionnez plusieurs Documents, vous avez la possibilité d'exam
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-La sélection unique ouvre un aperçu dans le menu droit. C'est le même menu que celui qui s'ouvre dans l'examen des Documents dans la Visionneuse 2D, mais sans afficher le visuel du Document. Cela permet aux relecteurs d'approuver / rejeter ou de soumettre le Document sans l'ouvrir.
+La sélection d'un seul document ouvre un aperçu dans le menu de droite. Il s'agit du même menu que celui qui s'ouvre lors de la révision du document dans la visionneuse 2D, mais sans l'affichage visuel du document. Il permet aux réviseurs d'approuver, de rejeter ou de soumettre le document sans l'ouvrir. La création de liens vers des documents, des dossiers et des URL à un document s'effectue dans le menu de droite de la [révision du fichier](https://support.catenda.com/fr/articles/12507519-menu-droit-d-examen-de-la-demande-d-approbation).
 
 ### Aperçu des étapes
 

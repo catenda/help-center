@@ -40,7 +40,7 @@ Med Flytt-handlingen kan du flytte dokumentene dine til et annet sted enten ved 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-Etter å ha trykket på Flytt-knappen får du et vindu som spør deg hvor du vil flytte dokumentet(ene) og/eller mappen(e) til. _Nødvendig tilgang:_ Full tilgang til dine valgte dokument(er) og/eller mappe(r) og skrivetilgang til plasseringen du flytter til.
+Etter at du trykker på flytt-knappen, får du et vindu som spør hvor du vil flytte dokumentet(ene) og/eller mappen(e) til. Les mer om [flytting av et dokument, og hva som flytter med det](https://support.catenda.com/nb/articles/4670251-flytte-et-dokument). _Tilgang kreves:_ full tilgang til dine valgte dokument(er) og/eller mappe(r) og skrivetilgang til stedet du flytter til.
 
 ### 1.3 **Lenk og fjern lenke**
 
@@ -70,7 +70,7 @@ På fanen arbeidsområde vises delte revisjoner. Du kan skille delte revisjoner 
 
 For å forhåndsvise ditt valgte dokument eller dine valgte dokumenter kan du enten klikke på Forhåndsvisning-handlingsknappen i hamburger-menyen eller klikke på ikonet for dokumentet i dokumentlisten. Du vil da få en forhåndsvisningsdialogboks som du kan bruke til å enkelt forhåndsvise de ulike dokumentene uten å måtte åpne siden for hvert dokument. Dette er spesielt fint hvis du prøver å forhåndsvise mange bilder, men kan også være nyttig hvis du trenger å se to dokumenter side ved side da du kan feste forhåndsvisningen slik at den forblir åpen. _Nødvendig tilgang:_ Lesetilgang
 
-> **Merk:** Mapper og dokumentutkast kan ikke forhåndsvises i forhåndsvisningsdialogen. Dokumentutkast kan fortsatt forhåndsvises på deres [dokumentside](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon).
+> **Merk:** Mapper og dokumentutkast kan ikke forhåndsvises i forhåndsvisningsdialogen. Dokumentutkast kan fortsatt forhåndsvises på sin [dokumentside](https://support.catenda.com/nb/articles/8461918-dokumentbanner-navigasjon).
 
 ### 1.7 **3D-modeller**
 

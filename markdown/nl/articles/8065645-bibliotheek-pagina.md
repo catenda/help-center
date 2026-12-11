@@ -12,7 +12,7 @@ Door op de knop nieuw item te klikken kunt u een nieuwe bibliotheek toevoegen.
 
 ### 1.1 **Document bibliotheken**
 
-[Documenten](https://support.catenda.com/nl/articles/8204673-documentenpagina) - De document bibliotheek in de documenten sectie [Koppelingen bibliotheek](https://support.catenda.com/nl/articles/4670254-koppelingen-bibliotheek) - Koppel koppelingen aan objecten en problemen _Dropbox_ - Koppel bestanden van Dropbox aan objecten in de BIM
+[Documenten](https://support.catenda.com/nl/articles/8204673-documentenpagina) - De documentbibliotheek in de sectie Documenten [Koppelingenbibliotheek](https://support.catenda.com/nl/articles/4670254-koppelingen-bibliotheek) - Koppel links aan objecten, issues, documenten en mappen _Dropbox_ - Koppel bestanden uit Dropbox aan objecten in de BIM en aan documenten en mappen
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 

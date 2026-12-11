@@ -14,6 +14,8 @@ Dies sind die verschiedenen Operationen, die je nach Zugriffsstufen an einem Ord
 
 **Ordner teilen** Mitglieder mit Lesezugriff können Links zu Ordnern mit Sharelink oder durch Verlinkung der URL teilen. Der Sharelink-Empfänger kann unterschiedliche Zugriffe haben und sieht möglicherweise nicht die gleichen Inhalte des Ordners. Ein öffentlicher Link zu einer Sammlung kann mit den Inhalten des Ordners erstellt werden, sodass jeder den Inhalt der Sammlung unabhängig von den Zugriffseinstellungen herunterladen kann.
 
+**Verwandte Dokumente anzeigen** Mitglieder mit Lesezugriff auf einen Ordner können diesen öffnen und die verknüpften Dokumente, Ordner und URLs im Menü „Verwandte Dokumente“ im rechten Menü einsehen.
+
 ### 1.2 **1.2 Erforderlicher Zugriff: Schreiben**
 
 **Standardverhalten** Alle Mitglieder haben standardmäßig mindestens Schreibzugriff.
@@ -23,6 +25,8 @@ Dies sind die verschiedenen Operationen, die je nach Zugriffsstufen an einem Ord
 **Ordner im Ordner hinzufügen** Mitglieder mit Schreibzugriff auf einen Ordner können neue Ordner in diesem Ordner erstellen.
 
 **Ordner umbenennen** Mitglieder mit Schreibzugriff auf einen Ordner können den Ordner umbenennen.
+
+**Dokumente, Ordner und URLs verknüpfen/Verknüpfung aufheben** Mitglieder mit mindestens Schreibzugriff auf einen Ordner können Dokumente, Ordner und URLs mit diesem verknüpfen und die Verknüpfung wieder aufheben.
 
 ### 1.3 **1.3 Erforderlicher Zugriff: Vollständiger Zugriff**
 
@@ -48,11 +52,15 @@ Dies sind die verschiedenen Operationen, die je nach Zugriffsstufen an einem Dok
 
 **Dokument teilen** Dokumente können mit Sharelink oder durch Verlinkung der URL geteilt werden. Der Sharelink-Empfänger kann unterschiedliche Zugriffe haben und sieht möglicherweise nicht die gleichen Dokumentversionen. Ein öffentlicher Link zu einer Sammlung kann mit einer bestimmten Dokumentversion erstellt werden, sodass jeder den Inhalt der Sammlung unabhängig von den Zugriffseinstellungen herunterladen kann.
 
+**Verwandte Dokumente anzeigen** Mitglieder mit Lesezugriff auf ein Dokument können es öffnen und dessen verknüpfte Dokumente, Ordner und URLs im Menü „Verwandte Dokumente“ im rechten Menü einsehen.
+
 ### 2.2 **2.2 Erforderlicher Zugriff: Schreiben**
 
 **Standardverhalten** Alle Mitglieder haben standardmäßig mindestens Schreibzugriff.
 
 **Objekte verknüpfen/entfernen** Mitglieder mit mindestens Schreibzugriff können Objekte mit einem Dokument verknüpfen und entfernen.
+
+**Dokumente, Ordner und URLs verknüpfen/Verknüpfung aufheben** Mitglieder mit mindestens Schreibzugriff können Dokumente, Ordner und URLs mit einem Dokument verknüpfen und die Verknüpfung wieder aufheben.
 
 **Etiketten bearbeiten** Mitglieder mit mindestens Schreibzugriff können Etiketten von einem Dokument hinzufügen und entfernen.
 

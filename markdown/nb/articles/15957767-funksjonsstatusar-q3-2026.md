@@ -40,7 +40,7 @@ En lenke til en Figma-, FigJam- eller Miro-tavle kan plasseres i en saksbeskrive
 
 ### 1.8 **Dokumentlenking**
 
-Relaterte dokumenter kan nå lenkes til hverandre, både i dokumentområdet og i gjennomganger. Når du vurderer en arkitektonisk tegning, er de tilknyttede struktur-, installasjon- og dreneringsteagningene rett der, så det er ikke behov for å lete etter dem på tvers av mapper. 📽️ **[Opplæringsvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
+Relaterte dokumenter kan nå kobles til hverandre, både i dokumentområdet og i gjennomganger. Når du vurderer en arkitekttegning, er de koblede konstruksjons-, installasjons- og drenasjetegningene rett der, slik at du ikke trenger å lete etter dem i ulike mapper. Mapper kan også kobles, og det samme gjelder dokumenter og mapper fra Dropbox- og SharePoint-bibliotekene, samt URL-er fra Lenker-biblioteket. Lenker går begge veier. Lenker kan legges til dokumenter som allerede er en del av en gjennomgang, og de vises i alle gjennomganger dokumentet inngår i. Tilgjengelig for alle siden 3. september 2026. 📽️ **[Opplæringsvideo](https://eu.guidde.com/share/playbooks/gULz2n5GJ3SxmEY2qomnVR?origin=6VMUQTF9wwUsoREWtvRVGILBqzz1&mode=videoAndDoc)**
 
 ## 2. **Oppdaterte funksjonar**
 

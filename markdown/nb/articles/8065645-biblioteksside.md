@@ -12,7 +12,7 @@ Ved å klikke på knappen for nytt element vil du kunne legge til et nytt biblio
 
 ### 1.1 **Dokumentbibliotek**
 
-[Dokumenter](https://support.catenda.com/nb/articles/8204673-dokumenter-side) - Dokumentbiblioteket i dokumentdelen [Lenkerbibliotek](https://support.catenda.com/nb/articles/4670254-lenker-bibliotek) - Koble lenker til objekter og problemer _Dropbox_ - Koble filer fra Dropbox til objekter i BIM
+[Dokumenter](https://support.catenda.com/nb/articles/8204673-dokumenter-side) - Dokumentbiblioteket i dokumentseksjonen [Lenkebibliotek](https://support.catenda.com/nb/articles/4670254-lenker-bibliotek) - Koble lenker til objekter, saker, dokumenter og mapper _Dropbox_ - Koble filer fra Dropbox til objekter i BIM og til dokumenter og mapper
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 

@@ -38,6 +38,8 @@ Klicken Sie auf Verknüpfung aufheben neben dem Dokument, Ordner oder Link, um d
 
 Für die Bibliotheken Dokumente, SharePoint und Dropbox können Ordner und Dokumente verknüpft werden. Klicken Sie auf den Namen eines Ordners, um die Dokumenttabelle dieses Ordners in der Bibliotheksstruktur zu öffnen. Klicken Sie auf das Symbol eines Dokuments, um eine Vorschau dieses Dokuments in einem Vorschaudialogfeld oben im Thema anzuzeigen, ohne zur Dokumentseite dieses Dokuments gehen zu müssen. Klicken Sie auf den Namen eines Dokuments, um die Dokumentvorschauseite der neuesten veröffentlichten Revision des Dokuments zu öffnen.
 
+Dokumente und Ordner können auch über das rechte Menü auf der Dokumentenseite mit anderen Dokumenten, Ordnern und URLs verknüpft werden. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 > **Hinweis:** Die einzige Möglichkeit, anzugeben, welche Revision angezeigt werden soll, besteht darin, eine Markierung auf dieser Revision zu erstellen und sie in den Kommentar des Themas zu speichern. Wenn eine Markierung aus einem Thema abgespielt wird, wird die Revision, auf der sich diese Markierung befindet, geladen, anstatt die neueste veröffentlichte Revision zu laden.
 
 Wenn der Browser vollständig vergrößert wird, können die meisten Informationen über Bibliothekselemente in diesem Menü angezeigt werden.
@@ -54,7 +56,7 @@ Bei Ordnern werden der Name des Ordners zusammen mit allen dem Ordner zugewiesen
 - Größe der neuesten Revision
 - Ersteller der neuesten Revision
 - Anzahl der 3D-Objekte, die mit dem zugehörigen Dokument verknüpft sind
-    - Klicken Sie auf die Objektanzahl, um das Menü der 3D-Objektaktionen zu öffnen.
+  - Klicken Sie auf die Objektanzahl, um das Menü der 3D-Objektaktionen zu öffnen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7pvzrk75/07-related-folders-and-documents.png)
 

@@ -114,9 +114,13 @@ Hier kunt u objecten aan uw SharePoint-documenten koppelen.
 
 Nadat u een document hebt geopend, ziet u het menu Onderwerpen. Hier kunt u uw SharePoint-documenten aan onderwerpen koppelen.
 
+### 6.3 **Documenten**
+
+SharePoint-documenten en -mappen kunnen ook worden gekoppeld aan documenten en mappen op de documentenpagina. Dit gebeurt via het rechtermenu op de documentenpagina. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 7. **Machtigingen**
 
-Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze machtigingen standaard aan spfx-solutions zijn toegekend, hoeft er geen extra toekenning te worden gedaan. De volgende toekenningen zijn nodig zodat de app toegang heeft tot de Catenda-backend. Er worden alleen gedelegeerde machtigingen gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met het Catenda-project van de gebruiker goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
+Wanneer documenten vanuit een SharePoint-documentbibliotheek naar Catenda worden geüpload, wordt de SharePoint REST-API gebruikt (via de [pnpjs](https://pnp.github.io/pnpjs/)-bibliotheek). Omdat deze rechten standaard aan spfx-solutions zijn toegekend, is er geen aanvullende toekenning nodig. De volgende rechten zijn nodig zodat de app toegang krijgt tot de Catenda-backend. Er worden alleen gedelegeerde rechten gebruikt met de volgende scopes: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ De bovenstaande toegang wordt alleen gebruikt om het delen van documenten met de gebruikers van het Catenda-project goed te keuren. Met [beperkte SharePoint-toegang](#restricted-sharepoint-access) wordt _[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_ gebruikt in plaats van _Sites.Read.All_.
 
 Wanneer een gebruiker een bibliotheek koppelt, vraagt Microsoft hem of haar deze machtigingen te accepteren.
 
@@ -130,7 +134,7 @@ Zodra een beheerder de app **Bimsync Sharepoint Library** voor de organisatie he
 
 Beperkte SharePoint-toegang is beschikbaar voor zakelijke klanten. Een Catenda-organisatie kan vragen dat de SharePoint-bibliotheken in haar projecten beperkte toegang gebruiken. Catenda leest dan alleen de SharePoint-sites die de Microsoft 365-beheerder van het bedrijf aan Catenda heeft toegekend. Zonder deze optie kan Catenda elke site lezen die de aangemelde bibliotheekmaker kan lezen. Beperkte toegang past bij een IT-afdeling die apps alleen de toegang geeft die ze nodig hebben.
 
-De optie wordt ingesteld per Catenda-organisatie, voor elk project dat die organisatie bezit, als [een organisatie-instelling](https://support.catenda.com/nl/articles/8224886-organisatieopties#restricted-sharepoint-access). Een bedrijf met meerdere Catenda-organisaties stelt deze in voor elke organisatie die projecten met SharePoint-bibliotheken bezit.
+De optie wordt per Catenda-organisatie ingesteld, voor elk project dat die organisatie bezit, als [een organisatieoptie](https://support.catenda.com/nl/articles/8224886-organisatieopties#restricted-sharepoint-access). Een bedrijf met meerdere Catenda-organisaties stelt deze in op elke organisatie die eigenaar is van projecten met SharePoint-bibliotheken.
 
 ### 8.1 **Een site toekennen**
 
@@ -140,7 +144,7 @@ Voordat een site gedeeld kan worden, verleent de Microsoft 365-beheerder de bepe
 
 ### 8.2 **De beoordeling controleren**
 
-De beoordeling van de beperkte app wordt [op dezelfde manier](#permissions) gecontroleerd, op de eigen pagina **Permissions**. Op het tabblad **Admin consent** staat _Sites.Selected_ in plaats van _Sites.Read.All_.
+De goedkeuring van de beperkte app wordt [op dezelfde manier](#permissions) gecontroleerd, op de eigen pagina **Permissions**. Op het tabblad **Admin consent** wordt _Sites.Selected_ getoond in plaats van _Sites.Read.All_.
 
 ![Het tabblad Admin consent van Bimsync Sharepoint Library (Restricted access)](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 

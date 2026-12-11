@@ -56,7 +56,7 @@ So können die Felder aussehen, die für das gesamte Dokument ausgefüllt werden
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/06-filling-out-fields.png)
 
-**Etiketten** Hier können vorhandene oder neue [Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite) hinzugefügt werden. Sie können auch alle Etiketten entfernen, die auf den Ordner oder das Dokument angewendet wurden. Es kann sinnvoll sein, Ordner statt einzelne Dateien mit Etiketten zu versehen, um später spezifische Informationen leichter zu finden. Wenn mehrere Dokumente und Ordner ausgewählt sind, können Sie Etiketten auf alle gleichzeitig anwenden.
+**Etiketten** Hier können vorhandene oder neue [Etiketten](https://support.catenda.com/de/articles/4670265-etikettenseite) hinzugefügt werden. Sie können auch alle Etiketten entfernen, die dem Ordner oder Dokument zugewiesen wurden. Es kann hilfreich sein, Ordner statt jeder einzelnen Datei zu kennzeichnen, um bestimmte Informationen bei späteren Suchen leichter zu finden. Wenn mehrere Dokumente und Ordner ausgewählt sind, können Sie ihnen allen gleichzeitig Etiketten zuweisen.
 
 **Metadaten durch benutzerdefinierte Felder** Metadatenfelder können für Dokumente angezeigt werden, die in einem Ordner erstellt werden, für den eine Ordnerkonfiguration durch die Ordnerkonfiguration in den Dokumenteinstellungen konfiguriert ist. Die Felder können einen Standardwert haben oder leer sein. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument, um Felder für das Dokument zu ändern.
 
@@ -70,15 +70,15 @@ So können die Revisionsaktionen aussehen:
 
 ### 3.1 **Vergleichen**
 
-Wenn mehrere PDF-Revisionen in einem Dokument vorhanden sind, wird die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
+Wenn in einem Dokument mehrere PDF-Revisionen vorhanden sind, wird die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
 
 ### 3.2 **Herunterladen**
 
-Klicken Sie auf das Download-Symbol oben rechts im Revisions-Menü oder auf "Herunterladen" im Hamburger-Menü neben dem Download-Symbol, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die [Option zum Herunterladen von Dokumenten](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht anfordern oder ändern. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument
+Klicken Sie auf das Download-Symbol oben rechts im Revisionsmenü oder auf Herunterladen im Hamburger-Menü neben dem Download-Symbol, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument
 
 ### 3.3 **Revision zurückziehen**
 
-Weitere Informationen zum Zurückziehen von Revisionen finden Sie [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Dokument
+Weitere Informationen zum Zurückziehen von Revisionen [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollzugriff auf das Dokument
 
 ## 4. **Revisionsinformationen**
 
@@ -156,29 +156,29 @@ Wenn der neue Status-Workflow mit gemeinsam genutzten Revisionen statt Draft-Rev
 
 ### 6.1 **Herunterladen**
 
-Verwenden Sie die Download-Aktion, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die [Option zum Herunterladen von Dokumenten](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das Revisions-Menü unten heruntergeladen werden. In der [Registerkarte "Arbeitsbereich"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte gemeinsame Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. In der [Registerkarte "Veröffentlicht"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Element-Aktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und das Kontrollkästchen "Gemeinsame Revisionen anzeigen" aktiviert.
+Verwenden Sie die Aktion „Herunterladen“, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das unten stehende Revisionsmenü heruntergeladen werden. Im [Arbeitsbereich-Tab](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte geteilte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. Im [Veröffentlicht-Tab](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und aktiviertes Kontrollkästchen „Geteilte Revisionen anzeigen“.
 
 ### 6.2 **Veröffentlichen**
 
 Verwenden Sie die Aktion "Veröffentlichen", um die aktuelle gemeinsam genutzte Revision zu veröffentlichen. Erforderlicher Zugriff: Kontrollkästchen "Veröffentlichung möglich" aktiviert
 
-Weitere Informationen zum Zurückziehen von Revisionen finden Sie [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollständiger Zugriff auf das Dokument
+Weitere Informationen zum Zurückziehen von Revisionen [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen). _Erforderlicher Zugriff:_ Vollzugriff auf das Dokument
 
 ### 6.3 **Vergleichen**
 
-Wenn mehrere PDF-Revisionen in einem Dokument vorhanden sind, unabhängig von ihrem Revisionstyp, wird die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
+Wenn in einem Dokument mehrere PDF-Revisionen vorhanden sind, wird unabhängig von ihrem Revisionstyp die Aktion [PDF-Vergleich](https://support.catenda.com/de/articles/8461650-pdf-vergleich) angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/8461650-pdf-vergleich), um mehr über den PDF-Vergleich zu erfahren.
 
 ## 7. **Namenskonvention im rechten Menü**
 
-Dokumente, die in einen Ordner hochgeladen werden, für den eine Namenskonvention in der [Ordnerkonfiguration](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_6672c14d90) in [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) konfiguriert ist, zeigen die Vorschau der Namenskonvention an.
+Dokumente, die in einen Ordner hochgeladen werden, für den in der [Ordnerkonfiguration](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_6672c14d90) unter [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) eine Benennungskonvention konfiguriert ist, zeigen die Vorschau der Benennungskonvention an.
 
 ### 7.1 **Vorschau der Namenskonvention**
 
-So kann die Vorschau der Namenskonvention aussehen, wenn Sie mit der Maus über einen Text [Block](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) fahren:
+So kann die Vorschau der Benennungskonvention aussehen, wenn Sie mit dem Mauszeiger über einen [Textblock](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) fahren:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/14-naming-convention-preview.png)
 
-So kann die Vorschau der Namenskonvention aussehen, wenn Sie mit der Maus über einen benutzerdefinierten Feld [Block](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) fahren:
+So kann die Vorschau der Benennungskonvention aussehen, wenn Sie mit dem Mauszeiger über einen [Block](https://support.catenda.com/de/articles/7832559-seite-namenskonventionen#h_2409ff946c) mit einem benutzerdefinierten Feld fahren:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/15-naming-convention-preview.png)
 
@@ -198,13 +198,13 @@ Basierend auf dem, was im Dokumentnamen erkannt wird, wird ein Feld ausgefüllt.
 
 ## 8. **Status-Workflow**
 
-So können die Revisionsinformationen aussehen, wenn ein Dokument in der Dokumenttabelle ausgewählt wird, nachdem der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) aktiviert wurde.
+So können die Revisionsinformationen aussehen, wenn ein Dokument in der Dokumententabelle ausgewählt wird, nachdem der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) aktiviert wurde.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/18-status-workflow.png)
 
 ### 8.1 **Status veröffentlichter Revisionen**
 
-Der angezeigte Status ist der Status der neuesten veröffentlichten Revision. Klicken Sie auf das Status-Dropdown, um den Status in einen anderen Status in der Liste der veröffentlichten [Statuse](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_e6f3ffdbff) zu ändern, die in [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) konfiguriert sind. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument.
+Angezeigt wird der Status der zuletzt veröffentlichten Revision. Klicken Sie auf das Statusdropdown, um den Status in einen anderen Eintrag aus der Liste der konfigurierten veröffentlichten [Status](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen#h_e6f3ffdbff) zu ändern, die in den [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) festgelegt sind. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument.
 
 ### 8.2 **Status gemeinsam genutzter Revisionen**
 
@@ -254,17 +254,21 @@ Es wird ein Hinweis angezeigt, dass es neue Entwürfe gibt. Die übrigen Informa
 
 **Letzte Revision anzeigen** Öffnen Sie die Revisionsvorschau der neuesten veröffentlichten Revision im Dokument, unabhängig davon, ob es neuere Draft-Revisionen gibt oder nicht.
 
-_Neue Genehmigungsanfrage_ [Erstellen Sie eine neue Genehmigungsanfrage](https://support.catenda.com/de/articles/12360159-erstellen-einer-neuen-genehmigungsanfrage-legacy) für diese Draft-Revision.
+_Neue Genehmigungsanfrage_ [Erstellen Sie eine neue Genehmigungsanfrage](https://support.catenda.com/de/articles/12360159-erstellen-einer-neuen-genehmigungsanfrage-legacy) für diese Entwurfsrevision.
 
 **Genehmigungskarte** Wenn ein Entwurf Teil einer Genehmigung ist, wird die Genehmigungskarte für jede Genehmigung, zu der der Entwurf gehört, hier angezeigt:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/26-draft-revision-status-legacy.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um mehr über das auf einer Genehmigungskarte angezeigte Material zu erfahren.
+Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um mehr darüber zu erfahren, was auf einer Genehmigungskarte angezeigt wird.
 
 **Status** Der angezeigte Status ist der Status der aktuellen Draft-Revision. Klicken Sie auf das Status-Dropdown, um den Status in einen anderen Status in der Liste der Draft-Statuse zu ändern, die in den Dokumenteinstellungen konfiguriert sind. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument.
 
-## 9. **Zugangskontrolle**
+## 9. **Verknüpfte Dokumente, Ordner und URLs**
+
+Dokumente, Ordner und URLs, die mit diesem Dokument verknüpft sind, werden in einem Menü mit der Bezeichnung Verknüpfte Dokumente angezeigt. Das Menü ist eingeklappt. Klicken Sie darauf, um es zu erweitern und zu sehen, was verknüpft ist, oder um neue Dokumente, Ordner und URLs zu verknüpfen. Eine Verknüpfung gehört zum Dokument, nicht zur gerade betrachteten Revision. Sie funktioniert genau so, wie wenn Sie das Dokument auf der Dokumentenseite auswählen und dort verknüpfen, und die Verknüpfung wird bei jeder Revision des Dokuments angezeigt. Wenn das Dokument Teil einer Genehmigungsanfrage ist, werden die damit verknüpften Elemente auch in der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu) dieser Genehmigung im selben Menü Verknüpfte Dokumente angezeigt. Dokumente und Ordner können über die Dokumentenseite sowie die Bibliotheken Dropbox und SharePoint verknüpft werden, URLs über die Bibliothek Links. Weitere Informationen finden Sie im Artikel [Verknüpfen von Dokumenten, Ordnern und URLs](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
+## 10. **Zugangskontrolle**
 
 So kann das Zugriffskontrollmenü aussehen:
 
@@ -280,15 +284,15 @@ Darüber hinaus werden alle Mitglieder, die einen anderen Zugriff als den Zugrif
 
 Auf der rechten Seite wird ihr aktueller Zugriff auf das Dokument angezeigt. Dieser Zugriff ist entweder der höchste Zugriff, den sie durch eines ihrer Teams erhalten haben, oder ein spezifischer Zugriff, der ihrem Konto gewährt wird.
 
-### 9.1 **Zugriff bearbeiten**
+### 10.1 **Zugriff bearbeiten**
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle), um mehr über die Zugriffskontrolle im Bereich "Dokumente" zu erfahren.
+Klicken Sie [hier](https://support.catenda.com/de/articles/4670287-ordnerverwaltung-und-dokumentenzugriffskontrolle), um mehr über die Zugriffskontrolle im Bereich Dokumente zu erfahren.
 
-## 10. **Genehmigungen**
+## 11. **Genehmigungen**
 
-Das Menü "Genehmigungen" ist für Projekte sichtbar, für die der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) in [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) aktiviert ist.
+Das Genehmigungsmenü ist für Projekte sichtbar, in denen der [Status-Workflow](https://support.catenda.com/de/articles/9662473-status-workflow-gemeinsam-veroffentlicht) in den [Dokumenteinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) aktiviert ist.
 
-### 10.1 **Keine offenen Genehmigungsanfragen**
+### 11.1 **Keine offenen Genehmigungsanfragen**
 
 So kann das Genehmigungsmenü für eine veröffentlichte Revision aussehen, für die entweder keine Genehmigungsanfragen gestellt wurden oder alle Genehmigungsanfragen geschlossen wurden:
 
@@ -296,7 +300,7 @@ So kann das Genehmigungsmenü für eine veröffentlichte Revision aussehen, für
 
 Laden Sie eine gemeinsam genutzte Revision hoch, um mit Genehmigungsanfragen zu beginnen.
 
-### 10.2 **Gemeinsam genutzte Revisionen**
+### 11.2 **Gemeinsam genutzte Revisionen**
 
 Das Genehmigungsmenü ist für alle neuen Projekte sichtbar, die mit dem neuen Status-Workflow beginnen möchten, da gemeinsam genutzte Statuse standardmäßig aktiviert sind. Wenn keine Genehmigungsworkflows gestartet wurden und gemeinsam genutzte Statuse in Dokumenteinstellungen deaktiviert sind, wird das Genehmigungsmenü ausgeblendet.
 
@@ -336,7 +340,7 @@ Mit dem neuen Validierungsworkflow werden auch geschlossene Genehmigungsanfragen
 
 _Erforderlicher Zugriff:_ Kontrollkästchen zum Veröffentlichen des Dokuments aktiviert.
 
-### 10.3 **Neue Draft-Revision, aber noch keine Genehmigungsanfrage - Legacy**
+### 11.3 **Neue Draft-Revision, aber noch keine Genehmigungsanfrage - Legacy**
 
 Beachten Sie, dass es nur möglich ist, Draft-Revisionen hochzuladen und dadurch Genehmigungen zu erstellen, wenn nicht alle Draft-Statuse in Dokumenteinstellungen archiviert sind. So kann das Genehmigungsmenü für Dokumente aussehen, für die die neueste Revision eine Draft-Revision ist und entweder keine Genehmigungsanfragen gestellt wurden oder alle Genehmigungsanfragen geschlossen wurden:
 
@@ -344,7 +348,7 @@ Beachten Sie, dass es nur möglich ist, Draft-Revisionen hochzuladen und dadurch
 
 **Neue Genehmigungsanfrage** Klicken Sie [hier](https://support.catenda.com/de/articles/12360159-erstellen-einer-neuen-genehmigungsanfrage-legacy), um mehr über das Erstellen einer neuen Genehmigungsanfrage zu erfahren
 
-### 10.4 **Übersicht der Genehmigungsanfrage - Legacy**
+### 11.4 **Übersicht der Genehmigungsanfrage - Legacy**
 
 Im Genehmigungsmenü kann eine Übersicht über die Anfragen angezeigt werden, die noch nicht validiert wurden. So kann eine offene Genehmigungsanfrage aussehen, wenn eine der Revisionen im Dokument Teil einer Genehmigungsanfrage ist und die neueste Revision noch validiert wird:
 
@@ -360,13 +364,13 @@ Wenn die Revision als Ergebnis einer Genehmigung veröffentlicht wurde, wird die
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/0bwessm6/35-approval-request-overview-legacy.png)
 
-Unabhängig davon, ob die neueste Revision veröffentlicht wird oder nicht, wird eine Karte für jede Dokumentrevision angezeigt, die Teil einer noch offenen Genehmigungsanfrage ist. Auf diese Weise können die nicht geschlossenen Genehmigungen überprüft werden. Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um zu sehen, was auf einer Genehmigungskarte beschrieben ist.
+Unabhängig davon, ob die neueste Revision veröffentlicht ist oder nicht, wird für jede Dokumentrevision, die Teil einer noch offenen Genehmigungsanfrage ist, eine Karte angezeigt. So können noch nicht abgeschlossene Genehmigungen überprüft werden. Klicken Sie [hier](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy), um zu sehen, was auf einer Genehmigungskarte beschrieben wird.
 
-### 10.5 **Alle Draft-Statuse archivieren - Legacy**
+### 11.5 **Alle Draft-Statuse archivieren - Legacy**
 
 Wenn alle Draft-Statuse archiviert wurden, bleibt das Genehmigungsmenü weiterhin sichtbar. Es ist dann immer noch möglich, neue Genehmigungsanfragen für Entwürfe einzureichen, die vor der Archivierung der Draft-Statuse hochgeladen wurden. Draft-Revisionen, die im Projekt verbleiben, können immer noch durch eine Genehmigungsanfrage veröffentlicht werden, aber es können keine neuen Draft-Revisionen zum Genehmigen hochgeladen werden. Selbst nach Abschluss aller Genehmigungen bleibt dieses Menü solange sichtbar, wie der Status-Workflow aktiviert ist.
 
-## 11. **Revisionen**
+## 12. **Revisionen**
 
 Hier sehen Sie die verschiedenen Revisionen im Dokument. Das Revisionsmenü kann etwa so aussehen:
 
@@ -378,18 +382,18 @@ Mit der Download-Schaltfläche auf der rechten Seite können Sie jede Revision h
 
 **Dokument neu erstellen** Um die Revision vollständig zu entfernen, laden Sie jede Revision herunter. Erstellen Sie als Nächstes ein neues Dokument und laden Sie jede Revision der Reihe nach hoch. Wechseln Sie zu jedem der verknüpften Themen im alten Dokument und verknüpfen Sie das neue Dokument. Wählen Sie die 3D-Objekte aus, die mit dem alten Dokument verknüpft sind, und verknüpfen Sie sie mit dem neuen Dokument. Löschen Sie abschließend das alte Dokument. Alle Verbindungen, die das Dokument möglicherweise zu Beispiel-Markups hatte, gehen verloren, ebenso wie die Informationen darüber, wer die Datei hochgeladen hat und wann sie hochgeladen wurde.
 
-## 12. **Historie**
+## 13. **Historie**
 
 Hier können Sie die Historie des Dokuments einsehen
 
-## 13. **Sammlungen**
+## 14. **Sammlungen**
 
-Wenn Ihr Dokument Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) ist, werden diese hier aufgelistet.
+Falls Ihr Dokument Teil von [Sammlungen](https://support.catenda.com/de/articles/6344318-sammlungsseite) ist, werden diese hier aufgelistet.
 
-## 14. **Verknüpfte Objekte**
+## 15. **Verknüpfte Objekte**
 
 Hier können Sie sehen, welche Objekte mit dem Dokument verknüpft sind
 
-## 15. **Themen**
+## 16. **Themen**
 
-Für jedes Thema, dem das Dokument zugeordnet wurde, wird hier eine Themenkarte angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr über das auf einer Themenkarte angezeigte Material zu erfahren.
+Hier wird für jedes Thema, mit dem das Dokument verknüpft wurde, eine Themenkarte angezeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board), um mehr darüber zu erfahren, was auf einer Themenkarte angezeigt wird.

@@ -14,6 +14,8 @@ Ce sont les différentes opérations qui peuvent être effectuées sur un dossie
 
 **Partager un dossier** Les Membres ayant un accès en lecture peuvent partager des Liens vers des dossiers via un lien de partage ou en reliant l'URL. Le destinataire du lien de partage peut avoir un accès différent et peut ne pas voir le même contenu du dossier. Un lien public vers une collection peut être créé avec le contenu du dossier afin que n'importe qui puisse télécharger le contenu de la collection indépendamment des paramètres d'accès.
 
+**Afficher les documents associés** Les membres disposant d'un accès en lecture à un dossier peuvent l'ouvrir et voir ses documents, dossiers et URL liés dans le menu Documents associés du menu de droite.
+
 ### 1.2 **1.2 Accès requis: Écriture**
 
 **Comportement par défaut** Tous les Membres ont au minimum un accès en écriture par défaut.
@@ -23,6 +25,8 @@ Ce sont les différentes opérations qui peuvent être effectuées sur un dossie
 **Ajouter un dossier dans un dossier** Les Membres ayant un accès en écriture à un dossier peuvent créer de nouveaux dossiers dans ce dossier.
 
 **Renommer un dossier** Les Membres ayant un accès en écriture à un dossier peuvent renommer le dossier.
+
+**Lier/Délier des documents, dossiers et URL** Les membres disposant d'au moins un accès en écriture à un dossier peuvent lier et délier des documents, dossiers et URL à celui-ci.
 
 ### 1.3 **1.3 Accès requis: Accès complet**
 
@@ -48,11 +52,15 @@ Ce sont les différentes opérations qui peuvent être effectuées sur un Docume
 
 **Partager un Document** Les Documents peuvent être partagés avec un lien de partage ou en reliant l'URL. Le destinataire du lien de partage peut avoir un accès différent et peut ne pas voir les mêmes révisions de Document. Un lien public vers une collection peut être créé avec une révision de Document spécifique, de sorte que n'importe qui puisse télécharger le contenu de la collection indépendamment des paramètres d'accès.
 
+**Afficher les documents associés** Les membres disposant d'un accès en lecture à un document peuvent l'ouvrir et voir ses documents, dossiers et URL liés dans le menu Documents associés du menu de droite.
+
 ### 2.2 **2.2 Accès requis: Écriture**
 
 **Comportement par défaut** Tous les Membres ont au minimum un accès en écriture par défaut.
 
 **Lier/Délier des objets** Les Membres ayant au minimum un accès en écriture peuvent lier et délier des objets à un Document.
+
+**Lier/Délier des documents, dossiers et URL** Les membres disposant d'au moins un accès en écriture peuvent lier et délier des documents, dossiers et URL à un document.
 
 **Modifier les Étiquettes** Les Membres ayant au minimum un accès en écriture peuvent ajouter et supprimer des Étiquettes d'un Document.
 

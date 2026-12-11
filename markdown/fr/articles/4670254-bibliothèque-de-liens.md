@@ -4,6 +4,8 @@ Vous trouverez la bibliothèque de Liens comme deuxième bibliothèque sur la [p
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/01-intro.png)
 
+Les URL de la bibliothèque de liens peuvent également être associées à des documents et des dossiers, depuis le menu de droite de la page Documents. Pour en savoir plus, consultez l'article [Linking documents, folders and URLs](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url).
+
 ## 1. **Boutons supérieurs**
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/f29gh2kf/02-top-buttons.png)
@@ -32,4 +34,4 @@ Cliquez sur le bouton Filtre pour voir les différents filtres possibles. Dans l
 
 _Case à cocher_ - vous permet de sélectionner le Lien qui affichera le panneau d'informations de droite. _Nom_ - Le nom du Lien _URL_ - Vous donne un bouton sur lequel cliquer pour accéder à l'URL du Lien
 
-**Liens** Si des objets ont été liés à ce Lien, vous verrez ici le nombre d'objets liés à ce Lien. Cliquer sur ce nombre vous permettra de : Sélectionner les objets liés dans la [Visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d) Isoler les objets liés dans la [Visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d) Charger les objets liés comme une [requête](https://support.catenda.com/fr/articles/4854514-requetes) dans la [Visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d)
+**Liens** Si des objets ont été liés à ce lien, vous verrez ici le nombre d'objets liés à ce lien. En cliquant sur ce nombre, vous pourrez : Sélectionner les objets liés dans la [visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d) Isoler les objets liés dans la [visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d) Charger les objets liés comme [requête](https://support.catenda.com/fr/articles/4854514-requetes) dans la [visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d)

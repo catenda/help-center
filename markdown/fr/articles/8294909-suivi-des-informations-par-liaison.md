@@ -34,18 +34,22 @@ Vous pouvez découvrir à quoi un sujet est lié dans le [panneau droit](https:/
 
 **Manuel** Cliquez [ici](https://support.catenda.com/fr/articles/4670297-liaison-de-documents-aux-objets) pour découvrir comment lier les documents aux objets.
 
+### 2.3 **Lier des documents, dossiers et URL**
+
+**Manuel** Ouvrez le menu de droite sur la page Documents pour un document ou un dossier, ou le menu de droite dans la [révision de fichier](https://support.catenda.com/fr/articles/12507519-menu-droit-d-examen-de-la-demande-d-approbation) d'une approbation, puis liez-y d'autres documents, dossiers et URL. Les [liens](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url) fonctionnent dans les deux sens, de sorte qu'ils sont visibles des deux côtés. Lorsque le document fait partie d'une demande d'approbation, ce qui y est lié est également affiché dans la révision de fichier de cette approbation, dans le même menu Documents associés. Pour en savoir plus, consultez l'article Lier des documents, dossiers et URL.
+
 ## 3. **Liaison d'objets**
 
 ### 3.1 **Liaison du sujet aux objets**
 
-**Manuel** Cliquez [ici](https://support.catenda.com/fr/articles/4670285-menu-inspect#h_8550da1056) pour découvrir comment lier les objets aux sujets
+**Manuel** Cliquez [ici](https://support.catenda.com/fr/articles/4670285-menu-inspect#h_8550da1056) pour savoir comment lier des objets aux sujets
 
 **Automatique**
 
 1. Charger un modèle en 3D et sélectionner un objet.
 1. Soit
 
-    Cliquez sur le bouton plus dans la [section des sujets](https://support.catenda.com/fr/articles/4670285-menu-inspect#h_8550da1056) de la section inspection du panneau d'information.
+    Cliquez sur le bouton plus dans la [section Sujets](https://support.catenda.com/fr/articles/4670285-menu-inspect#h_8550da1056) de la section Inspecter du panneau d'informations.
 
     ou
 
@@ -56,7 +60,7 @@ Vous pouvez découvrir à quoi un sujet est lié dans le [panneau droit](https:/
 
 ### 3.2 **Liaison de documents aux objets**
 
-Vous pouvez uniquement ajouter des objets aux documents et non l'inverse, voir [ici](#h_41401e4836).
+Vous ne pouvez ajouter des objets aux documents que dans ce sens, et non l'inverse, voir [ici](#h_41401e4836).
 
 ## 4. **Liaison autant que possible aussi facilement que possible**
 

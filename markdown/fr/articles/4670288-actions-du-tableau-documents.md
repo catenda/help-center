@@ -40,7 +40,7 @@ Avec l'action de déplacement, vous pourrez déplacer vos documents vers un autr
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
 
-Après avoir appuyé sur le bouton de déplacement, une fenêtre s'affichera vous demandant où vous voulez déplacer le(s) document(s) et/ou dossier(s). _Accès requis :_ Accès complet à vos documents et/ou dossiers sélectionnés et accès en écriture à l'emplacement vers lequel vous vous déplacez.
+Après avoir appuyé sur le bouton de déplacement, une fenêtre s'affiche vous demandant vers où vous souhaitez déplacer le ou les document(s) et/ou dossier(s). En savoir plus sur [le déplacement d'un document et de ce qui l'accompagne](https://support.catenda.com/fr/articles/4670251-deplacer-un-document). _Droits d'accès requis :_ accès complet à votre ou vos document(s) et/ou dossier(s) sélectionné(s) et accès en écriture à l'emplacement de destination.
 
 ### 1.3 **Lier et délier**
 

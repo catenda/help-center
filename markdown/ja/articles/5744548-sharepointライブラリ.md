@@ -114,9 +114,13 @@ SharePointライブラリを作成するには、[ライブラリページ](http
 
 ドキュメントを開くと、トピックメニューが表示されます。ここで、SharePointドキュメントをトピックに添付できます。
 
+### 6.3 **件のドキュメント**
+
+SharePointのドキュメントやフォルダーも、ドキュメントページのドキュメントやフォルダーにリンクできます。これは、ドキュメントページの右側のメニューから行います。詳細は記事 [Linking documents, folders and URLs](https://support.catenda.com/ja/articles/18957197-ドキュメント-フォルダ-urlのリンク) をご覧ください。
+
 ## 7. **権限**
 
-SharePointドキュメントライブラリからCatendaにドキュメントをアップロードする際は、([pnpjs](https://pnp.github.io/pnpjs/)ライブラリを介して)SharePoint REST APIが使用されます。これらの権限はspfx-solutionsにOOTBで付与されるため、追加の付与は必要ありません。Catendaバックエンドにアクセスするために、アプリには以下の権限が必要です。委任権限のみが次のスコープで使用されます: _[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ユーザーのCatendaプロジェクトへのドキュメント共有の承認のみに使用されます。[制限付きSharePointアクセス](#restricted-sharepoint-access)の場合、_Sites.Read.All_の代わりに_[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_が使用されます。
+SharePointのドキュメントライブラリからCatendaにドキュメントをアップロードする際、SharePoint REST APIが使用されます（[pnpjs](https://pnp.github.io/pnpjs/)ライブラリ経由）。これらの権限はspfx-solutionsに対してOOTBで付与されているため、追加の付与は不要です。Catendaのバックエンドにアクセスするためにアプリに必要な付与は以下のとおりです。以下のスコープで委任された権限のみが使用されます：_[User.Read](https://graphpermissions.merill.net/permission/User.Read) [offline\_access](https://graphpermissions.merill.net/permission/offline_access) [Files.Read](https://graphpermissions.merill.net/permission/Files.Read)_ _[Sites.Read.All](https://graphpermissions.merill.net/permission/Sites.Read.All)_ 上記のアクセスは、ドキュメントをユーザーのCatendaプロジェクトに共有する承認のためにのみ使用されます。[制限付きSharePointアクセス](#restricted-sharepoint-access)を使用する場合、_Sites.Read.All_の代わりに_[Sites.Selected](https://graphpermissions.merill.net/permission/Sites.Selected)_が使用されます。
 
 ユーザーがライブラリを接続すると、Microsoftはこれらのアクセス許可に同意するよう求めます。
 
@@ -130,7 +134,7 @@ SharePointドキュメントライブラリからCatendaにドキュメントを
 
 制限付きSharePointアクセスは、エンタープライズのお客様にご利用いただけます。Catendaの組織は、プロジェクト内のSharePointライブラリに制限付きアクセスを使用するよう要求できます。その場合、Catendaは、会社のMicrosoft 365管理者が付与したSharePointサイトのみを読み取ります。これがない場合、Catendaは、サインインしたライブラリ作成者が読み取れるすべてのサイトを読み取ることができます。制限付きアクセスは、アプリに必要なアクセス権のみを付与するIT部門に適しています。
 
-この設定は、Catenda組織ごとに、その組織が所有するすべてのプロジェクトに対して、[組織のオプション](https://support.catenda.com/ja/articles/8224886-組織オプション#restricted-sharepoint-access)として設定されます。複数のCatenda組織を持つ企業は、SharePointライブラリを持つプロジェクトを所有する各組織でこの設定を行います。
+オプションは、Catenda組織ごとに、その組織が所有するすべてのプロジェクトに対して、[組織オプション](https://support.catenda.com/ja/articles/8224886-組織オプション#restricted-sharepoint-access)として設定されます。複数のCatenda組織を持つ企業は、SharePointライブラリを含むプロジェクトを所有する各組織に対して設定します。
 
 ### 8.1 **サイトの付与**
 
@@ -140,7 +144,7 @@ SharePointドキュメントライブラリからCatendaにドキュメントを
 
 ### 8.2 **承認の確認**
 
-制限付きアプリの承認も、独自の **Permissions** ページで [同じ方法](#permissions) で確認します。その **Admin consent** タブには、_Sites.Read.All_ の代わりに _Sites.Selected_ が表示されます。
+制限付きアプリの承認も[同じ方法](#permissions)で、アプリ自身の**Permissions**ページで確認します。その**Admin consent**タブには、_Sites.Read.All_の代わりに_Sites.Selected_が表示されます。
 
 ![Bimsync Sharepoint Library (Restricted access) の「Admin consent」タブ](https://raw.githubusercontent.com/catenda/help-center/main/images/xt4043w9/09-checking-the-approval.png)
 

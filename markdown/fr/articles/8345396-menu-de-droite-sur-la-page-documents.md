@@ -4,7 +4,7 @@ Après avoir sélectionné un ou plusieurs Document(s), l'icône d'information a
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/01-intro.png)
 
-Ce panneau étendu peut avoir un aspect différent selon ce que vous avez sélectionné [_Un dossier_ ](#h_cad792004b) _- [Un Document](#h_2fac53531d) - [Plusieurs dossier(s) et/ou Document(s)](#h_58d67056f7)_
+Ce panneau développé peut avoir un aspect différent selon ce que vous avez sélectionné.
 
 ## 1. Un dossier
 
@@ -22,11 +22,15 @@ _Accès requis :_ accès en écriture au dossier.
 
 ### 1.2 **Contrôle d'accès**
 
-Pour plus d'informations sur le contrôle d'accès dans la section Documents, lisez [ici](https://support.catenda.com/fr/articles/4670287-controle-d-acces-aux-dossiers-et-documents).
+Pour en savoir plus sur le contrôle d'accès dans la section Documents, lisez [ici](https://support.catenda.com/fr/articles/4670287-controle-d-acces-aux-dossiers-et-documents).
 
 ### 1.3 **Collections**
 
-Si votre Document fait partie de [Collections](https://support.catenda.com/fr/articles/6344318-page-collections), ils seront listés ici.
+Si votre document fait partie de [collections](https://support.catenda.com/fr/articles/6344318-page-collections), celles-ci seront listées ici.
+
+### 1.4 **Documents, dossiers et URL associés**
+
+Les documents, dossiers et URL liés au dossier sont affichés dans un menu intitulé Documents associés. Le menu est réduit : cliquez dessus pour le développer et voir ce qui est lié, ou pour lier de nouveaux documents, dossiers et URL. Vous pouvez lier des documents et des dossiers depuis la page Documents et les bibliothèques Dropbox et SharePoint, et des URL depuis la bibliothèque Liens. Pour en savoir plus, consultez l'article [Lier des documents, dossiers et URL](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url).
 
 ## 2. **Un Document**
 
@@ -34,7 +38,7 @@ Voici à quoi peut ressembler le menu de droite quand un Document est sélection
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/55dfymdy/04-one-document.png)
 
-Lorsque vous avez un Document sélectionné, les informations concernant la dernière révision publique de ce Document sont affichées. Consultez [ici](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision) pour voir quelles informations sont disponibles.
+Lorsqu'un seul document est sélectionné, les informations concernant la dernière révision publique de ce document s'affichent. Voir [ici](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision) pour connaître les informations disponibles. Cela inclut les [documents, dossiers et URL liés au document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision#related-documents-folders-and-urls). Lorsque le document fait partie d'une demande d'approbation, les éléments qui lui sont liés sont également affichés dans l'[examen de fichier](https://support.catenda.com/fr/articles/12507519-menu-droit-d-examen-de-la-demande-d-approbation) de cette approbation, dans le même menu Documents associés. Pour en savoir plus, consultez l'article [Lier des documents, dossiers et URL](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url).
 
 ## 3. **Plusieurs dossier(s) et/ou Document(s)**
 
@@ -54,11 +58,11 @@ Avec ce menu, vous pouvez modifier les valeurs de plusieurs dossier(s) et/ou Doc
 
 ### 3.2 **Contrôle d'accès**
 
-Avec ce menu, vous pouvez modifier l'accès de plusieurs dossier(s) et/ou Document(s) à la fois. Pour plus d'informations sur le contrôle d'accès dans la section Documents, lisez [ici](https://support.catenda.com/fr/articles/4670287-controle-d-acces-aux-dossiers-et-documents).
+Avec ce menu, vous pouvez modifier l'accès de plusieurs dossiers et/ou documents à la fois. Pour en savoir plus sur le contrôle d'accès dans la section Documents, lisez [ici](https://support.catenda.com/fr/articles/4670287-controle-d-acces-aux-dossiers-et-documents).
 
 ### 3.3 **Collections**
 
-Si votre ou vos dossier(s) et/ou Document(s) font partie de [Collections](https://support.catenda.com/fr/articles/6344318-page-collections), ils seront listés ici.
+Si votre ou vos dossiers et/ou documents font partie de [collections](https://support.catenda.com/fr/articles/6344318-page-collections), ils seront listés ici.
 
 ### 3.4 **Objets liés**
 

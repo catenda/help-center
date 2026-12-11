@@ -12,7 +12,7 @@ En cliquant sur le bouton du nouvel élément, vous pourrez ajouter une nouvelle
 
 ### 1.1 **Bibliothèques de documents**
 
-[Documents](https://support.catenda.com/fr/articles/8204673-page-documents) - La bibliothèque de documents dans la section documents [Bibliothèque de liens](https://support.catenda.com/fr/articles/4670254-bibliotheque-de-liens) - Connecter des liens à des objets et des problèmes _Dropbox_ - Lier des fichiers de Dropbox à des objets dans le BIM
+[Documents](https://support.catenda.com/fr/articles/8204673-page-documents) - La bibliothèque de documents de la section Documents [Bibliothèque Liens](https://support.catenda.com/fr/articles/4670254-bibliotheque-de-liens) - Relier des liens aux objets, problèmes, documents et dossiers _Dropbox_ - Lier des fichiers de Dropbox à des objets du BIM et à des documents et dossiers
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7wg8652x/03-document-libraries.png)
 

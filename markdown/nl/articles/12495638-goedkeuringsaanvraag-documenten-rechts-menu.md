@@ -14,7 +14,7 @@ Wanneer u meerdere documenten selecteert, hebt u de mogelijkheid om uw selectie 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/dmdyh23e/03-single-selection-br.png)
 
-Enkele selectie opent een overzicht in het rechtermenu. Het is hetzelfde menu dat in de documentbeoordeling in de 2D-viewer wordt geopend, maar zonder het visuele document weer te geven. Dit geeft revisoren de mogelijkheid om het document goed te keuren/af te wijzen of in te dienen zonder het te openen.
+Bij selectie van één document wordt een overzicht geopend in het rechter menu. Dit is hetzelfde menu als dat wordt geopend bij het beoordelen van documenten in de 2D viewer, maar zonder de visuele weergave van het document. Hiermee kunnen beoordelaars het document goedkeuren, afwijzen of indienen zonder het te openen. Het koppelen van documenten, mappen en URL's aan een document gebeurt in het rechter menu van de [file review](https://support.catenda.com/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant).
 
 ### Stappenoverzicht
 

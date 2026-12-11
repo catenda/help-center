@@ -38,6 +38,8 @@ Cliquez sur dissocier à côté du document, du dossier ou du lien pour le disso
 
 Pour les bibliothèques de documents, SharePoint et Dropbox, les dossiers et les documents peuvent être liés. Cliquez sur le nom d'un dossier pour ouvrir le tableau des documents de ce dossier dans la structure de la bibliothèque. Cliquez sur l'icône d'un document pour ouvrir un aperçu de ce document dans une boîte de dialogue d'aperçu au-dessus du sujet sans avoir besoin d'accéder à la page d'aperçu du document. Cliquez sur le nom d'un document pour ouvrir la page d'aperçu du document de la dernière révision publiée de ce document.
 
+Les documents et les dossiers peuvent également être liés à d'autres documents, dossiers et URL, depuis le menu de droite de la page des documents. Pour en savoir plus, consultez l'article [Liaison de documents, dossiers et URL](https://support.catenda.com/fr/articles/18957197-lier-des-documents-des-dossiers-et-des-url).
+
 > **Remarque :** Le seul moyen de spécifier quelle révision doit être aperçue est de faire un balisage sur cette révision et de le sauvegarder dans le commentaire du sujet. Lorsqu'un balisage d'un sujet est joué, la révision sur laquelle se trouve ce balisage est chargée à la place de la dernière révision publiée.
 
 Lorsque le navigateur est complètement désactivé, le plus d'informations sur les éléments de la bibliothèque peuvent être vus dans ce menu.
@@ -54,7 +56,7 @@ Pour les dossiers, le nom du dossier s'affiche ainsi que les étiquettes attach�
 - Taille de la dernière révision
 - Créateur de la dernière révision
 - Nombre d'objets 3D liés au document associé
-    - Cliquez sur le nombre d'objets pour ouvrir le menu d'action de l'objet 3D.
+  - Cliquez sur le nombre d'objets pour ouvrir le menu d'action de l'objet 3D.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/7pvzrk75/07-related-folders-and-documents.png)
 

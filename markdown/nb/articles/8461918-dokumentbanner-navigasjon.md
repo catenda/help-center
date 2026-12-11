@@ -74,10 +74,12 @@ Dokumenter kan være tomme, men har vanligvis minst én revisjon. En revisjon ka
 
 Et dokument kan kobles til mange ulike steder rundt Catenda Hub.
 
-**Gjennomganger** Hvis dokumentstatuser er aktivert i dokumentinnstillinger, kan en utkastversjon av et dokument være del av en gjennomgang
+**Relaterte dokumenter, mapper og URL-er** Et dokument kan kobles til dokumenter og mapper fra Dokumenter-siden, Dropbox- eller SharePoint-bibliotek, og til URL-er fra Lenker-biblioteket. I høyre informasjonsmeny vises de i en meny merket Relaterte dokumenter, som du klikker på for å utvide.
 
-**Samlinger** - Et dokument kan være del av en samling som kan være privat, delt med prosjektet eller delt eksternt.
+**Gjennomganger** Hvis dokumentstatuser er aktivert i dokumentinnstillingene, kan en utkastrevisjon av et dokument være en del av en gjennomgang.
 
-**Koblede objekter** Det er mulig å koble objekter fra modeller i modelldelen til et dokument
+**Samlinger** Et dokument kan være en del av en samling, som kan være privat, delt med prosjektet eller delt eksternt.
 
-_Relaterte saker_ - Dokumenter kan kobles til saker
+**Koblede objekter** Det er mulig å koble objekter fra modeller i modellseksjonen til et dokument.
+
+**Relaterte saker** Dokumenter kan kobles til saker.
