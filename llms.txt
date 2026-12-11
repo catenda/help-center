@@ -22,6 +22,7 @@ Get an overview of your projects or configure your account or organization
 - [Account notification settings](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8272435-account-notification-settings.md)
 - [Account notifications page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/7439223-account-notifications-page.md)
 - [Account page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/6880968-account-page.md)
+- [Add-on sign-in page](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18971004-svy454s3.md): The sign-in page for add-ons such as Catenda AI Connect and Catenda App Platform apps, with a Catenda password or company SSO.
 - [Adding users without an email invitation](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8434846-adding-users-without-an-email-invitation.md)
 - [Changing the preferred language](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670248-changing-the-preferred-language.md)
 - [Creating a new project](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/4670245-creating-a-new-project.md)
@@ -483,6 +484,7 @@ Fix issues caused by an incorrectly enabled Document Identifier and learn to ide
 - [Solibri BCF Live Connector troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/14301642-solibri-bcf-live-connector-troubleshooting.md)
 - [Solibri documents integration troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11431097-solibri-documents-integration-troubleshooting.md)
 - [Troubleshoot Office 365 editing in Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706835-g8sdsdjb.md): What the error messages mean when a Word, Excel or PowerPoint file in Catenda Hub cannot be edited, and a text to send to the organization's IT team.
+- [Troubleshoot SSO sign-in](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18971005-a5qfgccs.md): What to check when signing in with a company's single sign-on (SSO) ends in an error, such as a 500 error or AADSTS700016, and a text for the IT team.
 - [Troubleshoot the Catenda SharePoint app](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/18706839-7b086gq7.md): What to check when Publish to Catenda in SharePoint is missing, does nothing or ends in AADSTS50105, and a text to send to the organization's IT team.
 - [Upload document dialogue troubleshooting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/11070748-upload-document-dialogue-troubleshooting.md)
 - [Why am I not receiving emails?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/en/articles/8417802-why-am-i-not-receiving-emails.md)

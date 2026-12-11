@@ -430,6 +430,35 @@ Applications that have been granted access to the account are displayed. Click [
 
 **Revoke access** Click on revoke access to revoke the access that was granted to that application. After doing so access will have to be granted again to continue using that applicaiton with this account. Depending on the application it may ask the user to grant access again or it might give an error and not ask for new access. Loggin out and back in often resets the connection in this case.
 
+# Add-on sign-in page
+
+> The sign-in page for add-ons such as Catenda AI Connect and Catenda App Platform apps, with a Catenda password or company SSO.
+
+The add-on sign-in page is where people sign in to some of the add-ons their organization has on top of Catenda Hub, such as Catenda AI Connect and apps on the Catenda App Platform. It uses the same Catenda account as Catenda Hub, on a separate page from the [Catenda Hub sign-in page](https://support.catenda.com/en/articles/7891486-sign-in-page). An add-on opens it when it needs a sign-in, often in a new browser tab. Signing in gives access to the add-ons that the person's organization has.
+
+![The add-on sign-in page with the Username or email and Password fields, Sign In, and a blurred button for each company that signs in with SSO](https://raw.githubusercontent.com/catenda/help-center/main/images/svy454s3/01-intro.png)
+
+## 1. **Signing in with a password**
+
+1. Under **Username or email**, enter the username or email address of the Catenda account.
+2. Under **Password**, enter its password.
+3. Click **Sign In**.
+
+The add-on then works with that Catenda account and its access. Password problems are described in [Sign-in and Passwords](https://support.catenda.com/en/articles/10798891-sign-in-and-passwords).
+
+## 2. **Signing in with company SSO**
+
+Each company that uses SSO on this page has its own button under **Or sign in with**, labeled with the company's name. A person from that company clicks the button and signs in on the company's own sign-in page. They then return to the add-on, signed in with their Catenda account.
+
+How a company sets up SSO for this page is described in [Single sign-on (SSO)](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#setting-up-sso). What to check when the button ends in an error is described in [Troubleshoot SSO sign-in](https://support.catenda.com/en/articles/18971005-troubleshoot-sso-sign-in).
+
+## 3. **Where the page opens**
+
+- The [Catenda App Platform](https://support.catenda.com/en/articles/18758224-catenda-app-platform), when signing in and after a session has expired.
+- AI apps that connect through Catenda AI Connect, as described in [granting an AI app access to Catenda](https://support.catenda.com/en/articles/17778716-grant-an-ai-app-access-to-catenda) _(for AI Connect customers)_.
+
+Other add-ons are turned on inside Catenda Hub and open with the usual Catenda Hub sign-in. Catenda Mobile, for example, is turned on for a project, and people then use it with their Catenda Hub sign-in.
+
 # Adding users without an email invitation
 
 Organization owners will be able to add organization members to projects without inviting them.
@@ -2245,7 +2274,7 @@ When you go to [hub.catenda.com/signin](http://hub.catenda.com/signin) you will 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/z7whdt00/01-intro.png)
 
-Some add-ons, such as Catenda AI Connect and apps on the Catenda App Platform, use a separate [add-on sign-in page](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), with the same Catenda account.
+Some add-ons, such as Catenda AI Connect and apps on the Catenda App Platform, use a separate [add-on sign-in page](https://support.catenda.com/en/articles/18971004-add-on-sign-in-page), with the same Catenda account.
 
 ## 1. **Email address**
 
@@ -2357,7 +2386,7 @@ SSO is set up for enterprise customers on request, by contacting Catenda support
 SSO can be set up for two sign-in pages, each with its own SAML application in the identity provider:
 
 - The [Catenda Hub sign-in page](https://support.catenda.com/en/articles/7891486-sign-in-page), for Catenda Hub itself.
-- The [add-on sign-in page](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), for add-ons such as Catenda AI Connect and apps on the Catenda App Platform.
+- The [add-on sign-in page](https://support.catenda.com/en/articles/18971004-add-on-sign-in-page), for add-ons such as Catenda AI Connect and apps on the Catenda App Platform.
 
 A company sets up SSO for one of them or for both. The values for the Catenda Hub sign-in page are below, and Catenda support sends the values for the add-on sign-in page.
 
@@ -30227,7 +30256,7 @@ To verify the exact requirements of a naming convention block, the rule configur
 
 # Sign-in and Passwords
 
-There are several locations where you are asked to enter a password on Catenda. This articles describes the different challenges users could experience when entering their account information. Problems that only appear with company single sign-on (SSO) are described in [Troubleshoot SSO sign-in](https://github.com/catenda/help-center-ops/blob/content/content/208-troubleshooting/115-troubleshoot-sso-sign-in/EN_troubleshoot-sso-sign-in-a5qfgccs.md).
+There are several locations where you are asked to enter a password on Catenda. This articles describes the different challenges users could experience when entering their account information. Problems that only appear with company single sign-on (SSO) are described in [Troubleshoot SSO sign-in](https://support.catenda.com/en/articles/18971005-troubleshoot-sso-sign-in).
 
 ## 1. **Sign in**
 
@@ -30506,6 +30535,58 @@ About the app:
 A Global Administrator or Cloud Application Administrator can approve it for our organization: open a Word, Excel or PowerPoint file for editing in Catenda Hub, check that the publisher is Catenda AS, select "Consent on behalf of your organization" if it is shown, and click Accept.
 
 Or in the Entra admin center: Enterprise applications > Catenda Hub Office Integration > Permissions > Grant admin consent.
+
+Thank you,
+[Your name]
+```
+
+# Troubleshoot SSO sign-in
+
+> What to check when signing in with a company's single sign-on (SSO) ends in an error, such as a 500 error or AADSTS700016, and a text for the IT team.
+
+These problems appear only for people who sign in with their company's single sign-on (SSO). Most of them are fixed in the company's identity provider, by its IT team. Problems with Catenda passwords are described in [Sign-in and Passwords](https://support.catenda.com/en/articles/10798891-sign-in-and-passwords).
+
+## 1. **Problems**
+
+### 1.1 **500 error after signing in**
+
+Catenda Hub shows **Error [500]** right after a person signs in with SSO. The identity provider sent an email address that differs from the email address of the person's Catenda account. Catenda then finds no account with that address, so the sign-in stops. The company's IT administrator checks which email address the identity provider sends for the person.
+
+![The Error “500” page with Back to previous page, shown after signing in with SSO](https://raw.githubusercontent.com/catenda/help-center/main/images/a5qfgccs/01-500-error-after-signing-in.png)
+
+### 1.2 **AADSTS700016**
+
+After the company button on the [add-on sign-in page](https://support.catenda.com/en/articles/18971004-add-on-sign-in-page), Microsoft shows the error `AADSTS700016` with the message `Application with identifier 'https://auth.catenda.com/realms/hub' was not found in the directory`. The company's Microsoft Entra ID has no enterprise application with that identifier in the tenant that the person signs in with. The error appears before the sign-in reaches Catenda, so it is the same in every add-on that uses this page.
+
+The add-on sign-in page uses its own enterprise application, separate from the one for Catenda Hub, as described in [Single sign-on (SSO)](https://support.catenda.com/en/articles/18706830-single-sign-on-sso#setting-up-sso). The company's administrator checks this application in Microsoft Entra ID:
+
+- The identifier (Entity ID) is `https://auth.catenda.com/realms/hub`.
+- The reply URL (ACS) is the one from Catenda support.
+- It is in the tenant that the people sign in with, which can differ within a group of companies.
+- The people who sign in are assigned to it.
+
+In the meantime, people who have a Catenda password sign in with their username and password.
+
+## 2. **Text to send to the IT team**
+
+A user can copy this text, fill it in and send it to their company's IT team.
+
+```
+Subject: Request: signing in to Catenda with our company account
+
+Hi,
+
+Signing in to Catenda with our company account ends in an error. The message I see: [error message]
+
+Depending on the error, the following has to be checked in our identity provider:
+
+[ ] Error [500] in Catenda Hub: the email address sent for my account is the email address of my Catenda account: [email address]
+[ ] AADSTS700016: an enterprise application (SAML) for the add-on sign-in page exists, separate from the one for Catenda Hub
+[ ] AADSTS700016: its identifier (Entity ID) is https://auth.catenda.com/realms/hub, and its reply URL (ACS) is the URL from Catenda support
+[ ] AADSTS700016: the application is in the tenant that we sign in with, and my account, or a group I am in, is assigned to it
+
+Instructions for setting up SSO:
+https://support.catenda.com/en/articles/18706830-single-sign-on-sso
 
 Thank you,
 [Your name]

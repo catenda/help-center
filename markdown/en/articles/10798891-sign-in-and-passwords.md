@@ -1,6 +1,6 @@
 # Sign-in and Passwords
 
-There are several locations where you are asked to enter a password on Catenda. This articles describes the different challenges users could experience when entering their account information. Problems that only appear with company single sign-on (SSO) are described in [Troubleshoot SSO sign-in](https://github.com/catenda/help-center-ops/blob/content/content/208-troubleshooting/115-troubleshoot-sso-sign-in/EN_troubleshoot-sso-sign-in-a5qfgccs.md).
+There are several locations where you are asked to enter a password on Catenda. This articles describes the different challenges users could experience when entering their account information. Problems that only appear with company single sign-on (SSO) are described in [Troubleshoot SSO sign-in](https://support.catenda.com/en/articles/18971005-troubleshoot-sso-sign-in).
 
 ## 1. **Sign in**
 
