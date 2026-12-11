@@ -16,9 +16,23 @@ Approval requests can be submitted on the approvals page or any approval request
 
 This is what the actions on the approval page can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/fp42emf8/02-new-item-actions.png)
+![The actions menu of an approval request page with New approval request, Copy link and Delete approval request](https://raw.githubusercontent.com/catenda/help-center/main/images/fp42emf8/02-new-item-actions.png)
 
-Use the new approval reaquest action to create a new approval request. Click [here](https://support.catenda.com/en/articles/12495005-creating-a-new-approval-request) to read more about creating a new approval request.
+The three dots next to the plus button open the actions menu.
+
+### 1.1 **New approval request**
+
+Use the new approval request action to create a new approval request. Click [here](https://support.catenda.com/en/articles/12495005-creating-a-new-approval-request) to read more about creating a new approval request.
+
+### 1.2 **Copy link**
+
+Copy link copies the URL of the approval request, so it can be shared with other project members. Members open the approval request from the link when they have access to it.
+
+### 1.3 **Delete approval request**
+
+Delete approval request deletes the approval request for all project members. Administrators can still find it with the Deleted filter on the [approvals page](https://support.catenda.com/en/articles/12495047-approvals-page). _Access required:_ Project administrator
+
+Several approval requests can be deleted at once from the [approvals page](https://support.catenda.com/en/articles/12495047-approvals-page#deleting-approval-requests). The member who created a draft approval request can delete it from the [draft approval request page](https://support.catenda.com/en/articles/12495175-draft-approval-request-page) until it is submitted.
 
 ## 2. **Approval header**
 

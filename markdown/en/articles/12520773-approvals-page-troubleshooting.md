@@ -35,3 +35,11 @@ If a document revision that is part of an approval is withdrawn the revision num
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/atct6we8/04-withdrawn-revision.png)
 
 Document revisions that were added to an approval request and later withdrawn can be discarded from the approval request. This can be done by members of the submitter team or the final reviewer team at any point in the workflow, and by members of a reviewer team while their own step is the active one.
+
+## 4. **Creating a report of approval requests**
+
+A report on the approvals page holds up to 200 approval requests. When more than 200 approval requests are selected, the generate report dialogue shows the following error and **Continue** stays greyed out:
+
+![The Generate report dialogue with 206 approval requests selected and the error: The maximum number of approval requests allowed for a report is 200.](https://raw.githubusercontent.com/catenda/help-center/main/images/atct6we8/05-creating-a-report-of-approval-requests.png)
+
+Select 200 approval requests or fewer and click **Create report** again. **Current filter** is available when 200 approval requests or fewer match the current filter, so a narrower filter also works. To report on more than 200 approval requests, create one report per group of up to 200. Read more about [creating a report on the approvals page](https://support.catenda.com/en/articles/12495047-approvals-page#creating-a-report-of-approval-requests).

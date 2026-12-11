@@ -5962,13 +5962,29 @@ Request visibility is role-based: project members can view only requests they pe
 
 ### 4.1 **Selected item actions**
 
-> **Note:** Create report is the only selected item action on the approvals page. The selected item actions menu is therefore only visible on projects with the reports page enabled.
+Selecting one or more approval requests in the approvals list shows the selected item actions at the top of the list. The checkbox at the top selects all approval requests in the list at once. _Access required:_ Project administrator
 
-Selecting one or more approval requests in the approvals list shows the selected item actions at the top of the list. The checkbox at the top selects all approval requests in the list at once. This is what the selected item actions menu can look like:
+This is what the selected item actions menu can look like:
 
-![The selected item actions menu on the approvals page, with one approval request selected and Create report](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/09-selected-item-actions.png)
+![The selected item actions menu on the approvals page, with 2 of 205 approval requests selected, Create report and Delete](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/05-selected-item-actions.png)
 
-**Create report** Creates a report of the selected approval requests, based on an approval template. Read more about it in [Create report action](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_.
+### 4.2 **Creating a report of approval requests**
+
+The create report action creates a report of approval requests, based on an approval template. It is available on projects with the reports page enabled. Clicking **Create report** opens the generate report dialogue:
+
+![The Generate report dialogue with the options Selected and Current filter](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/06-creating-a-report-of-approval-requests.png)
+
+**Selected** includes the selected approval requests, and shows how many are selected. **Current filter** includes every approval request that matches the current filter. Click **Continue** to open the report on the reports page.
+
+A report holds up to 200 approval requests. Read more about [reports with more approval requests](https://support.catenda.com/en/articles/12520773-approvals-page-troubleshooting#creating-a-report-of-approval-requests). Read more about the reports page in [Create report action](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_.
+
+### 4.3 **Deleting approval requests**
+
+The delete action deletes the selected approval requests. Clicking **Delete** opens a dialogue that asks for confirmation:
+
+![The Delete 2 approval requests dialogue: The approval requests are removed for all project members and cannot be restored. Administrators can still find them with the Deleted filter.](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/07-deleting-approval-requests.png)
+
+Click **Delete** to delete the approval requests. The dialogue reads: "The approval requests are removed for all project members and cannot be restored. Administrators can still find them with the Deleted filter." Read more about the Deleted filter in [Filtering on the approvals page](https://support.catenda.com/en/articles/12495060-filtering-on-the-approvals-page). A single approval request can also be deleted from its own [approval request page](https://support.catenda.com/en/articles/12494960-open-or-closed-approval-request-page).
 
 ## 5. **Document revisions list**
 
@@ -10885,7 +10901,7 @@ Draft approvals can be opened by clicking on a draft approval card on the [appro
 
 This is what the draft approval request page can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/006sen4w/01-intro.png)
+![A draft approval request page with the step ribbon, the documents list, and Delete draft and Submit draft at the bottom right](https://raw.githubusercontent.com/catenda/help-center/main/images/006sen4w/01-intro.png)
 
 Draft approval requests are only available for projects that enabled shared revisions after 2 October 2025. Projects created based on a template project include the approval workflows and topic templates of that template project.
 
@@ -10926,6 +10942,12 @@ Click [here](https://support.catenda.com/en/articles/12495212-step-ribbon-in-an-
 ## 4. **Documents tab**
 
 In the documents tab of an approval an overview of each of the documents that is part of the approval is displayed. Click here to read more about the documents tab in an approval
+
+## 5. **Deleting a draft approval request**
+
+Click **Delete draft** at the bottom right of the draft approval request page to delete the draft. _Access required:_ Draft approval request creator
+
+Once the draft is submitted, a project administrator can delete it from the [approval request page](https://support.catenda.com/en/articles/12494960-open-or-closed-approval-request-page#delete-approval-request).
 
 # Due date and milestone filters in kanban view
 
@@ -11449,7 +11471,7 @@ The document preview on the approval request review page works the same as the [
 
 # Filtering on the approvals page
 
-The filter panel can be opened on the approvals page for projects that enabled shared revisions after 2 October 2025 by clicking on the filter button to the left of the search bar on the [approvals page](https://support.catenda.com/en/articles/8349340-approvals-page-legacy). Projects where shared revisions were enabled before 2 October 2025 will see the legacy approvals page filter menu instead.
+The filter panel can be opened on the approvals page for projects that enabled shared revisions after 2 October 2025 by clicking on the filter button to the left of the search bar on the [approvals page](https://support.catenda.com/en/articles/12495047-approvals-page). Projects where shared revisions were enabled before 2 October 2025 will see the legacy approvals page filter menu instead.
 
 ## 1. **Filters**
 
@@ -11471,7 +11493,11 @@ Click [here](https://support.catenda.com/en/articles/8551755-limiting-filter-res
 
 Open - Default - `status=open` Closed - `status=closed` Draft - `status=draft`
 
-### 1.4 **Search**
+### 1.4 **Deleted**
+
+Deleted - `deleted=deleted` The Deleted filter shows the approval requests that were deleted. _Access required:_ Project administrator
+
+### 1.5 **Search**
 
 Text search - `search=test`
 
@@ -15183,9 +15209,23 @@ Approval requests can be submitted on the approvals page or any approval request
 
 This is what the actions on the approval page can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/fp42emf8/02-new-item-actions.png)
+![The actions menu of an approval request page with New approval request, Copy link and Delete approval request](https://raw.githubusercontent.com/catenda/help-center/main/images/fp42emf8/02-new-item-actions.png)
 
-Use the new approval reaquest action to create a new approval request. Click [here](https://support.catenda.com/en/articles/12495005-creating-a-new-approval-request) to read more about creating a new approval request.
+The three dots next to the plus button open the actions menu.
+
+### 1.1 **New approval request**
+
+Use the new approval request action to create a new approval request. Click [here](https://support.catenda.com/en/articles/12495005-creating-a-new-approval-request) to read more about creating a new approval request.
+
+### 1.2 **Copy link**
+
+Copy link copies the URL of the approval request, so it can be shared with other project members. Members open the approval request from the link when they have access to it.
+
+### 1.3 **Delete approval request**
+
+Delete approval request deletes the approval request for all project members. Administrators can still find it with the Deleted filter on the [approvals page](https://support.catenda.com/en/articles/12495047-approvals-page). _Access required:_ Project administrator
+
+Several approval requests can be deleted at once from the [approvals page](https://support.catenda.com/en/articles/12495047-approvals-page#deleting-approval-requests). The member who created a draft approval request can delete it from the [draft approval request page](https://support.catenda.com/en/articles/12495175-draft-approval-request-page) until it is submitted.
 
 ## 2. **Approval header**
 
@@ -29307,6 +29347,14 @@ If a document revision that is part of an approval is withdrawn the revision num
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/atct6we8/04-withdrawn-revision.png)
 
 Document revisions that were added to an approval request and later withdrawn can be discarded from the approval request. This can be done by members of the submitter team or the final reviewer team at any point in the workflow, and by members of a reviewer team while their own step is the active one.
+
+## 4. **Creating a report of approval requests**
+
+A report on the approvals page holds up to 200 approval requests. When more than 200 approval requests are selected, the generate report dialogue shows the following error and **Continue** stays greyed out:
+
+![The Generate report dialogue with 206 approval requests selected and the error: The maximum number of approval requests allowed for a report is 200.](https://raw.githubusercontent.com/catenda/help-center/main/images/atct6we8/05-creating-a-report-of-approval-requests.png)
+
+Select 200 approval requests or fewer and click **Create report** again. **Current filter** is available when 200 approval requests or fewer match the current filter, so a narrower filter also works. To report on more than 200 approval requests, create one report per group of up to 200. Read more about [creating a report on the approvals page](https://support.catenda.com/en/articles/12495047-approvals-page#creating-a-report-of-approval-requests).
 
 # Catenda Revit Plugin Troubleshooting
 

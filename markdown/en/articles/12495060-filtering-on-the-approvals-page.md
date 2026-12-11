@@ -1,6 +1,6 @@
 # Filtering on the approvals page
 
-The filter panel can be opened on the approvals page for projects that enabled shared revisions after 2 October 2025 by clicking on the filter button to the left of the search bar on the [approvals page](https://support.catenda.com/en/articles/8349340-approvals-page-legacy). Projects where shared revisions were enabled before 2 October 2025 will see the legacy approvals page filter menu instead.
+The filter panel can be opened on the approvals page for projects that enabled shared revisions after 2 October 2025 by clicking on the filter button to the left of the search bar on the [approvals page](https://support.catenda.com/en/articles/12495047-approvals-page). Projects where shared revisions were enabled before 2 October 2025 will see the legacy approvals page filter menu instead.
 
 ## 1. **Filters**
 
@@ -22,7 +22,11 @@ Click [here](https://support.catenda.com/en/articles/8551755-limiting-filter-res
 
 Open - Default - `status=open` Closed - `status=closed` Draft - `status=draft`
 
-### 1.4 **Search**
+### 1.4 **Deleted**
+
+Deleted - `deleted=deleted` The Deleted filter shows the approval requests that were deleted. _Access required:_ Project administrator
+
+### 1.5 **Search**
 
 Text search - `search=test`
 

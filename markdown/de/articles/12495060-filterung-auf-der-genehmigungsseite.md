@@ -1,6 +1,6 @@
 # Filterung auf der Genehmigungsseite
 
-Das Filterfenster kann auf der Genehmigungsseite für Projekte geöffnet werden, bei denen gemeinsame Revisionen nach dem 2. Oktober 2025 aktiviert wurden, indem Sie auf die Filterschaltfläche links neben der Suchleiste auf der [Genehmigungsseite](https://support.catenda.com/de/articles/8349340-genehmigungsseite-legacy) klicken. Bei Projekten, bei denen gemeinsame Revisionen vor dem 2. Oktober 2025 aktiviert wurden, wird stattdessen das alte Filterfenster der Genehmigungsseite angezeigt.
+Das Filterfenster kann auf der Genehmigungsseite für Projekte geöffnet werden, bei denen gemeinsame Revisionen nach dem 2. Oktober 2025 aktiviert wurden, indem Sie auf die Filterschaltfläche links neben der Suchleiste auf der [Genehmigungsseite](https://support.catenda.com/de/articles/12495047-genehmigungsseite) klicken. Bei Projekten, bei denen gemeinsame Revisionen vor dem 2. Oktober 2025 aktiviert wurden, wird stattdessen das alte Filterfenster der Genehmigungsseite angezeigt.
 
 ## 1. **Filter**
 

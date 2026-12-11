@@ -1,6 +1,6 @@
 # Filteren op de goedkeuringspagina
 
-Het filterpaneel kan op de goedkeuringspagina worden geopend voor projecten die gedeelde revisies na 2 oktober 2025 hebben ingeschakeld door op de filterknop links van de zoekbalk op de [goedkeuringspagina](https://support.catenda.com/nl/articles/8349340-goedkeuringspagina-legacy) te klikken. Projecten waarbij gedeelde revisies voor 2 oktober 2025 waren ingeschakeld, zien in plaats daarvan het verouderde filtermenu voor de goedkeuringspagina.
+Het filterpaneel kan op de goedkeuringspagina worden geopend voor projecten die gedeelde revisies na 2 oktober 2025 hebben ingeschakeld door op de filterknop links van de zoekbalk op de [goedkeuringspagina](https://support.catenda.com/nl/articles/12495047-pagina-goedkeuringen) te klikken. Projecten waarbij gedeelde revisies voor 2 oktober 2025 waren ingeschakeld, zien in plaats daarvan het verouderde filtermenu voor de goedkeuringspagina.
 
 ## 1. **Filters**
 

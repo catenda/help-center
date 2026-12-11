@@ -1,6 +1,6 @@
 # Filtrage sur la page des approbations
 
-Le panneau de filtre peut être ouvert sur la page des approbations pour les projets qui ont activé les révisions partagées après le 2 octobre 2025 en cliquant sur le bouton de filtre à gauche de la barre de recherche sur la [page des approbations](https://support.catenda.com/fr/articles/8349340-page-des-validations-heritage). Les projets pour lesquels les révisions partagées ont été activées avant le 2 octobre 2025 verront à la place le menu de filtre legacy de la page des approbations.
+Le panneau de filtre peut être ouvert sur la page des approbations pour les projets qui ont activé les révisions partagées après le 2 octobre 2025 en cliquant sur le bouton de filtre à gauche de la barre de recherche sur la [page des approbations](https://support.catenda.com/fr/articles/12495047-page-des-approbations). Les projets pour lesquels les révisions partagées ont été activées avant le 2 octobre 2025 verront à la place le menu de filtre legacy de la page des approbations.
 
 ## 1. **Filtres**
 

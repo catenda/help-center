@@ -4,7 +4,7 @@ Draft approvals can be opened by clicking on a draft approval card on the [appro
 
 This is what the draft approval request page can look like:
 
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/006sen4w/01-intro.png)
+![A draft approval request page with the step ribbon, the documents list, and Delete draft and Submit draft at the bottom right](https://raw.githubusercontent.com/catenda/help-center/main/images/006sen4w/01-intro.png)
 
 Draft approval requests are only available for projects that enabled shared revisions after 2 October 2025. Projects created based on a template project include the approval workflows and topic templates of that template project.
 
@@ -45,3 +45,9 @@ Click [here](https://support.catenda.com/en/articles/12495212-step-ribbon-in-an-
 ## 4. **Documents tab**
 
 In the documents tab of an approval an overview of each of the documents that is part of the approval is displayed. Click here to read more about the documents tab in an approval
+
+## 5. **Deleting a draft approval request**
+
+Click **Delete draft** at the bottom right of the draft approval request page to delete the draft. _Access required:_ Draft approval request creator
+
+Once the draft is submitted, a project administrator can delete it from the [approval request page](https://support.catenda.com/en/articles/12494960-open-or-closed-approval-request-page#delete-approval-request).

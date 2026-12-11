@@ -57,13 +57,29 @@ Request visibility is role-based: project members can view only requests they pe
 
 ### 4.1 **Selected item actions**
 
-> **Note:** Create report is the only selected item action on the approvals page. The selected item actions menu is therefore only visible on projects with the reports page enabled.
+Selecting one or more approval requests in the approvals list shows the selected item actions at the top of the list. The checkbox at the top selects all approval requests in the list at once. _Access required:_ Project administrator
 
-Selecting one or more approval requests in the approvals list shows the selected item actions at the top of the list. The checkbox at the top selects all approval requests in the list at once. This is what the selected item actions menu can look like:
+This is what the selected item actions menu can look like:
 
-![The selected item actions menu on the approvals page, with one approval request selected and Create report](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/09-selected-item-actions.png)
+![The selected item actions menu on the approvals page, with 2 of 205 approval requests selected, Create report and Delete](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/05-selected-item-actions.png)
 
-**Create report** Creates a report of the selected approval requests, based on an approval template. Read more about it in [Create report action](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_.
+### 4.2 **Creating a report of approval requests**
+
+The create report action creates a report of approval requests, based on an approval template. It is available on projects with the reports page enabled. Clicking **Create report** opens the generate report dialogue:
+
+![The Generate report dialogue with the options Selected and Current filter](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/06-creating-a-report-of-approval-requests.png)
+
+**Selected** includes the selected approval requests, and shows how many are selected. **Current filter** includes every approval request that matches the current filter. Click **Continue** to open the report on the reports page.
+
+A report holds up to 200 approval requests. Read more about [reports with more approval requests](https://support.catenda.com/en/articles/12520773-approvals-page-troubleshooting#creating-a-report-of-approval-requests). Read more about the reports page in [Create report action](https://support.catenda.com/en/articles/13973721-create-report-action) _(for report editor customers)_.
+
+### 4.3 **Deleting approval requests**
+
+The delete action deletes the selected approval requests. Clicking **Delete** opens a dialogue that asks for confirmation:
+
+![The Delete 2 approval requests dialogue: The approval requests are removed for all project members and cannot be restored. Administrators can still find them with the Deleted filter.](https://raw.githubusercontent.com/catenda/help-center/main/images/0bnf404c/07-deleting-approval-requests.png)
+
+Click **Delete** to delete the approval requests. The dialogue reads: "The approval requests are removed for all project members and cannot be restored. Administrators can still find them with the Deleted filter." Read more about the Deleted filter in [Filtering on the approvals page](https://support.catenda.com/en/articles/12495060-filtering-on-the-approvals-page). A single approval request can also be deleted from its own [approval request page](https://support.catenda.com/en/articles/12494960-open-or-closed-approval-request-page).
 
 ## 5. **Document revisions list**
 

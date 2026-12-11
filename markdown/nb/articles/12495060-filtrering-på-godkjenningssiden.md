@@ -1,6 +1,6 @@
 # Filtrering på godkjenningssiden
 
-Filterpanelet kan åpnes på godkjenningssiden for prosjekter som aktiverte delte revisjoner etter 2. oktober 2025 ved å klikke på filterknappen til venstre for søkefeltet på [godkjenningssiden](https://support.catenda.com/nb/articles/8349340-gjennomgangsside-eldre-versjon). Prosjekter der delte revisjoner ble aktivert før 2. oktober 2025, vil se den gamle filtreringsmenyen for godkjenningssiden i stedet.
+Filterpanelet kan åpnes på godkjenningssiden for prosjekter som aktiverte delte revisjoner etter 2. oktober 2025 ved å klikke på filterknappen til venstre for søkefeltet på [godkjenningssiden](https://support.catenda.com/nb/articles/12495047-gjennomgangsside). Prosjekter der delte revisjoner ble aktivert før 2. oktober 2025, vil se den gamle filtreringsmenyen for godkjenningssiden i stedet.
 
 ## 1. **Filtre**
 
