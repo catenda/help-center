@@ -4,6 +4,8 @@ When you go to [hub.catenda.com/signin](http://hub.catenda.com/signin) you will 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/z7whdt00/01-intro.png)
 
+Some add-ons, such as Catenda AI Connect and apps on the Catenda App Platform, use a separate [add-on sign-in page](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), with the same Catenda account.
+
 ## 1. **Email address**
 
 Insert an email address that is connected to an existing account. If an account for an email does not exist yet, sign up for a new account instead. Click [here](https://hub.catenda.com/signup) to sign up for a new account.

@@ -2245,6 +2245,8 @@ When you go to [hub.catenda.com/signin](http://hub.catenda.com/signin) you will 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/z7whdt00/01-intro.png)
 
+Some add-ons, such as Catenda AI Connect and apps on the Catenda App Platform, use a separate [add-on sign-in page](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), with the same Catenda account.
+
 ## 1. **Email address**
 
 Insert an email address that is connected to an existing account. If an account for an email does not exist yet, sign up for a new account instead. Click [here](https://hub.catenda.com/signup) to sign up for a new account.
@@ -2352,9 +2354,16 @@ Everyone who signs in with a Catenda password uses Catenda MFA. Everyone who sig
 
 SSO is set up for enterprise customers on request, by contacting Catenda support. It works with any identity provider that supports SAML, the standard for SSO.
 
-### 4.1 **Microsoft Entra ID**
+SSO can be set up for two sign-in pages, each with its own SAML application in the identity provider:
 
-Microsoft Entra ID is the new name of Azure Active Directory (Azure AD). The company's administrator creates an enterprise application for Catenda in Microsoft Entra ID, with SAML sign-in and these values:
+- The [Catenda Hub sign-in page](https://support.catenda.com/en/articles/7891486-sign-in-page), for Catenda Hub itself.
+- The [add-on sign-in page](https://github.com/catenda/help-center-ops/blob/content/content/202-account-management/106-add-on-sign-in-page/EN_add-on-sign-in-page-svy454s3.md), for add-ons such as Catenda AI Connect and apps on the Catenda App Platform.
+
+A company sets up SSO for one of them or for both. The values for the Catenda Hub sign-in page are below, and Catenda support sends the values for the add-on sign-in page.
+
+### 4.1 **Identity providers**
+
+**Microsoft Entra ID** Microsoft Entra ID is the new name of Azure Active Directory (Azure AD). For the Catenda Hub sign-in page, the company's administrator creates an enterprise application for Catenda in Microsoft Entra ID, with SAML sign-in and these values:
 
 - **Entity ID:** `https://hub.catenda.com/metadata.xml`
 - **Assertion Consumer Service (ACS) URL:** `https://hub.catenda.com/sso/saml/v2/attribute`
@@ -2362,9 +2371,13 @@ Microsoft Entra ID is the new name of Azure Active Directory (Azure AD). The com
 
 The ACS URL only accepts the identity provider's sign-in data, so it shows an error when opened in a browser. The administrator then sends Catenda support the **App Federation Metadata URL** and the **Federation Metadata XML** of the new application.
 
-### 4.2 **Google Workspace**
+For the add-on sign-in page, the administrator creates a second enterprise application with the values from Catenda support. The application for the Catenda Hub sign-in page stays as it is.
 
-SSO with Google Workspace is set up as described by Google in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+**Google Workspace** SSO with Google Workspace is set up as described by Google in [Set up SSO with a custom SAML app](https://support.google.com/a/answer/12032922?hl=en).
+
+### 4.2 **The company button on the add-on sign-in page**
+
+SSO on the add-on sign-in page appears as a button with the company's name under **Or sign in with**. Everyone who opens the page sees the same buttons, including people from other companies and people who are not Catenda customers. A company that prefers to keep its name off this page signs in there with Catenda passwords.
 
 ### 4.3 **Test users and who uses SSO**
 
@@ -30214,7 +30227,7 @@ To verify the exact requirements of a naming convention block, the rule configur
 
 # Sign-in and Passwords
 
-There are several locations where you are asked to enter a password on Catenda. This articles describes the different challenges users could experience when entering their account information.
+There are several locations where you are asked to enter a password on Catenda. This articles describes the different challenges users could experience when entering their account information. Problems that only appear with company single sign-on (SSO) are described in [Troubleshoot SSO sign-in](https://github.com/catenda/help-center-ops/blob/content/content/208-troubleshooting/115-troubleshoot-sso-sign-in/EN_troubleshoot-sso-sign-in-a5qfgccs.md).
 
 ## 1. **Sign in**
 
@@ -30277,12 +30290,6 @@ If you are able to sign in, you can go to the [account authentication page](http
 If your are changing your password, please make sure you enter a new password that is not the same as your previous password.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/zw9p4shp/07-new-password-is-the-same.png)
-
-### 2.6 500 error when using SSO
-
-If you receive a 500 error after signing in with SSO, the email address provided by your Identity Provider may be different from the email address registered on your Catenda user account. Since no matching user can be found, the sign-in fails with a 500 error. Please contact your organization's IT administrator to verify which email address is being sent through SSO.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/zw9p4shp/08-500-error-when-using-sso.png)
 
 # Solibri BCF Live Connector troubleshooting
 
