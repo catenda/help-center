@@ -101,7 +101,7 @@ Il en va de même pour Catenda. Les modifications peuvent se produire soudaineme
   - [Colonnes sur la page des documents](https://support.catenda.com/fr/articles/8466850-colonnes-sur-la-page-des-documents)
   - [Filtrage sur la page des documents](https://support.catenda.com/fr/articles/4670283-filtrage-sur-la-page-des-documents)
   - [Outils d'aperçu des documents](https://support.catenda.com/fr/articles/11384618-outils-d-apercu-de-document)
-  - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+  - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
   - [Téléchargement d'une nouvelle révision de document](https://support.catenda.com/fr/articles/4670293-telechargement-d-une-nouvelle-revision-de-document)
   - [Page Collections](https://support.catenda.com/fr/articles/8999764-page-de-contenu-de-la-collection)
   - [Menu droit d'une révision - Informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision)

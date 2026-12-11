@@ -34,18 +34,22 @@ Sie können im [rechten Panel](https://support.catenda.com/de/articles/8053299-r
 
 **Manuell** Klicken Sie [hier](https://support.catenda.com/de/articles/4670297-dokumente-mit-objekten-verknupfen), um zu erfahren, wie Sie Dokumente mit Objekten verlinken.
 
+### 2.3 **Dokumente, Ordner und URLs verknüpfen**
+
+**Manuell** Öffnen Sie auf der Seite „Dokumente“ das rechte Menü für ein Dokument oder einen Ordner oder das rechte Menü in der Dateiprüfung einer Genehmigung und verknüpfen Sie andere Dokumente, Ordner und URLs damit. Links funktionieren in beide Richtungen, sodass die Verknüpfung von beiden Seiten aus sichtbar ist. Wenn das Dokument Teil einer Genehmigungsanfrage ist, werden die damit verknüpften Elemente auch in der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu) dieser Genehmigung im selben Menü „Verwandte Dokumente“ angezeigt. Weitere Informationen finden Sie im Artikel [Dokumente, Ordner und URLs verknüpfen](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 3. **Verlinkung von Objekten**
 
 ### 3.1 **Verlinkung von Themen mit Objekten**
 
-**Manuell** Klicken Sie [hier](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056), um zu erfahren, wie Sie Objekte mit Themen verlinken
+**Manuell** Klicken Sie [hier](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056), um zu erfahren, wie Sie Objekte mit Themen verknüpfen
 
 **Automatisch**
 
 1. Laden Sie ein Modell in 3D und wählen Sie ein Objekt.
 1. Entweder
 
-    Klicken Sie auf die Schaltfläche Plus in der [Themensektion](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056) des Inspektionsbereichs des Informationspanels.
+    Klicken Sie auf die Plus-Schaltfläche im [Abschnitt „Themen“](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056) des Abschnitts „Inspect“ im Informationsbereich.
 
     oder
 
@@ -56,7 +60,7 @@ Sie können im [rechten Panel](https://support.catenda.com/de/articles/8053299-r
 
 ### 3.2 **Verlinkung von Dokumenten mit Objekten**
 
-Sie können nur Objekte zu Dokumenten hinzufügen und nicht anders herum, siehe [hier](#h_41401e4836).
+Sie können Objekte nur zu Dokumenten hinzufügen, nicht umgekehrt. Siehe [hier](#h_41401e4836).
 
 ## 4. **Verlinkung so viel wie möglich so einfach wie möglich**
 

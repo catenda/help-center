@@ -70,7 +70,7 @@ Handlingsmenyen for valgte elementer kan inneholde ulike handlinger avhengig av 
 
 - [Saksliste valgte varslingshandlinger](https://support.catenda.com/nb/articles/4670284-handlinger-i-saksrelatert-tabell#h_b5c00c149b)
 - [Valgte elementhandlinger for modellsiden](https://support.catenda.com/nb/articles/9431936-modellsideoversiktshandlinger#h_9c268c45ed)
-- [Valgte elementhandlinger for dokumentsiden](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b)
+- [Valgte elementhandlinger for dokumentsiden](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_8472c3104b)
 
 ### 2.4 Fjern valget fra alle
 

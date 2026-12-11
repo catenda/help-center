@@ -36,7 +36,7 @@
   - [マイルストーンページ](https://support.catenda.com/ja/articles/4670266-マイルストーンページ)
 - ドキュメント
   - [リビジョンの右メニュー - リビジョン情報](https://support.catenda.com/ja/articles/8302244-リビジョンの右メニュー-リビジョン情報)
-  - [ドキュメント構造アクション](https://support.catenda.com/ja/articles/4670288-ドキュメント-テーブル-アクション)
+  - [ドキュメント構造アクション](https://support.catenda.com/ja/articles/4670288-選択したアイテムのアクション)
   - [ドキュメントリビジョンアクション](https://support.catenda.com/ja/articles/9323521-ドキュメント-revision-アクション)
   - [ドキュメントプレビューとアノテーション](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
   - [ドキュメントページの列](https://support.catenda.com/ja/articles/8466850-ドキュメントページのカラム)

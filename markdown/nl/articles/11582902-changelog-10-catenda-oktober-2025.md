@@ -101,7 +101,7 @@ Als nieuwe functies worden uitgerold en bugs worden opgelost, worden artikelen b
   - [Kolommen op de documentenpagina](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina)
   - [Filteren op de documentenpagina](https://support.catenda.com/nl/articles/4670283-filteren-op-de-documentenpagina)
   - [Documentvoorbeeldtools](https://support.catenda.com/nl/articles/11384618-hulpmiddelen-voor-documentvoorvertoning)
-  - [Acties tabel documenten](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel)
+  - [Acties tabel documenten](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items)
   - [Een nieuwe documentversie uploaden](https://support.catenda.com/nl/articles/4670293-een-nieuwe-documentrevisie-uploaden)
   - [Verzamelingenpagina](https://support.catenda.com/nl/articles/8999764-verzamelinhoud-pagina)
   - [Rechts menu van een versie - Versie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie)

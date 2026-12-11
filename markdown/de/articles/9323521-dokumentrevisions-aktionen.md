@@ -19,13 +19,13 @@ Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie
 Aktionen, die sich gleich wie in der Dokumentliste verhalten, umfassen:
 
 - [Neue Revision](https://support.catenda.com/de/articles/4670293-neue-dokumentenrevision-hochladen)
-- [Verknüpfen und Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)
-- [Neuer Entwurf](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e)
-- [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)
-- [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36)
-- [Modell entfernen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36)
-- [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5975cf1bba)
-- [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_b4e91f2bbe)
+- [Verknüpfen und Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_d33bc8042b)
+- [Neuer Entwurf](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e)
+- [Verschieben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_683a62ce15)
+- [Modell erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_71ef193b36)
+- [Modell entfernen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_71ef193b36)
+- [Vorschau](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_5975cf1bba)
+- [Löschen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_b4e91f2bbe)
 
 ## 2. **Dokumentrevisions-Aktionen**
 

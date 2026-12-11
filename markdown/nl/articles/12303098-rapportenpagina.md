@@ -47,7 +47,7 @@ Nadat u een element rij selecteert, verschijnen acties voor geselecteerde items 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Klik [hier](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel) voor meer informatie over de acties voor geselecteerde items op de rapportenpagina.
+Klik [hier](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items) voor meer informatie over de acties voor geselecteerde items op de rapportenpagina.
 
 ### 3.2 **Rijinhoud**
 

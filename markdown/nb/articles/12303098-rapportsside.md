@@ -47,7 +47,7 @@ Etter at du velger en elementrad, vises valgte elementhandlinger mot toppen av r
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen) for å lese mer om valgte elementhandlinger på rapportssiden.
+Klikk [her](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer) for å lese mer om valgte elementhandlinger på rapportssiden.
 
 ### 3.2 **Radinnhold**
 

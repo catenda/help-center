@@ -78,7 +78,7 @@ _Produktfunksjoner_
     - [Modellinnholdssideshandlinger](https://support.catenda.com/nb/articles/9674157-handlinger-pa-siden-for-modelinnhold)
     - [Høyremeny på modellsiden](https://support.catenda.com/nb/articles/9673735-hoyremeny-pa-modelsiden)
 - Dokumenter
-    - [Dokumenttabellhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen)
+    - [Dokumenttabellhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer)
     - [Dokumentfane i en gjennomgangsforespørsel](https://support.catenda.com/nb/articles/12495130-dokumenter-fanen-i-en-gjennomgangsforesporsel)
     - [Dokumentside](https://support.catenda.com/nb/articles/8204673-dokumenter-side)
     - [Filtrering på samlingssiden](https://support.catenda.com/nb/articles/8999945-filtrering-pa-samlingssiden)

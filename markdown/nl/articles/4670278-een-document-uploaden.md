@@ -16,7 +16,7 @@ Als u op deze manier een bestand uploadt, kunt u kiezen of u een nieuwe revisie 
 
 ### 1.2 **2. Knop Nieuwe revisie**
 
-Wanneer een document is geselecteerd in de documentstructuur, kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e) worden gevonden in het [menu met geselecteerde item-hamburgermenu](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b) boven aan de documenttabel. In een documentvoorbeeld kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision#h_c18a9b8abf) in het [bestaande hamburgermenu van items](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision) rechtsboven op de pagina worden gebruikt. Als u op deze manier een bestand uploadt, wordt een nieuwe revisie gemaakt en geen nieuw document.
+Wanneer een document is geselecteerd in de documentstructuur, kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_6f2e84666e) worden gevonden in het [menu met geselecteerde item-hamburgermenu](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_8472c3104b) boven aan de documenttabel. In een documentvoorbeeld kan de [actie Nieuwe revisie](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision#h_c18a9b8abf) in het [bestaande hamburgermenu van items](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision) rechtsboven op de pagina worden gebruikt. Als u op deze manier een bestand uploadt, wordt een nieuwe revisie gemaakt en geen nieuw document.
 
 ### 1.3 **3. Slepen en neerzetten**
 

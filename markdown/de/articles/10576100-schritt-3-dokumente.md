@@ -38,6 +38,6 @@ Verwenden Sie die Markup-Tools, um Bereiche zu identifizieren, über die Sie mit
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/mdxrvj2r/06-markups.png)
 
-_Weitere Informationen:_ [Hochladen](https://support.catenda.com/de/articles/4670278-ein-dokument-hochladen), [Filterung von Dokumenten](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite), [Dokumentaktionen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen), [Anzeigen](https://support.catenda.com/de/articles/4670320-vorschau-von-dateitypen-auf-catenda-hub), [Markups](https://support.catenda.com/de/articles/10210710-anmerkungen-mit-markups-im-blick-behalten)
+_Weitere Informationen:_ [Hochladen](https://support.catenda.com/de/articles/4670278-ein-dokument-hochladen), [Filterung von Dokumenten](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite), [Dokumentaktionen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente), [Anzeigen](https://support.catenda.com/de/articles/4670320-vorschau-von-dateitypen-auf-catenda-hub), [Markups](https://support.catenda.com/de/articles/10210710-anmerkungen-mit-markups-im-blick-behalten)
 
 > **Hinweis:** Finden Sie [Schritt 4](https://support.catenda.com/de/articles/10576177-schritt-4-modelle) in [Erste Schritte](https://support.catenda.com/de/collections/2657208-erste-schritte) im Hilfezentrum oder im Hilfemenü.

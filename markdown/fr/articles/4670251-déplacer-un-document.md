@@ -2,7 +2,7 @@
 
 > Déplacer un document vers un autre dossier avec ses révisions, commentaires, liens et approbations. Copier un document signifie le télécharger puis le téléverser dans l'autre dossier.
 
-L'action **Déplacer** est l'une des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#move) de la page des documents. Elle déplace un document vers un autre dossier avec ses révisions, commentaires et liens. L'historique indiquant qui a téléversé chaque révision et à quelle date, ainsi que les approbations de ces révisions, sont également déplacés. Le document conserve ses propres paramètres d'accès dans le nouveau dossier.
+L'action **Déplacer** est l'une des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#move) de la page des documents. Elle déplace un document vers un autre dossier avec ses révisions, commentaires et liens. L'historique indiquant qui a téléversé chaque révision et à quelle date, ainsi que les approbations de ces révisions, sont également déplacés. Le document conserve ses propres paramètres d'accès dans le nouveau dossier.
 
 ## 1. Comment déplacer un document
 

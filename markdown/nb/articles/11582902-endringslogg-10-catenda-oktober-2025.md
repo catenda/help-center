@@ -101,7 +101,7 @@ Ettersom nye funksjoner lanseres og feil rettes blir artiklene oppdatert med end
   - [Kolonner på dokumentsiden](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden)
   - [Filtrering på dokumentsiden](https://support.catenda.com/nb/articles/4670283-filtrering-pa-dokumentsiden)
   - [Dokumentforhåndsvisningsverktøy](https://support.catenda.com/nb/articles/11384618-verktoy-for-dokumentforhandsvisning)
-  - [Dokumenttabellhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen)
+  - [Dokumenttabellhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer)
   - [Opplasting av ny dokumentrevisjon](https://support.catenda.com/nb/articles/4670293-laster-opp-ny-dokumentrevisjon)
   - [Samlingside](https://support.catenda.com/nb/articles/8999764-samlinginnholdside)
   - [Høyremeny for en revisjon - Revisjonsinfo](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon)

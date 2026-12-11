@@ -38,6 +38,6 @@ Utilisez les outils d'annotation pour identifier les zones avec lesquelles vous 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/mdxrvj2r/06-markups.png)
 
-_Lecture complémentaire :_ [Téléchargement](https://support.catenda.com/fr/articles/4670278-telecharger-un-document), [Filtrage des Documents](https://support.catenda.com/fr/articles/4670283-filtrage-sur-la-page-des-documents), [Actions de Document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), [Affichage](https://support.catenda.com/fr/articles/4670320-apercu-des-types-de-fichiers-sur-catenda-hub), [Annotations](https://support.catenda.com/fr/articles/10210710-suivre-les-annotations-avec-les-markups)
+_Lecture complémentaire :_ [Téléchargement](https://support.catenda.com/fr/articles/4670278-telecharger-un-document), [Filtrage des Documents](https://support.catenda.com/fr/articles/4670283-filtrage-sur-la-page-des-documents), [Actions de Document](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes), [Affichage](https://support.catenda.com/fr/articles/4670320-apercu-des-types-de-fichiers-sur-catenda-hub), [Annotations](https://support.catenda.com/fr/articles/10210710-suivre-les-annotations-avec-les-markups)
 
 > **Remarque :** Trouvez [l'étape 4](https://support.catenda.com/fr/articles/10576177-etape-4-modeles) dans [Démarrage](https://support.catenda.com/fr/collections/2657208-pour-commencer) sur le centre d'aide ou dans le menu d'aide.

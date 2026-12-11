@@ -36,7 +36,7 @@ Cela dit, je vous souhaite à tous d'excellentes vacances et je vous rappelle d'
     - [Page Jalons](https://support.catenda.com/fr/articles/4670266-page-des-milestones)
 - Documents
     - [Menu droit d'une révision - Informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision)
-    - [Actions de la structure du document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+    - [Actions de la structure du document](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
     - [Actions de révision du document](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document)
     - [Aperçu du document et annotations](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Colonnes sur la page des documents](https://support.catenda.com/fr/articles/8466850-colonnes-sur-la-page-des-documents)

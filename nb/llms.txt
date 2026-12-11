@@ -148,8 +148,8 @@ Catenda Hub sine basisfunksjoner. Se her om du trenger hjelp med spesifikke funk
 - [Gjennomgangsside - Eldre versjon](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8349340-gjennomgangsside-eldre-versjon.md)
 - [Gjenopprette / Gjenopprette dokumenter eller mapper](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670249-gjenopprette-gjenopprette-dokumenter-eller-mapper.md)
 - [Handlinger for nye elementer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18666755-ves4pqz8.md): Handlingene i menyen for nye elementer på Dokumenter-siden som oppretter nye dokumenter, mapper og zip-opplastinger
+- [Handlinger for valgte elementer](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670288-handlinger-i-dokumenttabellen.md)
 - [Handlinger i Catenda Revit-pluginen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13168755-handlinger-i-catenda-revit-pluginen.md)
-- [Handlinger i dokumenttabellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670288-handlinger-i-dokumenttabellen.md)
 - [Handlinger i saksrelatert tabell](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/4670284-handlinger-i-saksrelatert-tabell.md)
 - [Handlinger på siden for modelinnhold](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/9674157-handlinger-på-siden-for-modelinnhold.md)
 - [Hva er en topic i Catenda?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/8979789-hva-er-en-topic-i-catenda.md)
@@ -462,7 +462,7 @@ Påloggingsproblemer, ytelsesproblemer, support osv.
 - [Desktop Connector - ikke alle mapper lastet ned](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13772277-desktop-connector-feilsøking-ikke-alle-mapper-har-blitt-lastet-ned.md)
 - [Feilsøk Catenda SharePoint-appen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706839-7b086gq7.md): Hva du bør sjekke når Publish to Catenda i SharePoint mangler, ikke gjør noe eller ender med AADSTS50105, samt en tekst du kan sende til organisasjonens IT-team.
 - [Feilsøk Office 365-redigering i Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18706835-g8sdsdjb.md): Hva feilmeldingene betyr når en Word-, Excel- eller PowerPoint-fil i Catenda Hub ikke kan redigeres, og en tekst som kan sendes til organisasjonens IT-team.
-- [Feilsøk SSO-pålogging](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/a5qfgccs.md): Hva du bør sjekke når pålogging med bedriftens single sign-on (SSO) ender med en feil, for eksempel en 500-feil eller AADSTS700016, samt en tekst til IT-teamet.
+- [Feilsøk SSO-pålogging](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/18971005-a5qfgccs.md): Hva du bør sjekke når pålogging med bedriftens single sign-on (SSO) ender med en feil, for eksempel en 500-feil eller AADSTS700016, samt en tekst til IT-teamet.
 - [Feilsøking av Desktop Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/11019637-feilsøking-av-desktop-connector.md)
 - [Feilsøking av innhold i egendefinert felt](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13750419-feilsøking-av-innhold-i-egendefinert-felt.md)
 - [Feilsøking av zip-nedlasting](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nb/articles/13399638-feilsøking-av-zip-nedlasting.md)

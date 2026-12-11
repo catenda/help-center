@@ -78,7 +78,7 @@ Recente updates
     - [Acties op de modelinhoudfenpagina](https://support.catenda.com/nl/articles/9674157-acties-op-pagina-met-modelinhoud)
     - [Menu aan de rechterkant op de modelenpagina](https://support.catenda.com/nl/articles/9673735-rechtermenu-op-de-modellenpagina)
 - Documenten
-    - [Documententabel acties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel)
+    - [Documententabel acties](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items)
     - [Documententabblad in een goedkeuringsverzoek](https://support.catenda.com/nl/articles/12495130-tabblad-documenten-in-een-beoordelingsverzoek)
     - [Documentenpagina](https://support.catenda.com/nl/articles/8204673-documentenpagina)
     - [Filteren op de Collections-pagina](https://support.catenda.com/nl/articles/8999945-filteren-op-de-verzamelingenpagina)

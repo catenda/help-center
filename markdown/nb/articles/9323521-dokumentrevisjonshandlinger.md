@@ -19,13 +19,13 @@ Hvis du vil laste ned tidligere revisjoner av et dokument, kan du gjøre det i [
 Handlinger som har samme oppførsel som i dokumentlisten inkluderer:
 
 - [Ny revisjon](https://support.catenda.com/nb/articles/4670293-laster-opp-ny-dokumentrevisjon)
-- [Link og koble fra](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)
-- [Nytt utkast](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e)
-- [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)
-- [Opprett modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_71ef193b36)
-- [Fjern modell](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_71ef193b36)
-- [Forhåndsvisning](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5975cf1bba)
-- [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_b4e91f2bbe)
+- [Link og koble fra](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_d33bc8042b)
+- [Nytt utkast](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_6f2e84666e)
+- [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_683a62ce15)
+- [Opprett modell](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_71ef193b36)
+- [Fjern modell](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_71ef193b36)
+- [Forhåndsvisning](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_5975cf1bba)
+- [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_b4e91f2bbe)
 
 ## 2. **Dokumentrevisjonshandlinger**
 

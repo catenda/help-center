@@ -16,7 +16,7 @@ Wenn Sie eine Datei auf diese Weise hochladen, können Sie wählen, ob Sie eine 
 
 ### 1.2 **2. Schaltfläche "Neue Version"**
 
-Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
+Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
 
 ### 1.3 **3. Drag-and-Drop**
 

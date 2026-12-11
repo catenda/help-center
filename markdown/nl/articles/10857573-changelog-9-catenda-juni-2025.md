@@ -36,7 +36,7 @@ Terwijl nieuwe functies worden uitgerold en bugs worden opgelost, worden artikel
   - [Mijlpagina](https://support.catenda.com/nl/articles/4670266-pagina-milestones)
 - Documenten
   - [Rechtermenu van een revisie - Revisie-informatie](https://support.catenda.com/nl/articles/8302244-rechtermenu-van-een-revisie-revisie-informatie)
-  - [Acties documentstructuur](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel)
+  - [Acties documentstructuur](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items)
   - [Acties documentrevisie](https://support.catenda.com/nl/articles/9323521-acties-voor-documentrevision)
   - [Documentvoorbeeld en aantekeningen](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
   - [Kolommen op de documentenpagina](https://support.catenda.com/nl/articles/8466850-kolommen-op-de-documentenpagina)

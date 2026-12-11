@@ -80,7 +80,7 @@ Verwenden Sie die Markup-Tools, um Bereiche zu identifizieren, über die Sie mit
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/mdxrvj2r/06-markups.png)
 
-_Weitere Informationen:_ [Hochladen](https://support.catenda.com/de/articles/4670278-ein-dokument-hochladen), [Filterung von Dokumenten](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite), [Dokumentaktionen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen), [Anzeigen](https://support.catenda.com/de/articles/4670320-vorschau-von-dateitypen-auf-catenda-hub), [Markups](https://support.catenda.com/de/articles/10210710-anmerkungen-mit-markups-im-blick-behalten)
+_Weitere Informationen:_ [Hochladen](https://support.catenda.com/de/articles/4670278-ein-dokument-hochladen), [Filterung von Dokumenten](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite), [Dokumentaktionen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente), [Anzeigen](https://support.catenda.com/de/articles/4670320-vorschau-von-dateitypen-auf-catenda-hub), [Markups](https://support.catenda.com/de/articles/10210710-anmerkungen-mit-markups-im-blick-behalten)
 
 > **Hinweis:** Finden Sie [Schritt 4](https://support.catenda.com/de/articles/10576177-schritt-4-modelle) in [Erste Schritte](https://support.catenda.com/de/collections/2657208-erste-schritte) im Hilfezentrum oder im Hilfemenü.
 
@@ -3056,7 +3056,7 @@ PDF-Zeichnungen, die noch nicht ausgerichtet wurden, müssen zuerst ausgerichtet
 ### 2.1 **2.1 Zeichnung erstellen**
 
 1. Wählen Sie die PDF-Zeichnung zum Ausrichten aus, indem Sie das zugehörige Kontrollkästchen aktivieren (zum Beispiel das dritte Geschoss der Tragwerkszeichnungen).
-1. Öffnen Sie das [Aktionsmenü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) (**…**).
+1. Öffnen Sie das [Aktionsmenü](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente) (**…**).
 1. Wählen Sie **Zeichnung erstellen** aus.
 
 ![Zeichnung erstellen im Kontextmenü](https://raw.githubusercontent.com/catenda/help-center/main/images/8qn3dfyk/02-create-drawing.png)
@@ -3116,7 +3116,7 @@ Die Kombination von 2D-Zeichnungen mit BIM models schafft eine kohärente, konte
 
 ## 4. **Weiterführende Literatur**
 
-[3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) - [Darstellung des 2D-Viewers](https://support.catenda.com/de/articles/13615984-erscheinungsbild-des-2d-viewers) - [Storey configurator](https://support.catenda.com/de/articles/6921756-geschosskonfigurator-seite) - [Aktionen in der Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+[3D-Viewer](https://support.catenda.com/de/articles/8227211-3d-viewer) - [Darstellung des 2D-Viewers](https://support.catenda.com/de/articles/13615984-erscheinungsbild-des-2d-viewers) - [Storey configurator](https://support.catenda.com/de/articles/6921756-geschosskonfigurator-seite) - [Aktionen in der Dokumenttabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
 
 # 3D Viewer-Einstellungen
 
@@ -4201,6 +4201,114 @@ Das aktuelle Geschoss wird grün hervorgehoben. Die Konfiguration des Geschosses
 
 Um das Gebäude zu speichern, klicken Sie am unteren Rand der Seite auf "Konfiguration speichern".
 
+# Aktionen für ausgewählte Elemente
+
+Die Aktionen für ausgewählte Elemente auf der [Seite Dokumente](https://support.catenda.com/de/articles/8204673-dokumentenseite) wirken auf die Dokumente und Ordner, die Sie auswählen. Weitere Informationen finden Sie unter [Erstellen neuer Dokumente und Ordner](https://support.catenda.com/de/articles/18666755-aktionen-fur-neue-elemente).
+
+![Die Seite Dokumente mit einem ausgewählten Dokument und dem geöffneten Menü für Aktionen für ausgewählte Elemente](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-intro.png)
+
+## 1. **Aktionen für ausgewählte Elemente**
+
+Nachdem Sie ein oder mehrere Dokument(e) ausgewählt haben, erscheint oben in der Dokumententabelle das folgende Aktionsmenü. Das Menü für ausgewählte Elemente kann etwa so aussehen:
+
+![Menü für Aktionen für ausgewählte Elemente](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-selected-item-actions.png)
+
+Welche Aktionen das Menü anzeigt, hängt davon ab, was ausgewählt ist, von Ihrem Zugriff auf die ausgewählten Elemente und den Projekteinstellungen. Das Menü im Screenshot oben in diesem Artikel stammt aus einem Projekt ohne [Status-Freigaben](https://support.catenda.com/de/articles/12495583-status-workflow-dokumenteinstellungen#h_f7c66485a0). Das obige Menü stammt aus einem Projekt mit aktivierten Status-Freigaben und zeigt daher zusätzlich **Veröffentlichen** an.
+
+### 1.1 **Herunterladen**
+
+Die Aktion Herunterladen lädt die neueste Revision jedes ausgewählten Dokuments herunter. Ein einzelnes Dokument wird direkt als Datei heruntergeladen, mehrere Dokumente oder Ordner werden als eine ZIP-Datei heruntergeladen, die die Ordnerstruktur beibehält. Die Namen der heruntergeladenen Dateien richten sich nach der [Option für den Titel beim Dokumentdownload](https://support.catenda.com/de/articles/8224886-organisationsoptionen#document-download-title-option) in den Organisationsoptionen. Weitere Informationen finden Sie unter [Herunterladen von Dokumenten und Ordnern](https://support.catenda.com/de/articles/4670258-herunterladen-von-dokumenten-und-ordnern).
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
+
+_Zugriff erforderlich:_ Lesezugriff auf die ausgewählten Dokumente und/oder Ordner
+
+### 1.2 **Verschieben**
+
+Mit der Aktion "Verschieben" können Sie Ihre Dokumente an einen anderen Ort verschieben, indem Sie das Verschieben-Symbol oben drücken oder auf die Verschieben-Aktion im Hamburger-Menü klicken.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
+
+Nach dem Drücken der Schaltfläche Verschieben erscheint ein Fenster, in dem Sie festlegen, wohin Sie die Dokumente und/oder Ordner verschieben möchten. Weitere Informationen finden Sie unter [Verschieben eines Dokuments und was damit verschoben wird](https://support.catenda.com/de/articles/4670251-ein-dokument-verschieben). _Zugriff erforderlich:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner sowie Schreibzugriff auf den Zielort, in den verschoben wird.
+
+### 1.3 **Verknüpfen und Verknüpfung aufheben**
+
+Wenn Sie ein Dokument auswählen, sehen Sie die Symbole zum Verknüpfen und Aufheben der Verknüpfung neben dem Download-Symbol oder im Hamburger-Menü. Diese Optionen können grau dargestellt werden, wenn Sie kein Objekt eines Modells im 3D-Bereich ausgewählt haben.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/09-link-and-unlink.png)
+
+Nachdem Sie Dokument(e) im Dokumentenbereich des Inhaltsfensters und Objekt(e) von Modell(en) im 3D-Viewer ausgewählt haben, können Sie Ihre Objekt(e) mit dem/den Dokument(en) verknüpfen und die Verknüpfung aufheben. _Erforderlicher Zugriff:_ Lese- oder Schreibzugriff auf die ausgewählten Dokument(e) und Lesezugriff auf mindestens ein Dokument-Modell
+
+### 1.4 **Bericht**
+
+Mit der Berichtsaktion können Sie einen Bericht über Ihre ausgewählten Dokumente erstellen. Diese Aktion ist nur in Projekten verfügbar, in denen die Berichtsseite aktiviert wurde. Die Berichtsseite kann auf projektbasis angefordert werden.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-report.png)
+
+Klicken Sie [hier](https://support.catenda.com/de/articles/13973721-berichtsaktion-erstellen) _(für Kunden mit Report-Editor)_, um mehr über die Report-Aktion zu erfahren. _Zugriff erforderlich:_ Lesezugriff auf das Dokument
+
+### 1.5 **Veröffentlichen**
+
+Wenn [Revisionsveröffentlichung](https://support.catenda.com/de/articles/9874698-neuer-status-workflow-iso-19650) aktiviert ist, werden die Tabs Arbeitsbereich und Veröffentlicht oben auf der Modellseite angezeigt.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-publish.png)
+
+Im Tab Arbeitsbereich sind geteilte Revisionen sichtbar. Geteilte Revisionen erkennen Sie an dem Symbol in der Revisionsspalte und daran, dass sie eine Nebenrevisionsnummer haben (0.1, 0.2, 1.1 usw.). _Zugriff erforderlich:_ Geteilte Revisionen anzeigen in den Zugriffseinstellungen für Dokument-Modell. Nach Aktivierung des Statusworkflows beginnt jede neue Revision eines Dokuments als geteilte Revision, die veröffentlicht werden kann. Wählen Sie ein oder mehrere Dokumente aus, deren neueste Revision eine geteilte Revision ist, um die Veröffentlichen-Aktion im Aktionsmenü zu sehen. _Zugriff erforderlich:_ Veröffentlichen erlaubt in den Zugriffseinstellungen für Dokumente. Mit der Veröffentlichen-Aktion können Sie die neueste geteilte Revision veröffentlichen. Wenn Sie eine frühere geteilte Revision veröffentlichen möchten, können Sie dies über die [Revisionsvorschau](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) tun.
+
+### 1.6 **Vorschau**
+
+Um eine Vorschau der ausgewählten Dokument(e) anzuzeigen, können Sie entweder auf die Schaltfläche "Vorschau" im Hamburger-Menü klicken oder auf das Symbol des Dokuments in der Dokumentenliste klicken. Sie erhalten dann ein Vorschaudialogfeld, mit dem Sie die verschiedenen Dokumente einfach in der Vorschau anzeigen können, ohne die Seite jedes Dokuments öffnen zu müssen. Dies ist besonders schön, wenn Sie versuchen, viele Bilder in der Vorschau anzuzeigen, kann aber auch nützlich sein, wenn Sie zwei Dokumente nebeneinander sehen müssen, da Sie die Vorschau anheften können, damit sie offen bleibt. _Erforderlicher Zugriff:_ Lesezugriff
+
+> **Hinweis:** Ordner und Dokumententwürfe können im Vorschaudialog nicht angezeigt werden. Dokumententwürfe können weiterhin auf ihrer [Dokumentseite](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) angezeigt werden.
+
+### 1.7 **3D-Modelle**
+
+Wenn Ihr Dokument im 3D-Viewer geladen werden kann, können Sie auf die Schaltfläche "3D-Aktion" klicken, um die ausgewählten Dokument-Modelle und/oder Point Clouds im 3D-Viewer zu laden. Diese Aktion ist nur verfügbar, wenn Sie IFC(s) (IFC und IFCZip) ausgewählt haben, die mit Modellen im Modellabschnitt verknüpft sind, Point Cloud(s) (Las und e57) und/oder GML-Dokumente. Es ist auch möglich, die Vorschau von IFC-Dokumenten zu laden, die nicht mit Modellen im 3D-Viewer verknüpft sind, diese müssen jedoch aus dem Versions-Dropdown innerhalb des Dokuments geladen werden. _Erforderlicher Zugriff:_ Lesezugriff auf das IFC-, IFCZip-, Las-, e57- oder GML-Dokument
+
+### 1.8 **Neue Version**
+
+Wenn Sie ein Dokument ausgewählt haben, können Sie eine neue Version hochladen, indem Sie im Hamburger-Menü auf die Aktion "Neue Version" klicken. Dies öffnet den Datei-Explorer und Sie können dort die Datei auswählen, die Sie hochladen möchten. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument. Mit der Aktionsschaltfläche ist es möglich, jeweils nur zu einem Dokument neue Versionen hochzuladen. Wenn Sie mehrere Versionen zu mehreren Dokumenten im Ordner hochladen möchten, können Sie dies mit der Schaltfläche "Hochladen" tun. _Erforderlicher Zugriff:_ Schreibzugriff auf das ausgewählte Dokument
+
+### 1.9 **Modell erstellen und entfernen**
+
+**Modell erstellen** Ein ausgewähltes Dokument mit der Dateierweiterung `.ifc` oder `.ifczip` kann mit der Aktion „Modell erstellen“ im Bereich Modelle mit einem Modell verknüpft werden. Beim ersten Erstellen eines Modell-Links für ein Dokument erhält das Modell auf der Modellseite denselben Namen wie das Dokument, aus dem es erstellt wurde. Sowohl der Name des Modells auf der Modellseite als auch der Name des Dokuments können später geändert werden. Ein Dokument, das zuvor einen Modell-Link hatte, merkt sich den Namen, den das entfernte Modell hatte, und verwendet diesen früheren Namen, wenn ein neuer Modell-Link erstellt wird, auch wenn der aktuelle Dokumentname abweicht. _Erforderliche Berechtigung:_ Schreibzugriff auf [Modelle erstellen und entfernen](https://support.catenda.com/de/articles/4670273-seite-projekteinstellungen#h_f82a1850f3) in den Projekteinstellungen
+
+**Modell entfernen** Die Verknüpfung eines Dokuments, das mit einem Modell verknüpft ist, kann mit der Aktion "Modell entfernen" entfernt werden.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-create-and-remove-model.png)
+
+Wenn der Modell-Link entfernt wird, verschwindet das Modell aus dem Bereich Modelle, während das Dokument im Bereich Dokumente erhalten bleibt. Später kann erneut ein Modell-Link aus demselben Dokument erstellt werden. _Erforderliche Berechtigung:_ Schreibzugriff auf [Modelle erstellen und entfernen](https://support.catenda.com/de/articles/4670273-seite-projekteinstellungen#h_f82a1850f3) in den Projekteinstellungen
+
+### 1.10 **Zeichnung erstellen**
+
+Ein ausgewähltes PDF-Dokument kann in eine Zeichnung umgewandelt werden, die zusammen mit den Modellen im 3D-Viewer angezeigt wird. Die Aktion „Zeichnung erstellen“ fragt zuerst nach der Höhenlage der Zeichnung. Anschließend wird die Zeichnung anhand der Markierungen **A** und **B** ausgerichtet, und zwar am Geschosskonfigurator, an den Modellen, an bekannten Koordinaten oder an einer vorhandenen Zeichnung desselben Geschosses. Sobald die Zeichnung erstellt ist, zeigt das PDF eine Schaltfläche **3D** an, über die sie im 3D-Viewer geöffnet wird. Die Schritte sind unter [2D-Zeichnungen im 3D-Viewer](https://support.catenda.com/de/articles/18552923-2d-zeichnungen-im-3d-viewer) beschrieben. _Erforderliche Berechtigung:_ Schreibzugriff auf das ausgewählte Dokument
+
+### 1.11 **Link kopieren**
+
+Mit der Aktion „Link kopieren“ kann ein Link kopiert werden, der nur die ausgewählten Tabellenzeilen anzeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/14323982-link-aktion-kopieren), um mehr über das Kopieren von Links zu erfahren.
+
+### 1.12 **Löschen und Wiederherstellen**
+
+Verwenden Sie die Aktion "Löschen" für ein ausgewähltes Element, um es zu löschen. Ein Fenster wird angezeigt, in dem Sie aufgefordert werden, das Löschen des/der Element(e) zu bestätigen. _Erforderlicher Zugriff:_ Vollzugriff auf das/die ausgewählte(n) Dokument(e) Vollzugriff auf die ausgewählten Ordner und deren Inhalte. Gelöschte Elemente können wiederhergestellt werden. Filtern Sie nach gelöschten Elementen, wählen Sie das Element aus und verwenden Sie die Aktion "Wiederherstellen". _Erforderlicher Zugriff:_ Administrator
+
+**Themenbezug** Ein gelöschtes Dokument, das mit einem Thema verknüpft war, wird als Fragezeichen im Bereich "Zugehörige Dokumente" eines Themas angezeigt. Ein wiederhergestelltes Dokument wird im Thema erneut angezeigt.
+
+_Modellverknüpfung_ Ein gelöschtes Dokument, das mit einem Modell verknüpft war, wird beim Löschen entverknüpft. Ein wiederhergestelltes Dokument wird daher nicht mehr mit einem Modell verknüpft. Verwenden Sie die Aktion "Modelle erstellen" erneut, um es mit einem Modell zu verbinden. Die vorherigen Modelleinstellungen wie der Modellname und die Verarbeitung werden gespeichert, sodass sie nicht neu konfiguriert werden müssen.
+
+**Geschosskonfiguration** Ein gelöschtes Dokument, das als Untergrund für ein Geschoss in der Geschosskonfiguration konfiguriert ist, wird aus der 2D-Ansicht für Projektmitglieder entfernt. Ein wiederhergestelltes Dokument, das als Untergrund für ein Geschoss in der Geschosskonfiguration konfiguriert war, wird in der 2D-Ansicht für dieses Geschoss erneut angezeigt.
+
+_Objektbeziehungen_ Ein gelöschtes Dokument, das mit einem Objekt verknüpft war, wird beim Löschen entverknüpft. Ein wiederhergestelltes Dokument wird daher nicht mit Objekten verknüpft.
+
+## 2. **Aktionen des aktuellen Ordners**
+
+Wenn Sie einen Ordner geöffnet haben, aber nichts ausgewählt ist, zeigt das [rechte Informationsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) Aktionen für den aktuellen Ordner an. Das rechte Informationsmenü ist unter Umständen geschlossen; in diesem Fall müssen Sie möglicherweise auf den Pfeil auf der rechten Seite klicken, um es zu öffnen. Diese Aktionen können etwa so aussehen:
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-current-folder-actions.png)
+
+Da Sie nichts ausgewählt haben, werden die Aktionen für ausgewählte Elemente nicht oben in der Dokumenttabelle angezeigt. Stattdessen können Sie Aktionen für den aktuellen Ordner über die Symbole und das Hamburger-Menü im [rechten Informationsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) ausführen.
+
+**Erforderlicher Zugriff:** Herunterladen: Lesezugriff auf den aktuellen Ordner. Verschieben: Vollzugriff auf den aktuellen Ordner und Schreibzugriff auf den Ort, an den Sie den Ordner verschieben. Löschen: Vollzugriff auf den aktuellen Ordner und seinen Inhalt.
+
 # Aktionen für neue Elemente
 
 > Die Aktionen im Menü für neue Elemente auf der Dokumentenseite, mit denen neue Dokumente, Ordner und Zip-Uploads erstellt werden
@@ -4213,7 +4321,7 @@ Die Menüpunkte der Plus-Schaltfläche und des Hamburger-Menüs befinden sich ob
 
 ![Das Menü für neue Elemente mit Hochladen, Leeres Dokument erstellen, Neuer Ordner, Zip hochladen und Meine Zip-Uploads](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
 
-Die Aktionen, die Sie hier finden, dienen alle dem Erstellen neuer Inhalte. Welche dieser Aktionen angezeigt werden, hängt von Ihrem Zugriff auf den geöffneten Ordner und von den Projekteinstellungen ab. [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b), die sich auf vorhandene Elemente auf der Seite beziehen, finden Sie nach einer Auswahl ebenfalls oben in der Liste.
+Die Aktionen, die Sie hier finden, dienen alle dem Erstellen neuer Inhalte. Welche dieser Aktionen angezeigt werden, hängt von Ihrem Zugriff auf den geöffneten Ordner und von den Projekteinstellungen ab. [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b), die sich auf vorhandene Elemente auf der Seite beziehen, finden Sie nach einer Auswahl ebenfalls oben in der Liste.
 
 ## 1. **Hochladen**
 
@@ -4272,7 +4380,7 @@ Die Dateitypen sind wie folgt gruppiert. Ein Häkchen kennzeichnet die Dateitype
 
 Weitere Informationen dazu, [welche Dateitypen Catenda Hub anzeigen kann](https://support.catenda.com/de/articles/4670320-vorschau-von-dateitypen-auf-catenda-hub).
 
-Der Dateityp bestimmt, was danach mit dem leeren Dokument getan werden kann. Ein leeres Dokument mit dem Dateityp `.ifc` oder `.ifczip` kann mit der Aktion [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36) wie ein hochgeladenes IFC-Dokument mit einem neuen Modell verknüpft werden.
+Der Dateityp bestimmt, was danach mit dem leeren Dokument getan werden kann. Ein leeres Dokument mit dem Dateityp `.ifc` oder `.ifczip` kann mit der Aktion [Modell erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_71ef193b36) wie ein hochgeladenes IFC-Dokument mit einem neuen Modell verknüpft werden.
 
 ### 2.2 **Leere Dokumente und Vorlagen**
 
@@ -4282,7 +4390,7 @@ Ein Dokument ohne Revisionen, das mit einem Modell verknüpft ist, und ein Dokum
 
 **Nicht mit einem Modell verknüpft** Die Option **Ordnerstruktur** kopiert die Ordner des Vorlagenprojekts, aber keines der Dokumente darin. Ein leeres Dokument, das nicht mit einem Modell verknüpft ist, bleibt daher im Vorlagenprojekt zurück.
 
-Damit ein leeres Dokument in neue Projekte kopiert wird, geben Sie ihm den Dateityp `.ifc` oder `.ifczip` und verknüpfen Sie es mit der Aktion [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36) mit einem Modell. Wählen Sie dann **Modelle (ohne Revisionen)** aus, wenn das neue Projekt erstellt wird.
+Damit ein leeres Dokument in neue Projekte kopiert wird, geben Sie ihm den Dateityp `.ifc` oder `.ifczip` und verknüpfen Sie es mit der Aktion [Modell erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_71ef193b36) mit einem Modell. Wählen Sie dann **Modelle (ohne Revisionen)** aus, wenn das neue Projekt erstellt wird.
 
 ## 3. **Neuer Ordner**
 
@@ -5078,7 +5186,7 @@ Nach der Auswahl einer Elementzeile werden ausgewählte Elementaktionen oben in 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen), um mehr über die ausgewählten Elementaktionen auf der Berichtsseite zu erfahren.
+Klicken Sie [hier](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente), um mehr über die ausgewählten Elementaktionen auf der Berichtsseite zu erfahren.
 
 ### 3.2 **Zeileninhalt**
 
@@ -7116,7 +7224,7 @@ Dokumentaktionen finden Sie oben rechts des Dokuments und können etwa so ausseh
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Weitere Informationen darüber, was die verschiedenen Dokumentaktionen tun, finden Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b).
+Weitere Informationen darüber, was die verschiedenen Dokumentaktionen tun, finden Sie [hier](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b).
 
 ## 4. **Rechtes Informationsmenü**
 
@@ -7239,18 +7347,18 @@ Nach der Auswahl einer oder mehrerer Zeilen erscheinen die Aktionen für ausgew�
 | Aktion                        | Funktion                                                                                                                         |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | [Herunterladen](https://support.catenda.com/de/articles/4670258-herunterladen-von-dokumenten-und-ordnern)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
-| [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
-| [Bericht erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
-| [Verknüpfen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
-| [Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b) | Entfernt die Verknüpfung zwischen den ausgewählten Dokumenten und den im 3D-Viewer ausgewählten Objekten.        |
-| [Link kopieren](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_894ecbd672)        | Kopiert einen Link, der nur die ausgewählten Zeilen anzeigt.                                                     |
-| [Veröffentlichen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311)      | Veröffentlicht die neueste freigegebene Revision in Projekten, in denen freigegebene Status aktiviert sind.      |
-| [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5975cf1bba)             | Öffnet die ausgewählten Dokumente in einem Vorschaudialog.                                                       |
-| [Neue Revision](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e)        | Lädt eine neue Revision für das ausgewählte Dokument hoch.                                                       |
-| [Zeichnung erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a942c53791)  | Wandelt ein ausgewähltes PDF-Dokument in eine Zeichnung im 3D-Viewer um.                                         |
-| [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_b4e91f2bbe)              | Löscht die ausgewählten Dokumente und Ordner nach einer Bestätigung.                                             |
+| [Verschieben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
+| [Bericht erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
+| [Verknüpfen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
+| [Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_d33bc8042b) | Entfernt die Verknüpfung zwischen den ausgewählten Dokumenten und den im 3D-Viewer ausgewählten Objekten.        |
+| [Link kopieren](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_894ecbd672)        | Kopiert einen Link, der nur die ausgewählten Zeilen anzeigt.                                                     |
+| [Veröffentlichen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_a5d47a4311)      | Veröffentlicht die neueste freigegebene Revision in Projekten, in denen freigegebene Status aktiviert sind.      |
+| [Vorschau](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_5975cf1bba)             | Öffnet die ausgewählten Dokumente in einem Vorschaudialog.                                                       |
+| [Neue Revision](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e)        | Lädt eine neue Revision für das ausgewählte Dokument hoch.                                                       |
+| [Zeichnung erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_a942c53791)  | Wandelt ein ausgewähltes PDF-Dokument in eine Zeichnung im 3D-Viewer um.                                         |
+| [Löschen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_b4e91f2bbe)              | Löscht die ausgewählten Dokumente und Ordner nach einer Bestätigung.                                             |
 
-Das Menü zeigt nur die Aktionen an, die für die Auswahl und den Zugriff darauf gelten. Weitere Informationen zu [der Funktion jeder Aktion](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b).
+Das Menü zeigt nur die Aktionen an, die für die Auswahl und den Zugriff darauf gelten. Weitere Informationen zu [der Funktion jeder Aktion](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b).
 
 ### 4.2 **Zeileninhalt**
 
@@ -7462,13 +7570,13 @@ Wenn Sie frühere Revisionen eines Dokuments herunterladen möchten, können Sie
 Aktionen, die sich gleich wie in der Dokumentliste verhalten, umfassen:
 
 - [Neue Revision](https://support.catenda.com/de/articles/4670293-neue-dokumentenrevision-hochladen)
-- [Verknüpfen und Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)
-- [Neuer Entwurf](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e)
-- [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)
-- [Modell erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36)
-- [Modell entfernen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_71ef193b36)
-- [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5975cf1bba)
-- [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_b4e91f2bbe)
+- [Verknüpfen und Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_d33bc8042b)
+- [Neuer Entwurf](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e)
+- [Verschieben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_683a62ce15)
+- [Modell erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_71ef193b36)
+- [Modell entfernen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_71ef193b36)
+- [Vorschau](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_5975cf1bba)
+- [Löschen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_b4e91f2bbe)
 
 ## 2. **Dokumentrevisions-Aktionen**
 
@@ -7493,128 +7601,6 @@ Klicken Sie auf das Downloadsymbol oben rechts im Revisionsmenü oder laden Sie 
 ### 2.4 **Revision zurückziehen**
 
 Weitere Informationen zum Zurückziehen von Revisionen finden Sie [hier](https://support.catenda.com/de/articles/9711174-revision-zuruckziehen) _Erforderlicher Zugriff:_ Vollzugriff auf das Dokument
-
-# Dokumenttabellen-Aktionen
-
-Je nach Ihrem Zugriff und Ihrer Auswahl können verschiedene Aktionen für Ihre Dokumente und Ordner auf der [Dokumentseite](https://support.catenda.com/de/articles/8204673-dokumentenseite) angezeigt werden.
-
-## 1. **Aktionen für ausgewählte Elemente**
-
-Nachdem Sie ein oder mehrere Dokument(e) ausgewählt haben, wird oben in der Dokumententabelle ein Aktionsmenü angezeigt. Das Menü für vorhandene Elementaktionen kann etwa so aussehen:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-selected-item-actions.png)
-
-### 1.1 **Herunterladen**
-
-Mit der Aktion "Herunterladen" können ausgewählte Elemente und deren Inhalte heruntergeladen werden, indem Sie auf das Downloadsymbol oben klicken oder das Aktionsmenü öffnen und die Aktion "Herunterladen" im Dropdown-Menü anklicken.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
-
-Bei Auswahl einer einzelnen Dokumentzeile wird ein einzelnes Dokument heruntergeladen. Bei Auswahl einer Ordnerzeile oder mehrerer Zeilen wird eine ZIP-Datei mit dem Inhalt der Auswahl heruntergeladen. Die Namen der heruntergeladenen Dateien können durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#document-download-title-option) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. _Erforderlicher Zugriff:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner
-
-**Dokumente erkennen** Wenn die Download-Schaltfläche gedrückt wird, öffnet sich ein Dialogfeld unten links auf der Seite. Zunächst beginnt das System, die verschiedenen Dateien im Download zu erkennen. Das Dialogfeld "Herunterladen vorbereiten" kann etwa so aussehen:
-
-![Zipping-Dateien wird vorbereitet](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
-
-An diesem Punkt ist es sicher, zu einer anderen Seite in Catenda zu wechseln. Die Dateien werden heruntergeladen, sobald der Download vorbereitet ist. Wenn mehrere Downloads gleichzeitig gestartet werden, werden sie in dasselbe Dialogfeld aufgenommen. Es ist auch sicher, Ihr System vollständig auszuschalten und später zurückzukommen, wenn der Download vorbereitet ist. Es ist immer möglich, die vorbereiteten Dokumente aus der Benachrichtigung herunterzuladen, die erstellt wird, wenn der Download vorbereitet ist.
-
-_Dateien zippen_ Sobald die Gesamtanzahl der Dateien erkannt wurde, wird die Anzahl der Dateien im Dialogfeld aufgelistet. Entwürfe oder zurückgezogene Versionen sind nicht in dieser Anzahl enthalten. Catenda wird dann beginnen, die Dateien in einer ZIP-Datei zusammenzufassen, die heruntergeladen werden kann, sobald sie vorbereitet ist:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
-
-_Bereit zum Herunterladen_ Sobald die ZIP-Datei vorbereitet wurde, öffnet sich der Datei-Navigator des Systems. Der Navigator fordert auf, die gezippte Datei irgendwo auf dem lokalen Computer zu speichern.
-
-![Dateien werden vorbereitet und gezippt](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
-
-Wenn die ZIP-Datei vorbereitet wurde, wird eine Benachrichtigung gesendet, dass der ZIP-Download bereit ist. Klicken Sie auf den Text in der Benachrichtigung, der "Klicken Sie zum Herunterladen (...MB)" sagt, um das Dokument herunterzuladen.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
-
-### 1.2 **Verschieben**
-
-Mit der Aktion "Verschieben" können Sie Ihre Dokumente an einen anderen Ort verschieben, indem Sie das Verschieben-Symbol oben drücken oder auf die Verschieben-Aktion im Hamburger-Menü klicken.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
-
-Nach dem Drücken der Schaltfläche Verschieben erscheint ein Fenster, in dem Sie festlegen, wohin Sie die Dokumente und/oder Ordner verschieben möchten. Weitere Informationen finden Sie unter [Verschieben eines Dokuments und was damit verschoben wird](https://support.catenda.com/de/articles/4670251-ein-dokument-verschieben). _Zugriff erforderlich:_ Vollzugriff auf die ausgewählten Dokumente und/oder Ordner sowie Schreibzugriff auf den Zielort, in den verschoben wird.
-
-### 1.3 **Verknüpfen und Verknüpfung aufheben**
-
-Wenn Sie ein Dokument auswählen, sehen Sie die Symbole zum Verknüpfen und Aufheben der Verknüpfung neben dem Download-Symbol oder im Hamburger-Menü. Diese Optionen können grau dargestellt werden, wenn Sie kein Objekt eines Modells im 3D-Bereich ausgewählt haben.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/09-link-and-unlink.png)
-
-Nachdem Sie Dokument(e) im Dokumentenbereich des Inhaltsfensters und Objekt(e) von Modell(en) im 3D-Viewer ausgewählt haben, können Sie Ihre Objekt(e) mit dem/den Dokument(en) verknüpfen und die Verknüpfung aufheben. _Erforderlicher Zugriff:_ Lese- oder Schreibzugriff auf die ausgewählten Dokument(e) und Lesezugriff auf mindestens ein Dokument-Modell
-
-### 1.4 **Bericht**
-
-Mit der Berichtsaktion können Sie einen Bericht über Ihre ausgewählten Dokumente erstellen. Diese Aktion ist nur in Projekten verfügbar, in denen die Berichtsseite aktiviert wurde. Die Berichtsseite kann auf projektbasis angefordert werden.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-report.png)
-
-Klicken Sie [hier](https://support.catenda.com/de/articles/13973721-berichtsaktion-erstellen) _(für Kunden des Report-Editors)_, um mehr über die Report-Aktion zu erfahren. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument
-
-### 1.5 **Veröffentlichen**
-
-Wenn [Revisionsveröffentlichung](https://support.catenda.com/de/articles/9874698-neuer-status-workflow-iso-19650) aktiviert ist, sind die Tabs Arbeitsbereich und Veröffentlicht oben auf der Modellseite sichtbar.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-publish.png)
-
-Im Tab Arbeitsbereich sind geteilte Revisionen zu sehen. Sie erkennen geteilte Revisionen von veröffentlichten Revisionen an dem Symbol in der Spalte Revision und daran, dass sie eine Nebenrevisionsnummer haben (0.1, 0.2, 1.1 usw.). _Erforderlicher Zugriff:_ Geteilte Revisionen in den Zugriffseinstellungen für Dokument-Modell anzeigen. Nach Aktivierung des Status-Workflows beginnt jede neue Revision eines Dokuments als geteilte Revision, die veröffentlicht werden kann. Wählen Sie ein oder mehrere Dokumente aus, bei denen die neueste Revision eine geteilte Revision ist, um die Aktion Veröffentlichen im Aktionsmenü zu sehen. _Erforderlicher Zugriff:_ „Kann veröffentlichen“ in den Zugriffseinstellungen für Dokumente. Mit der Aktion Veröffentlichen können Sie die neueste geteilte Revision veröffentlichen. Wenn Sie eine frühere geteilte Revision veröffentlichen möchten, können Sie dies über die [Revisionsvorschau](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) tun.
-
-### 1.6 **Vorschau**
-
-Um eine Vorschau der ausgewählten Dokument(e) anzuzeigen, können Sie entweder auf die Schaltfläche "Vorschau" im Hamburger-Menü klicken oder auf das Symbol des Dokuments in der Dokumentenliste klicken. Sie erhalten dann ein Vorschaudialogfeld, mit dem Sie die verschiedenen Dokumente einfach in der Vorschau anzeigen können, ohne die Seite jedes Dokuments öffnen zu müssen. Dies ist besonders schön, wenn Sie versuchen, viele Bilder in der Vorschau anzuzeigen, kann aber auch nützlich sein, wenn Sie zwei Dokumente nebeneinander sehen müssen, da Sie die Vorschau anheften können, damit sie offen bleibt. _Erforderlicher Zugriff:_ Lesezugriff
-
-> **Hinweis:** Ordner und Dokumententwürfe können im Vorschaudialog nicht angezeigt werden. Dokumententwürfe können weiterhin auf ihrer [Dokumentseite](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) angezeigt werden.
-
-### 1.7 **3D-Modelle**
-
-Wenn Ihr Dokument im 3D-Viewer geladen werden kann, können Sie auf die Schaltfläche "3D-Aktion" klicken, um die ausgewählten Dokument-Modelle und/oder Point Clouds im 3D-Viewer zu laden. Diese Aktion ist nur verfügbar, wenn Sie IFC(s) (IFC und IFCZip) ausgewählt haben, die mit Modellen im Modellabschnitt verknüpft sind, Point Cloud(s) (Las und e57) und/oder GML-Dokumente. Es ist auch möglich, die Vorschau von IFC-Dokumenten zu laden, die nicht mit Modellen im 3D-Viewer verknüpft sind, diese müssen jedoch aus dem Versions-Dropdown innerhalb des Dokuments geladen werden. _Erforderlicher Zugriff:_ Lesezugriff auf das IFC-, IFCZip-, Las-, e57- oder GML-Dokument
-
-### 1.8 **Neue Version**
-
-Wenn Sie ein Dokument ausgewählt haben, können Sie eine neue Version hochladen, indem Sie im Hamburger-Menü auf die Aktion "Neue Version" klicken. Dies öffnet den Datei-Explorer und Sie können dort die Datei auswählen, die Sie hochladen möchten. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument. Mit der Aktionsschaltfläche ist es möglich, jeweils nur zu einem Dokument neue Versionen hochzuladen. Wenn Sie mehrere Versionen zu mehreren Dokumenten im Ordner hochladen möchten, können Sie dies mit der Schaltfläche "Hochladen" tun. _Erforderlicher Zugriff:_ Schreibzugriff auf das ausgewählte Dokument
-
-### 1.9 **Modell erstellen und entfernen**
-
-**Modell erstellen** Ein ausgewähltes Dokument mit der Erweiterung `.ifc` oder `.ifczip` kann mit der Aktion Modell erstellen mit einem Modell im Bereich Modelle verknüpft werden. Beim ersten Erstellen einer Modellverknüpfung für ein Dokument hat das Modell auf der Modellseite denselben Namen wie das Dokument, aus dem es erstellt wurde. Sowohl der Name des Modells auf der Modellseite als auch der Name des Dokuments können später geändert werden. Ein Dokument, das zuvor eine Modellverknüpfung hatte, merkt sich den Namen dieses Modells und verwendet beim Erstellen einer neuen Modellverknüpfung den früheren Namen des entfernten Modells, auch wenn der aktuelle Dokumentname abweicht. _Erforderlicher Zugriff:_ Schreibzugriff auf [Modelle erstellen und entfernen](https://support.catenda.com/de/articles/4670273-seite-projekteinstellungen#h_f82a1850f3) in den Projekteinstellungen
-
-**Modell entfernen** Die Verknüpfung eines Dokuments, das mit einem Modell verknüpft ist, kann mit der Aktion "Modell entfernen" entfernt werden.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-create-and-remove-model.png)
-
-Wenn die Modellverknüpfung entfernt wird, verschwindet das Modell aus dem Bereich Modelle, während das Dokument im Bereich Dokumente erhalten bleibt. Später kann aus demselben Dokument erneut eine Modellverknüpfung erstellt werden. _Erforderlicher Zugriff:_ Schreibzugriff auf [Modelle erstellen und entfernen](https://support.catenda.com/de/articles/4670273-seite-projekteinstellungen#h_f82a1850f3) in den Projekteinstellungen
-
-### 1.10 **Zeichnung erstellen**
-
-Ein ausgewähltes PDF-Dokument kann in eine Zeichnung umgewandelt werden, die zusammen mit den Modellen im 3D-Viewer angezeigt wird. Bei der Aktion Zeichnung erstellen wird zuerst die Höhe der Zeichnung abgefragt. Die Zeichnung wird dann an den Markierungen **A** und **B** ausgerichtet, und zwar am Geschoss-Konfigurator, an den Modellen, an bekannten Koordinaten oder an einer vorhandenen Zeichnung derselben Etage. Sobald die Zeichnung erstellt ist, zeigt das PDF eine Schaltfläche **3D** an, die sie im 3D-Viewer öffnet. Die Schritte werden unter [2D-Zeichnungen im 3D-Viewer](https://support.catenda.com/de/articles/18552923-2d-zeichnungen-im-3d-viewer) beschrieben. _Erforderlicher Zugriff:_ Schreibzugriff auf das ausgewählte Dokument
-
-### 1.11 **Link kopieren**
-
-Mit der Aktion „Link kopieren“ kann ein Link kopiert werden, der nur die ausgewählten Tabellenzeilen anzeigt. Klicken Sie [hier](https://support.catenda.com/de/articles/14323982-link-aktion-kopieren), um mehr über das Kopieren von Links zu erfahren.
-
-### 1.12 **Löschen und Wiederherstellen**
-
-Verwenden Sie die Aktion "Löschen" für ein ausgewähltes Element, um es zu löschen. Ein Fenster wird angezeigt, in dem Sie aufgefordert werden, das Löschen des/der Element(e) zu bestätigen. _Erforderlicher Zugriff:_ Vollzugriff auf das/die ausgewählte(n) Dokument(e) Vollzugriff auf die ausgewählten Ordner und deren Inhalte. Gelöschte Elemente können wiederhergestellt werden. Filtern Sie nach gelöschten Elementen, wählen Sie das Element aus und verwenden Sie die Aktion "Wiederherstellen". _Erforderlicher Zugriff:_ Administrator
-
-**Themenbezug** Ein gelöschtes Dokument, das mit einem Thema verknüpft war, wird als Fragezeichen im Bereich "Zugehörige Dokumente" eines Themas angezeigt. Ein wiederhergestelltes Dokument wird im Thema erneut angezeigt.
-
-_Modellverknüpfung_ Ein gelöschtes Dokument, das mit einem Modell verknüpft war, wird beim Löschen entverknüpft. Ein wiederhergestelltes Dokument wird daher nicht mehr mit einem Modell verknüpft. Verwenden Sie die Aktion "Modelle erstellen" erneut, um es mit einem Modell zu verbinden. Die vorherigen Modelleinstellungen wie der Modellname und die Verarbeitung werden gespeichert, sodass sie nicht neu konfiguriert werden müssen.
-
-**Geschosskonfiguration** Ein gelöschtes Dokument, das als Untergrund für ein Geschoss in der Geschosskonfiguration konfiguriert ist, wird aus der 2D-Ansicht für Projektmitglieder entfernt. Ein wiederhergestelltes Dokument, das als Untergrund für ein Geschoss in der Geschosskonfiguration konfiguriert war, wird in der 2D-Ansicht für dieses Geschoss erneut angezeigt.
-
-_Objektbeziehungen_ Ein gelöschtes Dokument, das mit einem Objekt verknüpft war, wird beim Löschen entverknüpft. Ein wiederhergestelltes Dokument wird daher nicht mit Objekten verknüpft.
-
-## 2. **Aktionen des aktuellen Ordners**
-
-Wenn Sie einen Ordner geöffnet, aber nichts ausgewählt haben, zeigt das [rechte Informationsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) Aktionen für den aktuellen Ordner an. Das rechte Informationsmenü ist möglicherweise geschlossen; in diesem Fall klicken Sie auf den Pfeil auf der rechten Seite, um es zu öffnen. Diese Aktionen können etwa so aussehen:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-current-folder-actions.png)
-
-Da nichts ausgewählt ist, werden die Aktionen für ausgewählte Elemente nicht oben in der Dokumententabelle angezeigt. Stattdessen können Sie Aktionen für den aktuellen Ordner über die Symbole und das Hamburger-Menü im [rechten Informationsmenü](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) ausführen.
-
-**Erforderlicher Zugriff:** Herunterladen: Lesezugriff auf den aktuellen Ordner. Verschieben: Vollzugriff auf den aktuellen Ordner und Schreibzugriff auf den Ort, an den Sie den Ordner verschieben. Löschen: Vollzugriff auf den aktuellen Ordner und seinen Inhalt.
 
 # Dokumentvorschau und Anmerkungen
 
@@ -8080,7 +8066,7 @@ Wenn Sie eine Datei auf diese Weise hochladen, können Sie wählen, ob Sie eine 
 
 ### 1.2 **2. Schaltfläche "Neue Version"**
 
-Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
+Mit einem ausgewählten Dokument in der Dokumentstruktur kann die Aktion [neue Version](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e) im [ausgewählten Element-Hamburger-Menü](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b) oben in der Dokumente-Tabelle gefunden werden. In einer Dokumentvorschau kann die Aktion [neue Version](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen#h_c18a9b8abf) im [vorhandenen Element-Hamburger-Menü](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen) oben rechts auf der Seite verwendet werden. Das Hochladen einer Datei auf diese Weise erstellt eine neue Version und kein neues Dokument.
 
 ### 1.3 **3. Drag-and-Drop**
 
@@ -8134,7 +8120,7 @@ Nachdem ein Dokument hochgeladen wurde, werden Dokumente unter 200 MB auf Viren 
 
 > Ein Dokument mit seinen Revisionen, Kommentaren, Links und Genehmigungen in einen anderen Ordner verschieben. Ein Dokument zu kopieren bedeutet, es herunterzuladen und im anderen Ordner erneut hochzuladen.
 
-Die Aktion **Verschieben** ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#move) auf der Dokumentenseite. Dabei wird ein Dokument mit seinen Revisionen, Kommentaren und Links in einen anderen Ordner verschoben. Die Historie, wer welche Revision wann hochgeladen hat, sowie die Genehmigungen dieser Revisionen werden ebenfalls übernommen. Das Dokument behält seine eigenen Zugriffseinstellungen im neuen Ordner bei.
+Die Aktion **Verschieben** ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#move) auf der Dokumentenseite. Dabei wird ein Dokument mit seinen Revisionen, Kommentaren und Links in einen anderen Ordner verschoben. Die Historie, wer welche Revision wann hochgeladen hat, sowie die Genehmigungen dieser Revisionen werden ebenfalls übernommen. Das Dokument behält seine eigenen Zugriffseinstellungen im neuen Ordner bei.
 
 ## 1. Wie man ein Dokument verschiebt
 
@@ -11512,7 +11498,7 @@ Der Geschosskonfigurator zeigt immer die neueste Version der ausgerichteten Zeic
 
 > Exportieren Sie Dokumente und Ordner aus Catenda. Ein Download enthält die neueste Revision jedes Dokuments, entweder als Datei selbst oder in einer Zip-Datei, die die Ordnerstruktur beibehält.
 
-Die **Download**-Aktion ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#download) auf der Seite Dokumente. Sie lädt die neueste Revision jedes ausgewählten Dokuments herunter, entweder als Datei selbst oder in einer Zip-Datei. Eine Zip-Datei behält die Ordnerstruktur bei, wobei jeder Unterordner und jedes Dokument an seinem Platz bleibt.
+Die **Download**-Aktion ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#download) auf der Seite Dokumente. Sie lädt die neueste Revision jedes ausgewählten Dokuments herunter, entweder als Datei selbst oder in einer Zip-Datei. Eine Zip-Datei behält die Ordnerstruktur bei, wobei jeder Unterordner und jedes Dokument an seinem Platz bleibt.
 
 1. Öffnen Sie **Dokumente**.
 1. Wählen Sie die herunterzuladenden Zeilen mit den Kontrollkästchen links in der Tabelle aus. Weitere Informationen zu [Auswählen von Zeilen](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda#selected-item-actions).
@@ -13581,7 +13567,7 @@ Wenn Dokumente mit dem gleichen Namen wie die Dateien in einer Zip-Datei, die mi
 
 ## 4. **Aktion in Dokumentstruktur**
 
-Mit einem ausgewählten Dokument kann die neue Revisionsaktion auch im [vorhandenen Elementaktionsmenü](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e) gefunden werden, das oben in der Dokumenttabelle angezeigt wird, wenn ein Element ausgewählt ist. Ein Vorteil dieser Aktion besteht darin, dass keine Verwechslung über den Dokumentnamen entsteht. Das Dokument ist ausgewählt und die von Ihnen gewählte Datei wird zu dem ausgewählten Dokument hochgeladen, ohne sich Gedanken über den Namen machen zu müssen. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument
+Mit einem ausgewählten Dokument kann die neue Revisionsaktion auch im [vorhandenen Elementaktionsmenü](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e) gefunden werden, das oben in der Dokumenttabelle angezeigt wird, wenn ein Element ausgewählt ist. Ein Vorteil dieser Aktion besteht darin, dass keine Verwechslung über den Dokumentnamen entsteht. Das Dokument ist ausgewählt und die von Ihnen gewählte Datei wird zu dem ausgewählten Dokument hochgeladen, ohne sich Gedanken über den Namen machen zu müssen. _Erforderlicher Zugriff:_ Schreibzugriff auf das Dokument
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -15437,7 +15423,7 @@ Wenn der neue Status-Workflow mit gemeinsam genutzten Revisionen statt Draft-Rev
 
 ### 6.1 **Herunterladen**
 
-Verwenden Sie die Aktion „Herunterladen“, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das unten stehende Revisionsmenü heruntergeladen werden. Im [Arbeitsbereich-Tab](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte geteilte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. Im [Veröffentlicht-Tab](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und aktiviertes Kontrollkästchen „Geteilte Revisionen anzeigen“.
+Verwenden Sie die Aktion „Herunterladen“, um die aktuelle Revision herunterzuladen. Der Name der heruntergeladenen Datei kann durch die Option [Dokument-Download-Titel](https://support.catenda.com/de/articles/8224886-organisationsoptionen#h_5564d6602f) beeinflusst werden. Der Projektinhaber konfiguriert diese Option für die gesamte Organisation, daher können Projektmitglieder sie nicht selbst anfordern oder ändern. Unabhängig vom Revisionstyp können Revisionen auch über das unten stehende Revisionsmenü heruntergeladen werden. Im [Arbeitsbereich-Tab](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente) wird die letzte geteilte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. Im [Veröffentlicht-Tab](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_a5d47a4311) der [Dokumententabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente) wird die letzte veröffentlichte Revision im Dokument über die vorhandene Elementaktion heruntergeladen. _Erforderlicher Zugriff:_ Lesezugriff auf das Dokument und aktiviertes Kontrollkästchen „Geteilte Revisionen anzeigen“.
 
 ### 6.2 **Veröffentlichen**
 
@@ -20697,18 +20683,22 @@ Sie können im [rechten Panel](https://support.catenda.com/de/articles/8053299-r
 
 **Manuell** Klicken Sie [hier](https://support.catenda.com/de/articles/4670297-dokumente-mit-objekten-verknupfen), um zu erfahren, wie Sie Dokumente mit Objekten verlinken.
 
+### 2.3 **Dokumente, Ordner und URLs verknüpfen**
+
+**Manuell** Öffnen Sie auf der Seite „Dokumente“ das rechte Menü für ein Dokument oder einen Ordner oder das rechte Menü in der Dateiprüfung einer Genehmigung und verknüpfen Sie andere Dokumente, Ordner und URLs damit. Links funktionieren in beide Richtungen, sodass die Verknüpfung von beiden Seiten aus sichtbar ist. Wenn das Dokument Teil einer Genehmigungsanfrage ist, werden die damit verknüpften Elemente auch in der [Dateiprüfung](https://support.catenda.com/de/articles/12507519-genehmigungsanfrage-dateiuberprufung-rechtes-menu) dieser Genehmigung im selben Menü „Verwandte Dokumente“ angezeigt. Weitere Informationen finden Sie im Artikel [Dokumente, Ordner und URLs verknüpfen](https://support.catenda.com/de/articles/18957197-verknupfen-von-dokumenten-ordnern-und-urls).
+
 ## 3. **Verlinkung von Objekten**
 
 ### 3.1 **Verlinkung von Themen mit Objekten**
 
-**Manuell** Klicken Sie [hier](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056), um zu erfahren, wie Sie Objekte mit Themen verlinken
+**Manuell** Klicken Sie [hier](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056), um zu erfahren, wie Sie Objekte mit Themen verknüpfen
 
 **Automatisch**
 
 1. Laden Sie ein Modell in 3D und wählen Sie ein Objekt.
 1. Entweder
 
-    Klicken Sie auf die Schaltfläche Plus in der [Themensektion](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056) des Inspektionsbereichs des Informationspanels.
+    Klicken Sie auf die Plus-Schaltfläche im [Abschnitt „Themen“](https://support.catenda.com/de/articles/4670285-inspect-menu#h_8550da1056) des Abschnitts „Inspect“ im Informationsbereich.
 
     oder
 
@@ -20719,7 +20709,7 @@ Sie können im [rechten Panel](https://support.catenda.com/de/articles/8053299-r
 
 ### 3.2 **Verlinkung von Dokumenten mit Objekten**
 
-Sie können nur Objekte zu Dokumenten hinzufügen und nicht anders herum, siehe [hier](#h_41401e4836).
+Sie können Objekte nur zu Dokumenten hinzufügen, nicht umgekehrt. Siehe [hier](#h_41401e4836).
 
 ## 4. **Verlinkung so viel wie möglich so einfach wie möglich**
 
@@ -25802,7 +25792,7 @@ Das Menü für Aktionen bei ausgewählten Elementen kann je nach Inhalt der Zeil
 
 - [Aktionen für ausgewählte Elemente im Themenbrett](https://support.catenda.com/de/articles/4670284-aktionen-in-der-thementabelle#h_b5c00c149b)
 - [Aktionen für ausgewählte Elemente auf der Seite "Modelle"](https://support.catenda.com/de/articles/9431936-aktionen-auf-der-seite-modelle#h_9c268c45ed)
-- [Aktionen für ausgewählte Elemente auf der Seite "Dokumente"](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b)
+- [Aktionen für ausgewählte Elemente auf der Seite "Dokumente"](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b)
 
 ### 2.4 Alle abwählen
 
@@ -26692,7 +26682,7 @@ Wenn neue Funktionen eingeführt und Fehler behoben werden, werden Artikel mit d
     - [Spalten auf der Seite Dokumente](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite)
     - [Filterung auf der Seite Dokumente](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite)
     - [Document Preview Tools](https://support.catenda.com/de/articles/11384618-dokumentvorschau-tools)
-    - [Aktionen der Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+    - [Aktionen der Dokumenttabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
     - [Neue Dokumentversion hochladen](https://support.catenda.com/de/articles/4670293-neue-dokumentenrevision-hochladen)
     - [Seite Sammlungen](https://support.catenda.com/de/articles/8999764-sammlungsinhaltseite)
     - [Rechtes Menü einer Version - Versionsinformationen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen)
@@ -27028,7 +27018,7 @@ Aktuelle Updates
     - [Modellinhalt-Seitenaktionen](https://support.catenda.com/de/articles/9674157-aktionen-auf-der-seite-modellinhalte)
     - [Rechtes Menü auf der Modellseite](https://support.catenda.com/de/articles/9673735-rechtes-menu-auf-der-modellseite)
 - Dokumente
-    - [Dokumentaktionen in der Tabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+    - [Dokumentaktionen in der Tabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
     - [Dokumentenregisterkarte in einer Genehmigungsanfrage](https://support.catenda.com/de/articles/12495130-registerkarte-dokumente-in-einer-genehmigungsanfrage)
     - [Dokumentenseite](https://support.catenda.com/de/articles/8204673-dokumentenseite)
     - [Filterung auf der Sammlungsseite](https://support.catenda.com/de/articles/8999945-filterung-auf-der-sammlungsseite)
@@ -27728,7 +27718,7 @@ Mit dem Rollout neuer Funktionen und der Behebung von Fehlern werden die Artikel
 
 **Themen** [Rechtes Menü in einem Thema](https://support.catenda.com/de/articles/8053299-rechtes-menu-in-einem-thema) [Tabellenansicht in einem Themen-Board](https://support.catenda.com/de/articles/6941099-tabellenansicht-in-einem-topic-board) [Listenansicht in einem Themen-Board](https://support.catenda.com/de/articles/6941232-listenansicht-in-einem-themen-board) [Seite Themen](https://support.catenda.com/de/articles/4670271-themen-seite)
 
-**Dokumente** [ZIP-Datei/Dateistruktur hochladen](https://support.catenda.com/de/articles/7945410-zip-datei-dateistruktur-hochladen) [Aktionen in der Dokumentstruktur](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen) [Seite Dokumente](https://support.catenda.com/de/articles/8204673-dokumentenseite) [Dokumentenbanner - Navigation](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) [Rechtes Menü in einem Dokument](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) [QR-Codes auf PDFs in Catenda](https://support.catenda.com/de/articles/9360508-qr-code-auf-pdfs-in-catenda) [Dokumenteneinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) [Rechtes Menü auf der Dokumentenseite](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite)
+**Dokumente** [ZIP-Datei/Dateistruktur hochladen](https://support.catenda.com/de/articles/7945410-zip-datei-dateistruktur-hochladen) [Aktionen in der Dokumentstruktur](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente) [Seite Dokumente](https://support.catenda.com/de/articles/8204673-dokumentenseite) [Dokumentenbanner - Navigation](https://support.catenda.com/de/articles/8461918-dokumentbanner-navigation) [Rechtes Menü in einem Dokument](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen) [QR-Codes auf PDFs in Catenda](https://support.catenda.com/de/articles/9360508-qr-code-auf-pdfs-in-catenda) [Dokumenteneinstellungen](https://support.catenda.com/de/articles/7831371-seite-dokumenteinstellungen) [Rechtes Menü auf der Dokumentenseite](https://support.catenda.com/de/articles/8345396-rechtes-menu-auf-der-dokumentseite)
 
 **Einstellungen** [Seite Benutzerdefiniertes Feld](https://support.catenda.com/de/articles/8445588-seite-mit-benutzerdefinierten-feldvorgaben) [Seite Benutzerdefinierte Felder](https://support.catenda.com/de/articles/6550459-seite-benutzerdefinierte-felder)
 
@@ -28007,7 +27997,7 @@ Wenn neue Funktionen veröffentlicht werden und Fehler behoben werden, werden Ar
     - [Meilenstein-Seite](https://support.catenda.com/de/articles/4670266-seite-milestones)
 - Dokumente
     - [Rechtes Menü einer Version - Versionsinformationen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen)
-    - [Dokumentstruktur-Aktionen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+    - [Dokumentstruktur-Aktionen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
     - [Dokumentversions-Aktionen](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen)
     - [Dokumentvorschau und Anmerkungen](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Spalten auf der Dokumentenseite](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite)

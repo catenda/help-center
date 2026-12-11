@@ -16,7 +16,7 @@ Hvis dokumenter med samme navn som filene i en zip-fil som importeres med [zip-i
 
 ## 4. **Handling i dokumentstruktur**
 
-Med ett enkelt dokument valgt kan handlingen for ny revisjon også finnes i [menyen for eksisterende elementhandling](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e) som vises når et element velges øverst i dokumenttabellen. En fordel med denne handlingen er at det ikke er forvirrende hva dokumentnavnet er. Dokumentet er valgt og filen du valgte lastes opp til dokumentet som har blitt valgt uten å måtte bekymre deg for hva det heter. _Tilgang kreves:_ Skrivetilgang til dokumentet
+Med ett enkelt dokument valgt kan handlingen for ny revisjon også finnes i [menyen for eksisterende elementhandling](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_6f2e84666e) som vises når et element velges øverst i dokumenttabellen. En fordel med denne handlingen er at det ikke er forvirrende hva dokumentnavnet er. Dokumentet er valgt og filen du valgte lastes opp til dokumentet som har blitt valgt uten å måtte bekymre deg for hva det heter. _Tilgang kreves:_ Skrivetilgang til dokumentet
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 

@@ -2,7 +2,7 @@
 
 > Exporteer documenten en mappen uit Catenda. Een download bevat de laatste revisie van elk document, als het bestand zelf of in één zip-bestand dat de mappenstructuur behoudt.
 
-De **Downloaden**-actie is een van de [geselecteerde itemacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#download) op de Documentenpagina. Hij downloadt de laatste revisie van elk geselecteerd document, als het bestand zelf of in één zip-bestand. Een zip-bestand behoudt de mappenstructuur, met elke submap en elk document op de juiste plek.
+De **Downloaden**-actie is een van de [geselecteerde itemacties](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#download) op de Documentenpagina. Hij downloadt de laatste revisie van elk geselecteerd document, als het bestand zelf of in één zip-bestand. Een zip-bestand behoudt de mappenstructuur, met elke submap en elk document op de juiste plek.
 
 1. Open **Documenten**.
 1. Selecteer de rijen die je wilt downloaden met de selectievakjes links in de tabel. Lees meer over [het selecteren van rijen](https://support.catenda.com/nl/articles/11748020-tabellen-op-catenda#selected-item-actions).

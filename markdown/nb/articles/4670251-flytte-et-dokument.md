@@ -2,7 +2,7 @@
 
 > Flytt et dokument til en annen mappe sammen med revisjonene, kommentarene, lenkene og gjennomgangene. Kopiering av et dokument betyr å laste det ned og laste det opp i den andre mappen.
 
-Handlingen **Flytt** er en av [valgte elementhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#move) på dokumentsiden. Den flytter et dokument til en annen mappe med revisjonene, kommentarene og lenkene. Historikken over hvem som lastet opp hver revisjon og når, samt gjennomgangene av disse revisjonene, følger også med. Dokumentet beholder sine egne tilgangsinnstillinger i den nye mappen.
+Handlingen **Flytt** er en av [valgte elementhandlinger](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#move) på dokumentsiden. Den flytter et dokument til en annen mappe med revisjonene, kommentarene og lenkene. Historikken over hvem som lastet opp hver revisjon og når, samt gjennomgangene av disse revisjonene, følger også med. Dokumentet beholder sine egne tilgangsinnstillinger i den nye mappen.
 
 ## 1. Slik flytter du et dokument
 

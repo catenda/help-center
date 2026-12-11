@@ -2,7 +2,7 @@
 
 > Exporter les documents et les dossiers depuis Catenda. Un téléchargement contient la dernière révision de chaque document, sous forme de fichier unique ou dans un seul fichier zip qui conserve la structure des dossiers.
 
-L'action **Télécharger** fait partie des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#download) de la page Documents. Elle télécharge la dernière révision de chaque document sélectionné, sous forme de fichier ou dans un seul fichier zip. Un fichier zip conserve la structure des dossiers, avec chaque sous-dossier et chaque document à sa place.
+L'action **Télécharger** fait partie des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#download) de la page Documents. Elle télécharge la dernière révision de chaque document sélectionné, sous forme de fichier ou dans un seul fichier zip. Un fichier zip conserve la structure des dossiers, avec chaque sous-dossier et chaque document à sa place.
 
 1. Ouvrez **Documents**.
 1. Sélectionnez les lignes à télécharger à l'aide des cases à cocher situées à gauche du tableau. En savoir plus sur [la sélection de lignes](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda#selected-item-actions).

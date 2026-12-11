@@ -16,7 +16,7 @@ Når du laster opp en fil på denne måten, kan du velge om du vil ha en ny revi
 
 ### 1.2 **2. Ny revisjon-knapp**
 
-Med et dokument valgt i dokumentstrukturen, kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e) finnes i [hamburgermenyen for valgte element](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b) mot toppen av dokumenttabellen. I en dokumentforhåndsvisning kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger#h_c18a9b8abf) i [hamburgermenyen for eksisterende element](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger) mot øverst til høyre på siden brukes. Når du laster opp en fil på denne måten, vil det opprettes en ny revisjon og ikke et nytt dokument.
+Med et dokument valgt i dokumentstrukturen, kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_6f2e84666e) finnes i [hamburgermenyen for valgte element](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_8472c3104b) mot toppen av dokumenttabellen. I en dokumentforhåndsvisning kan [handlingen ny revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger#h_c18a9b8abf) i [hamburgermenyen for eksisterende element](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger) mot øverst til høyre på siden brukes. Når du laster opp en fil på denne måten, vil det opprettes en ny revisjon og ikke et nytt dokument.
 
 ### 1.3 **3. Dra og slip**
 

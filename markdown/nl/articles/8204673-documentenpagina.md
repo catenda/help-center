@@ -65,18 +65,18 @@ Nadat u een of meer rijen heeft geselecteerd, verschijnen de acties voor geselec
 | Actie                      | Wat het doet                                                                                                                     |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | [Downloaden](https://support.catenda.com/nl/articles/4670258-documenten-en-mappen-downloaden)        | Downloadt het geselecteerde document, of een zipbestand wanneer een map of meerdere rijen zijn geselecteerd.     |
-| [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)       | Verplaatst de geselecteerde documenten en mappen naar een andere map.                                            |
-| [Rapport maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_845e918313)     | Maakt een rapport van de geselecteerde documenten op projecten met ingeschakelde rapportagepagina.               |
-| [Koppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)          | Koppelt de geselecteerde documenten aan de objecten die zijn geselecteerd in de <b>3</b>D Viewer.                |
-| [Ontkoppelen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)       | Verwijdert de koppeling tussen de geselecteerde Documenten en de objecten die zijn geselecteerd in de 3D Viewer. |
-| [Kopieer koppeling](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_894ecbd672) | Kopieert een koppeling die alleen de geselecteerde rijen toont.                                                  |
-| [Publiceren](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a5d47a4311)        | Publiceert de laatste gedeelde revisie in projecten waarin gedeelde statussen zijn ingeschakeld.                 |
-| [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5975cf1bba)         | Opent de geselecteerde documenten in een voorbeelddialoogvenster.                                                |
-| [Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e)    | Laadt een nieuwe revisie van het geselecteerde document op.                                                      |
-| [Tekening maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_a942c53791)    | Zet een geselecteerd PDF-document om in een tekening in de 3D Viewer.                                            |
-| [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_b4e91f2bbe)       | Verwijdert de geselecteerde documenten en mappen na een bevestiging.                                             |
+| [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_683a62ce15)       | Verplaatst de geselecteerde documenten en mappen naar een andere map.                                            |
+| [Rapport maken](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_845e918313)     | Maakt een rapport van de geselecteerde documenten op projecten met ingeschakelde rapportagepagina.               |
+| [Koppelen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_d33bc8042b)          | Koppelt de geselecteerde documenten aan de objecten die zijn geselecteerd in de <b>3</b>D Viewer.                |
+| [Ontkoppelen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_d33bc8042b)       | Verwijdert de koppeling tussen de geselecteerde Documenten en de objecten die zijn geselecteerd in de 3D Viewer. |
+| [Kopieer koppeling](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_894ecbd672) | Kopieert een koppeling die alleen de geselecteerde rijen toont.                                                  |
+| [Publiceren](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_a5d47a4311)        | Publiceert de laatste gedeelde revisie in projecten waarin gedeelde statussen zijn ingeschakeld.                 |
+| [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_5975cf1bba)         | Opent de geselecteerde documenten in een voorbeelddialoogvenster.                                                |
+| [Nieuwe revisie](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_6f2e84666e)    | Laadt een nieuwe revisie van het geselecteerde document op.                                                      |
+| [Tekening maken](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_a942c53791)    | Zet een geselecteerd PDF-document om in een tekening in de 3D Viewer.                                            |
+| [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_b4e91f2bbe)       | Verwijdert de geselecteerde documenten en mappen na een bevestiging.                                             |
 
-Het menu toont alleen de acties die van toepassing zijn op wat is geselecteerd en op de toegang daartoe. Lees meer over [wat elke actie doet](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_8472c3104b).
+Het menu toont alleen de acties die van toepassing zijn op wat is geselecteerd en op de toegang daartoe. Lees meer over [wat elke actie doet](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_8472c3104b).
 
 ### 4.2 **Rijinhoud**
 

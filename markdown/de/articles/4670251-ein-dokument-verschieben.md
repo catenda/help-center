@@ -2,7 +2,7 @@
 
 > Ein Dokument mit seinen Revisionen, Kommentaren, Links und Genehmigungen in einen anderen Ordner verschieben. Ein Dokument zu kopieren bedeutet, es herunterzuladen und im anderen Ordner erneut hochzuladen.
 
-Die Aktion **Verschieben** ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#move) auf der Dokumentenseite. Dabei wird ein Dokument mit seinen Revisionen, Kommentaren und Links in einen anderen Ordner verschoben. Die Historie, wer welche Revision wann hochgeladen hat, sowie die Genehmigungen dieser Revisionen werden ebenfalls übernommen. Das Dokument behält seine eigenen Zugriffseinstellungen im neuen Ordner bei.
+Die Aktion **Verschieben** ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#move) auf der Dokumentenseite. Dabei wird ein Dokument mit seinen Revisionen, Kommentaren und Links in einen anderen Ordner verschoben. Die Historie, wer welche Revision wann hochgeladen hat, sowie die Genehmigungen dieser Revisionen werden ebenfalls übernommen. Das Dokument behält seine eigenen Zugriffseinstellungen im neuen Ordner bei.
 
 ## 1. Wie man ein Dokument verschiebt
 

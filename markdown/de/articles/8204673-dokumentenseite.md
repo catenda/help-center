@@ -65,18 +65,18 @@ Nach der Auswahl einer oder mehrerer Zeilen erscheinen die Aktionen für ausgew�
 | Aktion                        | Funktion                                                                                                                         |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | [Herunterladen](https://support.catenda.com/de/articles/4670258-herunterladen-von-dokumenten-und-ordnern)        | Lädt das ausgewählte Dokument herunter oder eine Zip-Datei, wenn ein Ordner oder mehrere Zeilen ausgewählt sind. |
-| [Verschieben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
-| [Bericht erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
-| [Verknüpfen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
-| [Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_d33bc8042b) | Entfernt die Verknüpfung zwischen den ausgewählten Dokumenten und den im 3D-Viewer ausgewählten Objekten.        |
-| [Link kopieren](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_894ecbd672)        | Kopiert einen Link, der nur die ausgewählten Zeilen anzeigt.                                                     |
-| [Veröffentlichen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a5d47a4311)      | Veröffentlicht die neueste freigegebene Revision in Projekten, in denen freigegebene Status aktiviert sind.      |
-| [Vorschau](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_5975cf1bba)             | Öffnet die ausgewählten Dokumente in einem Vorschaudialog.                                                       |
-| [Neue Revision](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_6f2e84666e)        | Lädt eine neue Revision für das ausgewählte Dokument hoch.                                                       |
-| [Zeichnung erstellen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_a942c53791)  | Wandelt ein ausgewähltes PDF-Dokument in eine Zeichnung im 3D-Viewer um.                                         |
-| [Löschen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_b4e91f2bbe)              | Löscht die ausgewählten Dokumente und Ordner nach einer Bestätigung.                                             |
+| [Verschieben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_683a62ce15)          | Verschiebt die ausgewählten Dokumente und Ordner in einen anderen Ordner.                                        |
+| [Bericht erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_845e918313)    | Erstellt einen Bericht der ausgewählten Dokumente in Projekten mit aktivierter Berichtsseite.                    |
+| [Verknüpfen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_d33bc8042b)           | Verknüpft die ausgewählten Dokumente mit den im Viewer ausgewählten Objekten.                                    |
+| [Verknüpfung aufheben](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_d33bc8042b) | Entfernt die Verknüpfung zwischen den ausgewählten Dokumenten und den im 3D-Viewer ausgewählten Objekten.        |
+| [Link kopieren](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_894ecbd672)        | Kopiert einen Link, der nur die ausgewählten Zeilen anzeigt.                                                     |
+| [Veröffentlichen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_a5d47a4311)      | Veröffentlicht die neueste freigegebene Revision in Projekten, in denen freigegebene Status aktiviert sind.      |
+| [Vorschau](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_5975cf1bba)             | Öffnet die ausgewählten Dokumente in einem Vorschaudialog.                                                       |
+| [Neue Revision](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_6f2e84666e)        | Lädt eine neue Revision für das ausgewählte Dokument hoch.                                                       |
+| [Zeichnung erstellen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_a942c53791)  | Wandelt ein ausgewähltes PDF-Dokument in eine Zeichnung im 3D-Viewer um.                                         |
+| [Löschen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_b4e91f2bbe)              | Löscht die ausgewählten Dokumente und Ordner nach einer Bestätigung.                                             |
 
-Das Menü zeigt nur die Aktionen an, die für die Auswahl und den Zugriff darauf gelten. Weitere Informationen zu [der Funktion jeder Aktion](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b).
+Das Menü zeigt nur die Aktionen an, die für die Auswahl und den Zugriff darauf gelten. Weitere Informationen zu [der Funktion jeder Aktion](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b).
 
 ### 4.2 **Zeileninhalt**
 

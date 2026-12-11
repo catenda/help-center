@@ -2,7 +2,7 @@
 
 > Eksporter dokumenter og mapper fra Catenda. En nedlasting inneholder den siste revisjonen av hvert dokument, enten som selve filen eller i én zip-fil som beholder mappestrukturen.
 
-**Last ned**-handlingen er en av de [valgte elementhandlingene](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#download) på siden Dokumenter. Den laster ned den siste revisjonen av hvert valgte dokument, enten som selve filen eller i én zip-fil. En zip-fil beholder mappestrukturen, med alle undermapper og dokumenter på sine plasser.
+**Last ned**-handlingen er en av de [valgte elementhandlingene](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#download) på siden Dokumenter. Den laster ned den siste revisjonen av hvert valgte dokument, enten som selve filen eller i én zip-fil. En zip-fil beholder mappestrukturen, med alle undermapper og dokumenter på sine plasser.
 
 1. Åpne **Dokumenter**.
 1. Velg radene som skal lastes ned med avkrysningsboksene til venstre i tabellen. Les mer om [valg av rader](https://support.catenda.com/nb/articles/11748020-tabeller-pa-catenda#selected-item-actions).

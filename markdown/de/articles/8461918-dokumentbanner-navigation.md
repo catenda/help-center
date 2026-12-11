@@ -38,7 +38,7 @@ Dokumentaktionen finden Sie oben rechts des Dokuments und können etwa so ausseh
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-Weitere Informationen darüber, was die verschiedenen Dokumentaktionen tun, finden Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#h_8472c3104b).
+Weitere Informationen darüber, was die verschiedenen Dokumentaktionen tun, finden Sie [hier](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#h_8472c3104b).
 
 ## 4. **Rechtes Informationsmenü**
 

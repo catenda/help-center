@@ -65,18 +65,18 @@ Etter at en eller flere rader er valgt, vises handlingene for valgte elementer �
 | Handling                 | Hva den gjør                                                                                                |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------- |
 | [Last ned](https://support.catenda.com/nb/articles/4670258-nedlasting-av-dokumenter-og-mapper)        | Laster ned det valgte dokumentet, eller en zip-fil når en mappe eller flere rader er valgt. |
-| [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
-| [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
-| [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |
-| [Fjern kobling](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_d33bc8042b)   | Fjerner koblingen mellom de valgte dokumentene og objektene som er valgt i 3D-viseren.      |
-| [Kopier lenke](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_894ecbd672)    | Kopierer en lenke som bare viser de valgte radene.                                          |
-| [Publiser](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a5d47a4311)        | Publiserer den siste delte revisjonen i prosjekter med delte statuser aktivert.             |
-| [Forhåndsvis](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_5975cf1bba)     | Åpner de valgte dokumentene i en forhåndsvisningsdialog.                                    |
-| [Ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_6f2e84666e)     | Laster opp en ny revisjon til det valgte dokumentet.                                        |
-| [Opprett tegning](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_a942c53791) | Gjør et valgt PDF-dokument om til en tegning i 3D-viseren.                                  |
-| [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_b4e91f2bbe)           | Sletter de valgte dokumentene og mappene etter bekreftelse.                                 |
+| [Flytt](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_683a62ce15)           | Flytter de valgte dokumentene og mappene til en annen mappe.                                |
+| [Opprett rapport](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_845e918313) | Oppretter en rapport over de valgte dokumentene på prosjekter med rapportsiden aktivert.    |
+| [Koble](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_d33bc8042b)           | Kobler de valgte dokumentene til objektene som er valgt i 3D-viseren.                       |
+| [Fjern kobling](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_d33bc8042b)   | Fjerner koblingen mellom de valgte dokumentene og objektene som er valgt i 3D-viseren.      |
+| [Kopier lenke](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_894ecbd672)    | Kopierer en lenke som bare viser de valgte radene.                                          |
+| [Publiser](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_a5d47a4311)        | Publiserer den siste delte revisjonen i prosjekter med delte statuser aktivert.             |
+| [Forhåndsvis](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_5975cf1bba)     | Åpner de valgte dokumentene i en forhåndsvisningsdialog.                                    |
+| [Ny revisjon](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_6f2e84666e)     | Laster opp en ny revisjon til det valgte dokumentet.                                        |
+| [Opprett tegning](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_a942c53791) | Gjør et valgt PDF-dokument om til en tegning i 3D-viseren.                                  |
+| [Slett](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_b4e91f2bbe)           | Sletter de valgte dokumentene og mappene etter bekreftelse.                                 |
 
-Menyen viser bare handlingene som gjelder for det som er valgt, og for tilgangen til det. Les mer om [hva hver handling gjør](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen#h_8472c3104b).
+Menyen viser bare handlingene som gjelder for det som er valgt, og for tilgangen til det. Les mer om [hva hver handling gjør](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer#h_8472c3104b).
 
 ### 4.2 **Radinnhold**
 

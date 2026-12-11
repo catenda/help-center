@@ -34,31 +34,33 @@ U kunt zien waarmee een onderwerp is gekoppeld in het [rechter paneel](https://s
 
 **Handmatig** Klik [hier](https://support.catenda.com/nl/articles/4670297-documenten-aan-objecten-koppelen) om te zien hoe u documenten aan objecten koppelt.
 
+### 2.3 **Documenten, mappen en URL's koppelen**
+
+**Handmatig** Open het rechtermenu op de pagina Documenten voor een document of map, of het rechtermenu in de beoordeling van het bestand van een goedkeuring, en koppel er andere documenten, mappen en URL's aan. Koppelingen werken in beide richtingen, dus de koppeling is aan beide kanten zichtbaar. Wanneer het document onderdeel is van een goedkeuringsverzoek, wordt wat eraan gekoppeld is ook getoond in de [beoordeling van het bestand](https://support.catenda.com/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant) van die goedkeuring, in hetzelfde menu Gerelateerde documenten. Lees meer in het artikel [Documenten, mappen en URL's koppelen](https://support.catenda.com/nl/articles/18957197-documenten-mappen-en-url-s-koppelen).
+
 ## 3. **Objecten koppelen**
 
 ### 3.1 **Onderwerp aan objecten koppelen**
 
-**Handmatig** Klik [hier](https://support.catenda.com/nl/articles/4670285-inspectmenu#h_8550da1056) om te zien hoe u objecten aan onderwerpen koppelt
+**Handmatig** Klik [hier](https://support.catenda.com/nl/articles/4670285-inspectmenu#h_8550da1056) om te zien hoe je objecten aan Topics koppelt
 
 **Automatisch**
 
 1. Laad een model in 3D en selecteer een object.
+1. Of
 
-2. Of
+    Klik op de plusknop in de [sectie Topics](https://support.catenda.com/nl/articles/4670285-inspectmenu#h_8550da1056) van de sectie Inspect van het informatiepaneel.
 
-   Klik op de plusknop in de [section Onderwerpen](https://support.catenda.com/nl/articles/4670285-inspectmenu#h_8550da1056) van de inspectiesectie van het informatiepaneel.
+    of
 
-   of
+    Maak een nieuwe onderwerpsectie door op nieuw onderwerp te klikken op de onderwerppagina van het inhoudspaneel.
 
-   Maak een nieuwe onderwerpsectie door op nieuw onderwerp te klikken op de onderwerppagina van het inhoudspaneel.
-
-3. Geef het onderwerp een titel en dien het in
-
-4. Let op: uw onderwerp zal de geselecteerde objecten hebben gekoppeld
+1. Geef het onderwerp een titel en dien het in
+1. Let op: uw onderwerp zal de geselecteerde objecten hebben gekoppeld
 
 ### 3.2 **Documenten aan objecten koppelen**
 
-U kunt alleen objecten aan documenten toevoegen en niet andersom, zie [hier](#h_41401e4836).
+U kunt objecten alleen aan documenten toevoegen en niet andersom, zie [hier](#h_41401e4836).
 
 ## 4. **Zo veel mogelijk koppelen, zo eenvoudig mogelijk**
 

@@ -70,7 +70,7 @@ Le menu d'action d'élément sélectionné peut inclure différentes actions en 
 
 - [Actions d'élément sélectionné du sujet](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets#h_b5c00c149b)
 - [Actions d'élément sélectionné de la page Modèles](https://support.catenda.com/fr/articles/9431936-actions-de-la-page-modeles#h_9c268c45ed)
-- [Actions d'élément sélectionné de la page Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b)
+- [Actions d'élément sélectionné de la page Documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b)
 
 ### 2.4 Désélectionner tout
 

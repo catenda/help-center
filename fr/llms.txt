@@ -74,8 +74,8 @@ Les fonctionnalités de base de Catenda Hub. Si vous cherchez de l'aide pour une
 - [Actions de révision de document](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9323521-actions-de-révision-de-document.md)
 - [Actions du configurateur d'étages](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/12291366-actions-du-configurateur-d-étages.md)
 - [Actions du tableau des sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670284-actions-du-tableau-des-sujets.md)
-- [Actions du tableau Documents](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670288-actions-du-tableau-documents.md)
 - [Actions sur les nouveaux éléments](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18666755-ves4pqz8.md): Les actions du menu des nouveaux éléments de la page Documents qui créent de nouveaux documents, dossiers et importations ZIP
+- [Actions sur les éléments sélectionnés](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/4670288-actions-du-tableau-documents.md)
 - [Activation de l'application Catenda SharePoint](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9419749-activation-de-l-application-catenda-sharepoint.md)
 - [Affichage en liste dans une liste de sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets.md)
 - [Affichage Kanban dans une liste de sujets](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18776382-r31ps2f3.md): Voir les sujets d'une liste de sujets sous forme de cartes dans des colonnes, où le filtre Kanban détermine ce que représente chaque colonne.
@@ -474,7 +474,7 @@ Trouvez les dernières mises à jour de Catenda Hub
 - [Dépanner la modification Office 365 dans Catenda](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18706835-g8sdsdjb.md): Ce que signifient les messages d'erreur lorsqu'un fichier Word, Excel ou PowerPoint dans Catenda Hub ne peut pas être modifié, et un texte à envoyer à l'équipe informatique de l'organisation.
 - [Pages sans accès](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/9172624-pages-sans-accès.md)
 - [Pourquoi ne reçois-je pas d'e-mails ?](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/8417802-pourquoi-ne-reçois-je-pas-d-e-mails.md)
-- [Résoudre les problèmes de connexion SSO](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/a5qfgccs.md): Ce qu'il faut vérifier lorsque la connexion avec l'authentification unique (SSO) de l'entreprise échoue avec une erreur, comme une erreur 500 ou AADSTS700016, ainsi qu'un texte à envoyer à l'équipe informatique.
+- [Résoudre les problèmes de connexion SSO](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/18971005-a5qfgccs.md): Ce qu'il faut vérifier lorsque la connexion avec l'authentification unique (SSO) de l'entreprise échoue avec une erreur, comme une erreur 500 ou AADSTS700016, ainsi qu'un texte à envoyer à l'équipe informatique.
 - [Support du système-navigateur pour l'écran d'accueil](https://raw.githubusercontent.com/catenda/help-center/main/markdown/fr/articles/10774300-support-du-système-navigateur-pour-l-écran-d-accueil.md)
 
 ## Other

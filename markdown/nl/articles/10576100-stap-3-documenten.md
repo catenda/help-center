@@ -38,6 +38,6 @@ Gebruik de annotatiehulpmiddelen om gebieden te identificeren waarmee u met ande
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/mdxrvj2r/06-markups.png)
 
-_Verder lezen:_ [Uploaden](https://support.catenda.com/nl/articles/4670278-een-document-uploaden), [Documenten filteren](https://support.catenda.com/nl/articles/4670283-filteren-op-de-documentenpagina), [Documentacties](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel), [Weergeven](https://support.catenda.com/nl/articles/4670320-bestandstypen-bekijken-op-catenda-hub), [Annotaties](https://support.catenda.com/nl/articles/10210710-houd-aantekeningen-met-markeringen-bij)
+_Verder lezen:_ [Uploaden](https://support.catenda.com/nl/articles/4670278-een-document-uploaden), [Documenten filteren](https://support.catenda.com/nl/articles/4670283-filteren-op-de-documentenpagina), [Documentacties](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items), [Weergeven](https://support.catenda.com/nl/articles/4670320-bestandstypen-bekijken-op-catenda-hub), [Annotaties](https://support.catenda.com/nl/articles/10210710-houd-aantekeningen-met-markeringen-bij)
 
 > **Opmerking:** Vind [stap 4](https://support.catenda.com/nl/articles/10576177-stap-4-modellen) in [aan de slag](https://support.catenda.com/nl/collections/2657208-aan-de-slag) in het helpcentrum of in het helpmenu.

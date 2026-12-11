@@ -180,7 +180,6 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [トピック履歴](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8613038-トピック履歴.md)
 - [トピック本体 - トピックのコンテンツ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/8053352-トピックの本文-トピックの内容.md)
 - [ドキュメント revision アクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9323521-ドキュメント-revision-アクション.md)
-- [ドキュメント テーブル アクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670288-ドキュメント-テーブル-アクション.md)
 - [ドキュメント プレビュー ツール - ゴム印](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11678493-ドキュメント-プレビュー-ツール-ゴム印.md)
 - [ドキュメント ページ - Catenda Mobile](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/17601649-ドキュメント-ページ-catenda-mobile.md): Catenda Mobile でプロジェクトのドキュメントを参照して開きます。
 - [ドキュメント、フォルダ、URLのリンク](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18957197-6skg1j78.md): ドキュメントページの右メニューから、ドキュメントやフォルダを、他のドキュメント、フォルダ、URLにリンクできます。Dropbox、SharePoint、リンクライブラリのアイテムも含まれます。
@@ -299,6 +298,7 @@ Catenda Hubの基本機能です。特定の機能のヘルプをお探しの場
 - [無料のIGN点群（HD LiDAR）をプロジェクトに追加](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12498975-プロジェクトに自由にアクセスできるignポイントクラウド-hd-lidar-を追加してコンテキストを提供する.md)
 - [画面スペースが限られている場合のアクセス](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/10695677-画面スペースが限られている場合のアクセス.md)
 - [統計ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7575491-統計ページ.md)
+- [選択したアイテムのアクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/4670288-ドキュメント-テーブル-アクション.md)
 - [関連する問題を使用する](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/5036456-関連する問題を使用する.md): 関連する問題は、ユーザーがフォローアップして進捗状況を追跡するのに役立ちます。
 - [階層コンフィギュレーターアクション](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12291366-階層コンフィギュレーターアクション.md)
 - [高度な命名規則](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/7936947-高度な命名規則.md)
@@ -465,7 +465,7 @@ Catenda Hubの最新情報はこちら
 - [Navisworksプラグインのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/12597294-navisworksプラグインのトラブルシューティング.md)
 - [Solibri BCF Live Connectorのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/14301642-solibri-bcf-live-connectorのトラブルシューティング.md)
 - [Solibriドキュメント統合のトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11431097-solibriドキュメント統合のトラブルシューティング.md)
-- [SSOサインインのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/a5qfgccs.md): 会社のシングルサインオン（SSO）でサインインした際に、500エラーやAADSTS700016などのエラーが発生した場合の確認事項と、ITチームに送るテキストについて説明します。
+- [SSOサインインのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/18971005-a5qfgccs.md): 会社のシングルサインオン（SSO）でサインインした際に、500エラーやAADSTS700016などのエラーが発生した場合の確認事項と、ITチームに送るテキストについて説明します。
 - [Zipダウンロードのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/13399638-zipダウンロードのトラブルシューティング.md)
 - [Zipファイルアップロードのトラブルシューティング](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/11017391-zipファイルアップロードのトラブルシューティング.md)
 - [アクセス不可ページ](https://raw.githubusercontent.com/catenda/help-center/main/markdown/ja/articles/9172624-アクセス不可ページ.md)

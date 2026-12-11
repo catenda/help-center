@@ -36,7 +36,7 @@ _Produktfunksjoner_
     - [Milepælside](https://support.catenda.com/nb/articles/4670266-milepaelside)
 - Dokumenter
     - [Høyre meny for en revisjon - Revisjonsinfo](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon)
-    - [Handlinger for dokumentstruktur](https://support.catenda.com/nb/articles/4670288-handlinger-i-dokumenttabellen)
+    - [Handlinger for dokumentstruktur](https://support.catenda.com/nb/articles/4670288-handlinger-for-valgte-elementer)
     - [Handlinger for dokumentrevisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger)
     - [Dokumentforhåndsvisning og merknader](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Kolonner på dokumentsiden](https://support.catenda.com/nb/articles/8466850-kolonner-pa-dokumentsiden)

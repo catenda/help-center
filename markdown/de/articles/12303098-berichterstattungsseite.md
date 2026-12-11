@@ -47,7 +47,7 @@ Nach der Auswahl einer Elementzeile werden ausgewählte Elementaktionen oben in 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Klicken Sie [hier](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen), um mehr über die ausgewählten Elementaktionen auf der Berichtsseite zu erfahren.
+Klicken Sie [hier](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente), um mehr über die ausgewählten Elementaktionen auf der Berichtsseite zu erfahren.
 
 ### 3.2 **Zeileninhalt**
 

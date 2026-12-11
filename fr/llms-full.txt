@@ -80,7 +80,7 @@ Utilisez les outils d'annotation pour identifier les zones avec lesquelles vous 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/mdxrvj2r/06-markups.png)
 
-_Lecture complémentaire :_ [Téléchargement](https://support.catenda.com/fr/articles/4670278-telecharger-un-document), [Filtrage des Documents](https://support.catenda.com/fr/articles/4670283-filtrage-sur-la-page-des-documents), [Actions de Document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), [Affichage](https://support.catenda.com/fr/articles/4670320-apercu-des-types-de-fichiers-sur-catenda-hub), [Annotations](https://support.catenda.com/fr/articles/10210710-suivre-les-annotations-avec-les-markups)
+_Lecture complémentaire :_ [Téléchargement](https://support.catenda.com/fr/articles/4670278-telecharger-un-document), [Filtrage des Documents](https://support.catenda.com/fr/articles/4670283-filtrage-sur-la-page-des-documents), [Actions de Document](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes), [Affichage](https://support.catenda.com/fr/articles/4670320-apercu-des-types-de-fichiers-sur-catenda-hub), [Annotations](https://support.catenda.com/fr/articles/10210710-suivre-les-annotations-avec-les-markups)
 
 > **Remarque :** Trouvez [l'étape 4](https://support.catenda.com/fr/articles/10576177-etape-4-modeles) dans [Démarrage](https://support.catenda.com/fr/collections/2657208-pour-commencer) sur le centre d'aide ou dans le menu d'aide.
 
@@ -2943,13 +2943,13 @@ Si vous souhaitez télécharger les révisions antérieures d'un document, vous 
 Les actions qui ont le même comportement que dans la liste des documents incluent :
 
 - [Nouvelle révision](https://support.catenda.com/fr/articles/4670293-telechargement-d-une-nouvelle-revision-de-document)
-- [Lier et délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)
-- [Nouveau brouillon](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e)
-- [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_683a62ce15)
-- [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36)
-- [Supprimer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36)
-- [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5975cf1bba)
-- [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_b4e91f2bbe)
+- [Lier et délier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_d33bc8042b)
+- [Nouveau brouillon](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_6f2e84666e)
+- [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_683a62ce15)
+- [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_71ef193b36)
+- [Supprimer un modèle](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_71ef193b36)
+- [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_5975cf1bba)
+- [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_b4e91f2bbe)
 
 ## 2. **Actions de révision de document**
 
@@ -3140,128 +3140,6 @@ _Prévention de l'édition ou de la suppression_ Créez une exportation PDF d'un
 
 **Demandes de récupération de sauvegarde** La récupération de sauvegarde des sujets supprimés peut être demandée en cas de litige. Les demandes de récupération de sauvegarde peuvent prendre jusqu'à deux semaines.
 
-# Actions du tableau Documents
-
-Selon votre accès et votre sélection, différentes actions pour vos documents et dossiers peuvent être vues sur la [page des documents](https://support.catenda.com/fr/articles/8204673-page-documents).
-
-## 1. **Actions d'élément sélectionné**
-
-Après avoir sélectionné un ou plusieurs document(s), vous verrez le menu d'action suivant apparaître vers le haut du tableau des documents. Le menu des actions d'élément existant peut ressembler à ceci :
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-selected-item-actions.png)
-
-### 1.1 **Télécharger**
-
-Avec l'action de téléchargement, les éléments sélectionnés et leur contenu peuvent être téléchargés en cliquant sur l'icône de téléchargement en haut ou en ouvrant le menu d'action et en cliquant sur l'action de téléchargement dans le menu déroulant.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
-
-Obtenir un seul document lorsqu'une seule ligne de document est sélectionnée. Obtenir un fichier zip contenant le contenu de la sélection lorsqu'une ligne de dossier ou plusieurs lignes sont sélectionnées. Les noms des fichiers téléchargés peuvent être affectés par l'option [titre de téléchargement du document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#document-download-title-option). Le propriétaire du projet configure cette option pour l'ensemble de son organisation, donc les Membres du projet ne peuvent pas la demander ni la modifier eux-mêmes. _Accès requis :_ accès complet au(x) document(s) et/ou dossier(s) sélectionné(s)
-
-**Découverte de documents** Une fois que le bouton de téléchargement est enfoncé, une boîte de dialogue s'ouvre vers le bas à gauche de la page. Tout d'abord, le système commencera à découvrir les différents fichiers du téléchargement. Voici à quoi peut ressembler la boîte de dialogue de préparation du téléchargement:
-
-![Préparation du téléchargement compression des fichiers](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
-
-À ce stade, il est sûr de vous déplacer vers une autre page de Catenda. Les fichiers commenceront à être téléchargés sur le système local dès que le téléchargement sera préparé. Lorsque plusieurs téléchargements sont lancés en même temps, ils seront ajoutés à la même boîte de dialogue. Il est même sûr d'éteindre complètement votre système et de revenir plus tard lorsque le téléchargement sera préparé. Il est toujours possible de télécharger les documents préparés à partir de la notification créée lors de la préparation du téléchargement.
-
-_Compression des fichiers_ Dès que le nombre total de fichiers a été découvert, le nombre de fichiers répertoriés dans la boîte de dialogue. Les révisions brouillon ou retirées ne sont pas incluses dans ce nombre. Catenda commencera ensuite à assembler les fichiers dans un fichier zippé qui pourra être téléchargé une fois qu'il sera préparé:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
-
-_Prêt pour le téléchargement_ Une fois que le fichier ZIP a terminé sa préparation, le navigateur de fichiers du système s'ouvre. Le navigateur demande d'enregistrer le fichier zippé quelque part sur la machine locale.
-
-![Préparation du téléchargement fichiers compressés](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
-
-Une fois que le ZIP a terminé sa préparation, une notification est envoyée indiquant que le téléchargement du ZIP est prêt. Cliquez sur le texte de la notification qui dit "Cliquez pour télécharger (...MB)" pour télécharger le document.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
-
-### 1.2 **Déplacer**
-
-Avec l'action de déplacement, vous pourrez déplacer vos documents vers un autre emplacement soit en appuyant sur l'icône de déplacement en haut, soit en cliquant sur l'action de déplacement dans le menu hamburger.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
-
-Après avoir appuyé sur le bouton de déplacement, une fenêtre s'affiche vous demandant vers où vous souhaitez déplacer le ou les document(s) et/ou dossier(s). En savoir plus sur [le déplacement d'un document et de ce qui l'accompagne](https://support.catenda.com/fr/articles/4670251-deplacer-un-document). _Droits d'accès requis :_ accès complet à votre ou vos document(s) et/ou dossier(s) sélectionné(s) et accès en écriture à l'emplacement de destination.
-
-### 1.3 **Lier et délier**
-
-Lorsque vous sélectionnez un document, vous verrez les icônes de liaison et de déliaison à côté de l'icône de téléchargement ou dans le menu hamburger. Ces options peuvent être estompées si vous n'avez pas sélectionné un objet d'un modèle dans le panneau 3D.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/09-link-and-unlink.png)
-
-Après avoir sélectionné le(s) document(s) dans la section documents du panneau de contenu et le(s) objet(s) du modèle dans la visionneuse 3D, vous pourrez lier et délier votre/vos objet(s) au(x) document(s). _Accès requis :_ Accès en lecture ou en écriture à vos documents sélectionnés et accès en lecture à au moins un modèle de document
-
-### 1.4 **Rapport**
-
-Avec l'action de rapport, vous pourrez créer un rapport de vos Documents sélectionnés. Cette action n'est disponible que sur les projets où la page des rapports a été activée. La page des rapports peut être demandée pour être activée projet par projet.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-report.png)
-
-Cliquez [ici](https://support.catenda.com/fr/articles/13973721-action-creer-un-rapport) _(pour les clients de l'éditeur de rapports)_ pour en savoir plus sur l'action de rapport. _Accès requis :_ accès en lecture au document
-
-### 1.5 **Publier**
-
-Avec la [publication des révisions](https://support.catenda.com/fr/articles/9874698-nouveau-workflow-de-statut-iso-19650) activée, les onglets Espace de travail et Publié sont visibles en haut de la page des models.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-publish.png)
-
-Dans l'onglet Espace de travail, les révisions partagées sont visibles. Vous pourrez distinguer les révisions partagées des révisions publiées grâce à l'icône dans la colonne révision et au fait qu'elles possèdent un numéro de révision mineure (0.1, 0.2, 1.1, etc.). _Accès requis :_ Voir les révisions partagées dans les paramètres d'accès document-model. Après l'activation du workflow de statut, chaque nouvelle révision d'un document commencera comme révision partagée, qui peut être publiée. Sélectionnez un ou plusieurs documents dont la dernière révision est une révision partagée pour voir l'action Publier dans le menu d'actions. _Accès requis :_ Peut publier dans les paramètres d'accès aux documents. Avec l'action Publier, vous pourrez publier la dernière révision partagée. Si vous souhaitez publier une révision partagée précédente, vous pouvez la publier depuis l'[aperçu de la révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document).
-
-### 1.6 **Aperçu**
-
-Pour prévisualiser votre/vos document(s) sélectionné(s), vous pouvez soit cliquer sur le bouton d'action d'aperçu dans le menu hamburger, soit cliquer sur l'icône du document dans la liste des documents. Vous recevrez alors une boîte de dialogue d'aperçu que vous pouvez utiliser pour prévisualiser facilement les différents documents sans avoir à ouvrir la page de chaque document. C'est particulièrement agréable si vous essayez de prévisualiser de nombreuses images, mais c'est aussi utile si vous avez besoin de voir deux documents côte à côte car vous pouvez épingler l'aperçu pour qu'il reste ouvert. _Accès requis :_ Accès en lecture
-
-> **Remarque :** Les dossiers et les documents en brouillon ne peuvent pas être prévisualisés dans la boîte de dialogue d'aperçu. Les documents en brouillon peuvent toujours être prévisualisés sur leur [page de document](https://support.catenda.com/fr/articles/8461918-banniere-de-documents-navigation).
-
-### 1.7 **Modèles 3D**
-
-Si votre document peut être chargé dans la visionneuse 3D, vous pourrez cliquer sur le bouton d'action 3D pour charger les modèles de documents sélectionnés et/ou les nuages de points dans la visionneuse 3D. Cette action n'est disponible que si vous avez sélectionné IFC(s) (IFC et IFCZip) qui sont liés aux modèles dans la section des modèles, nuage(s) de points (Las et e57) et/ou documents Gml. Il est également possible de charger l'aperçu des documents IFC qui ne sont pas liés aux modèles dans la visionneuse 3D, mais ceux-ci devront être chargés à partir de la liste déroulante de révision dans le document. _Accès requis:_ Accès en lecture au document IFC, IFCZIP, LAS, E57 ou GML
-
-### 1.8 **Nouvelle révision**
-
-Si vous avez sélectionné un document, vous pourrez télécharger une nouvelle révision en cliquant sur l'action de nouvelle révision dans le menu hamburger. Cela ouvrira l'explorateur de fichiers et vous pourrez y choisir le fichier que vous souhaitez télécharger. Télécharger un fichier de cette manière créera une nouvelle révision et non un nouveau document. Il n'est possible de télécharger de nouvelles révisions que vers un seul document à la fois avec le bouton d'action. Si vous souhaitez télécharger plusieurs révisions vers plusieurs documents du dossier, vous pouvez le faire avec le bouton d'action de téléchargement. _Accès requis:_ Accès en écriture au document sélectionné
-
-### 1.9 **Créer et supprimer un modèle**
-
-**Créer un model** Un document sélectionné portant l'extension `.ifc` ou `.ifczip` peut être lié à un model dans la section des models grâce à l'action Créer un model. La première fois qu'un lien de model est créé pour un document, le model qui apparaît sur la page des models portera le même nom que le document à partir duquel il a été créé. Le nom du model sur la page des models et le nom du document pourront être modifiés par la suite. Un document qui a déjà eu un lien de model conserve le nom que ce model avait et applique l'ancien nom du model supprimé lorsqu'un nouveau lien de model est créé, même si le nom actuel du document est différent. _Accès requis :_ accès en écriture à [créer et supprimer des models](https://support.catenda.com/fr/articles/4670273-page-des-parametres-du-projet#h_f82a1850f3) dans les paramètres du projet
-
-**Supprimer un modèle** Le lien d'un document qui est lié à un modèle peut être supprimé avec l'action de suppression du modèle.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-create-and-remove-model.png)
-
-Lorsque le lien de model est supprimé, le model disparaît de la section des models tandis que le document reste dans la section des Documents. Un lien de model peut être créé ultérieurement à partir du même document. _Accès requis :_ accès en écriture à [créer et supprimer des models](https://support.catenda.com/fr/articles/4670273-page-des-parametres-du-projet#h_f82a1850f3) dans les paramètres du projet
-
-### 1.10 **Créer un dessin**
-
-Un document PDF sélectionné peut être transformé en dessin affiché dans la Visionneuse 3D avec les models. L'action Créer un dessin demande d'abord l'élévation du dessin. Le dessin est ensuite aligné sur les marqueurs **A** et **B**, par rapport au configurateur d'étages, aux models, aux coordonnées connues ou à un dessin existant du même étage. Une fois le dessin créé, le PDF affiche un bouton **3D** qui l'ouvre dans la Visionneuse 3D. Les étapes sont décrites dans [Dessins 2D dans la visionneuse 3D](https://support.catenda.com/fr/articles/18552923-dessins-2d-dans-la-visionneuse-3d). _Accès requis :_ accès en écriture au document sélectionné
-
-### 1.11 **Copier le lien**
-
-Avec l'action Copier le lien, un lien n'affichant que les lignes sélectionnées du tableau peut être copié. Cliquez [ici](https://support.catenda.com/fr/articles/14323982-action-de-copie-de-liens) pour en savoir plus sur la copie de liens.
-
-### 1.12 **Suppression et restauration**
-
-Utilisez l'action de suppression sur un élément sélectionné pour le supprimer. Une fenêtre s'affichera vous demandant de confirmer la suppression de l'élément ou des éléments. _Accès requis :_ Accès complet au(x) document(s) sélectionné(s). Accès complet au(x) dossier(s) sélectionné(s) et à leur contenu. Les éléments supprimés peuvent être récupérés. Filtrez sur supprimé, sélectionnez l'élément et utilisez l'action de restauration. _Accès requis :_ Administrateur
-
-**Relation de sujet** Un document supprimé qui était lié à un sujet est vu comme un point d'interrogation dans la zone des documents connexes d'un sujet. Un document restauré sera à nouveau révélé dans le sujet.
-
-_Lien de modèle_ Un document supprimé qui était lié à un modèle est délié lors de la suppression. Un document restauré ne sera donc plus lié à un modèle. Utilisez l'action de création de modèles une fois de plus pour le connecter à un modèle à nouveau. Les paramètres de modèle précédents tels que le nom du modèle et le traitement sont stockés afin qu'ils n'aient pas besoin d'être reconfigurés.
-
-**Configurateur d'étage** Un document supprimé qui est configuré comme sous-couche pour un étage dans le configurateur d'étage disparaîtra de la vue 2D pour les membres du projet. Un document restauré qui a été configuré comme sous-couche pour un étage dans le configurateur d'étage sera à nouveau révélé dans la vue 2D de cet étage.
-
-_Relations d'objet_ Un document supprimé qui était lié à un objet est délié lors de la suppression. Un document restauré ne sera donc lié à aucun objet.
-
-## 2. **Actions du dossier courant**
-
-Si vous avez ouvert un dossier sans rien sélectionner, le [menu d'informations de droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision) affichera les actions pour le dossier dans lequel vous vous trouvez. Le menu d'informations de droite peut être fermé et vous devrez peut-être cliquer sur la flèche à droite pour l'ouvrir. Ces actions peuvent ressembler à ceci :
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-current-folder-actions.png)
-
-Comme vous n'avez rien sélectionné, les actions sur les éléments sélectionnés ne s'affichent pas en haut du tableau des Documents. Vous pourrez plutôt effectuer des actions sur le dossier dans lequel vous vous trouvez, à l'aide des icônes et du menu hamburger du [menu d'informations de droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision).
-
-**Accès requis:** Télécharger: Accès en lecture au dossier courant. Déplacer: Accès complet au dossier courant et accès en écriture à l'emplacement vers lequel vous déplacez le dossier. Supprimer: Accès complet au dossier courant et à son contenu.
-
 # Actions sur les nouveaux éléments
 
 > Les actions du menu des nouveaux éléments de la page Documents qui créent de nouveaux documents, dossiers et importations ZIP
@@ -3274,7 +3152,7 @@ Le bouton plus et le menu hamburger se trouvent en haut à droite de la page et 
 
 ![Le menu des actions pour les nouveaux éléments avec Importer, Créer un document vide, Nouveau dossier, Importer un fichier ZIP et Mes importations ZIP](https://raw.githubusercontent.com/catenda/help-center/main/images/ves4pqz8/02-intro.png)
 
-Les actions disponibles ici concernent toutes la création de nouveaux contenus. Lesquelles de ces actions sont affichées dépend de votre accès au dossier ouvert et des paramètres du projet. Les [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b) qui concernent des éléments existants de la page se trouvent aussi en haut de la liste, après une sélection.
+Les actions disponibles ici concernent toutes la création de nouveaux contenus. Lesquelles de ces actions sont affichées dépend de votre accès au dossier ouvert et des paramètres du projet. Les [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b) qui concernent des éléments existants de la page se trouvent aussi en haut de la liste, après une sélection.
 
 ## 1. **Importer**
 
@@ -3333,7 +3211,7 @@ Les types de fichiers sont regroupés comme suit. Une coche indique les types de
 
 En savoir plus sur [les types de fichiers que Catenda Hub peut prévisualiser](https://support.catenda.com/fr/articles/4670320-apercu-des-types-de-fichiers-sur-catenda-hub).
 
-Le type de fichier détermine les actions possibles sur le document vide par la suite. Un document vide au type `.ifc` ou `.ifczip` peut être lié à un nouveau modèle grâce à l'action [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36), tout comme un document IFC importé.
+Le type de fichier détermine les actions possibles sur le document vide par la suite. Un document vide au type `.ifc` ou `.ifczip` peut être lié à un nouveau modèle grâce à l'action [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_71ef193b36), tout comme un document IFC importé.
 
 ### 2.2 **Documents vides et gabarits**
 
@@ -3343,7 +3221,7 @@ Un document sans révision lié à un modèle et un document non lié à un mod�
 
 **Non lié à un modèle** L'option **Structure de dossiers** copie les dossiers du projet gabarit, mais aucun des documents qu'ils contiennent. Un document vide non lié à un modèle reste donc dans le projet gabarit.
 
-Pour qu'un document vide soit copié dans les nouveaux projets, attribuez-lui le type de fichier `.ifc` ou `.ifczip` et liez-le à un modèle avec l'action [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_71ef193b36). Sélectionnez ensuite **Modèles (sans révisions)** lors de la création du nouveau projet.
+Pour qu'un document vide soit copié dans les nouveaux projets, attribuez-lui le type de fichier `.ifc` ou `.ifczip` et liez-le à un modèle avec l'action [Créer un modèle](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_71ef193b36). Sélectionnez ensuite **Modèles (sans révisions)** lors de la création du nouveau projet.
 
 ## 3. **Nouveau dossier**
 
@@ -3364,6 +3242,114 @@ L'action Importer un zip permet d'extraire le contenu d'un fichier zip dans la s
 ## 5. **Mes imports ZIP**
 
 L'action Mes importations ZIP permet de consulter un aperçu de vos importations de fichiers zip précédentes
+
+# Actions sur les éléments sélectionnés
+
+Les actions sur les éléments sélectionnés de la [page Documents](https://support.catenda.com/fr/articles/8204673-page-documents) s'appliquent aux documents et dossiers que vous sélectionnez. En savoir plus sur la [création de nouveaux documents et dossiers](https://support.catenda.com/fr/articles/18666755-actions-sur-les-nouveaux-elements).
+
+![La page Documents avec un document sélectionné et le menu des actions sur les éléments sélectionnés ouvert](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-intro.png)
+
+## 1. **Actions d'élément sélectionné**
+
+Après avoir sélectionné un ou plusieurs <b>Documents</b>, vous verrez apparaître le menu d'actions suivant en haut du tableau des documents. Le menu des actions sur les éléments sélectionnés peut ressembler à ceci :
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-selected-item-actions.png)
+
+Les actions affichées dans le menu dépendent de la sélection, de vos droits d'accès aux éléments sélectionnés et des paramètres du projet. Le menu de la capture d'écran en haut de cet article provient d'un projet sans [statuts partagés](https://support.catenda.com/fr/articles/12495583-flux-de-travail-des-statuts-parametres-des-documents#h_f7c66485a0). Le menu ci-dessus provient d'un projet avec les statuts partagés activés, il affiche donc également **Publier**.
+
+### 1.1 **Télécharger**
+
+L'action de téléchargement télécharge la dernière révision de chaque document sélectionné. Un seul document est fourni sous forme de fichier, et plusieurs documents ou dossiers sont fournis sous forme d'un seul fichier zip qui conserve la structure des dossiers. Les noms des fichiers téléchargés suivent l'option [titre de téléchargement des documents](https://support.catenda.com/fr/articles/8224886-options-d-organisation#document-download-title-option) dans les options de l'organisation. En savoir plus sur [le téléchargement de documents et de dossiers](https://support.catenda.com/fr/articles/4670258-telecharger-des-documents-et-des-dossiers).
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
+
+_Droits d'accès requis :_ accès en lecture à votre ou vos document(s) et/ou dossier(s) sélectionné(s)
+
+### 1.2 **Déplacer**
+
+Avec l'action de déplacement, vous pourrez déplacer vos documents vers un autre emplacement soit en appuyant sur l'icône de déplacement en haut, soit en cliquant sur l'action de déplacement dans le menu hamburger.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/08-move.png)
+
+Après avoir appuyé sur le bouton de déplacement, une fenêtre s'affiche vous demandant vers où vous souhaitez déplacer le ou les document(s) et/ou dossier(s). En savoir plus sur [le déplacement d'un document et de ce qui l'accompagne](https://support.catenda.com/fr/articles/4670251-deplacer-un-document). _Droits d'accès requis :_ accès complet à votre ou vos document(s) et/ou dossier(s) sélectionné(s) et accès en écriture à l'emplacement de destination.
+
+### 1.3 **Lier et délier**
+
+Lorsque vous sélectionnez un document, vous verrez les icônes de liaison et de déliaison à côté de l'icône de téléchargement ou dans le menu hamburger. Ces options peuvent être estompées si vous n'avez pas sélectionné un objet d'un modèle dans le panneau 3D.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/09-link-and-unlink.png)
+
+Après avoir sélectionné le(s) document(s) dans la section documents du panneau de contenu et le(s) objet(s) du modèle dans la visionneuse 3D, vous pourrez lier et délier votre/vos objet(s) au(x) document(s). _Accès requis :_ Accès en lecture ou en écriture à vos documents sélectionnés et accès en lecture à au moins un modèle de document
+
+### 1.4 **Rapport**
+
+Avec l'action de rapport, vous pourrez créer un rapport de vos Documents sélectionnés. Cette action n'est disponible que sur les projets où la page des rapports a été activée. La page des rapports peut être demandée pour être activée projet par projet.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-report.png)
+
+Cliquez sur [ici](https://support.catenda.com/fr/articles/13973721-action-creer-un-rapport) _(pour les clients de l'éditeur de rapports)_ pour en savoir plus sur l'action de rapport. _Droits d'accès requis :_ accès en lecture au document
+
+### 1.5 **Publier**
+
+Lorsque la [publication de révisions](https://support.catenda.com/fr/articles/9874698-nouveau-workflow-de-statut-iso-19650) est activée, les onglets Espace de travail et Publiés sont visibles en haut de la page des modèles.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-publish.png)
+
+Dans l'onglet Espace de travail, les révisions partagées sont visibles. Vous pourrez distinguer les révisions partagées des révisions publiées grâce à l'icône dans la colonne des révisions et au fait qu'elles portent un numéro de révision mineur (0.1, 0.2, 1.1, etc.). _Droits d'accès requis :_ Afficher les révisions partagées dans les paramètres d'accès document-modèle. Après avoir activé le workflow de statut, chaque nouvelle révision d'un document commencera par être une révision partagée, qui pourra être publiée. Sélectionnez un ou plusieurs documents dont la dernière révision est une révision partagée pour voir l'action de publication dans le menu d'actions. _Droits d'accès requis :_ Peut publier dans les paramètres d'accès aux Documents. Avec l'action de publication, vous pourrez publier la dernière révision partagée. Si vous souhaitez publier une révision partagée précédente, vous pouvez la publier depuis l'[aperçu de la révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document).
+
+### 1.6 **Aperçu**
+
+Pour prévisualiser votre/vos document(s) sélectionné(s), vous pouvez soit cliquer sur le bouton d'action d'aperçu dans le menu hamburger, soit cliquer sur l'icône du document dans la liste des documents. Vous recevrez alors une boîte de dialogue d'aperçu que vous pouvez utiliser pour prévisualiser facilement les différents documents sans avoir à ouvrir la page de chaque document. C'est particulièrement agréable si vous essayez de prévisualiser de nombreuses images, mais c'est aussi utile si vous avez besoin de voir deux documents côte à côte car vous pouvez épingler l'aperçu pour qu'il reste ouvert. _Accès requis :_ Accès en lecture
+
+> **Remarque :** Les dossiers et les documents à l'état de brouillon ne peuvent pas être prévisualisés dans la boîte de dialogue d'aperçu. Les documents à l'état de brouillon peuvent toujours être prévisualisés sur leur [page de document](https://support.catenda.com/fr/articles/8461918-banniere-de-documents-navigation).
+
+### 1.7 **Modèles 3D**
+
+Si votre document peut être chargé dans la visionneuse 3D, vous pourrez cliquer sur le bouton d'action 3D pour charger les modèles de documents sélectionnés et/ou les nuages de points dans la visionneuse 3D. Cette action n'est disponible que si vous avez sélectionné IFC(s) (IFC et IFCZip) qui sont liés aux modèles dans la section des modèles, nuage(s) de points (Las et e57) et/ou documents Gml. Il est également possible de charger l'aperçu des documents IFC qui ne sont pas liés aux modèles dans la visionneuse 3D, mais ceux-ci devront être chargés à partir de la liste déroulante de révision dans le document. _Accès requis:_ Accès en lecture au document IFC, IFCZIP, LAS, E57 ou GML
+
+### 1.8 **Nouvelle révision**
+
+Si vous avez sélectionné un document, vous pourrez télécharger une nouvelle révision en cliquant sur l'action de nouvelle révision dans le menu hamburger. Cela ouvrira l'explorateur de fichiers et vous pourrez y choisir le fichier que vous souhaitez télécharger. Télécharger un fichier de cette manière créera une nouvelle révision et non un nouveau document. Il n'est possible de télécharger de nouvelles révisions que vers un seul document à la fois avec le bouton d'action. Si vous souhaitez télécharger plusieurs révisions vers plusieurs documents du dossier, vous pouvez le faire avec le bouton d'action de téléchargement. _Accès requis:_ Accès en écriture au document sélectionné
+
+### 1.9 **Créer et supprimer un modèle**
+
+**Créer un modèle** Un document sélectionné avec l'extension `.ifc` ou `.ifczip` peut être lié à un modèle dans la section Modèles à l'aide de l'action Créer un modèle. La première fois qu'un lien vers un modèle est créé pour un document, le modèle qui apparaît sur la page Modèles portera le même nom que le document à partir duquel il a été créé. Le nom du modèle sur la page Modèles et le nom du document peuvent tous deux être modifiés par la suite. Un document qui a déjà eu un lien vers un modèle conserve le nom de ce modèle et applique l'ancien nom du modèle supprimé lorsqu'un nouveau lien vers un modèle est créé, même si le nom actuel du document est différent. _Accès requis :_ accès en écriture à [créer et supprimer des modèles](https://support.catenda.com/fr/articles/4670273-page-des-parametres-du-projet#h_f82a1850f3) dans les paramètres du projet
+
+**Supprimer un modèle** Le lien d'un document qui est lié à un modèle peut être supprimé avec l'action de suppression du modèle.
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-create-and-remove-model.png)
+
+Lorsque le lien vers le modèle est supprimé, le modèle disparaît de la section Modèles, tandis que le document reste dans la section Documents. Un lien vers le modèle peut être recréé ultérieurement à partir du même document. _Accès requis :_ accès en écriture à [créer et supprimer des modèles](https://support.catenda.com/fr/articles/4670273-page-des-parametres-du-projet#h_f82a1850f3) dans les paramètres du projet
+
+### 1.10 **Créer un dessin**
+
+Un document PDF sélectionné peut être transformé en dessin affiché dans la visionneuse 3D avec les modèles. L'action Créer un dessin demande d'abord l'élévation du dessin. Le dessin est ensuite aligné avec les marqueurs **A** et **B**, par rapport au configurateur d'étages, aux modèles, aux coordonnées connues ou à un dessin existant du même étage. Une fois le dessin créé, le PDF affiche un bouton **3D** qui l'ouvre dans la visionneuse 3D. Les étapes sont décrites dans [Dessins 2D dans la visionneuse 3D](https://support.catenda.com/fr/articles/18552923-dessins-2d-dans-la-visionneuse-3d). _Accès requis :_ accès en écriture au document sélectionné
+
+### 1.11 **Copier le lien**
+
+Avec l'action Copier le lien, un lien n'affichant que les lignes du tableau sélectionnées peut être copié. Cliquez [ici](https://support.catenda.com/fr/articles/14323982-action-de-copie-de-liens) pour en savoir plus sur la copie des liens.
+
+### 1.12 **Suppression et restauration**
+
+Utilisez l'action de suppression sur un élément sélectionné pour le supprimer. Une fenêtre s'affichera vous demandant de confirmer la suppression de l'élément ou des éléments. _Accès requis :_ Accès complet au(x) document(s) sélectionné(s). Accès complet au(x) dossier(s) sélectionné(s) et à leur contenu. Les éléments supprimés peuvent être récupérés. Filtrez sur supprimé, sélectionnez l'élément et utilisez l'action de restauration. _Accès requis :_ Administrateur
+
+**Relation de sujet** Un document supprimé qui était lié à un sujet est vu comme un point d'interrogation dans la zone des documents connexes d'un sujet. Un document restauré sera à nouveau révélé dans le sujet.
+
+_Lien de modèle_ Un document supprimé qui était lié à un modèle est délié lors de la suppression. Un document restauré ne sera donc plus lié à un modèle. Utilisez l'action de création de modèles une fois de plus pour le connecter à un modèle à nouveau. Les paramètres de modèle précédents tels que le nom du modèle et le traitement sont stockés afin qu'ils n'aient pas besoin d'être reconfigurés.
+
+**Configurateur d'étage** Un document supprimé qui est configuré comme sous-couche pour un étage dans le configurateur d'étage disparaîtra de la vue 2D pour les membres du projet. Un document restauré qui a été configuré comme sous-couche pour un étage dans le configurateur d'étage sera à nouveau révélé dans la vue 2D de cet étage.
+
+_Relations d'objet_ Un document supprimé qui était lié à un objet est délié lors de la suppression. Un document restauré ne sera donc lié à aucun objet.
+
+## 2. **Actions du dossier courant**
+
+Si vous avez ouvert un dossier sans rien sélectionner, le [menu d'informations à droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision) affichera les actions pour le dossier dans lequel vous vous trouvez. Le menu d'informations à droite peut être fermé ; dans ce cas, cliquez sur la flèche à droite pour l'ouvrir. Ces actions peuvent ressembler à ceci :
+
+![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-current-folder-actions.png)
+
+Comme vous n'avez rien sélectionné, les actions sur les éléments sélectionnés n'apparaîtront pas en haut du tableau des documents. Vous pourrez à la place effectuer des actions sur le dossier dans lequel vous vous trouvez à l'aide des icônes et du menu hamburger dans le [menu d'informations à droite](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision).
+
+**Accès requis:** Télécharger: Accès en lecture au dossier courant. Déplacer: Accès complet au dossier courant et accès en écriture à l'emplacement vers lequel vous déplacez le dossier. Supprimer: Accès complet au dossier courant et à son contenu.
 
 # Activation de l'application Catenda SharePoint
 
@@ -4921,7 +4907,7 @@ Les actions de document se trouvent vers le haut à droite du document et peuven
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/56hfkk5y/03-actions.png)
 
-En savoir plus sur ce que font les différentes actions de document [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b).
+En savoir plus sur ce que font les différentes actions de document [ici](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b).
 
 ## 4. **Menu d'information de droite**
 
@@ -8216,7 +8202,7 @@ Les dessins PDF qui n'ont pas encore été alignés doivent d'abord être align�
 ### 2.1 **2.1 Créer un dessin**
 
 1. Sélectionnez le dessin PDF à aligner en cochant sa case (par exemple, le troisième étage des dessins de structure).
-1. Ouvrez le [menu d'actions](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents) (**…**).
+1. Ouvrez le [menu d'actions](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes) (**…**).
 1. Sélectionnez **Créer un dessin**.
 
 ![Créer un dessin dans le menu contextuel](https://raw.githubusercontent.com/catenda/help-center/main/images/8qn3dfyk/02-create-drawing.png)
@@ -8276,7 +8262,7 @@ Combiner des dessins 2D avec des modèles BIM offre une vue cohérente et contex
 
 ## 4. **Pour aller plus loin**
 
-[Visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d) - [Apparence de la Visionneuse 2D](https://support.catenda.com/fr/articles/13615984-apparence-de-la-visionneuse-2d) - [Configurateur d'étages](https://support.catenda.com/fr/articles/6921756-page-configurateur-d-etage) - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+[Visionneuse 3D](https://support.catenda.com/fr/articles/8227211-visionneuse-3d) - [Apparence de la Visionneuse 2D](https://support.catenda.com/fr/articles/13615984-apparence-de-la-visionneuse-2d) - [Configurateur d'étages](https://support.catenda.com/fr/articles/6921756-page-configurateur-d-etage) - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
 
 # Dissociation du document de l'objet
 
@@ -8288,7 +8274,7 @@ Pour dissocier un objet, cliquez sur le bouton de dissociation comme indiqué da
 
 > Déplacer un document vers un autre dossier avec ses révisions, commentaires, liens et approbations. Copier un document signifie le télécharger puis le téléverser dans l'autre dossier.
 
-L'action **Déplacer** est l'une des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#move) de la page des documents. Elle déplace un document vers un autre dossier avec ses révisions, commentaires et liens. L'historique indiquant qui a téléversé chaque révision et à quelle date, ainsi que les approbations de ces révisions, sont également déplacés. Le document conserve ses propres paramètres d'accès dans le nouveau dossier.
+L'action **Déplacer** est l'une des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#move) de la page des documents. Elle déplace un document vers un autre dossier avec ses révisions, commentaires et liens. L'historique indiquant qui a téléversé chaque révision et à quelle date, ainsi que les approbations de ces révisions, sont également déplacés. Le document conserve ses propres paramètres d'accès dans le nouveau dossier.
 
 ## 1. Comment déplacer un document
 
@@ -12454,7 +12440,7 @@ Si le nouveau workflow de statut avec révisions partagées au lieu de révision
 
 ### 6.1 **Télécharger**
 
-Utilisez l'action de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'option [titre de téléchargement du document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute son organisation, de sorte que les membres du projet ne peuvent ni la demander ni la modifier eux-mêmes. Quel que soit le type de révision, les révisions peuvent également être téléchargées via le menu des révisions ci-dessous. Dans l'onglet [Espace de travail](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision partagée du document est téléchargée via l'action existante de l'élément. Dans l'onglet [Publié](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311) du [tableau Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents), la dernière révision publiée du document est téléchargée via l'action existante de l'élément. _Accès requis :_ accès en lecture au document et case « Afficher les révisions partagées » cochée.
+Utilisez l'action de téléchargement pour télécharger la révision actuelle. Le nom du fichier téléchargé peut être affecté par l'option [titre de téléchargement du document](https://support.catenda.com/fr/articles/8224886-options-d-organisation#h_5564d6602f). Le propriétaire du projet configure cette option pour toute son organisation, de sorte que les membres du projet ne peuvent ni la demander ni la modifier eux-mêmes. Quel que soit le type de révision, les révisions peuvent également être téléchargées via le menu des révisions ci-dessous. Dans l'onglet [Espace de travail](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_a5d47a4311) du [tableau Documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes), la dernière révision partagée du document est téléchargée via l'action existante de l'élément. Dans l'onglet [Publié](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_a5d47a4311) du [tableau Documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes), la dernière révision publiée du document est téléchargée via l'action existante de l'élément. _Accès requis :_ accès en lecture au document et case « Afficher les révisions partagées » cochée.
 
 ### 6.2 **Publier**
 
@@ -17252,18 +17238,18 @@ Après avoir sélectionné une ou plusieurs lignes, les actions sur l'élément 
 | Action                     | Fonction                                                                                                                       |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | [Télécharger](https://support.catenda.com/fr/articles/4670258-telecharger-des-documents-et-des-dossiers)       | Télécharge le document sélectionné, ou un fichier ZIP lorsqu'un dossier ou plusieurs lignes sont sélectionnés. |
-| [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_683a62ce15)          | Déplace les documents et dossiers sélectionnés vers un autre dossier.                                          |
-| [Créer un rapport](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_845e918313)  | Crée un rapport des documents sélectionnés sur les projets dont la page des rapports est activée.              |
-| [Lier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)              | Lie les documents sélectionnés aux objets sélectionnés dans la visionneuse 3D.                                 |
-| [Délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)            | Supprime le lien entre les documents sélectionnés et les objets sélectionnés dans la Visionneuse 3D.           |
-| [Copier le lien](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_894ecbd672)    | Copie un lien qui n'affiche que les lignes sélectionnées.                                                      |
-| [Publier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311)           | Publie la dernière révision partagée sur les projets où les statuts partagés sont activés.                     |
-| [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5975cf1bba)            | Ouvre les Documents sélectionnés dans une boîte de dialogue d'aperçu.                                          |
-| [Nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) | Importe une nouvelle révision dans le document sélectionné.                                                    |
-| [Créer un dessin](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a942c53791)   | Transforme un document PDF sélectionné en dessin dans la Visionneuse 3D.                                       |
-| [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_b4e91f2bbe)         | Supprime les Documents et dossiers sélectionnés après confirmation.                                            |
+| [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_683a62ce15)          | Déplace les documents et dossiers sélectionnés vers un autre dossier.                                          |
+| [Créer un rapport](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_845e918313)  | Crée un rapport des documents sélectionnés sur les projets dont la page des rapports est activée.              |
+| [Lier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_d33bc8042b)              | Lie les documents sélectionnés aux objets sélectionnés dans la visionneuse 3D.                                 |
+| [Délier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_d33bc8042b)            | Supprime le lien entre les documents sélectionnés et les objets sélectionnés dans la Visionneuse 3D.           |
+| [Copier le lien](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_894ecbd672)    | Copie un lien qui n'affiche que les lignes sélectionnées.                                                      |
+| [Publier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_a5d47a4311)           | Publie la dernière révision partagée sur les projets où les statuts partagés sont activés.                     |
+| [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_5975cf1bba)            | Ouvre les Documents sélectionnés dans une boîte de dialogue d'aperçu.                                          |
+| [Nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_6f2e84666e) | Importe une nouvelle révision dans le document sélectionné.                                                    |
+| [Créer un dessin](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_a942c53791)   | Transforme un document PDF sélectionné en dessin dans la Visionneuse 3D.                                       |
+| [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_b4e91f2bbe)         | Supprime les Documents et dossiers sélectionnés après confirmation.                                            |
 
-Le menu n'affiche que les actions applicables à la sélection et à l'accès à celle-ci. Pour en savoir plus sur [ce que fait chaque action](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b).
+Le menu n'affiche que les actions applicables à la sélection et à l'accès à celle-ci. Pour en savoir plus sur [ce que fait chaque action](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b).
 
 ### 4.2 **Contenu des lignes**
 
@@ -17734,7 +17720,7 @@ Après avoir sélectionné une ligne d'élément, les actions d'élément sélec
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Cliquez [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents) pour en savoir plus sur les actions d'élément sélectionné sur la page Rapports.
+Cliquez [ici](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes) pour en savoir plus sur les actions d'élément sélectionné sur la page Rapports.
 
 ### 3.2 **Contenu de la ligne**
 
@@ -20573,7 +20559,7 @@ Si des documents portant le même nom que les fichiers dans un fichier zip impor
 
 ## 4. **Action dans la structure des documents**
 
-Avec un seul document sélectionné, l'action de nouvelle révision peut également être trouvée dans le [menu d'action de l'élément existant](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) qui apparaît lorsqu'un élément est sélectionné en haut du tableau des documents. L'avantage de cette action est qu'il n'y a aucune confusion sur le nom du document. Le document est sélectionné et le fichier que vous avez choisi est téléchargé vers le document qui a été sélectionné sans avoir à vous soucier de son nom. _Accès requis :_ Accès en écriture au document
+Avec un seul document sélectionné, l'action de nouvelle révision peut également être trouvée dans le [menu d'action de l'élément existant](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_6f2e84666e) qui apparaît lorsqu'un élément est sélectionné en haut du tableau des documents. L'avantage de cette action est qu'il n'y a aucune confusion sur le nom du document. Le document est sélectionné et le fichier que vous avez choisi est téléchargé vers le document qui a été sélectionné sans avoir à vous soucier de son nom. _Accès requis :_ Accès en écriture au document
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/amtr8hmr/01-action-in-document-structure.png)
 
@@ -20587,7 +20573,7 @@ Ouvrez le [menu d'action du document](https://support.catenda.com/fr/articles/93
 
 > Exporter les documents et les dossiers depuis Catenda. Un téléchargement contient la dernière révision de chaque document, sous forme de fichier unique ou dans un seul fichier zip qui conserve la structure des dossiers.
 
-L'action **Télécharger** fait partie des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#download) de la page Documents. Elle télécharge la dernière révision de chaque document sélectionné, sous forme de fichier ou dans un seul fichier zip. Un fichier zip conserve la structure des dossiers, avec chaque sous-dossier et chaque document à sa place.
+L'action **Télécharger** fait partie des [actions sur les éléments sélectionnés](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#download) de la page Documents. Elle télécharge la dernière révision de chaque document sélectionné, sous forme de fichier ou dans un seul fichier zip. Un fichier zip conserve la structure des dossiers, avec chaque sous-dossier et chaque document à sa place.
 
 1. Ouvrez **Documents**.
 1. Sélectionnez les lignes à télécharger à l'aide des cases à cocher situées à gauche du tableau. En savoir plus sur [la sélection de lignes](https://support.catenda.com/fr/articles/11748020-tableaux-sur-catenda#selected-item-actions).
@@ -20663,7 +20649,7 @@ Le téléchargement d'un fichier de cette manière vous permettra de choisir si 
 
 ### 1.2 **2. Bouton nouvelle révision**
 
-Avec un Document sélectionné dans la structure du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) se trouve dans le [menu hamburger d'élément sélectionné](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b) vers le haut du tableau des Documents. Dans un aperçu du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document#h_c18a9b8abf) dans le [menu hamburger d'élément existant](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document) vers le haut à droite de la page peut être utilisée. Le téléchargement d'un fichier de cette manière créera une nouvelle révision et non un nouveau Document.
+Avec un Document sélectionné dans la structure du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_6f2e84666e) se trouve dans le [menu hamburger d'élément sélectionné](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b) vers le haut du tableau des Documents. Dans un aperçu du Document, l'[action nouvelle révision](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document#h_c18a9b8abf) dans le [menu hamburger d'élément existant](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document) vers le haut à droite de la page peut être utilisée. Le téléchargement d'un fichier de cette manière créera une nouvelle révision et non un nouveau Document.
 
 ### 1.3 **3. Glisser-déposer**
 
@@ -25935,7 +25921,7 @@ Le menu d'action d'élément sélectionné peut inclure différentes actions en 
 
 - [Actions d'élément sélectionné du sujet](https://support.catenda.com/fr/articles/4670284-actions-du-tableau-des-sujets#h_b5c00c149b)
 - [Actions d'élément sélectionné de la page Modèles](https://support.catenda.com/fr/articles/9431936-actions-de-la-page-modeles#h_9c268c45ed)
-- [Actions d'élément sélectionné de la page Documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b)
+- [Actions d'élément sélectionné de la page Documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b)
 
 ### 2.4 Désélectionner tout
 
@@ -26947,7 +26933,7 @@ Cela dit, je vous souhaite à tous d'excellentes vacances et je vous rappelle d'
     - [Page Jalons](https://support.catenda.com/fr/articles/4670266-page-des-milestones)
 - Documents
     - [Menu droit d'une révision - Informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision)
-    - [Actions de la structure du document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+    - [Actions de la structure du document](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
     - [Actions de révision du document](https://support.catenda.com/fr/articles/9323521-actions-de-revision-de-document)
     - [Aperçu du document et annotations](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Colonnes sur la page des documents](https://support.catenda.com/fr/articles/8466850-colonnes-sur-la-page-des-documents)
@@ -27317,7 +27303,7 @@ Il en va de même pour Catenda. Les modifications peuvent se produire soudaineme
   - [Colonnes sur la page des documents](https://support.catenda.com/fr/articles/8466850-colonnes-sur-la-page-des-documents)
   - [Filtrage sur la page des documents](https://support.catenda.com/fr/articles/4670283-filtrage-sur-la-page-des-documents)
   - [Outils d'aperçu des documents](https://support.catenda.com/fr/articles/11384618-outils-d-apercu-de-document)
-  - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+  - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
   - [Téléchargement d'une nouvelle révision de document](https://support.catenda.com/fr/articles/4670293-telechargement-d-une-nouvelle-revision-de-document)
   - [Page Collections](https://support.catenda.com/fr/articles/8999764-page-de-contenu-de-la-collection)
   - [Menu droit d'une révision - Informations de révision](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision)
@@ -27503,7 +27489,7 @@ Mises à jour récentes
     - [Actions de la page des contenus du modèle](https://support.catenda.com/fr/articles/9674157-actions-de-la-page-de-contenu-du-modele)
     - [Menu droit sur la page des modèles](https://support.catenda.com/fr/articles/9673735-menu-droit-sur-la-page-des-modeles)
 - Documents
-    - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+    - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
     - [Onglet Documents dans une demande d'approbation](https://support.catenda.com/fr/articles/12495130-onglet-documents-dans-une-demande-de-validation)
     - [Page Documents](https://support.catenda.com/fr/articles/8204673-page-documents)
     - [Filtrage sur la page Collections](https://support.catenda.com/fr/articles/8999945-filtrage-sur-la-page-des-collections)
@@ -28061,7 +28047,7 @@ J'espère que vous avez tous passé de magnifiques vacances d'été et que vous 
 
 **Sujets** [Menu droit dans un Sujet](https://support.catenda.com/fr/articles/8053299-menu-de-droite-dans-un-sujet) [Affichage tableau dans une Liste de sujets](https://support.catenda.com/fr/articles/6941099-affichage-tableau-dans-un-topic-board) [Affichage liste dans une Liste de sujets](https://support.catenda.com/fr/articles/6941232-affichage-en-liste-dans-une-liste-de-sujets) [Page des Sujets](https://support.catenda.com/fr/articles/4670271-page-sujets)
 
-**Documents** [Télécharger une structure de fichier zip /](https://support.catenda.com/fr/articles/7945410-telecharger-un-fichier-zip-structure-de-fichiers) [Actions dans la structure du document](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents) [Page Documents](https://support.catenda.com/fr/articles/8204673-page-documents) [Banneau des documents - Navigation](https://support.catenda.com/fr/articles/8461918-banniere-de-documents-navigation) [Menu droit dans un document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision) [Codes QR sur les PDF dans Catenda](https://support.catenda.com/fr/articles/9360508-code-qr-sur-les-pdf-dans-catenda) [Paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document) [Menu droit sur la page des documents](https://support.catenda.com/fr/articles/8345396-menu-de-droite-sur-la-page-documents)
+**Documents** [Télécharger une structure de fichier zip /](https://support.catenda.com/fr/articles/7945410-telecharger-un-fichier-zip-structure-de-fichiers) [Actions dans la structure du document](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes) [Page Documents](https://support.catenda.com/fr/articles/8204673-page-documents) [Banneau des documents - Navigation](https://support.catenda.com/fr/articles/8461918-banniere-de-documents-navigation) [Menu droit dans un document](https://support.catenda.com/fr/articles/8302244-menu-droit-d-une-revision-informations-de-revision) [Codes QR sur les PDF dans Catenda](https://support.catenda.com/fr/articles/9360508-code-qr-sur-les-pdf-dans-catenda) [Paramètres du document](https://support.catenda.com/fr/articles/7831371-page-des-parametres-du-document) [Menu droit sur la page des documents](https://support.catenda.com/fr/articles/8345396-menu-de-droite-sur-la-page-documents)
 
 **Paramètres** [Page Champ personnalisé](https://support.catenda.com/fr/articles/8445588-page-de-contenu-des-champs-personnalises) [Page Champs personnalisés](https://support.catenda.com/fr/articles/6550459-page-des-champs-personnalises)
 

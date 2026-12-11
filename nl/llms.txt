@@ -83,10 +83,10 @@ De basis functies van Catenda Hub. Kijk hier als u hulp nodig heeft met een spec
 - [Aanmelden bij Catenda vanuit Power BI](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/17778878-8jvrzkes.md): Hoe de Catenda-connector voor Power BI zich aanmeldt bij Catenda en wat u moet doen als de aanmelding mislukt of vervalt.
 - [Aanvraag voor goedkeuring - beoordelingmenu aan de rechterkant](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12507519-aanvraag-voor-goedkeuring-beoordelingmenu-aan-de-rechterkant.md)
 - [Acties in de Catenda Revit-invoegtoepassing](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13168755-acties-in-de-catenda-revit-invoegtoepassing.md)
-- [Acties in de documententabel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670288-acties-in-de-documententabel.md)
 - [Acties op de pagina Modellen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9431936-acties-op-de-pagina-modellen.md)
 - [Acties op pagina met modelinhoud](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9674157-acties-op-pagina-met-modelinhoud.md)
 - [Acties voor documentrevision](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/9323521-acties-voor-documentrevision.md)
+- [Acties voor geselecteerde items](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670288-acties-in-de-documententabel.md)
 - [BCF-workflow gebruiken met Naviate voor Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670337-bcf-workflow-gebruiken-met-naviate-voor-revit.md)
 - [BCF-workflow met NTI Tools voor Revit](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670336-bcf-workflow-met-nti-tools-voor-revit.md)
 - [BCF-workflow met opmaaktool in Archicad](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/4670335-bcf-workflow-met-opmaaktool-in-archicad.md)
@@ -471,7 +471,7 @@ Problemen met inloggen, prestatieproblemen, ondersteuning etc.
 - [Probleemoplossing voor aangepaste veldinhoud](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13750419-probleemoplossing-voor-aangepaste-veldinhoud.md)
 - [Problemen met Microsoft Teams-meldingen oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/14685172-problemen-met-microsoft-teams-meldingen-oplossen.md)
 - [Problemen met Office 365-bewerking in Catenda oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18706835-g8sdsdjb.md): Wat de foutmeldingen betekenen wanneer een Word-, Excel- of PowerPoint-bestand in Catenda Hub niet bewerkt kan worden, en een tekst om naar het IT-team van de organisatie te sturen.
-- [Problemen met SSO-aanmelding oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/a5qfgccs.md): Wat u moet controleren wanneer het aanmelden met de single sign-on (SSO) van een bedrijf eindigt in een fout, zoals een 500-fout of AADSTS700016, en een tekst voor het IT-team.
+- [Problemen met SSO-aanmelding oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/18971005-a5qfgccs.md): Wat u moet controleren wanneer het aanmelden met de single sign-on (SSO) van een bedrijf eindigt in een fout, zoals een 500-fout of AADSTS700016, en een tekst voor het IT-team.
 - [Problemen met zip-download oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/13399638-problemen-met-zip-download-oplossen.md)
 - [Problemen met zip-upload oplossen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/11017391-problemen-met-zip-upload-oplossen.md)
 - [Problemen oplossen met documentinstellingen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/nl/articles/12521958-problemen-oplossen-met-documentinstellingen.md)

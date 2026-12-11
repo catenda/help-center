@@ -78,7 +78,7 @@ Aktuelle Updates
     - [Modellinhalt-Seitenaktionen](https://support.catenda.com/de/articles/9674157-aktionen-auf-der-seite-modellinhalte)
     - [Rechtes Menü auf der Modellseite](https://support.catenda.com/de/articles/9673735-rechtes-menu-auf-der-modellseite)
 - Dokumente
-    - [Dokumentaktionen in der Tabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+    - [Dokumentaktionen in der Tabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
     - [Dokumentenregisterkarte in einer Genehmigungsanfrage](https://support.catenda.com/de/articles/12495130-registerkarte-dokumente-in-einer-genehmigungsanfrage)
     - [Dokumentenseite](https://support.catenda.com/de/articles/8204673-dokumentenseite)
     - [Filterung auf der Sammlungsseite](https://support.catenda.com/de/articles/8999945-filterung-auf-der-sammlungsseite)

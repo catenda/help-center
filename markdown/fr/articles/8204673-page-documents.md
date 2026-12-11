@@ -65,18 +65,18 @@ Après avoir sélectionné une ou plusieurs lignes, les actions sur l'élément 
 | Action                     | Fonction                                                                                                                       |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | [Télécharger](https://support.catenda.com/fr/articles/4670258-telecharger-des-documents-et-des-dossiers)       | Télécharge le document sélectionné, ou un fichier ZIP lorsqu'un dossier ou plusieurs lignes sont sélectionnés. |
-| [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_683a62ce15)          | Déplace les documents et dossiers sélectionnés vers un autre dossier.                                          |
-| [Créer un rapport](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_845e918313)  | Crée un rapport des documents sélectionnés sur les projets dont la page des rapports est activée.              |
-| [Lier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)              | Lie les documents sélectionnés aux objets sélectionnés dans la visionneuse 3D.                                 |
-| [Délier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_d33bc8042b)            | Supprime le lien entre les documents sélectionnés et les objets sélectionnés dans la Visionneuse 3D.           |
-| [Copier le lien](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_894ecbd672)    | Copie un lien qui n'affiche que les lignes sélectionnées.                                                      |
-| [Publier](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a5d47a4311)           | Publie la dernière révision partagée sur les projets où les statuts partagés sont activés.                     |
-| [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_5975cf1bba)            | Ouvre les Documents sélectionnés dans une boîte de dialogue d'aperçu.                                          |
-| [Nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_6f2e84666e) | Importe une nouvelle révision dans le document sélectionné.                                                    |
-| [Créer un dessin](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_a942c53791)   | Transforme un document PDF sélectionné en dessin dans la Visionneuse 3D.                                       |
-| [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_b4e91f2bbe)         | Supprime les Documents et dossiers sélectionnés après confirmation.                                            |
+| [Déplacer](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_683a62ce15)          | Déplace les documents et dossiers sélectionnés vers un autre dossier.                                          |
+| [Créer un rapport](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_845e918313)  | Crée un rapport des documents sélectionnés sur les projets dont la page des rapports est activée.              |
+| [Lier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_d33bc8042b)              | Lie les documents sélectionnés aux objets sélectionnés dans la visionneuse 3D.                                 |
+| [Délier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_d33bc8042b)            | Supprime le lien entre les documents sélectionnés et les objets sélectionnés dans la Visionneuse 3D.           |
+| [Copier le lien](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_894ecbd672)    | Copie un lien qui n'affiche que les lignes sélectionnées.                                                      |
+| [Publier](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_a5d47a4311)           | Publie la dernière révision partagée sur les projets où les statuts partagés sont activés.                     |
+| [Aperçu](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_5975cf1bba)            | Ouvre les Documents sélectionnés dans une boîte de dialogue d'aperçu.                                          |
+| [Nouvelle révision](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_6f2e84666e) | Importe une nouvelle révision dans le document sélectionné.                                                    |
+| [Créer un dessin](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_a942c53791)   | Transforme un document PDF sélectionné en dessin dans la Visionneuse 3D.                                       |
+| [Supprimer](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_b4e91f2bbe)         | Supprime les Documents et dossiers sélectionnés après confirmation.                                            |
 
-Le menu n'affiche que les actions applicables à la sélection et à l'accès à celle-ci. Pour en savoir plus sur [ce que fait chaque action](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents#h_8472c3104b).
+Le menu n'affiche que les actions applicables à la sélection et à l'accès à celle-ci. Pour en savoir plus sur [ce que fait chaque action](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes#h_8472c3104b).
 
 ### 4.2 **Contenu des lignes**
 

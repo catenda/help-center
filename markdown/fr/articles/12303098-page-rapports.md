@@ -47,7 +47,7 @@ Après avoir sélectionné une ligne d'élément, les actions d'élément sélec
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yn04n2d1/05-selected-item-actions.png)
 
-Cliquez [ici](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents) pour en savoir plus sur les actions d'élément sélectionné sur la page Rapports.
+Cliquez [ici](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes) pour en savoir plus sur les actions d'élément sélectionné sur la page Rapports.
 
 ### 3.2 **Contenu de la ligne**
 

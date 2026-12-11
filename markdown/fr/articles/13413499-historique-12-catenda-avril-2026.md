@@ -78,7 +78,7 @@ Mises à jour récentes
     - [Actions de la page des contenus du modèle](https://support.catenda.com/fr/articles/9674157-actions-de-la-page-de-contenu-du-modele)
     - [Menu droit sur la page des modèles](https://support.catenda.com/fr/articles/9673735-menu-droit-sur-la-page-des-modeles)
 - Documents
-    - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-du-tableau-documents)
+    - [Actions du tableau des documents](https://support.catenda.com/fr/articles/4670288-actions-sur-les-elements-selectionnes)
     - [Onglet Documents dans une demande d'approbation](https://support.catenda.com/fr/articles/12495130-onglet-documents-dans-une-demande-de-validation)
     - [Page Documents](https://support.catenda.com/fr/articles/8204673-page-documents)
     - [Filtrage sur la page Collections](https://support.catenda.com/fr/articles/8999945-filtrage-sur-la-page-des-collections)

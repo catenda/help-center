@@ -1,38 +1,24 @@
-# Handlinger i dokumenttabellen
+# Handlinger for valgte elementer
 
-Avhengig av din tilgang og valg kan du se ulike handlinger for dokumentene og mappene dine på [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side).
+De valgte elementhandlingene på [dokumentsiden](https://support.catenda.com/nb/articles/8204673-dokumenter-side) gjelder for dokumentene og mappene du velger. Les mer om [oppretting av nye dokumenter og mapper](https://support.catenda.com/nb/articles/18666755-handlinger-for-nye-elementer).
+
+![Dokumentsiden med ett dokument valgt og menyen for valgte elementhandlinger åpen](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/01-intro.png)
 
 ## 1. **Valgte vareopplastinger**
 
-Etter å ha valgt et eller flere dokument(er) vil du kunne se følgende handlingsmeny vises øverst i dokumenttabellen. Menyen for eksisterende vareopplastinger kan se omtrent slik ut:
+Etter at du har valgt ett eller flere dokument(er), vil du se følgende handlingsmeny øverst i dokumenttabellen. Menyen for valgte elementhandlinger kan se omtrent slik ut:
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/02-selected-item-actions.png)
 
+Hvilke handlinger menyen viser, avhenger av hva som er valgt, din tilgang til de valgte elementene og innstillingene for prosjektet. Menyen på skjermbildet øverst i denne artikkelen er fra et prosjekt uten [delte statuser](https://support.catenda.com/nb/articles/12495583-statusarbeidsflyt-dokumentinnstillinger#h_f7c66485a0). Menyen over er fra et prosjekt med delte statuser aktivert, så den viser også **Publiser**.
+
 ### 1.1 **Last ned**
 
-Med Last ned-handlingen kan valgte elementer og deres innhold lastes ned ved å klikke på Last ned-ikonet øverst eller ved å åpne handlingsmenyen og klikke på Last ned-handlingen i rullegardinmenyen.
+Last ned-funksjonen laster ned den nyeste revisjonen av hvert valgte dokument. Ett dokument blir levert som selve filen, og flere dokumenter eller mapper blir levert som én zip-fil som beholder mappestrukturen. Navnene på de nedlastede filene følger alternativet [dokumentets nedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#document-download-title-option) i organisasjonsinnstillingene. Les mer om [nedlasting av dokumenter og mapper](https://support.catenda.com/nb/articles/4670258-nedlasting-av-dokumenter-og-mapper).
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/03-download.png)
 
-Du laster ned et enkelt dokument når én dokumentrad er valgt. Du laster ned en zip-fil som inneholder innholdet i utvalget når en mapperad eller flere rader er valgt. Navnene på de nedlastede filene kan påvirkes av alternativet [dokumentnedlastingstittel](https://support.catenda.com/nb/articles/8224886-organisasjonsalternativer#document-download-title-option). Prosjekteieren konfigurerer dette alternativet for hele organisasjonen, så prosjektmedlemmer kan verken be om eller endre det selv. _Tilgang kreves:_ full tilgang til valgte dokument(er) og/eller mappe(r)
-
-_Oppdage dokumenter_ Når du trykker på Last ned-knappen, åpnes en dialogboks nedover til venstre på siden. Først vil systemet begynne å oppdage de ulike filene for nedlasting. Slik kan dialogboksen for Klargjør nedlasting se ut:
-
-![Forbereder nedlasting av komprimerte filer](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/04-download.png)
-
-På dette punktet er det trygt å gå til en annen side på Catenda. Filene vil begynne å laste ned til det lokale systemet så snart nedlastingen er klargjort. Når flere nedlastinger startes samtidig, blir de lagt til samme dialogboks. Det er til og med trygt å slå av systemet helt og komme tilbake senere når nedlastingen er klargjort. Det er alltid mulig å laste ned de klargjorte dokumentene fra varselet som opprettes når nedlastingen er klargjort.
-
-_Zipping-filer_ Så snart det totale antallet filer er blitt oppdaget, vises antallet filer som er oppført i dialogboksen. Utkast- eller tilbakekalt revisjoner er ikke inkludert i dette antallet. Catenda vil deretter begynne å sette filene sammen i en zippet fil som kan lastes ned når den er klargjort:
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/05-download.png)
-
-_Klart til nedlasting_ Når zip-filen er ferdig klargjort, åpnes filutforskeren på systemet. Utforskeren ber om å lagre zip-filen et sted på den lokale maskinen.
-
-![Forbereder nedlasting av komprimerte filer](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/06-download.png)
-
-Når zipen er ferdig klargjort, sendes et varsel om at zip-nedlastingen er klar. Klikk på teksten i varselet som sier "Klikk for å laste ned (...MB)" for å laste ned dokumentet.
-
-![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/07-download.png)
+_Tilgang kreves:_ lesetilgang til dine valgte dokument(er) og/eller mappe(r)
 
 ### 1.2 **Flytt**
 
@@ -56,15 +42,15 @@ Med rapporthandlingen kan du lage en rapport over dine valgte dokumenter. Denne 
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/10-report.png)
 
-Klikk [her](https://support.catenda.com/nb/articles/13973721-opprett-rapporthandling) _(for kunder som bruker rapporteditor)_ for å lese mer om rapporthandlingen. _Tilgang som kreves:_ Lesetilgang til dokumentet
+Klikk [her](https://support.catenda.com/nb/articles/13973721-opprett-rapporthandling) _(for kunder med rapporteditor)_ for å lese mer om rapporthandlingen. _Tilgang kreves:_ Lesetilgang til dokumentet
 
 ### 1.5 **Publiser**
 
-Med [revisjonspublisering](https://support.catenda.com/nb/articles/9874698-ny-statusarbeidsflyt-iso-19650) aktivert vises fanene arbeidsområde og publisert øverst på modellsiden.
+Når [revisjonspublisering](https://support.catenda.com/nb/articles/9874698-ny-statusarbeidsflyt-iso-19650) er aktivert, kan fanene arbeidsområde og publisert sees øverst på modellsiden.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/11-publish.png)
 
-På fanen arbeidsområde vises delte revisjoner. Du kan skille delte revisjoner fra publiserte revisjoner på ikonet i revisjonskolonnen og på at de har et revisjonsnummer med lavere versjon (0.1, 0.2, 1.1 osv.). _Tilgang kreves:_ Vis delte revisjoner i tilgangsinnstillingene for dokument-modell. Etter at statusarbeidsflyten er aktivert, vil hver ny revisjon i et dokument starte som en delt revisjon som kan publiseres. Velg ett eller flere dokumenter der siste revisjon er en delt revisjon for å se publiseringshandlingen i handlingsmenyen. _Tilgang kreves:_ "Kan publisere" i tilgangsinnstillingene for dokumentet. Med publiseringshandlingen kan du publisere siste delte revisjon. Hvis du vil publisere en tidligere delt revisjon, kan du publisere den fra [revisjonsforhåndsvisningen](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger).
+I arbeidsområde-fanen kan delte revisjoner sees. Du kan skille delte revisjoner fra publiserte revisjoner på ikonet i revisjonskolonnen og på at de har et mindre revisjonsnummer (0.1, 0.2, 1.1 osv.). _Tilgang kreves:_ Se delte revisjoner i tilgangsinnstillingene for dokument-modell. Etter at statusarbeidsflyten er aktivert, vil hver ny revisjon i et dokument starte som en delt revisjon som kan publiseres. Velg ett eller flere dokumenter der den nyeste revisjonen er en delt revisjon for å se publiser-handlingen i handlingsmenyen. _Tilgang kreves:_ Kan publisere i tilgangsinnstillingene for dokument. Med publiser-handlingen kan du publisere den nyeste delte revisjonen. Hvis du vil publisere en tidligere delt revisjon, kan du publisere den fra [forhåndsvisning av revisjon](https://support.catenda.com/nb/articles/9323521-dokumentrevisjonshandlinger).
 
 ### 1.6 **Forhåndsvisning**
 
@@ -82,17 +68,17 @@ Hvis du har valgt ett dokument, kan du laste opp en ny revisjon ved å klikke p�
 
 ### 1.9 **Opprett og fjern modell**
 
-_Opprett modell_ Et valgt dokument med filendelsen `.ifc` eller `.ifczip` kan kobles til en modell i modellseksjonen med handlingen opprett modell. Første gang en modell-lenke opprettes for et dokument, vil modellen som vises på modellsiden ha samme navn som dokumentet den ble opprettet fra. Både navnet på modellen på modellsiden og navnet på dokumentet kan endres senere. Et dokument som tidligere har hatt en modell-lenke, husker hvilket navn den modellen hadde, og bruker det forrige navnet til den fjernede modellen når en ny modell-lenke opprettes, selv om dagens dokumentnavn er annerledes. _Tilgang kreves:_ Skrivetilgang til [opprett og fjern modeller](https://support.catenda.com/nb/articles/4670273-prosjektinnstillinger#h_f82a1850f3) i prosjektinnstillingene
+_Opprett modell_ Et valgt dokument med filendelsen `.ifc` eller `.ifczip` kan kobles til en modell i modellseksjonen med handlingen opprett modell. Første gang en modell-lenke opprettes for et dokument, vil modellen som vises på modellsiden ha samme navn som dokumentet den ble opprettet fra. Både navnet på modellen på modellsiden og navnet på dokumentet kan endres senere. Et dokument som tidligere har hatt en modell-lenke, husker hvilket navn den modellen hadde, og bruker det forrige navnet på den fjernede modellen når en ny modell-lenke opprettes, selv om det nåværende dokumentnavnet er annerledes. _Tilgang kreves:_ Skrivetilgang til [opprett og fjern modeller](https://support.catenda.com/nb/articles/4670273-prosjektinnstillinger#h_f82a1850f3) i prosjektinnstillinger
 
 _Fjern modell_ Lenken til et dokument som er lenket til en modell kan fjernes med Fjern modell-handlingen.
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/12-create-and-remove-model.png)
 
-Når modell-lenken fjernes, forsvinner modellen fra modellseksjonen mens dokumentet forblir i dokumentseksjonen. En modell-lenke kan senere opprettes fra samme dokument igjen. _Tilgang kreves:_ Skrivetilgang til [opprett og fjern modeller](https://support.catenda.com/nb/articles/4670273-prosjektinnstillinger#h_f82a1850f3) i prosjektinnstillingene
+Når modell-lenken fjernes, forsvinner modellen fra modellseksjonen, mens dokumentet forblir i dokumentseksjonen. En modell-lenke kan senere opprettes fra det samme dokumentet igjen. _Tilgang kreves:_ Skrivetilgang til [opprett og fjern modeller](https://support.catenda.com/nb/articles/4670273-prosjektinnstillinger#h_f82a1850f3) i prosjektinnstillinger
 
 ### 1.10 **Opprett tegning**
 
-Et valgt PDF-dokument kan gjøres om til en tegning som vises i Viser sammen med modellene. Handlingen Opprett tegning ber først om høyden til tegningen. Tegningen justeres deretter med **A**- og **B**-markørene, mot etasjekonfiguratoren, modellene, kjente koordinater eller en eksisterende tegning av samme etasje. Når tegningen er opprettet, viser PDF-en en **3D**-knapp som åpner den i Viser. Stegene er beskrevet i [2D-tegninger i Viser](https://support.catenda.com/nb/articles/18552923-2d-tegninger-i-3d-viseren). _Tilgang kreves:_ Skrivetilgang til det valgte dokumentet
+Et valgt PDF-dokument kan gjøres om til en tegning som vises i 3D-viseren sammen med modellene. Handlingen opprett tegning spør først etter tegningens høyde. Tegningen justeres deretter med **A**- og **B**-markørene, mot etasjekonfiguratoren, modellene, kjente koordinater eller en eksisterende tegning av samme etasje. Når tegningen er opprettet, viser PDF-en en **3D**-knapp som åpner den i 3D-viseren. Stegene er beskrevet i [2D-tegninger i 3D-viseren](https://support.catenda.com/nb/articles/18552923-2d-tegninger-i-3d-viseren). _Tilgang kreves:_ Skrivetilgang til det valgte dokumentet
 
 ### 1.11 **Kopier lenke**
 
@@ -116,6 +102,6 @@ Hvis du har åpnet en mappe, men ikke valgt noe, vil [høyre informasjonsmeny](h
 
 ![](https://raw.githubusercontent.com/catenda/help-center/main/images/yvm5kp30/13-current-folder-actions.png)
 
-Siden du ikke har valgt noe, vises ikke handlingene for valgte elementer øverst i dokumenttabellen. I stedet kan du utføre handlinger på mappen du er i, med ikonene og hamburgermenyen i [høyre informasjonsmeny](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon).
+Siden du ikke har valgt noe, vises ikke handlingene for valgte elementer øverst i dokumenttabellen. I stedet kan du utføre handlinger på mappen du er i med ikonene og hamburgermenyen i [høyre informasjonsmeny](https://support.catenda.com/nb/articles/8302244-hoyre-meny-for-en-revisjon-revisjonsinformasjon).
 
 _Nødvendig tilgang:_ Last ned: Lesetilgang til gjeldende mappe Flytt: Full tilgang til gjeldende mappe og skrivetilgang til plasseringen du flytter mappen til. Slett: Full tilgang til gjeldende mappe og dens innhold.

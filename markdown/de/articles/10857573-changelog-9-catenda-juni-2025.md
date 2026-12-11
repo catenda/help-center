@@ -36,7 +36,7 @@ Wenn neue Funktionen veröffentlicht werden und Fehler behoben werden, werden Ar
     - [Meilenstein-Seite](https://support.catenda.com/de/articles/4670266-seite-milestones)
 - Dokumente
     - [Rechtes Menü einer Version - Versionsinformationen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen)
-    - [Dokumentstruktur-Aktionen](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+    - [Dokumentstruktur-Aktionen](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
     - [Dokumentversions-Aktionen](https://support.catenda.com/de/articles/9323521-dokumentrevisions-aktionen)
     - [Dokumentvorschau und Anmerkungen](https://app.intercom.com/a/apps/areracg3/knowledge-hub/all-content?activeContentId=4496538&activeContentType=article&editorMode=view&search=document%20preview)
     - [Spalten auf der Dokumentenseite](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite)

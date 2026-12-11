@@ -19,13 +19,13 @@ Als u eerdere revisies van een document wilt downloaden, kunt u dit doen in het 
 Acties met hetzelfde gedrag als in de documentlijst zijn onder meer:
 
 - [Nieuwe revision](https://support.catenda.com/nl/articles/4670293-een-nieuwe-documentrevisie-uploaden)
-- [Koppeling en ontkoppeling](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_d33bc8042b)
-- [Nieuwe concept](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_6f2e84666e)
-- [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_683a62ce15)
-- [Model maken](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_71ef193b36)
-- [Model verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_71ef193b36)
-- [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_5975cf1bba)
-- [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-in-de-documententabel#h_b4e91f2bbe)
+- [Koppeling en ontkoppeling](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_d33bc8042b)
+- [Nieuwe concept](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_6f2e84666e)
+- [Verplaatsen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_683a62ce15)
+- [Model maken](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_71ef193b36)
+- [Model verwijderen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_71ef193b36)
+- [Voorbeeld](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_5975cf1bba)
+- [Verwijderen](https://support.catenda.com/nl/articles/4670288-acties-voor-geselecteerde-items#h_b4e91f2bbe)
 
 ## 2. **Acties voor documentrevision**
 

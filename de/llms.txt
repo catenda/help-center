@@ -80,6 +80,7 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Aktionen auf der Seite "Modelle"](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9431936-aktionen-auf-der-seite-modelle.md)
 - [Aktionen auf der Seite "Modellinhalte"](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9674157-aktionen-auf-der-seite-modellinhalte.md)
 - [Aktionen des Geschosskonfi gurators](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12291366-aktionen-des-geschosskonfi-gurators.md)
+- [Aktionen für ausgewählte Elemente](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670288-dokumenttabellen-aktionen.md)
 - [Aktionen für neue Elemente](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18666755-ves4pqz8.md): Die Aktionen im Menü für neue Elemente auf der Dokumentenseite, mit denen neue Dokumente, Ordner und Zip-Uploads erstellt werden
 - [Aktionen im Catenda Revit Plugin](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13168755-aktionen-im-catenda-revit-plugin.md)
 - [Aktionen in der Thementabelle](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670284-aktionen-in-der-thementabelle.md)
@@ -122,7 +123,6 @@ Die grundlegenden Funktionen von Catenda Hub. Schauen Sie hier nach, wenn Sie Hi
 - [Dokumentfreigabe – Legacy](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/5784717-dokumentfreigabe-legacy.md): Erfahren Sie, wie Sie einen Dokumentfreigabe-Workflow einrichten
 - [Dokumentmenü - Catenda Site](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/7774637-dokumentmenü-catenda-site.md)
 - [Dokumentrevisions-Aktionen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/9323521-dokumentrevisions-aktionen.md)
-- [Dokumenttabellen-Aktionen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/4670288-dokumenttabellen-aktionen.md)
 - [Dokumentvorschau und Anmerkungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/5001165-dokumentvorschau-und-anmerkungen.md): Verwendung von Anmerkungswerkzeugen, Redlining, Kommentierung von Dokumenten in Problemen
 - [Dokumentvorschau-Tools](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11384618-dokumentvorschau-tools.md)
 - [Dokumentvorschau-Tools - Gummistempel](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11678493-dokumentvorschau-tools-gummistempel.md)
@@ -465,7 +465,7 @@ Anmeldeprobleme, Leistungsprobleme, Support usw.
 - [Fehlerbehebung bei der Dokumentvorschau](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13962654-fehlerbehebung-bei-der-dokumentvorschau.md)
 - [Fehlerbehebung bei der Genehmigungsdateiüberprüfung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/15286207-fehlerbehebung-bei-der-genehmigungsdateiüberprüfung.md)
 - [Fehlerbehebung bei der Solibri-Dokumentintegration](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/11431097-fehlerbehebung-bei-der-solibri-dokumentintegration.md)
-- [Fehlerbehebung bei der SSO-Anmeldung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/a5qfgccs.md): Was zu prüfen ist, wenn die Anmeldung über das Single Sign-on (SSO) des Unternehmens mit einem Fehler endet, etwa einem 500-Fehler oder AADSTS700016, sowie ein Text für das IT-Team.
+- [Fehlerbehebung bei der SSO-Anmeldung](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/18971005-a5qfgccs.md): Was zu prüfen ist, wenn die Anmeldung über das Single Sign-on (SSO) des Unternehmens mit einem Fehler endet, etwa einem 500-Fehler oder AADSTS700016, sowie ein Text für das IT-Team.
 - [Fehlerbehebung bei Dokumenteinstellungen](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/12521958-fehlerbehebung-bei-dokumenteinstellungen.md)
 - [Fehlerbehebung bei Solibri BCF Live Connector](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/14301642-fehlerbehebung-bei-solibri-bcf-live-connector.md)
 - [Fehlerbehebung beim Zip-Download](https://raw.githubusercontent.com/catenda/help-center/main/markdown/de/articles/13399638-fehlerbehebung-beim-zip-download.md)

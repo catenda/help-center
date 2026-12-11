@@ -101,7 +101,7 @@ Wenn neue Funktionen eingeführt und Fehler behoben werden, werden Artikel mit d
     - [Spalten auf der Seite Dokumente](https://support.catenda.com/de/articles/8466850-spalten-auf-der-dokumentseite)
     - [Filterung auf der Seite Dokumente](https://support.catenda.com/de/articles/4670283-filterung-auf-der-dokumentseite)
     - [Document Preview Tools](https://support.catenda.com/de/articles/11384618-dokumentvorschau-tools)
-    - [Aktionen der Dokumenttabelle](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen)
+    - [Aktionen der Dokumenttabelle](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente)
     - [Neue Dokumentversion hochladen](https://support.catenda.com/de/articles/4670293-neue-dokumentenrevision-hochladen)
     - [Seite Sammlungen](https://support.catenda.com/de/articles/8999764-sammlungsinhaltseite)
     - [Rechtes Menü einer Version - Versionsinformationen](https://support.catenda.com/de/articles/8302244-rechtes-menu-einer-revision-revisionsinformationen)

@@ -2,7 +2,7 @@
 
 > Exportieren Sie Dokumente und Ordner aus Catenda. Ein Download enthält die neueste Revision jedes Dokuments, entweder als Datei selbst oder in einer Zip-Datei, die die Ordnerstruktur beibehält.
 
-Die **Download**-Aktion ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-dokumenttabellen-aktionen#download) auf der Seite Dokumente. Sie lädt die neueste Revision jedes ausgewählten Dokuments herunter, entweder als Datei selbst oder in einer Zip-Datei. Eine Zip-Datei behält die Ordnerstruktur bei, wobei jeder Unterordner und jedes Dokument an seinem Platz bleibt.
+Die **Download**-Aktion ist eine der [Aktionen für ausgewählte Elemente](https://support.catenda.com/de/articles/4670288-aktionen-fur-ausgewahlte-elemente#download) auf der Seite Dokumente. Sie lädt die neueste Revision jedes ausgewählten Dokuments herunter, entweder als Datei selbst oder in einer Zip-Datei. Eine Zip-Datei behält die Ordnerstruktur bei, wobei jeder Unterordner und jedes Dokument an seinem Platz bleibt.
 
 1. Öffnen Sie **Dokumente**.
 1. Wählen Sie die herunterzuladenden Zeilen mit den Kontrollkästchen links in der Tabelle aus. Weitere Informationen zu [Auswählen von Zeilen](https://support.catenda.com/de/articles/11748020-tabellen-in-catenda#selected-item-actions).
